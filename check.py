@@ -1583,6 +1583,58 @@ def check(rec, path) -> tuple[list[str], list[str]]:
 # --------------------------------------------------------------------------
 
 
+def print_holes(records) -> int:
+    """The register's open questions, as a set rather than 201 separate fields.
+
+    Grouped by record and ordered by slug, so the file diffs cleanly when one
+    record changes. Counts first, because the distribution is the finding: a
+    register in which every record admits something is behaving differently from
+    one where the ignorance is concentrated.
+    """
+    recs = sorted(records, key=lambda r: r["slug"])
+    with_holes = [r for r in recs if r.get("holes")]
+    total = sum(len(r["holes"]) for r in with_holes)
+
+    print("# Open questions — the register's own, extracted\n")
+    print("> **Generated. Do not edit.** `python3 check.py --holes > holes.md`")
+    print("> The holes live in `entities/*.yaml`; this file is a view of them.\n")
+    print(f"**{total} entries across {len(with_holes)} of {len(recs)} records.**\n")
+    print("Each one was written while rating a specific disease, by somebody who")
+    print("had just declined to fill that field with a plausible guess. So every")
+    print("entry arrives attached to a consequence — not *this is unknown and")
+    print("interesting*, but *this is unknown and it is why that axis reads the way")
+    print("it does*. That attachment is the thing a general list of unsolved")
+    print("problems in biology does not have.\n")
+    print("Two warnings about reading the counts. **A long list is a sign of")
+    print("attention, not of a bad record** — it means somebody looked. And a short")
+    print("one may mean the record is solid or may mean nobody has pressed it yet,")
+    print("and this view cannot tell you which.\n")
+
+    print("## Where the ignorance sits\n")
+    print("| record | id | capability | holes |")
+    print("|---|---|---|---|")
+    for r in sorted(with_holes, key=lambda r: (-len(r["holes"]), r["slug"]))[:20]:
+        print(f'| [{r["name"]}](#{r["slug"]}) | `{r["id"]}` | '
+              f'{capability(r)} | {len(r["holes"])} |')
+    bare = [r["slug"] for r in recs if not r.get("holes")]
+    if bare:
+        print(f'\n**{len(bare)} records declare no holes:** '
+              + ", ".join(f"`{b}`" for b in bare))
+        print("\nThat is a list to be suspicious of rather than pleased about.")
+    print()
+
+    print("## By record\n")
+    for r in with_holes:
+        print(f'### {r["name"]}\n')
+        print(f'`{r["slug"]}` · `{r["id"]}` · {capability(r)} · '
+              f'{len(r["holes"])} holes\n')
+        for h in r["holes"]:
+            text = " ".join(str(h).split())
+            print(f"- {text}")
+        print()
+    return 0
+
+
 def flatten(rec, d) -> dict:
     """One flat row per record — the shape a spreadsheet or dataframe wants.
 
@@ -1628,6 +1680,13 @@ def flatten(rec, d) -> dict:
         "cheapest_priced_blocker": d["cheapest_priced_blocker"],
         "blocker_kinds": "|".join(d["blocker_kinds"]),
         "actors": "|".join(d["actors"]),
+        # A COUNT AND NOT THE TEXT, because "CSV is for counting, not reading"
+        # and the holes are prose. `--holes` is the readable view; this column
+        # exists so "which records admit the most ignorance" is a sort, not a
+        # grep. It is not a quality score in either direction: a record with
+        # many holes has been examined, and a record with none may simply not
+        # have been.
+        "n_holes": len(rec.get("holes") or []),
         "assertion": rec["assertion"]["id"],
     }
 
@@ -2393,6 +2452,26 @@ def main() -> int:
 
     if "--diff" in sys.argv:
         return print_diff(root)
+
+    # --holes answers a question asked on 2026-12-06 — "is there a db of open
+    # biology questions, should we keep a list?" — with the finding that the
+    # register had already written one and could not address it. Every record
+    # carries `holes:`, the things it does not know, and nothing could read them
+    # as a set: they were in the JSON, mentioned once in `query.js`, and absent
+    # from the CSV and from `index.md`.
+    #
+    # **WHAT MAKES THIS LIST DIFFERENT FROM A LIST OF OPEN QUESTIONS.** Every
+    # entry was written while rating a specific disease, by somebody who had just
+    # refused to fill that field with a guess, and it stays attached to the record
+    # whose rating it limits. So each one comes with a consequence: not "this is
+    # unknown and interesting" but "this is unknown and it is why that axis reads
+    # the way it does". Public lists of unsolved problems in biology have the
+    # questions and not the attachment, and generated ones have neither.
+    #
+    # It is a view and never a store. Editing holes.md changes nothing; the holes
+    # live in the records, which is what keeps them honest.
+    if "--holes" in sys.argv:
+        return print_holes(records)
 
     if "--build" in sys.argv:
         if errors:

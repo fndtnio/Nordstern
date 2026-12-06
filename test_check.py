@@ -465,6 +465,41 @@ class TestCorpus(unittest.TestCase):
         # other two.
         self.assertEqual(q["copd"], "engineering problem")
 
+    def test_holes_md_on_disk_is_not_stale(self):
+        """`holes.md` must agree with the records it is a view of.
+
+        ADDED 2026-12-06 WITH THE FILE, AND THE REASON IS A FAILURE THIS REPO
+        ALREADY HAD. Two weeks earlier `check.py --build` crashed on a missing
+        `mondo` key while `check.py` itself reported `0 errors`, and the published
+        web views sat stale for a fortnight with nothing saying so. A generated
+        view that silently disagrees with its source is the one failure mode this
+        project is organised against, so every generated artifact gets a tripwire
+        the moment it exists rather than after it has misled somebody.
+
+        This checks the counts and the record set, not the prose: comparing
+        1,205 strings would fail on a whitespace change in a YAML block and teach
+        nothing. If a hole's text is edited the count is unchanged and this test
+        passes, which is the intended sensitivity — the hazard is a record added
+        or holes added, not a word altered.
+        """
+        path = os.path.join(HERE, "holes.md")
+        self.assertTrue(os.path.exists(path),
+                        "holes.md is missing — run `python3 check.py --holes > holes.md`")
+        text = open(path, encoding="utf-8").read()
+
+        total = sum(len(r.get("holes") or []) for r in self.records)
+        n_with = sum(1 for r in self.records if r.get("holes"))
+        header = f"**{total} entries across {n_with} of {len(self.records)} records.**"
+        self.assertIn(header, text,
+                      "holes.md's counts disagree with the records — "
+                      "run `python3 check.py --holes > holes.md`")
+
+        for r in self.records:
+            if r.get("holes"):
+                self.assertIn(f'`{r["slug"]}` · `{r["id"]}`', text,
+                              f'{r["slug"]} has holes and no section in holes.md — '
+                              "run `python3 check.py --holes > holes.md`")
+
     def test_index_md_blocker_census_matches_the_records(self):
         """index.md is generated, and its census kept being hand-edited anyway.
 

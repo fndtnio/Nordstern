@@ -1,0 +1,438 @@
+slug: mitochondrial-disease
+id: FND-D-0201
+name: mitochondrial disease
+also: [primary mitochondrial disease, mitochondrial disorder, OXPHOS disease, MELAS, MERRF, Leigh syndrome, LHON, Kearns-Sayre syndrome, MIDD]
+mondo: MONDO:0044970
+kind: disease
+residual: false
+contested: false
+
+# **THE REGISTER'S FIRST MITOCHONDRIAL RECORD, AND IT WAS WRITTEN TO GIVE AN OPEN
+# QUESTION SOMEWHERE TO ATTACH.**
+#
+# Added 2026-12-06. A *Science* paper (`10.1126/science.aei0263`) identified
+# Hotaru, the endonuclease that destroys paternal mtDNA in spermatogenesis, and
+# the question it bears on — why mitochondrial inheritance is uniparental — had
+# nowhere to live in this project. Engpass holds obstacles that block a disease;
+# Nordstern holds the disease. **There was no mitochondrial record at all**, so
+# the chain from question to consequence was broken at the first link.
+#
+# **THIS RECORD IS WHERE THE DUAL-GENOME FACT BECOMES A CLINICAL FACT.** Mitochondria
+# are the only human organelle with their own genome, and a mitochondrial disease
+# can be caused by a mutation in either genome. That is not a taxonomic curiosity:
+# **the only effective intervention in this file works on exactly one of the two**,
+# because mitochondrial donation replaces the mitochondria and cannot touch a
+# nuclear gene. The split runs through every axis below.
+#
+# **AND IT BREAKS THE `prevention` AXIS IN A WAY NO OTHER RECORD DOES.** See
+# `witness.prevention`: what works here prevents a disease by preventing the
+# affected person, which is not what `SCHEMA.md` means by `prophylaxis`, and the
+# schema has no other rung for it.
+
+burden:
+  prevalence:
+    value: 2.3e-4
+    units: >
+      affected people per head of adult population — **and the two halves are not
+      comparable, which is the first thing to know about this figure.** From the
+      source: mtDNA mutations at a minimum 1 in 5,000 (20 per 100,000) **including
+      asymptomatic carriers**, plus nuclear mutations causing **clinically overt**
+      adult disease at 2.9 per 100,000. Adding them gives ~23 per 100,000 and
+      mixes carriers with patients. The split itself is the useful number:
+      **mtDNA accounts for roughly seven of every eight adult cases**, which is
+      why a treatment aimed at mtDNA looks more important than it is
+    src:
+      id: 10.1002/ana.24362
+      retrieved: 2026-12-06
+      quote: >
+        The minimum prevalence rate for mtDNA mutations was 1 in 5,000 (20 per
+        100,000), comparable with our previously published prevalence rates. In
+        this population, nuclear mutations were responsible for clinically overt
+        adult mitochondrial disease in 2.9 per 100,000 adults.
+  note: >
+    **NO `deaths` FIGURE, AND NO HONEST ONE WAS AVAILABLE.** Mitochondrial disease
+    kills — Leigh syndrome and the severe infantile presentations frequently in
+    the first years of life — and deaths are attributed in practice to the organ
+    that failed: cardiomyopathy, respiratory failure, status epilepticus,
+    metabolic crisis. **No sourced global mortality figure was located and none
+    was invented.** The record is therefore invisible to `knowledge_gap`, which it
+    would be anyway: see `capability` below.
+    **The prevalence source is explicit that the number is hard**, and its first
+    sentence is the right caveat to carry forward: *"The prevalence of
+    mitochondrial disease has proven difficult to establish, predominantly as a
+    result of clinical and genetic heterogeneity."* It is also a single UK
+    referral region, 1990-2014, which is a well-characterised population and not
+    a global one. The paediatric burden is not in this figure at all.
+
+axes:
+  mechanism: partial
+  intervention: symptomatic
+  prevention: prophylaxis
+  ongoing: moderate
+  efficacy:
+    value: 0.1
+    units: >
+      fraction-of-patients (course altered by any available treatment) — a
+      reasoned estimate and deliberately low. Two licensed options exist and each
+      serves one narrow form: idebenone in Leber hereditary optic neuropathy, and
+      elamipretide, a cardiolipin-stabilising peptide, in Barth syndrome. **For
+      the large majority of patients there is no treatment directed at the
+      disease at all** — the care is surveillance of the organs it damages and
+      management of what it has already done
+    src: reasoning
+  access:
+    value: 0.3
+    units: >
+      fraction-of-patients (reaching specialist mitochondrial care and genetic
+      diagnosis) — reasoned. Diagnosis has improved markedly with sequencing, and
+      the national referral centres that exist are concentrated in a handful of
+      wealthy countries. Mitochondrial donation is lawful in a very small number
+      of jurisdictions
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: partial
+  witness: >
+    **`diagnostic: objective` AND IT IS THE AXIS THIS DISEASE HAS GENUINELY WON.**
+    Sequencing both genomes has replaced muscle biopsy, respiratory chain
+    enzymology and lactate as the route to an answer for most patients. A causal
+    variant can be named. The vocabulary here is `objective` rather than
+    `genetic` — `SCHEMA.md` allows only `objective`, `clinical` and `complaint`,
+    and a sequencing result is an objective test like any other, which is right:
+    **what makes a test good is that it does not depend on the reader, not what
+    technology it uses.**
+    **AND NAMING IT TELLS YOU STRIKINGLY LITTLE ABOUT THE PERSON.** This is the
+    gap between the diagnostic and prognostic ratings and it is the widest in the
+    register. The m.3243A>G variant alone produces MELAS, maternally inherited
+    diabetes and deafness, isolated hearing loss, cardiomyopathy, or almost
+    nothing — **in members of the same family carrying the same variant.**
+    Heteroplasmy level helps and does not settle it: blood heteroplasmy correlates
+    poorly with the load in muscle, brain or heart, and the load in the tissue
+    that matters is the one you cannot sample. Mitotic segregation redistributes
+    mutant genomes unevenly through development, so the tissue distribution is set
+    by events nobody observed.
+    `prognostic: partial` and `predictive: partial` on that basis: the variant
+    narrows the differential and does not predict the course. **The register has
+    no record where a confident molecular diagnosis buys less prognostic
+    information than this one.**
+
+toll:
+  severity: minor
+  permanent: false
+  what: >
+    The treatments that exist are mild. Idebenone and elamipretide are well
+    tolerated; the supportive apparatus — anticonvulsants, pacemakers, hearing
+    aids, feeding support — carries its own ordinary risks and belongs to the
+    organs rather than to this disease.
+    **The toll with nowhere to go is mitochondrial donation's, and it is not borne
+    by the patient.** A child conceived by pronuclear transfer carries nuclear DNA
+    from two people and mitochondrial DNA from a third, and the long-term
+    consequences of that are **not yet known**, because the oldest such children
+    are young. The source below reports residual heteroplasmy from undetectable
+    to 16% in the eight infants, so the replacement is not complete and the
+    possibility of later expansion of a mutant population is open.
+    `severity: minor` rates the treated patient's own burden, which is what the
+    field measures. **It does not and cannot rate a risk carried by a person
+    created by the intervention**, and that is recorded as a hole rather than
+    smuggled into this number.
+  incidence:
+    value: 0.02
+    units: >
+      fraction-of-treated (permanent harm attributable to treatment) — reasoned,
+      low, and covering only the patient's own drugs and supportive devices
+    src: reasoning
+
+residue:
+  severity: catastrophic
+  permanent: true
+  what: >
+    **WHAT THE DISEASE HAS ALREADY TAKEN IS NOT RECOVERABLE AND THAT IS THE WHOLE
+    SHAPE OF THIS RECORD.** Mitochondrial disease damages the tissues that spend
+    the most energy and regenerate the least: brain, heart, skeletal muscle,
+    retina, cochlea, pancreatic beta cell, renal tubule.
+    So the residue is stroke-like lesions and epilepsy, cardiomyopathy and
+    conduction block, exercise intolerance and ptosis and ophthalmoplegia,
+    irreversible optic atrophy in LHON, sensorineural `hearing-loss`, diabetes,
+    and in the severe infantile forms a developmental course that does not
+    recover. **`catastrophic` is rated on the union and is correct for a
+    substantial minority** — permanently disabling or life-shortening in its own
+    right, which is `SCHEMA.md`'s definition.
+    This is also where the record meets gaps.md #266: the tissues that fail here
+    are the ones nothing in the register can repair, and `FND-O-0002` (*Can
+    destroyed tissue be repaired?*) and `FND-O-0020` (*Can a function that is gone
+    be put back?*) are both already on file as the capability that is missing.
+  incidence:
+    value: 0.8
+    units: >
+      fraction-of-patients (permanent organ damage in symptomatic disease) —
+      reasoned, high, and resting on the fact that presentation is usually the
+      consequence of damage already done rather than its beginning
+    src: reasoning
+
+window:
+  what: >
+    **TWO WINDOWS THAT SHARE NO PROPERTY EXCEPT THE WORD.**
+    The reproductive one closes **before conception**, and it is the only window
+    in the register that does. Preimplantation genetic testing and mitochondrial
+    donation both act on an embryo; once a child is conceived with a high mutant
+    load, nothing in this file is available to them. The window is therefore
+    opened by a diagnosis in the *mother*, which means it closes for every family
+    that did not know.
+    The acute one is metabolic decompensation — intercurrent illness, fasting,
+    anaesthesia, valproate — where organ failure can be precipitated in hours and
+    where avoiding the precipitant is the only effective act. Mitochondrial
+    patients are specifically at risk from drugs that are routine for everybody
+    else.
+    **And the slow one that is not a window at all**: the disease is progressive,
+    every year adds permanent damage, and there is no intervention whose benefit
+    depends on starting early, because there is no intervention.
+  closes_on: >
+    for the reproductive route, conception; for metabolic crisis, hours of an
+    acute precipitant; for the disease itself, nothing — there is no treatment
+    whose timing matters
+  recurs: true
+  caught_in_time:
+    value: 0.1
+    units: >
+      fraction-of-patients (families reaching the reproductive window with a
+      diagnosis in hand) — reasoned, low, and low for a structural reason: most
+      index cases are diagnosed *because* an affected child was born, so the
+      family learns the information one generation after it would have been
+      actionable
+    src: reasoning
+
+witness:
+  mechanism: >
+    `partial`, and the hole has a precise name: **the genotype-phenotype
+    relationship.**
+    What is established is as solid as anything in the register. Oxidative
+    phosphorylation is understood complex by complex. mtDNA is a 16.6 kb circular
+    genome present in many copies per cell, encoding 13 OXPHOS subunits, 22 tRNAs
+    and 2 rRNAs; everything else mitochondrial is nuclear-encoded and imported.
+    Hundreds of causal genes are named across both genomes. Heteroplasmy — mutant
+    and wild-type genomes coexisting in one cell — and the **threshold effect**,
+    where function is maintained until the mutant fraction passes a tissue-specific
+    level, are both measured phenomena.
+    **WHAT IS NOT KNOWN IS WHY THE SAME VARIANT AT THE SAME LOAD PRODUCES
+    DIFFERENT DISEASES IN DIFFERENT PEOPLE**, and that is not a detail — it is the
+    question a patient asks. Tissue-specific thresholds are not predictable from
+    first principles, the mitotic segregation that sets tissue distribution is
+    stochastic and unobserved, nuclear background modifies everything, and the
+    germline bottleneck that determines what a mother transmits is only partly
+    characterised. So the chain runs from variant to biochemistry and then stops
+    before it reaches the phenotype. `partial`, with the hole at the last step.
+    **AND THE INHERITANCE ITSELF IS NOW LESS MYSTERIOUS THAN IT WAS LAST WEEK.**
+    `10.1126/science.aei0263` (*Science*, 2026) identified Hotaru, a GIY-YIG
+    endonuclease expressed in elongated spermatids, which *"selectively cleaves
+    cruciform structures within the mtDNA control region"* — a **structure**-based
+    target rather than a sequence-based one. In hotaru mutants, *"sperm retain
+    mtDNA and transmit paternal mtDNA to embryos."* The paper also states the
+    phenomenon is not fly-specific: *"In Drosophila and humans, mtDNA is actively
+    eliminated during spermatogenesis."*
+    **This answers how and not why, and the distinction is the reason the register
+    is careful here.** The authors' own framing is that *"the mechanisms that
+    prevent paternal mtDNA inheritance remain unclear"* — now partly less so. Why
+    uniparental inheritance is near-universal across eukaryotes is a separate,
+    evolutionary question that this work does not touch, and the issuing press
+    office said so: the study *"does not explain why maternal-only inheritance of
+    mitochondrial DNA is so widespread among animals."*
+    **Neither question moves a rating in this file**, and saying so is the point of
+    recording them: `mechanism: partial` is held there by the genotype-phenotype
+    hole, not by anything about inheritance.
+  intervention: >
+    `symptomatic`, and the rung is generous. Two licensed options, each for one
+    narrow form: **idebenone** in Leber hereditary optic neuropathy, where the
+    2025-2026 literature describes it as providing *"some avenue for benefit"*
+    against a natural history in which most patients do not recover
+    spontaneously; and **elamipretide** in Barth syndrome, a cardiolipin-stabilising
+    peptide — and Barth is X-linked and nuclear-encoded, which is a reminder that
+    the nuclear half is not the untreatable half by definition.
+    For everybody else: coenzyme Q10, riboflavin, creatine and the rest of the
+    "mitochondrial cocktail" are given widely and have never shown a convincing
+    effect on the disease. Care is surveillance across cardiology, neurology,
+    endocrinology, audiology and ophthalmology, plus avoidance of the drugs and
+    stresses that precipitate crisis.
+    **`symptomatic` means the phenotype is managed and the course is unchanged**,
+    and that is exactly right here. Nothing available lowers the mutant load in a
+    living patient's tissues. The obvious target — shifting heteroplasmy toward
+    wild type in post-mitotic tissue — is what `FND-O-0019` (*Can a developmental
+    programme that has shut down be restarted?*) and `FND-O-0008` (*cell
+    targeting*) are both circling, and neither is answered.
+  prevention: >
+    `prophylaxis` — **and this record argues the rating is wrong in a way the
+    schema cannot currently express. Read this before quoting the axis.**
+    What works is reproductive. From `10.1056/nejmoa2415539` (*NEJM*, 2025):
+    *"Pronuclear transfer resulted in 8 live births and 1 ongoing pregnancy. PGT
+    resulted in 18 live births. Heteroplasmy levels in the blood of the 8 infants
+    whose mothers underwent pronuclear transfer ranged from undetectable to 16%"*,
+    against maternal pathogenic variant levels of 95 to 100%.
+    **THE RESULT THE COVERAGE MISSED IS THAT PREIMPLANTATION TESTING DELIVERED
+    MORE THAN TWICE AS MANY BABIES AS MITOCHONDRIAL DONATION.** Eighteen against
+    eight. Embryo selection is older, simpler, cheaper and lawful nearly
+    everywhere, and it does the larger share of the work; mitochondrial donation
+    is for the women for whom selection cannot work, because every egg carries a
+    high load. That is a real and narrow indication and it is not the headline one.
+    **NOW THE OBJECTION.** `SCHEMA.md` reserves `prophylaxis` for preventing the
+    phenotype outright in an individual, and cites PKU: *the same person*, caught
+    early, has a normal life. **Nothing of that kind happens here.** Neither
+    technique prevents disease in anyone. Embryo selection chooses which embryo is
+    transferred, so the person who would have been affected is simply never born;
+    pronuclear transfer builds an embryo that would not otherwise have existed in
+    that form. **The beneficiary is a different person, not a protected one.**
+    That is a categorically distinct act, it carries a moral argument this register
+    takes no position on, and it is filed on the same rung as a vaccine.
+    `prophylaxis` is used because it is the closest available and because leaving
+    the axis low would misrepresent a technique with twenty-six live births behind
+    it. **The derived `capability: preventable` that follows should be read with
+    this paragraph attached**: it does not mean *don't get it and you will be
+    fine*, as it does for `measles`. It means *this disease can be kept out of the
+    next generation and nothing can be done for anyone who has it.*
+  ongoing: >
+    `moderate`, and it is an average over a wide spread that the axis cannot show.
+    An adult with a mild m.3243A>G phenotype has periodic multi-organ surveillance
+    — cardiac imaging and rhythm monitoring, HbA1c, audiometry, ophthalmology,
+    neurology — which is a real recurring obligation and no daily treatment. A
+    child with Leigh syndrome has feeding support, seizure management, respiratory
+    support and frequent admission, which is at the top of the axis.
+    Rated for the larger adult population. The spread is the same complaint
+    gaps.md #171 records and `self-harm` repeated, and this record adds that the
+    axis also cannot express **surveillance without treatment** — attendance
+    whose only product is information.
+
+holes:
+  - >
+    **`prevention: prophylaxis` IS THE RATING MOST LIKELY TO BE WRONG, AND THE
+    REASON IS A MISSING RUNG RATHER THAN A MISJUDGED ONE.** Preventing
+    transmission is not preventing disease in a person: the individual who would
+    have been affected is not protected, they are not conceived. `SCHEMA.md`'s own
+    exemplar for the rung is PKU, where the same person is caught and spared.
+    **The axis needs a value for reproductive prevention**, and this is the first
+    record that forces it. Until then the derived `capability: preventable` is
+    accurate on the ladder and misleading in plain words.
+  - >
+    **NO `deaths` FIGURE AND NO SOURCED ONE EXISTS HERE.** Mortality is attributed
+    to the failing organ, so it lands in other records or nowhere. The severe
+    infantile forms are the lethal ones and the prevalence source covers adults
+    only, which means **the paediatric burden is absent from this record
+    entirely** — a larger omission than the missing mortality figure.
+  - >
+    **NO `strata`, AND THIS RECORD WANTS THEM AS BADLY AS ANY IN THE REGISTER.**
+    The honest division is mtDNA against nuclear, because **it determines whether
+    the only effective intervention is available at all**: mitochondrial donation
+    cannot touch a nuclear gene. mtDNA is roughly seven of eight adult cases by
+    the figures above, but those two figures count different things (carriers
+    against overt disease) so they do not give a partition, and the fractions were
+    not invented. Paediatric against adult onset is a second split with an
+    entirely different prognosis.
+  - >
+    **WHY UNIPARENTAL INHERITANCE IS NEAR-UNIVERSAL IS AN OPEN QUESTION THAT
+    NOTHING IN THIS PROJECT CAN HOLD, AND IT MAY NOT BELONG.** `10.1126/science.aei0263`
+    answered a piece of the *how* and explicitly not the *why*; the prevailing
+    account — that uniparental inheritance limits the spread of harmful mutations
+    — is a theory and is quoted as one. **By Engpass's own rule the question does
+    not qualify as an obstacle**, because nothing clinical is held up by not
+    knowing it: `Engpass/README.md` records that `questions/` was renamed
+    `obstacles/` precisely because *"most of these are not questions"*. Filed here
+    as a hole on the record it is nearest to, which is the honest place for a
+    question with no consequence attached yet.
+  - >
+    **MITOCHONDRIAL DONATION'S LONG-TERM RISK IS CARRIED BY SOMEBODY THE SCHEMA
+    CANNOT RATE.** Residual heteroplasmy ran from undetectable to 16% in the eight
+    infants, so replacement is incomplete and later expansion of a mutant
+    population is not excluded. The children are young. `toll` rates the patient's
+    burden; **this risk belongs to a person created by the intervention**, and
+    `self-harm`'s third-party residue finding is the same missing field arriving
+    from a different direction.
+  - >
+    **TISSUE HETEROPLASMY CANNOT BE MEASURED WHERE IT MATTERS.** Blood correlates
+    poorly with brain, heart and muscle, and the informative tissue is the one
+    that cannot be sampled. This is why `prognostic` is `partial` despite a
+    definitive genetic diagnosis, and it is a measurement problem rather than a
+    knowledge one.
+  - >
+    **THE "MITOCHONDRIAL COCKTAIL" IS PRESCRIBED WIDELY AND IS NOT SUPPORTED.**
+    CoQ10, riboflavin, creatine and relatives are given to a large share of
+    patients without convincing evidence of effect on the disease. **Third record
+    to hit this**: `bells-palsy` has aciclovir, `low-back-pain` has opioids and
+    imaging, and the register still has no way to record *a treatment in common
+    use that the evidence does not support*.
+
+blockers:
+  - kind: knowledge
+    blocks: predicting the phenotype from the genotype
+    obstacles: [who-progresses]
+    what: >
+      The same variant at a comparable load produces different diseases in
+      members of one family. Tissue thresholds are not predictable, mitotic
+      segregation is stochastic and unobserved, and the modifying nuclear
+      background is uncharacterised. **This blocks counselling, trial design and
+      any attempt to treat before damage**, because there is no way to say who
+      will deteriorate or when.
+      Cites `who-progresses` — `FND-O-0001`, *Why this person and not that one?* —
+      which is the obstacle the register's largest cluster of records already
+      shares, and this is among its purest instances: the causal variant is known
+      with certainty and the prognosis is not.
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    blocks: lowering the mutant load in a tissue that is already damaged
+    obstacles: [cell-targeting, function-restoration]
+    what: >
+      Nothing available shifts heteroplasmy toward wild type in a living patient's
+      post-mitotic tissue, which is where the disease does its damage. The targets
+      are legible — selective degradation of mutant genomes, gene editing with
+      mitochondrial delivery, allotopic expression — and none has produced a
+      treatment.
+      **And even a perfect version arrives after the damage**, which is why this
+      blocker is paired with `function-restoration` (`FND-O-0020`, *Can a function
+      that is gone be put back?*). Stopping the loss and restoring the lost tissue
+      are two capabilities and this disease needs both.
+    who_could: [academic, sponsor, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: diagnosis
+    blocks: a family learning before the generation that could act on it
+    obstacles: []
+    what: >
+      The reproductive window is the only one this disease has, and it closes at
+      conception. Most index cases are identified *because* an affected child was
+      born, so the information arrives a generation after it was actionable.
+      **This is a diagnostic failure with a reproductive consequence**, a shape no
+      other record in the register has. Carrier identification in maternal
+      relatives of a known case is the available lever and is not systematically
+      done.
+    who_could: [health-system, academic, patient-org]
+    scale: 1.0e6
+    standing: documented
+    src: recall
+
+  - kind: policy
+    blocks: mitochondrial donation, nearly everywhere
+    obstacles: []
+    what: >
+      Pronuclear transfer is lawful in a very small number of jurisdictions and
+      prohibited or unaddressed in most. The UK licensed it and the NEJM series
+      above is the result: eight live births with heteroplasmy from undetectable
+      to 16%.
+      **Filed `documented` and deliberately without a judgement.** The objections
+      are ethical and constitutional rather than empirical, the register takes no
+      position on them, and the `standing` field records that a barrier exists and
+      is real — not that it is wrong. `scale` counts the narrow indication: women
+      whose every egg carries a high mutant load, for whom embryo selection cannot
+      work.
+    who_could: [government, legislator, health-system]
+    scale: 1.0e5
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0202
+  rated: 2026-12-06
+  by: [claude]

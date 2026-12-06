@@ -5,7 +5,7 @@ identifier once; this checks that it is still true and reports what Mondo
 knows that the register does not. Re-run after a Mondo release.
 
 - Mondo release: **2026-12-01** · checked 2026-12-06
-- 158 identifiers checked
+- 159 identifiers checked
 - 0 dead · 2 scope warnings · 120 import proposals
 
 ## Dead join keys
@@ -188,31 +188,31 @@ is a join key into a dataset the register cannot currently reach.
 
 | source | records | what it unlocks |
 |---|---|---|
-| `MEDGEN` | 149/158 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
-| `UMLS` | 149/158 | concept mapping across vocabularies |
-| `DOID` | 134/158 | disease ontology |
-| `NCIT` | 131/158 | cancer and biomedical terminology |
-| `SCTID` | 130/158 | clinical coding (SNOMED CT) |
-| `MESH` | 124/158 | literature search |
-| `ICD9` | 114/158 | burden — historical coding, still the key for older series |
-| `icd11.foundation` | 99/158 | burden — current WHO classification |
-| `EFO` | 86/158 | experimental factor ontology — the key into GWAS and biobank data |
-| `ICD10CM` | 85/158 | burden — the route into GBD cause mappings |
-| `Orphanet` | 77/158 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
-| `GARD` | 74/158 | rare disease information |
-| `MedDRA` | 48/158 | adverse event and regulatory coding |
-| `NANDO` | 37/158 | Japanese intractable disease designations |
-| `ICD10WHO` | 35/158 | burden — the route into GBD cause mappings |
-| `OMIM` | 32/158 | genetic — gene and variant level |
-| `NORD` | 27/158 | rare disease information |
-| `HP` | 19/158 | — |
-| `ONCOTREE` | 10/158 | — |
-| `OMIMPS` | 9/158 | OMIM phenotypic series |
-| `birnlex` | 8/158 | neuroscience terminology |
-| `ICDO` | 7/158 | oncology morphology coding |
-| `CSP` | 3/158 | — |
-| `MFOMD` | 1/158 | mental functioning ontology |
-| `Wikipedia` | 1/158 | — |
+| `MEDGEN` | 150/159 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
+| `UMLS` | 150/159 | concept mapping across vocabularies |
+| `DOID` | 134/159 | disease ontology |
+| `NCIT` | 131/159 | cancer and biomedical terminology |
+| `SCTID` | 130/159 | clinical coding (SNOMED CT) |
+| `MESH` | 124/159 | literature search |
+| `ICD9` | 114/159 | burden — historical coding, still the key for older series |
+| `icd11.foundation` | 99/159 | burden — current WHO classification |
+| `EFO` | 86/159 | experimental factor ontology — the key into GWAS and biobank data |
+| `ICD10CM` | 85/159 | burden — the route into GBD cause mappings |
+| `Orphanet` | 77/159 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
+| `GARD` | 75/159 | rare disease information |
+| `MedDRA` | 48/159 | adverse event and regulatory coding |
+| `NANDO` | 38/159 | Japanese intractable disease designations |
+| `ICD10WHO` | 35/159 | burden — the route into GBD cause mappings |
+| `OMIM` | 32/159 | genetic — gene and variant level |
+| `NORD` | 27/159 | rare disease information |
+| `HP` | 19/159 | — |
+| `ONCOTREE` | 10/159 | — |
+| `OMIMPS` | 9/159 | OMIM phenotypic series |
+| `birnlex` | 8/159 | neuroscience terminology |
+| `ICDO` | 7/159 | oncology morphology coding |
+| `CSP` | 3/159 | — |
+| `MFOMD` | 1/159 | mental functioning ontology |
+| `Wikipedia` | 1/159 | — |
 
 Per record:
 
@@ -309,6 +309,7 @@ Per record:
 - **measles** — `DOID:8622` · `EFO:1002025` · `GARD:0027345` · `ICD10CM:B05` · `ICD10WHO:B05` · `ICD9:055` · `MEDGEN:6252` · `MESH:D008457` · `NCIT:C96406` · `SCTID:14189004` · `UMLS:C0025007` · `icd11.foundation:1826431497`
 - **melanoma** — `DOID:1909` · `EFO:0000756` · `HP:0002861` · `ICDO:8720/3` · `MEDGEN:9944` · `MESH:D008545` · `NANDO:2200077` · `NCIT:C3224` · `ONCOTREE:MEL` · `Orphanet:411533` · `SCTID:372244006` · `UMLS:C0025202`
 - **mesothelioma** — `EFO:0000588` · `ICD10CM:C45` · `MEDGEN:9975` · `MESH:D008654` · `NCIT:C3234` · `UMLS:C0025500`
+- **mitochondrial-disease** — `GARD:0027984` · `MEDGEN:155901` · `NANDO:1200173,2100163` · `UMLS:C0751651`
 - **mrsa** — `EFO:0008555` · `MEDGEN:575565` · `UMLS:C0343401`
 - **msl-partial-lipodystrophy** — `GARD:0028166`
 - **msmds** — `GARD:0012811` · `MEDGEN:462551` · `OMIM:613834` · `Orphanet:404463` · `UMLS:C3151201`
@@ -474,6 +475,8 @@ work. Same question as the strata section, asked from the other side.
 - **mesothelioma** — `also: malignant mesothelioma` is the label of `MONDO:0006292` **malignant mesothelioma** — the ontology holds it as its own entity, which the register currently folds into this record
 - **mesothelioma** — `also: malignant pleural mesothelioma` is the label of `MONDO:0005112` **malignant pleural mesothelioma** — the ontology holds it as its own entity, which the register currently folds into this record
 - **mesothelioma** — `also: peritoneal mesothelioma` is the label of `MONDO:0006362` **peritoneal mesothelioma** — the ontology holds it as its own entity, which the register currently folds into this record
+- **mitochondrial-disease** — `also: Leigh syndrome` is the label of `MONDO:0009723` **Leigh syndrome** — the ontology holds it as its own entity, which the register currently folds into this record
+- **mitochondrial-disease** — `also: Kearns-Sayre syndrome` is the label of `MONDO:0010787` **Kearns-Sayre syndrome** — the ontology holds it as its own entity, which the register currently folds into this record
 - **neonatal-conditions** — `also: neonatal sepsis` is the label of `MONDO:0700217` **neonatal sepsis** — the ontology holds it as its own entity, which the register currently folds into this record
 - **nmosd** — `also: neuromyelitis optica` is the label of `MONDO:0019100` **neuromyelitis optica** — the ontology holds it as its own entity, which the register currently folds into this record
 - **non-hodgkin-lymphoma** — `also: diffuse large B-cell lymphoma` is the label of `MONDO:0018905` **diffuse large B-cell lymphoma** — the ontology holds it as its own entity, which the register currently folds into this record
@@ -550,4 +553,4 @@ which are one word and genuine — so it is left visible and named here.
 
 ## Changes since the last snapshot
 
-- `MONDO:0005665` **new** — first time this identifier has been snapshotted
+- `MONDO:0044970` **new** — first time this identifier has been snapshotted

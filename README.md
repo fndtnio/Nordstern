@@ -177,6 +177,7 @@ the quote it read. Then:
 ```bash
 python3 resolve_mondo.py            # proposes a Mondo id; writes nothing without --apply
 python3 check.py --markdown > index.md
+python3 check.py --holes    > holes.md
 python3 check.py --build
 python3 mondo_sync.py               # checks every id against the live ontology
 ```
@@ -187,7 +188,22 @@ python3 mondo_sync.py               # checks every id against the live ontology
 - `SCHEMA.md` — the record format and the derivation rules. Read first.
 - `check.py` — validation and every derived field, in one place.
 - `index.md` — generated: the derived tables and the quadrant map.
+- `holes.md` — generated: **every open question the register admits**, 1,205 of
+  them across all 201 records, extracted from each record's `holes:` field.
+  Added 2026-12-06 after the question *"is there a db of open biology questions,
+  should we keep a list?"* turned out to have the answer *the register already
+  wrote one and could not read it back*. **What distinguishes it from a general
+  list of unsolved problems is the attachment**: every entry was written while
+  rating a specific disease, by somebody who had just declined to fill that field
+  with a guess, and it stays bound to the record whose rating it limits. So each
+  one carries a consequence rather than only an interest. Not one of the 201
+  records declares zero holes.
 - `gaps.md` — the design log.
+- `Engpass/obstacles/*.yaml` — the other half: 28 obstacles, each named as a
+  question, with a `resolution` state. Engpass asks *what is in the way and how
+  much does clearing it release*, which is deliberately narrower than *what is
+  unknown* — its own README records that `questions/` was renamed `obstacles/`
+  because "most of these are not questions".
 - `resolve_mondo.py`, `mondo_sync.py`, `mondo.md`, `mondo-sync.md` — the join
   to Mondo: proposals a person confirms, and a ledger of what matched and
   against which release.
