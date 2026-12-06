@@ -1,0 +1,614 @@
+slug: ebv-infection
+id: FND-D-0149
+name: Epstein-Barr virus infection
+also: [EBV, human herpesvirus 4 infection, HHV-4, infectious mononucleosis, glandular fever, mono]
+kind: disease
+common: EBV
+mondo: unresolved
+residual: false
+contested: false
+
+# NEARLY EVERY ADULT ALIVE CARRIES THIS VIRUS, NOTHING PREVENTS IT, NOTHING
+# CLEARS IT, AND IT IS THE FOURTH-LARGEST INFECTIOUS CAUSE OF CANCER IN THE
+# WORLD.
+#
+# 1. **THIS RECORD IS THE FIFTH TO NAME EBV AND THE FIRST TO BE IT.**
+#    `nasopharyngeal-carcinoma` is built on it entirely — mechanism, screening
+#    test, and the register's second `moved:` entry on the `measurement` axis are
+#    all EBV DNA. `multiple-sclerosis` rates it **near-necessary** and moved its
+#    `mechanism` to `established` on it in 2022. `non-hodgkin-lymphoma` names it
+#    twice and wrote in its own `holes` that *"it is not a record here and
+#    probably should be."* `gastric-cancer` holds it as a molecular class.
+#    `head-neck-cancer` names it to justify a split. **Five records, and the
+#    agent had no node** — gaps.md #247, which also records that the cross-record
+#    check built in #243 could not have found this, because it looks for missing
+#    edges and an absent cause has no name to match.
+#
+# 2. THE ONCOGENIC CAPACITY IS NOT AN ACCIDENT, IT IS THE LIFE CYCLE. EBV
+#    establishes latency by **driving a B cell to proliferate** — LMP1 is a
+#    constitutively active CD40 mimic, LMP2A mimics a signalling B-cell receptor —
+#    and the virus does this to every host it enters. **Put EBV on resting B cells
+#    in a dish and they become an immortal cell line**; that is how lymphoblastoid
+#    lines are made, and it has been routine laboratory practice for sixty years.
+#    So the question this record asks is not *how could a virus cause cancer* but
+#    **why does it almost never do so** — the restraint is immunological, and when
+#    it is removed, as in transplantation, lymphoma follows in months.
+#
+# 3. IT TAKES THE REGISTER'S NEAR-UNIVERSAL-CARRIAGE PROBLEM FURTHER THAN ANY
+#    OTHER RECORD. `gastric-cancer` says eradicating *H. pylori* at population
+#    scale means treating roughly half of humanity to prevent cancer in one or two
+#    percent of them. Here it is **more than nine in ten adults alive**, and the
+#    diseases are rarer. `multiple-sclerosis` already states the same arithmetic
+#    from the other end: vaccinating everybody against a near-universal benign
+#    infection to prevent a disease in a fraction of a percent of them. **Two
+#    records, same structure, different agent, and neither can see the other.**
+#
+# 4. AND THE REASON IT IS UNADDRESSED IS THAT NOBODY OWNS IT. The burden is
+#    distributed across six other records and a vaccine's benefit would be too —
+#    so no disease constituency advocates for it, which is gaps.md #87's
+#    allocation problem with a named product at the end of it. `prevention: none`
+#    is not an accident of the enum here. It is the finding.
+
+burden:
+  prevalence:
+    value: 6.0e9
+    units: >
+      people carrying latent EBV worldwide — seroprevalence exceeds ninety
+      percent of adults nearly everywhere and approaches universal in
+      low-income populations, where infection is acquired in the first years of
+      life. **The number is the denominator this whole record argues with**
+    src: reasoning
+  incidence:
+    value: 3.0e6
+    units: >
+      recognised episodes/year — overwhelmingly infectious mononucleosis, which
+      is a disease of *late* acquisition and therefore of wealth. **Primary
+      infections are on the order of the annual birth cohort and almost all of
+      them are silent**, which is why the recognised figure is the one recorded
+    src: reasoning
+  deaths:
+    value: 0.0
+    units: >
+      deaths/year — **the register's subset zero again** (gaps.md #182, #211).
+      Mononucleosis kills very rarely, by splenic rupture, airway obstruction or
+      haemophagocytic syndrome. Everything else EBV kills is certified to
+      `nasopharyngeal-carcinoma`, `non-hodgkin-lymphoma`, `gastric-cancer`,
+      Hodgkin lymphoma and post-transplant lymphoproliferative disease (neither
+      held), or to `multiple-sclerosis`
+    src: reasoning
+  note: >
+    **THE FIGURE THIS RECORD EXISTS FOR IS IN SOMEBODY ELSE'S COLUMN.** The IARC
+    infection-attributable tally for 2024 puts EBV at **about one percent of all
+    cancer worldwide — on the order of a quarter of a million cases a year**,
+    behind only *Helicobacter pylori*, HPV and hepatitis B among the twelve
+    carcinogenic agents it counts. Nasopharyngeal carcinoma, endemic and a share
+    of sporadic Burkitt lymphoma, roughly a third of Hodgkin lymphoma, perhaps
+    one gastric cancer in ten, extranodal NK/T-cell lymphoma, and essentially all
+    early post-transplant lymphoproliferative disease.
+    **Not one of those cases is counted here, and the register has no way to
+    count them here** — the causal edge from this record to each of those exists
+    only in prose and carries no quantity (gaps.md #160, #247).
+    Read 2026-11-05 from the IARC news release and press coverage, not from the
+    paper (Rumgay et al., *Lancet Oncol*, 28 September 2026,
+    doi:10.1016/S1470-2045(26)00307-4).
+
+axes:
+  mechanism: established
+  intervention: symptomatic
+  prevention: none
+  ongoing: none
+  efficacy:
+    value: 0.05
+    units: >
+      fraction-of-patients (in whom an intervention alters the course) — **and
+      the honest figure for the infection is zero.** Nothing available touches
+      the virus in anybody. The number is carried almost entirely by EBV-driven
+      lymphoproliferation in the immunosuppressed, where withdrawing
+      immunosuppression, rituximab and EBV-specific T cells work well and reach
+      two percent of the record; mononucleosis ends on its own and nothing
+      medicine does ends it
+    src: reasoning
+  access:
+    value: 0.35
+    units: >
+      fraction-of-patients (able to get the thing that works) — **and as in
+      `hpv-infection` this is the wrong number for this record.** `access`
+      describes treatment by definition, and what is missing here is a vaccine
+      that does not exist, so the figure cannot express the gap it is being asked
+      about (gaps.md #109). Within transplant programmes, viral-load monitoring
+      and rituximab are routine and widely available; EBV-specific T-cell therapy
+      is licensed in few places; for everybody else there is nothing to reach
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: none
+  predictive: partial
+  witness: >
+    **DIAGNOSTIC is `objective` and unusually complete.** The serological panel —
+    viral capsid antigen IgM and IgG, EBNA IgG — separates acute from past
+    infection reliably, because anti-EBNA appears late and its presence excludes
+    a primary infection. Quantitative PCR on plasma measures viral load and is
+    the instrument the useful parts of this record are built on. The old
+    heterophile (Monospot) test is quick and insensitive, particularly in young
+    children, and is the one piece of the panel that fails.
+    **PROGNOSTIC is `none`, and it is the central hole of the record.** More than
+    nine in ten adults are infected and the diseases are rare, geographically
+    concentrated and decades downstream. Nothing in a carrier's serology, viral
+    load or genotype says which of them will develop nasopharyngeal carcinoma,
+    Hodgkin lymphoma, gastric cancer or multiple sclerosis. The known modifiers
+    are population-level — holoendemic malaria for endemic Burkitt, southern
+    Chinese ancestry and salt-preserved food for nasopharyngeal carcinoma,
+    HLA-DRB1*15:01 for multiple sclerosis — and **they stratify populations
+    without naming a person**, which is the same sentence `gastric-cancer` writes
+    about *H. pylori* and `copd` writes about smokers.
+    The acute illness itself is prognostically unremarkable: mononucleosis
+    resolves over weeks in almost everyone, and the serious complications are not
+    predicted before they happen.
+    **PREDICTIVE is `partial` and all of it is viral load in an immunosuppressed
+    patient.** A rising plasma EBV DNA level in a transplant recipient selects
+    pre-emptive reduction of immunosuppression or rituximab before
+    lymphoproliferation declares itself, which is the one place in this record
+    where a measurement changes a decision. For the infection in a well person
+    there is nothing to select between, because there is only one option and it
+    does not work.
+
+strata:
+  - name: infectious mononucleosis
+    fraction:
+      value: 0.90
+      units: fraction-of-recognised-infections
+      src: reasoning
+    intervention: symptomatic
+    efficacy:
+      value: 0.97
+      units: fraction-of-stratum (recovering fully, treated or not)
+      src: reasoning
+    toll: none
+    what: >
+      Fever, pharyngitis, cervical lymphadenopathy, splenomegaly and an atypical
+      lymphocytosis, over two to four weeks, in an adolescent or young adult who
+      escaped infection in childhood. **Rated `symptomatic` for the reason
+      `varicella-zoster`'s chickenpox row is rated `none`: the illness ends and
+      nothing medicine did ended it.** What is given is analgesia, advice to avoid
+      contact sport while the spleen is enlarged, and corticosteroids where the
+      airway is threatened — which is real and is not treatment of the infection.
+      **Aciclovir is the instructive failure.** It reduces oropharyngeal viral
+      shedding and does not shorten the illness, because the drug inhibits the
+      viral DNA polymerase and the illness is driven by a proliferating T-cell
+      response to latently infected B cells. The right drug for the wrong phase
+      of the life cycle.
+      The serious complications are rare and not predicted: splenic rupture,
+      airway obstruction, autoimmune haemolysis and thrombocytopenia,
+      encephalitis, Guillain-Barré syndrome, haemophagocytic
+      lymphohistiocytosis.
+
+  - name: EBV-associated malignancy in the immunocompetent
+    fraction:
+      value: 0.08
+      units: fraction-of-recognised-infections
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.70
+      units: fraction-of-stratum (cured, across a very unlike set of cancers)
+      src: reasoning
+    toll: major
+    what: >
+      Nasopharyngeal carcinoma, endemic Burkitt lymphoma, roughly a third of
+      Hodgkin lymphoma, a share of gastric cancer, extranodal NK/T-cell lymphoma.
+      **Several of these are among the most curable cancers in medicine** —
+      Burkitt and Hodgkin by combination chemotherapy, nasopharyngeal carcinoma
+      by radiotherapy — which is why the rung is `curative` and why the rung is
+      also misleading.
+      **Nothing in any of those treatments addresses EBV.** They are cytotoxic and
+      radiotherapeutic treatments of a tumour, chosen without reference to the
+      virus that is in every cell of it, and the patient leaves cured of the
+      cancer and still carrying the virus. The toll is `major` and belongs to
+      those records: gonadal toxicity and second malignancy after Hodgkin
+      therapy, xerostomia, hearing loss and hypopituitarism after radiotherapy to
+      the skull base.
+      **This row is the clearest statement of what the register cannot do here.**
+      It is 250,000 cancers a year, every one of them counted in another record,
+      and the fraction and efficacy above are an average over diseases that have
+      nothing in common except the virus.
+
+  - name: EBV-driven lymphoproliferation in the immunosuppressed
+    fraction:
+      value: 0.02
+      units: fraction-of-recognised-infections
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.60
+      units: fraction-of-stratum (lymphoproliferation controlled or cured)
+      src: reasoning
+    toll: major
+    what: >
+      **THE ONLY PLACE EBV IS BEATEN, AND IT IS THE ONE WE CAUSED.** Early
+      post-transplant lymphoproliferative disease is EBV-driven in most cases, and
+      the ladder of responses runs: reduce the immunosuppression, give rituximab,
+      and — since 2022 in Europe — infuse **allogeneic EBV-specific cytotoxic T
+      cells** (tabelecleucel) for disease refractory to the first two. A majority
+      are controlled, and a proportion are cured.
+      **This is the record's proof of its own mechanism.** Remove T-cell control
+      of a virus that proliferates B cells for a living, and B-cell lymphoma
+      follows within months; restore T-cell control, specifically, and it goes
+      away. The EBV-associated lymphomas of advanced HIV — primary CNS lymphoma,
+      plasmablastic lymphoma — are the same experiment run by a different cause,
+      and their treatment belongs to `hiv`.
+      Also here: **X-linked lymphoproliferative disease**, where a defect in
+      SH2D1A leaves a child unable to control a first EBV infection and
+      mononucleosis is frequently fatal. A handful of families, and the sharpest
+      demonstration in medicine that holding this virus down is an active,
+      specific immunological job.
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **FOR NINE IN TEN OF THIS RECORD THE TOLL IS NOTHING AT ALL, AND THE FIELD
+    CANNOT SAY SO.** Mononucleosis is treated with analgesia; the severity below
+    describes the harm *when it occurs*, and it occurs in the two percent of the
+    record where there is anything to treat.
+    **And the first move against post-transplant lymphoproliferation is to
+    withdraw the drugs keeping a transplanted organ alive.** That is the standard
+    opening step, it works often enough to be first, and its price is rejection —
+    **so the cost of treating this record's one treatable stratum is charged to
+    another record's kidney, liver or heart.** That is the shape gaps.md #130
+    records: an intervention's harm landing in a different entity, with nowhere
+    to put it.
+    Rituximab adds prolonged B-cell depletion and hypogammaglobulinaemia, which in
+    a minority requires immunoglobulin replacement indefinitely. Tabelecleucel is
+    an allogeneic T-cell product and carries the risks of one.
+  incidence:
+    value: 0.02
+    units: >
+      fraction-of-treated (permanent harm — graft loss, sustained
+      hypogammaglobulinaemia) — reasoned, and low because almost nobody in this
+      record is treated for anything
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: false
+  what: >
+    **FATIGUE THAT OUTLASTS THE ILLNESS BY MONTHS, AND IN A MINORITY DOES NOT
+    LIFT.** Mononucleosis resolves; the tiredness commonly does not resolve with
+    it, and six months of reduced function after an illness that lasted three
+    weeks is an ordinary outcome rather than a complication. In a minority it
+    becomes indefinite, and **infectious mononucleosis is the best-documented
+    infectious trigger of a chronic fatigue syndrome there is.**
+    `me-cfs` is a record in this register and **does not mention EBV, infectious
+    mononucleosis or glandular fever anywhere.** That is the omission shape of
+    gaps.md #242, and it is now findable by the #243 cross-record check for the
+    first time, because until this record existed there was no name to match.
+    **It is left as a finding rather than written into `me-cfs` here**, because
+    what that record should say about trigger is a rating decision and not this
+    record's to make.
+    `permanent: false` is doing more work than a boolean should: most of this
+    resolves and some of it does not, which is gaps.md #176.
+  incidence:
+    value: 0.10
+    units: >
+      fraction-of-recognised-infections with functional impairment persisting
+      beyond six months — reasoned, and **the number is poorly counted by
+      construction**, because the people who recover slowly stop being followed
+    src: reasoning
+
+window:
+  what: >
+    **ONE REAL WINDOW, AND IT IS OPEN ONLY FOR PEOPLE ALREADY UNDER WEEKLY
+    SURVEILLANCE.** Plasma EBV DNA rises in a transplant recipient weeks before
+    post-transplant lymphoproliferative disease declares itself. Acting at that
+    point — reducing immunosuppression, giving rituximab pre-emptively — prevents
+    much of it. Acting after monomorphic disease is established means treating an
+    aggressive lymphoma in an immunosuppressed patient.
+    **This is a working pre-emptive programme, and its existence is an accident of
+    who gets monitored.** The same virus, the same assay and a decades-long
+    pre-clinical interval exist for nasopharyngeal carcinoma — where plasma EBV
+    DNA screening in more than 20,000 Hong Kong men shifted the stage
+    distribution from a historical 5-7% stage I to 47% — and that window is
+    recorded in `nasopharyngeal-carcinoma` rather than here, because the register
+    hangs a window on the cancer and not on the cause.
+  closes_on: >
+    established monomorphic lymphoproliferation, which behaves as an aggressive
+    lymphoma rather than as a reversible overgrowth
+  caught_in_time:
+    value: 0.45
+    units: >
+      fraction-of-cases (reached while reducing immunosuppression or pre-emptive
+      rituximab can still work) — reasoned, and **bimodal in the same way
+      `gastric-cancer`'s figure is**: high inside a transplant programme that
+      monitors, zero for every other route into EBV-driven disease
+    src: reasoning
+
+witness:
+  mechanism: >
+    `established`, and the chain is unusually short. Epstein-Barr virus is a
+    gammaherpesvirus transmitted in saliva. It enters B cells by binding CD21,
+    with gp42 engaging HLA class II, and — this is the whole record — it
+    **establishes itself by driving the cell it infects to divide.** The latency
+    III growth programme expresses the full set of latent proteins; **LMP1 is a
+    constitutively active mimic of CD40 and switches on NF-κB without a signal**,
+    and LMP2A mimics a signalling B-cell receptor. The infected cell proliferates,
+    transits a germinal-centre-like reaction, and the virus settles into resting
+    memory B cells expressing almost nothing at all, which is why nothing can see
+    it and nothing can reach it.
+    **The laboratory demonstration is sixty years old and is still the clearest
+    statement of the mechanism**: EBV added to resting human B cells in a dish
+    produces an immortalised lymphoblastoid cell line, reliably, as routine
+    practice.
+    So the question is the inverse of the usual one. Not how the virus could cause
+    cancer, but **why it almost never does** — and the answer is a large,
+    specific, lifelong cytotoxic T-cell response, which is why removing it causes
+    lymphoma in months and why a child lacking SAP dies of a first infection.
+    **THE NAMED QUALIFICATION, AND IT IS THE SAME ONE `nasopharyngeal-carcinoma`
+    WRITES.** EBV is necessary and nowhere near sufficient for every disease
+    attributed to it. More than nine in ten adults carry it and essentially none
+    develop any of them. The cofactors are real and are population-scale:
+    holoendemic malaria for endemic Burkitt lymphoma, genetic and dietary risk in
+    southern China and South-East Asia for nasopharyngeal carcinoma,
+    immunosuppression for the lymphoproliferations, HLA-DRB1*15:01 and adolescent
+    exposure for multiple sclerosis. **`established` is rated on the virology and
+    not on the epidemiology**, and the case for `partial` is in the holes.
+  intervention: >
+    `symptomatic`, and the rung is exactly right about the infection and hides two
+    `curative` strata.
+    **Nothing clears EBV from anybody, ever.** The nucleoside analogues —
+    aciclovir, valaciclovir, ganciclovir — inhibit the viral DNA polymerase, which
+    latency does not use. In mononucleosis they reduce oropharyngeal shedding and
+    do not change the illness, which is one of the cleanest demonstrations in
+    virology that treating the wrong phase of a life cycle achieves nothing
+    clinically.
+    What works, works by immunology rather than chemistry: **restore or supply
+    T-cell control.** Reducing immunosuppression, rituximab, and allogeneic
+    EBV-specific cytotoxic T cells cure a majority of post-transplant disease.
+    And the EBV-associated cancers of immunocompetent people are often cured —
+    by chemotherapy and radiotherapy that take no account of the virus at all.
+  prevention: >
+    `none`, **and it is the finding rather than a gap in the enum.**
+    There is no licensed EBV vaccine. There is no hygiene measure worth stating
+    for a virus transmitted in the saliva of toddlers to a population that is
+    already more than ninety percent infected. There is no screening programme
+    for the infection, because finding it would identify nearly everybody.
+    A gp350 subunit vaccine in phase 2 is recalled as having **reduced infectious
+    mononucleosis by around three-quarters while not preventing infection**, which
+    is the most important result in this record and the reason the vaccine blocker
+    below is about endpoints rather than immunology. mRNA candidates entered
+    phase 1 from around 2022.
+    **And `multiple-sclerosis` has already written the arithmetic this axis cannot
+    hold**: vaccinating everybody against a near-universal benign infection to
+    prevent a disease in a fraction of a percent of them. The same sentence, with
+    cancer in place of MS, would justify it four times over — and the two
+    calculations are in different records and cannot be added.
+  ongoing: >
+    `none`. Six billion people carry this virus for life at no cost whatsoever,
+    which is the correct reading of the axis and a strange thing for it to say
+    about the fourth-largest infectious cause of cancer in the world. The
+    continuing burdens — surveillance after a transplant, immunoglobulin
+    replacement after rituximab, the survivorship of an EBV-associated cancer —
+    are either another record's or too rare to move the rating.
+  efficacy: >
+    See the axis. **No figure in this record describes clearing the infection,
+    because nothing does**, and the value is a weighted average in which ninety
+    percent of the weight is an illness that ends by itself.
+  access: >
+    The binding constraint is not access and the field cannot say that. What is
+    absent is a vaccine; `access` describes treatment (gaps.md #109). Inside
+    transplant medicine the picture is good — viral-load surveillance is routine,
+    rituximab is generic and everywhere — and the one novel agent, an allogeneic
+    T-cell product, is licensed in Europe and not widely available. **Two
+    populations, one virus, and the difference is whether somebody is already
+    being watched**, which is the sentence `cmv-infection` also had to write.
+
+moved:
+  - date: 2022
+    axis: efficacy
+    from: 0.03
+    to: 0.05
+    why: >
+      **TABELECLEUCEL**, an allogeneic EBV-specific cytotoxic T-cell product,
+      licensed in the European Union for EBV-positive post-transplant
+      lymphoproliferative disease after failure of rituximab-based therapy. It is
+      the first agent ever licensed that acts on EBV-driven disease by supplying
+      the immunological control the patient is missing, rather than by poisoning
+      a polymerase the disease does not use.
+      **The record-level move is two hundredths and that is the honest size of
+      it**, because the stratum it reaches is two percent of the record — the
+      same shape as `cmv-infection`'s letermovir entry, which moved the
+      transplant population and did nothing for the newborns.
+    src: recall
+
+holes:
+  - >
+    **`mechanism: established` is a judgement and the case for `partial` is
+    real.** The virology is established to the point of being a laboratory
+    reagent. What has a named hole is the step from infection to any of the
+    diseases: more than nine in ten adults are infected, the diseases are rare,
+    and nothing explains who. The rating follows `nasopharyngeal-carcinoma`,
+    which rates the same virus `established` with the same qualification stated
+    in prose — **so the two records are at least consistent, which is the
+    strongest defence available for it.**
+  - >
+    **`intervention: symptomatic` hides two `curative` strata and the derived
+    capability will read `neither`.** For a virus that nothing prevents, nothing
+    clears and nothing can be vaccinated against, that is arguably the correct
+    verdict; a reader who weights the 60% cure of post-transplant disease and the
+    70% cure of the EBV-associated cancers would argue for a higher rung. The
+    record is rated on the infection, as `hpv-infection` is, and the disagreement
+    is legitimate.
+  - >
+    **The denominator — *fraction of recognised infections* — is invented for this
+    record**, exactly as `cmv-infection` and `toxoplasmosis` invented theirs. The
+    natural denominator, all infections, would put more than ninety-nine percent
+    in a silent-childhood bucket and make everything else invisible. The
+    consequence is that the strata fractions compare a common benign illness with
+    a quarter of a million cancers and **the cancers come out smaller**, which is
+    the wrong way round for every purpose except counting episodes.
+  - >
+    **Survival is deliberately not rated, for `hpv-infection`'s reason.** The
+    mortality of EBV is real and is already rated in
+    `nasopharyngeal-carcinoma`, `non-hodgkin-lymphoma`, `gastric-cancer` and
+    `multiple-sclerosis`. Rating it here would either duplicate those figures into
+    an axis meant to be comparable across records, or report close to 1.0 for an
+    infection whose entire significance is what it causes elsewhere. The axis has
+    no way to say *"rated elsewhere"*.
+  - >
+    **`mondo: unresolved`, deliberately.** EBV infection and infectious
+    mononucleosis are separate terms in most ontologies and this record spans
+    both plus the latent carriage, so the right term is a choice rather than a
+    lookup, and **a guessed id is worse than an absent one.** Run
+    `resolve_mondo.py` and pick.
+  - >
+    **Four cross-record links this record creates and does not write.** Each is
+    another record's to change: `non-hodgkin-lymphoma`, which asked for this
+    record by name and should now cite it; `gastric-cancer`, where EBV is held as
+    a molecular class and a biomarker and never as a cause; `me-cfs`, which names
+    no infectious trigger at all; and Hodgkin lymphoma and post-transplant
+    lymphoproliferative disease, which are not records and are where a third of
+    this record's attributed cancer sits. gaps.md #242, #243, #247.
+  - >
+    **The least certain facts, in order.** The tabelecleucel licence — scope,
+    jurisdiction and date — is recalled and should be checked before it is
+    quoted; it is the subject of the `moved:` entry, so an error there is load
+    bearing. The gp350 phase 2 result (roughly a 78% reduction in mononucleosis
+    with no reduction in infection) is recalled and is the premise of the vaccine
+    blocker, which is written so that the blocker survives if the number is
+    wrong. The one-percent-of-all-cancer attribution is from press coverage of
+    the IARC tally, **not from the paper**, and the per-agent absolute counts
+    differ between outlets.
+  - >
+    Every scalar here is `src: reasoning` or `src: recall`. The seroprevalence and
+    the mechanism are the parts most likely right; the strata fractions, the
+    residue incidence and the window's `caught_in_time` are estimates over
+    populations nobody counts this way.
+
+blockers:
+  - kind: knowledge
+    blocks: a vaccine, and deciding what it should be asked to prevent
+    obstacles: [protective-immunity]
+    what: >
+      **THERE IS NO EBV VACCINE, AND THE HARD PART IS THE ENDPOINT RATHER THAN
+      THE IMMUNOLOGY.** A gp350 subunit vaccine in phase 2 reduced infectious
+      mononucleosis by around three-quarters **and did not prevent infection.**
+      Take that result at face value and the question becomes unanswerable with
+      current designs: *if a vaccine stops the illness but not the infection, does
+      it stop the lymphoma, the carcinoma and the multiple sclerosis?*
+      Nobody knows, and the trial that would answer it is a vaccine given to
+      adolescents with an endpoint twenty to forty years later at an incidence of
+      a few per hundred thousand. **No sponsor runs that trial and no regulator
+      has a route for it.** Mononucleosis is the only endpoint that is both
+      measurable and near-term, and it is the least important thing EBV does.
+      This is `protective-immunity` in an unusual position. For tuberculosis
+      nature supplies no protected population to copy. Here nature supplies a
+      response that **works — nine in ten carriers never develop anything** — and
+      a vaccine would have to improve on a template that is already succeeding in
+      almost everybody, while being judged on the rare failures. `scale: null`.
+    who_could: [academic, sponsor, manufacturer, philanthropy, regulator]
+    scale: null
+    standing: documented
+    src: reasoning
+
+  - kind: knowledge
+    blocks: any drug that acts on latency
+    obstacles: [pathogen-persistence]
+    what: >
+      **EVERY ANTIVIRAL AVAILABLE TARGETS THE PHASE OF THE LIFE CYCLE THAT IS NOT
+      CAUSING THE DISEASE.** Aciclovir, valaciclovir and ganciclovir inhibit the
+      viral DNA polymerase. **Latent EBV does not replicate its genome that way**
+      — it sits in resting memory B cells expressing almost nothing, carried
+      along by the cell's own division — so the drugs reduce oropharyngeal
+      shedding and change neither the acute illness nor any downstream disease.
+      The trials in mononucleosis are unambiguous and are forty years old.
+      What a drug would have to do instead is act on the latency programme: the
+      EBNA1 that tethers the viral episome to host chromosomes at every cell
+      division, the LMP1 that holds NF-κB on, or the latency-to-lytic switch
+      itself — **force the virus into replication and then kill the cell with the
+      polymerase inhibitor that finally has a target.** That last strategy has
+      been pursued for twenty years and has not produced a licensed drug.
+      This is `pathogen-persistence` in its purest form: not a hidden reservoir
+      that is hard to reach, but **a reservoir that is biochemically almost
+      inert**, and an inert target has no enzyme to inhibit. `scale: null`.
+    who_could: [academic, sponsor, manufacturer]
+    scale: null
+    standing: documented
+    src: reasoning
+
+  - kind: knowledge
+    blocks: which of six billion carriers
+    obstacles: [who-progresses]
+    what: >
+      **MORE THAN NINE IN TEN ADULTS ALIVE CARRY THIS VIRUS AND THE DISEASES ARE
+      RARE**, and nothing identifies the individuals. The modifiers that are known
+      describe populations: holoendemic malaria for endemic Burkitt lymphoma,
+      ancestry and salt-preserved food for nasopharyngeal carcinoma,
+      immunosuppression for the lymphoproliferations, HLA-DRB1*15:01 and late
+      adolescent acquisition for multiple sclerosis.
+      **This gap is what makes every intervention above blunt.** A test naming the
+      carriers at risk would turn a universal vaccine into a targeted one, give
+      the MS trial a feasible enrolment, and make screening for the EBV-driven
+      cancers something other than screening everybody. It is the same sentence
+      `gastric-cancer` writes about *H. pylori*, at twice the denominator.
+      Plasma EBV DNA screening works for nasopharyngeal carcinoma **in a
+      population already known to be at high risk**, which is prognosis borrowed
+      from geography rather than from the person. `scale: null`.
+    who_could: [academic, sponsor, philanthropy, government]
+    scale: null
+    standing: documented
+    src: reasoning
+
+  - kind: no-sponsor
+    blocks: anybody owning a virus whose burden is filed under six other diseases
+    obstacles: []
+    what: >
+      **THE REASON THIS IS UNADDRESSED IS ORGANISATIONAL AND IT IS VISIBLE IN THIS
+      REGISTER'S OWN FILE LAYOUT.** EBV's burden is distributed across
+      nasopharyngeal carcinoma, Hodgkin lymphoma, Burkitt lymphoma, gastric
+      cancer, post-transplant lymphoproliferative disease and multiple sclerosis —
+      six diseases, six specialties, six patient constituencies, **and a vaccine's
+      benefit would be distributed the same way.**
+      So no disease advocates for it. The lymphoma field does not fund vaccines;
+      the MS field has a candidate cause and no mandate to prevent an infection in
+      childhood; the transplant field solves its own version with monitoring.
+      **The Institute of Medicine ranked an EBV vaccine a priority decades ago and
+      it is not done**, which is the same sentence `cmv-infection` has to write
+      about a different herpesvirus.
+      This is gaps.md #87 — a preventive whose benefit spreads across entities so
+      that no record can justify a share of the cost — with a named product at the
+      end of it rather than a nutrition programme. And it is the argument for this
+      record existing at all: **the agent needs a node, or the sum is never
+      computed by anybody.**
+    who_could: [philanthropy, government, sponsor, academic, nonprofit]
+    scale: 1.0e9
+    standing: documented
+    src: reasoning
+
+  - kind: manufacturing
+    blocks: the one therapy that works being an allogeneic cell product
+    obstacles: []
+    what: >
+      **EBV-SPECIFIC CYTOTOXIC T CELLS WORK, AND THEY ARE CELLS.** Tabelecleucel
+      is an allogeneic T-cell product selected for EBV specificity and matched to
+      the recipient by HLA, which means a donor bank, cryopreservation, release
+      testing per lot, and a supply chain shaped like a transplant service rather
+      than a pharmacy. It is licensed in the European Union; availability
+      elsewhere has been limited by manufacturing and supply rather than by any
+      doubt about whether it works.
+      **The contrast inside the record is the point.** Rituximab is generic,
+      shipped in a vial, and available in every transplant centre on earth. The
+      agent that acts on the actual mechanism is available in a handful of
+      countries to a handful of patients. `scale` is the order of a programme to
+      make this a routine product rather than a specialist service.
+      The licence details are recalled and flagged in the holes; **the blocker
+      does not depend on them**, because the shape of the constraint is the shape
+      of every autologous and allogeneic cell therapy in this register.
+    who_could: [manufacturer, regulator, payer, health-system]
+    scale: 5.0e8
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0150
+  rated: 2026-11-05
+  by: [claude]

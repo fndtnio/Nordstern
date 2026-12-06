@@ -1,0 +1,610 @@
+slug: rhabdomyosarcoma
+id: FND-D-0179
+name: rhabdomyosarcoma
+also: [RMS, alveolar rhabdomyosarcoma, embryonal rhabdomyosarcoma, fusion-positive rhabdomyosarcoma]
+kind: disease
+residual: false
+contested: false
+
+# **THE DISEASE WHERE THE PRICE OF CURE IS USUALLY A CHILD'S FACE.**
+#
+# Rhabdomyosarcoma is the commonest soft-tissue sarcoma of childhood, and
+# **roughly 30% to 40% of cases arise in the head and neck.** Orbit, nasopharynx,
+# middle ear, paranasal sinuses, parameningeal sites against the skull base.
+# Local control in those places means radiotherapy delivered across the face of a
+# child who has years of growing left to do, and sometimes resection of the
+# orbit or the maxilla.
+#
+# So the toll block in this record is not a list of drug side effects. It is
+# **mid-face hypoplasia that worsens as the unirradiated half of the face keeps
+# growing, dental agenesis, cataract and dry eye or an enucleated orbit,
+# impaired hearing, pituitary failure, and bone necrosis appearing more than a
+# decade later.** `ewing-sarcoma` has the same problem in a minority of
+# patients; here it is the central case.
+#
+# **AND IT IS THE ONE SARCOMA IN THIS REGISTER WHERE RISK STRATIFICATION
+# ACTUALLY CHANGES TREATMENT.** `osteosarcoma` has a prognostic marker nobody
+# can act on; `ewing-sarcoma` gives everybody the same five drugs. Here,
+# **fusion status** — whether the tumour carries *PAX3::FOXO1* or
+# *PAX7::FOXO1* — plus primary site and stage assign a child to a risk group,
+# and the risk group sets the intensity. Survival runs from about 90% in the
+# lowest-risk group to 20% to 30% with metastatic disease, and the stratification
+# is why.
+
+burden:
+  incidence:
+    value: 4.5e-6
+    units: >
+      cases per person-year in children — **recalled, not sourced.** About 4 to
+      5 per million children a year, making it the commonest paediatric
+      soft-tissue sarcoma and roughly half of all soft-tissue sarcomas in
+      childhood. Incidence in adults is far lower and adult rhabdomyosarcoma
+      behaves worse
+    src: recall
+  deaths:
+    value: 1.5e3
+    units: >
+      deaths/year worldwide — **order of magnitude only and mine**, from a
+      recalled paediatric incidence and the cited survival range. The adult
+      cases are not in it, and survival outside specialist centres is worse than
+      any figure quoted here
+    src: reasoning
+  note: >
+    **THE BURDEN IS NOT WHERE THE DEATHS ARE.** Most children with
+    rhabdomyosarcoma are cured, and the lasting population-level cost is carried
+    by survivors who were irradiated in the head and neck before the age of
+    ten. The register has no way to weigh that against mortality: `toll` records
+    severity as one enum value for the whole disease, and the DALY machinery the
+    rest of the register leans on has no disability weight for a reconstructed
+    face.
+    Fusion status has replaced histology as the organising variable, which also
+    means the older literature is partly unusable: series reporting "alveolar"
+    and "embryonal" outcomes are reporting a proxy for fusion status that is
+    wrong in a meaningful minority of cases.
+
+axes:
+  mechanism: partial
+  intervention: curative
+  prevention: none
+  ongoing: moderate
+  efficacy:
+    value: 0.70
+    units: >
+      fraction-of-patients (alive at 5 years, all risk groups) — reasoned from
+      the cited extremes. **The spread is the fact**: about 90% in the lowest
+      risk group against 20% to 30% with metastatic disease, and fusion-positive
+      metastatic disease is at the bottom of that range
+    src:
+      id: 10.1038/s41416-026-03483-1
+      retrieved: 2026-11-25
+      quote: >
+        Rhabdomyosarcoma is the most common soft tissue sarcoma in children,
+        with 90% survival for those with the lowest risk disease, but just
+        20-30% in children with metastatic disease.
+  access:
+    value: 0.30
+    units: >
+      fraction-of-patients (receiving risk-adapted chemotherapy plus local
+      control with surgery and/or radiotherapy at a centre that can irradiate a
+      child's head safely). **Local control is the access-limiting step and the
+      quality gradient is steep**: proton therapy and highly conformal
+      techniques reduce the facial and neurocognitive toll substantially and
+      exist in a few dozen centres worldwide
+    src: reasoning
+
+survival:
+  horizon: 5 years from diagnosis, by risk group
+  untreated:
+    value: 0.0
+    units: >
+      fraction alive. **Historical, not a trial**: before combination
+      chemotherapy, rhabdomyosarcoma was essentially uniformly fatal even after
+      radical surgery, including after exenteration of an orbit. That is the
+      observation the whole risk-adapted architecture is built on
+    src: recall
+  treated:
+    value: 0.70
+    units: >
+      fraction alive, all risk groups, with modern risk-adapted therapy.
+      Lowest-risk about 90%; intermediate-risk roughly 60% to 70%; metastatic
+      20% to 30%, and under 20% for fusion-positive metastatic disease with
+      multiple adverse features
+    src:
+      id: 10.1038/s41416-026-03483-1
+      retrieved: 2026-11-25
+      quote: >
+        Rhabdomyosarcoma is the most common soft tissue sarcoma in children,
+        with 90% survival for those with the lowest risk disease, but just
+        20-30% in children with metastatic disease.
+  witness: >
+    **A DISEASE THAT GOES FROM 90% TO 20% DEPENDING ON FACTS KNOWN AT
+    DIAGNOSIS.** Orbital, fusion-negative, completely resected, young: cure is
+    the expectation. Parameningeal or extremity, fusion-positive, metastatic to
+    bone marrow: a minority survive. **Nothing else in this register has a
+    fivefold survival range inside one record with the stratification done
+    prospectively** — `ewing-sarcoma` has a wide range too, but it cannot act on
+    it.
+    The register should read the low-risk 90% carefully. Those children are
+    cured with less chemotherapy and often with radiotherapy to the orbit, and
+    the survivorship literature for orbital rhabdomyosarcoma is a catalogue of
+    what that does to an eye and a growing mid-face over the following forty
+    years. **A 90% survival figure in a four-year-old is not the end of the
+    measurement.**
+
+measurement:
+  diagnostic: objective
+  prognostic: good
+  predictive: partial
+  witness: >
+    **DIAGNOSTIC is `objective`.** Biopsy showing skeletal-muscle
+    differentiation — desmin, myogenin, MyoD1 — then molecular testing for
+    *PAX3::FOXO1* and *PAX7::FOXO1*. The fusion test is now part of the
+    diagnosis rather than an add-on, because it carries more prognostic weight
+    than the histological subtype it replaced.
+    **PROGNOSTIC is `good`, AND IT IS THE ONLY SARCOMA IN THIS REGISTER RATED SO
+    FAR THAT WAY.** Fusion status, primary site, tumour size, nodal status, age
+    and the presence and pattern of metastases combine into risk groups that
+    predict outcome well enough to be used prospectively. The Oberlin factors do
+    the same job in metastatic disease, separating a group with a genuine chance
+    of cure from one without.
+    **PREDICTIVE is `partial` AND THAT IS THE RECORD'S REAL DISTINCTION.** The
+    risk group does not select a *targeted* therapy — there isn't one — but it
+    does set the intensity and duration of chemotherapy, whether radiotherapy is
+    given and at what dose, and how aggressive surgery should be.
+    **Stratification that changes the prescription is what `osteosarcoma` lacks
+    and what `ewing-sarcoma` has never had.** It is `partial` rather than `good`
+    because what is being selected is a dose of the same old drugs, and because
+    the low-risk group is still being treated more than it probably needs while
+    nobody can safely prove it.
+
+window:
+  what: >
+    **TWO WINDOWS, AND THE SECOND ONE IS UNUSUAL.**
+    The ordinary one is metastasis: localised disease is largely curable, bone
+    and bone-marrow metastases largely are not, and the presenting symptoms are
+    easy to dismiss — a lump, a blocked nose, an earache with discharge, a
+    squint, blood in the urine. Parameningeal tumours present with
+    unremarkable ENT symptoms for months and are found when a cranial nerve
+    fails.
+    **The second window is anatomical rather than oncological: how much face is
+    still there to save.** A small orbital tumour caught early can be treated
+    with chemotherapy and conformal radiotherapy and leave a functioning eye; a
+    larger one invading bone needs a dose and a field that will permanently
+    alter the mid-face, or an exenteration. **The tumour's size at diagnosis
+    therefore sets the lifelong disfigurement, independently of whether the
+    child survives** — and the register's `window` field was built to record
+    changes in capability, not changes in toll.
+  closes_on: >
+    bone and bone-marrow metastasis for survival; and, for the face, the point
+    at which the tumour is large enough that local control requires a field or a
+    resection the growing skeleton will not recover from
+  caught_in_time:
+    value: 0.70
+    units: >
+      fraction-of-cases (localised at diagnosis and amenable to local control
+      that spares function) — reasoned, and deliberately lower than the
+      non-metastatic fraction because the second window closes earlier than the
+      first
+    src: reasoning
+
+strata:
+  - name: low risk — fusion-negative, favourable site, localised
+    fraction:
+      value: 0.25
+      units: fraction-of-cases
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.90
+      units: fraction-of-stratum (alive at 5 years)
+      src:
+        id: 10.1038/s41416-026-03483-1
+        retrieved: 2026-11-25
+        quote: >
+          with 90% survival for those with the lowest risk disease
+    toll: major
+    what: >
+      Orbit, non-parameningeal head and neck, paratesticular, and completely
+      resected tumours in young children with fusion-negative disease. Treated
+      with reduced chemotherapy and local control. **Nine in ten are cured, and
+      the toll is rated `major` anyway** — because an orbital primary in a
+      four-year-old is treated with radiotherapy to the orbit, and the
+      consequences accrue for decades in a cured child.
+  - name: intermediate risk — fusion-positive localised, or unfavourable site
+    fraction:
+      value: 0.55
+      units: fraction-of-cases
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.65
+      units: fraction-of-stratum (alive at 5 years)
+      src: recall
+    toll: major
+    what: >
+      The bulk of the disease: parameningeal primaries, extremity tumours,
+      incompletely resected disease, and fusion-positive localised tumours.
+      Full-intensity multi-agent chemotherapy for the best part of a year, plus
+      radiotherapy to the primary. **This is where the parameningeal tumours sit
+      and therefore where most of the facial and neuroendocrine toll is
+      generated** — a field against the skull base reaches the pituitary, the
+      temporal lobes, the optic apparatus and the growing mid-face at once.
+  - name: metastatic, or fusion-positive with multiple adverse factors
+    fraction:
+      value: 0.20
+      units: fraction-of-cases
+      src: reasoning
+    intervention: disease-modifying
+    efficacy:
+      value: 0.25
+      units: >
+        fraction-of-stratum (alive at 5 years) — 20% to 30% as cited, and below
+        20% for fusion-positive disease with bone or marrow involvement
+      src:
+        id: 10.1038/s41416-026-03483-1
+        retrieved: 2026-11-25
+        quote: >
+          but just 20-30% in children with metastatic disease
+    toll: major
+    what: >
+      **THE STRATUM THAT HAS NOT MOVED.** Maintenance chemotherapy after
+      first-line therapy improved survival in localised high-risk disease in a
+      European trial, which is one of the few genuine advances of the last
+      fifteen years, and metastatic fusion-positive disease remains close to
+      uniformly fatal. There is no standard of care at relapse. **Every targeted
+      agent in this disease is tested here**, in the setting least likely to
+      show benefit.
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **VINCRISTINE, ACTINOMYCIN AND CYCLOPHOSPHAMIDE, PLUS A RADIATION FIELD
+    SOMEWHERE A CHILD IS STILL GROWING.** The chemotherapy costs are the
+    familiar ones: cyclophosphamide-related infertility and haemorrhagic
+    cystitis, vincristine neuropathy, and a real risk of secondary leukaemia and
+    secondary sarcoma.
+    **THE LOCAL THERAPY IS WHERE THIS RECORD DIFFERS FROM EVERY OTHER SARCOMA
+    HERE.** Between a third and two-fifths of primaries are in the head and
+    neck, so the commonest permanent consequence of cure is craniofacial:
+    **mid-face hypoplasia that becomes more obvious year by year as the
+    unirradiated side grows normally, facial asymmetry, dental agenesis and
+    damaged tooth roots, trismus, xerostomia, cataract, dry eye, impaired
+    vision or an enucleated orbit, conductive and sensorineural hearing loss,
+    and growth-hormone and other pituitary deficiency when the field reaches the
+    skull base.** Published cases describe late radiation-induced maxillofacial
+    bone necrosis appearing more than a decade and a half after treatment.
+    Pelvic primaries carry their own version: bladder and bowel dysfunction,
+    vaginal stenosis, infertility, and sometimes cystectomy in a child.
+    **The surgery and the radiotherapy are not interchangeable and the choice is
+    made under time pressure**, with proton therapy and conformal planning
+    reducing the dose to normal tissue where they are available. **The
+    difference between a child treated at a centre with proton therapy and one
+    treated without it is a face, and the register has no axis for that.**
+  incidence:
+    value: 0.80
+    units: >
+      fraction-of-survivors carrying at least one permanent consequence —
+      craniofacial, endocrine, ocular, auditory, genitourinary, reproductive, or
+      a second cancer. Reasoned, and consistent with the survivorship
+      literature for head-and-neck primaries in particular
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    What the tumour itself takes before treatment starts: bone eroded at the
+    skull base or orbit, a cranial nerve already lost, an eye already displaced
+    or blind, a bladder or biliary tree already obstructed.
+    **In this disease the separation from `toll` is harder than anywhere else in
+    the register** — a child whose orbit was invaded and then irradiated has a
+    deficit that is partly the tumour's and partly the treatment's, and no
+    examination can apportion it. The record keeps the structural damage present
+    at diagnosis here and everything the treatment added in `toll`, and the
+    attribution is a judgement rather than a measurement.
+  incidence:
+    value: 0.20
+    units: >
+      fraction-of-patients (structural or functional deficit at the primary site
+      attributable to the tumour rather than its treatment) — reasoned, and
+      lower than `osteosarcoma`'s because soft-tissue primaries are more often
+      resectable without destroying the structure
+    src: reasoning
+
+moved:
+  - date: 1972
+    axis: intervention
+    from: symptomatic
+    to: curative
+    why: >
+      **THE MOVE THAT MADE PAEDIATRIC SOLID-TUMOUR ONCOLOGY A COOPERATIVE
+      ENTERPRISE.** Radical surgery alone — orbital exenteration, cystectomy,
+      amputation — essentially never cured rhabdomyosarcoma. The
+      Intergroup Rhabdomyosarcoma Study began in the early 1970s and established
+      multi-agent chemotherapy plus local control, taking survival from close to
+      zero to a majority of children cured, and progressively **replaced radical
+      surgery with chemotherapy plus radiotherapy so that organs could be
+      preserved.**
+      It belongs in the register as an instance of a shape `road-injuries` and
+      `dental-caries` also carry: the gain came from organising a field rather
+      than from a discovery. **Successive cooperative-group studies over fifty
+      years are the reason this record is `curative`**, and none of them involved
+      a drug designed for the disease.
+    src: recall
+  - date: 2010
+    axis: measurement
+    from: partial
+    to: good
+    why: >
+      **FUSION STATUS REPLACED HISTOLOGY, AND THE REGISTER SHOULD RECORD THIS AS
+      A MEASUREMENT MOVE RATHER THAN A TREATMENT ONE.** For decades
+      rhabdomyosarcoma was split into alveolar and embryonal on morphology.
+      Testing for *PAX3::FOXO1* and *PAX7::FOXO1* showed that the fusion, not
+      the histology, carries the prognostic weight: fusion-negative alveolar
+      tumours behave like embryonal ones, and the fusion-positive group is the
+      one that does badly.
+      Risk stratification was rebuilt around it, and because stratification sets
+      treatment intensity in this disease, **a change in a measurement changed
+      what children receive.** That is the cleanest example in the register of
+      the `measurement` axis mattering therapeutically, and it is why
+      `prognostic` here is `good` while `osteosarcoma`'s is `partial`.
+    src: recall
+  - date: 2026
+    axis: toll
+    from: major
+    to: major
+    why: >
+      **THE LATE TOLL KEEPS ARRIVING AFTER THE LITERATURE HAS STOPPED
+      LOOKING.** A reported case of maxillofacial bone necrosis presenting
+      sixteen years after multimodal treatment of craniofacial rhabdomyosarcoma
+      is the kind of observation that does not reach a survival curve, a trial
+      report or a registry, because follow-up has ended by then.
+      The axis does not move: the toll was already `major`. What this entry
+      records is that **the register's toll ratings are made from literature
+      whose follow-up is shorter than the consequence being rated**, and that
+      the people in a position to notice are maxillofacial surgeons rather than
+      oncologists. Roughly a third to two-fifths of this disease is in the head
+      and neck, so this is not a rare corner of it.
+    src:
+      id: 10.1007/s11912-026-01823-1
+      retrieved: 2026-11-25
+      quote: >
+        Head and neck rhabdomyosarcoma (HNRMS) is the most common soft-tissue
+        sarcoma in children, with approximately 30-40% of cases arising in the
+        head and neck region.
+
+witness:
+  mechanism: >
+    `partial`, and the disease is really two diseases that share a name.
+    **FUSION-POSITIVE rhabdomyosarcoma has a single driver and it is the same
+    class of target as `ewing-sarcoma`'s.** A translocation fuses the *PAX3* or
+    *PAX7* DNA-binding domains to the *FOXO1* transactivation domain, producing
+    a chimeric transcription factor that drives a myogenic programme the cell
+    cannot complete — the tumour cells are arrested part-way through becoming
+    muscle, which is what the desmin and myogenin staining is detecting. One
+    lesion, present in every tumour cell, absent from normal tissue, **and
+    undruggable for exactly the reasons set out in `ewing-sarcoma`: a fusion
+    transcription factor has no pocket.**
+    **FUSION-NEGATIVE rhabdomyosarcoma has no single driver.** It carries RAS
+    pathway mutations, *TP53* loss, *FGFR4*, *MYOD1* and others in varying
+    combinations, behaves better, and overlaps with the genetics of other
+    embryonal tumours. Some of it is syndromic — Li-Fraumeni, DICER1,
+    Costello and Beckwith-Wiedemann syndromes all carry risk.
+    **WHAT IS NOT KNOWN IS THE CELL AND THE TIMING.** The tumours arise in
+    places with no skeletal muscle at all — bladder, biliary tree, middle ear —
+    so the cell of origin is not a myoblast in any simple sense, and a
+    mesenchymal progenitor adopting a myogenic programme is the current reading.
+    Why the fusion arises in early childhood, and why fusion-positive disease
+    behaves so much worse than the same histology without it, are open.
+  intervention: >
+    `curative` for most children, by the same architecture as the other
+    sarcomas: multi-agent chemotherapy, local control, more chemotherapy.
+    Vincristine, actinomycin D and cyclophosphamide is the backbone in North
+    America; ifosfamide-based regimens are used in Europe; **irinotecan has been
+    added for higher-risk disease and maintenance chemotherapy after first-line
+    therapy improved survival in a European randomised trial**, which is the
+    most substantial therapeutic advance in this disease in twenty years and is
+    a *duration* change rather than a new agent.
+    **LOCAL CONTROL IS THE HALF THAT DETERMINES THE REST OF THE CHILD'S LIFE.**
+    Surgery where a complete resection does not cost function; radiotherapy
+    where it would; both where necessary. Proton therapy and conformal
+    techniques reduce the dose to the growing face and brain and are
+    geographically restricted. **The therapeutic question in this disease is
+    increasingly not whether the child will survive but what will be left**, and
+    the trials that answer it are survivorship studies rather than oncology
+    trials.
+    Nothing targeted is standard. Fusion-positive disease has no agent against
+    its driver; fusion-negative disease has candidate RAS-pathway and FGFR4
+    approaches that are not established.
+  prevention: >
+    `none`. The fusion is somatic and arises in early childhood for unknown
+    reasons; there is no exposure to avoid, no infectious cause, and no
+    screening test that could work at four per million.
+    **The germline fraction is real but small and not actionable for
+    rhabdomyosarcoma specifically**: Li-Fraumeni, DICER1 and the RASopathies
+    carry elevated risk, and surveillance in those families is directed at the
+    syndrome rather than at this tumour. **The one genuinely preventable
+    fraction is iatrogenic** — second malignancies including rhabdomyosarcoma
+    after treatment of a prior childhood cancer — which is the same loop
+    `osteosarcoma` and `childhood-all` carry and which no record in the register
+    can point at.
+  ongoing: >
+    `moderate`, and unusually well organised: North American and European
+    cooperative groups have run successive randomised trials for fifty years in
+    a disease with four cases per million children, and a 2026 international
+    therapeutic-development workshop exists specifically to coordinate it.
+    Live directions: maintenance and duration questions, which have produced the
+    only recent survival gain; **de-escalation in low-risk disease, which is
+    where the toll argument bites hardest**; proton and conformal radiotherapy
+    to reduce the craniofacial cost; cell therapies and fusion-directed
+    approaches in the relapsed setting.
+    `moderate` rather than `high` because the two things that would change the
+    disease — an agent against *PAX3::FOXO1*, and a way to cure a child's
+    parameningeal tumour without irradiating their face — are both absent, and
+    neither has a credible clinical candidate.
+
+holes:
+  - >
+    **THE REGISTER CANNOT RATE A DISFIGUREMENT AND THIS IS THE RECORD THAT
+    PROVES IT.** `toll.severity` is one enum value for the whole disease;
+    `toll.incidence` is one fraction; and the thing this disease does to a third
+    of its survivors is a face that grows wrong for twenty years. There is no
+    field for *what kind* of permanent harm, no way to say that the harm is
+    visible, and no disability weight anywhere in the burden machinery for
+    craniofacial deformity in a cured child. **A record can read
+    `curable`, `costly`, toll `major` and still not convey the thing that
+    actually happened**, which is the register's single biggest expressive
+    failure found so far.
+  - >
+    **THE BEST TREATMENT AND THE WORST TOLL ARE SEPARATED BY GEOGRAPHY, AND
+    `access` CANNOT SAY SO.** Proton therapy and highly conformal radiotherapy
+    materially reduce the craniofacial and neurocognitive consequences of
+    treating a parameningeal tumour, and they exist in a few dozen centres.
+    The register's `access` axis measures whether a patient gets an effective
+    treatment, and by that measure a child irradiated conventionally was
+    treated. **There is no axis for the quality of the local therapy, which in
+    this disease is the main determinant of the outcome that survivors live
+    with.**
+  - >
+    **ALMOST EVERY NUMBER HERE IS RECALL AND THE CITED ONES ARE A RANGE.** The
+    survival anchors come from a workshop report quoting 90% and 20-30% without
+    an interval or a cohort; the head-and-neck fraction from a review; the
+    sixteen-year maxillofacial case from a single case report, which is the
+    weakest evidence tier in this record and is used only to make a point about
+    follow-up length. Incidence, stratum fractions, and every toll number are
+    recalled. **No primary cooperative-group trial report was read in full.**
+  - >
+    **`prognostic: good` IS THE FIRST IN THE SARCOMA SET AND IT MAY BE TOO
+    GENEROUS.** The risk groups predict populations well and individuals
+    poorly — a child in the intermediate group has roughly a two-in-three chance
+    and nothing says which. Against `osteosarcoma`'s `partial` and
+    `ewing-sarcoma`'s `partial` it is the right ordering; as an absolute
+    statement it inherits the problem `who-progresses` describes.
+  - >
+    **THE RECORD ASSERTS TWO DISEASES AND RATES THEM AS ONE.**
+    Fusion-positive and fusion-negative rhabdomyosarcoma differ in driver,
+    prognosis and probably cell of origin, and the modern literature treats
+    them as separate entities. They are one record here because `strata` can
+    carry the split and because the treatment architecture is shared.
+    **If the register ever splits them, this record is the forcing case** —
+    and the same question applies to `ewing-sarcoma` and the *CIC*- and
+    *BCOR*-rearranged tumours, which are explicitly not Ewing and have nowhere
+    to live.
+
+blockers:
+  - kind: knowledge
+    obstacles: []
+    blocks: curing a child's parameningeal tumour without irradiating their face
+    what: >
+      **THE CENTRAL BLOCKER IN THIS RECORD AND IT IS NOT ABOUT SURVIVAL.** Local
+      control of a tumour against the skull base requires a radiation field that
+      reaches the growing mid-face, the pituitary, the temporal lobes and the
+      optic apparatus. Between 30% and 40% of rhabdomyosarcoma is in the head
+      and neck. The children who are cured carry the field for sixty years.
+      Three routes, all partial. **Better physics** — proton and conformal
+      delivery — works, is available in a few dozen centres, and reduces rather
+      than removes the dose. **Less radiotherapy**, which needs a way to
+      identify who can safely have it omitted or reduced, and the only
+      stratification available predicts death rather than local recurrence.
+      **No radiotherapy**, which needs a systemic therapy that achieves local
+      control, which does not exist.
+      **The price is real because the answer is a trial and a machine, not a
+      discovery**: a de-escalation study in a disease with four cases per
+      million needs international coordination, and proton capacity is capital
+      expenditure.
+    who_could: [academic, sponsor, health-system, government, philanthropy]
+    scale: 3.0e8
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    obstacles: []
+    blocks: drugging PAX3::FOXO1
+    what: >
+      The fusion-positive half of this disease is driven by a chimeric
+      transcription factor with no catalytic pocket, present in every tumour
+      cell and absent from normal tissue. **It is the same problem as
+      `ewing-sarcoma`'s EWSR1::FLI1, in a different tumour, with the same
+      thirty-year record of failure** — and that recurrence is the useful part:
+      two paediatric sarcomas, two perfect targets of the same molecular class,
+      no agent against either.
+      The approaches are shared too: degraders, disruption of the fusion's
+      protein partners, and attacks on the chromatin machinery it depends on.
+      **A solution to one would probably apply to the other**, which is an
+      argument for treating "drugging a fusion transcription factor" as a single
+      cross-disease obstacle rather than as a fact about each tumour. Engpass
+      has no record for it yet.
+      `scale: null` — methodological, not financial.
+    who_could: [academic, sponsor, manufacturer, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    obstacles: [who-progresses]
+    blocks: knowing which child in the intermediate group will relapse
+    what: >
+      Risk stratification in this disease is good by the standards of the
+      register and it still leaves the largest group — fusion-positive localised
+      and unfavourable-site disease, more than half of all patients — with
+      roughly a two-in-three chance and no way to say who is in which two
+      thirds.
+      That matters more here than in most records **because the treatment
+      intensity is set by the risk group**, so a better predictor would
+      immediately change prescriptions in both directions: less radiotherapy and
+      less chemotherapy for children who did not need it, more for those who
+      did. Circulating tumour DNA against the fusion breakpoint is the obvious
+      candidate and is not validated for treatment decisions.
+      `scale: null` — the cohorts and the specimens exist.
+    who_could: [academic, sponsor, health-system]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    obstacles: []
+    blocks: anything at all for metastatic fusion-positive or relapsed disease
+    what: >
+      **A FIFTH OF PATIENTS, 20% TO 30% SURVIVAL, AND NO STANDARD OF CARE AT
+      RELAPSE.** Maintenance chemotherapy helped localised high-risk disease;
+      the metastatic fusion-positive group has not moved. Practice at relapse is
+      a sequence of salvage combinations and trials with a single-arm evidence
+      base.
+      This is `validation-throughput`'s floor problem in its sharpest form: the
+      eligible population for a randomised trial in metastatic fusion-positive
+      rhabdomyosarcoma is a few hundred children a year worldwide, spread across
+      every continent, and **every candidate agent gets its one chance in the
+      setting least likely to show an effect.**
+    who_could: [academic, sponsor, manufacturer, regulator, philanthropy]
+    scale: 2.0e8
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    obstacles: [burden-unknown]
+    blocks: counting the toll rather than the deaths
+    what: >
+      Survival in this disease is measured well and the lasting consequence of
+      cure is not. There is no registry of craniofacial outcome in survivors, no
+      agreed instrument for grading the result, and follow-up in the trials that
+      established the treatment ended long before mid-face hypoplasia declares
+      itself — **a reported case of maxillofacial necrosis appeared sixteen
+      years after treatment**, which is beyond the horizon of every study that
+      licensed the therapy.
+      So the register can rate the survival axis from good evidence and must
+      rate the toll axis from clinical knowledge and case reports. **For a
+      disease whose main population-level cost is carried by survivors, that is
+      the wrong way round**, and it is the same complaint `burden-unknown`
+      carries about diseases nobody counted — here the patients are counted and
+      the harm is not.
+      `scale: null` — a cohort and an instrument, not a purchase.
+    who_could: [academic, health-system, patient-org, nonprofit]
+    scale: null
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0180
+  rated: 2026-11-25
+  by: [claude, jeremy]

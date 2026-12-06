@@ -1,0 +1,671 @@
+slug: abdominal-aortic-aneurysm
+id: FND-D-0157
+name: abdominal aortic aneurysm
+also: [AAA, infrarenal aortic aneurysm, ruptured abdominal aortic aneurysm, aortic aneurysm]
+common: a bulge in the body's main artery
+mondo: MONDO:0005350
+kind: disease
+residual: false
+contested: false
+
+# THE REGISTER'S FIRST DISEASE WHOSE ENTIRE CLINICAL DECISION IS A NUMBER AND A
+# THRESHOLD, WITH NOTHING ELSE TO GO ON.
+#
+# Written with `thoracic-aortic-aneurysm` (FND-D-0158) as a deliberate pair. The
+# lesion looks the same in both, the operation is cousin to the other, and the
+# two records disagree about almost everything that matters — which is the
+# argument for splitting them rather than filing one `aortic aneurysm`.
+#
+# Three things make this record structurally unlike anything already here:
+#
+#   1. **For most people who have it, there is no treatment at all — only
+#      measurement.** The first stratum below is the majority of patients and its
+#      `intervention` is `none`. Nothing slows an aneurysm's growth. What
+#      medicine does for a small aneurysm is photograph it once a year.
+#   2. **The one intervention is prophylactic surgery on a person with no
+#      symptoms, triggered by a diameter.** So `measurement.prognostic` is not a
+#      side-note in this record; it IS the record.
+#   3. **The treatment that most reduces death from this disease is a screening
+#      programme**, demonstrated by randomised trial, and the schema has nowhere
+#      to put it. See `holes` and gaps.md #253.
+#
+# It is also the register's first entity carved FINER than its burden source.
+# GBD publishes one cause, *aortic aneurysm*, thoracic and abdominal together.
+# Splitting the record split a figure nobody publishes separately — so a
+# `sourceable`-tier field became unsourceable by an act of record design. That is
+# new and it is in `holes`.
+
+burden:
+  prevalence:
+    value: 3.0e7
+    units: >
+      people, order of magnitude. Roughly 1-2% of men over 65 and several times
+      less in women, on a definition of 3.0 cm or more — **so the count is
+      again partly a property of the cut-off**, as in `osteoporosis` and
+      `sarcopenia`, though here the cut-off is far better behaved because the
+      normal aorta is tightly distributed
+    src: reasoning
+  deaths:
+    value: 1.15e5
+    units: >
+      deaths/year, **apportioned, not measured.** GBD 2019 puts *aortic
+      aneurysm* — thoracic and abdominal as one cause — at 172,427 deaths, and
+      publishes no split. Two-thirds is taken here as the abdominal share on
+      the clinical literature's shape, and the two records' figures therefore
+      sum to the GBD total by construction rather than by evidence
+    src: reasoning
+  note: >
+    **THE SOURCEABLE FIGURE EXISTS AND IT IS FOR AN ENTITY THIS REGISTER CHOSE
+    NOT TO HOLD.** The GBD cause is explicitly the pair: the GBD 2017 analysis
+    names its subject as *"aortic aneurysm (thoracic and abdominal)"*. ICD-10
+    does the same — I71 is *aortic aneurysm and dissection*, with the abdominal
+    and thoracic subdivisions below it and mortality published at the parent.
+    The 2019 total is citable and the split is not:
+    *"The number of aortic aneurysm-related deaths have increased from 94,968 in
+    1990 to 172,427 in 2019, signifying an 81.6% increase, which greatly exceeds
+    the 18.2% increase in all-cause mortality observed over the same time
+    interval."* — Journal of Vascular Surgery 2024, DOI 10.1016/j.jvs.2024.02.025,
+    retrieved 2026-11-10.
+    The same paper carries the fact that matters for this record's blockers:
+    **age-standardised death rates FELL 18% between 1990 and 2019** (2.72 to
+    2.21 per 100,000) while the count rose 82%. Smoking's attributable share
+    fell from 45.6% to 34.6% and hypertension's from 38.7% to 34.7%, and
+    hypertension overtook smoking as the leading risk factor. **That decline is
+    the largest thing that has ever happened to this disease and no clinician
+    did it** — it is tobacco control, arriving in a record whose `prevention`
+    axis reads `risk-reduction` and contributes nothing.
+
+axes:
+  mechanism: partial
+  intervention: curative
+  prevention: risk-reduction
+  ongoing: low
+  efficacy:
+    value: 0.90
+    units: >
+      fraction-of-patients in whom elective repair of an intact aneurysm
+      prevents death from that aneurysm. High, and note what it is conditional
+      on: **having been found**
+    src: reasoning
+  access:
+    value: 0.40
+    units: >
+      fraction-of-patients with reach to elective aortic repair — a vascular
+      service, cross-sectional imaging, and for the endovascular route a stock
+      of sized grafts. Detection is NOT counted here; it is carried by `window`
+      and by the `diagnosis` blocker, deliberately, so the two failures are not
+      multiplied into one
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: partial
+  witness: >
+    **`diagnostic: objective` and it is nearly perfect — which is the cruellest
+    fact in the record.** An ultrasound of the abdominal aorta takes minutes,
+    costs very little, needs no contrast, no radiation and no specialist, and
+    answers the question completely. The test is not the problem. **Nobody
+    orders it, because there is nothing to order it for**: an intact aneurysm
+    causes no symptom at all until the day it kills.
+    **`prognostic: partial`, and this is the axis the whole disease turns on.**
+    Diameter is a real predictor — rupture hazard rises steeply above about
+    5.5 cm — and it is the best anyone has. It is also demonstrably not good
+    enough, and the demonstration is a randomised trial rather than an opinion.
+    The **UK Small Aneurysm Trial** randomised 1090 patients with symptomless
+    4.0-5.5 cm aneurysms to immediate open repair or surveillance and found a
+    hazard ratio for all-cause mortality of 0.94 (95% CI 0.75-1.17, p=0.56),
+    against a 30-day operative mortality of 5.8% in the surgical arm. Repairing
+    an aneurysm in that band is, on average, neither use nor harm: the deaths
+    prevented and the deaths caused cancel. **Which means nobody can say which
+    of those 563 patients needed the operation**, and that is exactly what
+    `prognostic` is asking.
+    **And the `MASS` screening trial supplies the other end of the same
+    failure.** Of the AAA ruptures that occurred in men whose aorta had been
+    screened and called NORMAL, *"about half of these ruptures had a baseline
+    aortic diameter in the range 2·5-2·9 cm"* — below the 3.0 cm line at which
+    an aneurysm is said to exist. A single measurement at 65 declares the
+    question closed and half the eventual failures were in aortas the
+    measurement passed.
+    **`predictive: partial`.** CT anatomy predicts *technical* suitability for
+    an endovascular repair well — neck length, angulation, iliac access — and
+    that is a real predictive test doing real work. What nothing predicts is
+    **late endograft failure**, which is the harm that erases the device's early
+    advantage: see `moved` 2016. The patient is chosen for the route by a good
+    test and the consequence of that choice arrives a decade later.
+    **Neither derived measurement flag fires on this record and both ought
+    to.** *overtreatment risk* requires `prognostic: none`; this record rates
+    `partial` honestly, because the marker carries genuine information. The
+    overtreatment is real anyway, and its cause is not a bad marker but the
+    base rate — most aortas that will fail are below the line, because aortas
+    below the line vastly outnumber aortas above it. gaps.md #254.
+
+strata:
+  - name: small, under surveillance — never reaches the threshold
+    fraction:
+      value: 0.62
+      units: fraction-of-patients
+      src: reasoning
+    intervention: none
+    efficacy:
+      value: 0.0
+      units: >
+        fraction-of-stratum in whom anything alters the aneurysm. **Zero, and it
+        is not a sourcing weakness — it is the answer.** No drug slows growth
+      src: reasoning
+    toll: none
+    what: >
+      **THE LARGEST STRATUM IN THE RECORD AND NOTHING IS DONE TO IT.** An aorta
+      of 3.0-5.4 cm grows at roughly two to three millimetres a year, and most
+      of these people die of something else first. They are offered smoking
+      cessation, blood-pressure control and a statin — all of which are for
+      their arteries in general — and an annual ultrasound, which is not a
+      treatment. **The register has no vocabulary for a stratum whose entire
+      management is measurement**, and this is the clearest instance of it.
+      Rating this stratum `intervention: none` is correct and reads like a
+      failure; it is a disease state that mostly ends well by being left alone.
+
+  - name: reaches the threshold — elective repair
+    fraction:
+      value: 0.22
+      units: fraction-of-patients
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.95
+      units: fraction-of-stratum (survives repair, free of later aneurysm death)
+      src: reasoning
+    toll: major
+    what: >
+      **The one place in this record where medicine acts, and it acts
+      decisively.** The aneurysm is excluded from the circulation, by graft
+      replacement through a laparotomy or by an endograft through the groins,
+      and the rupture risk is essentially abolished. Perioperative mortality is
+      low — on the order of a few per cent open, lower endovascular — and this
+      stratum is the reason the record's `intervention` reads `curative`.
+      The 5.5 cm trigger in men (lower in women in some guidelines) is set by
+      the UK Small Aneurysm Trial and ADAM, not by biology.
+
+  - name: ruptures
+    fraction:
+      value: 0.16
+      units: fraction-of-patients
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.20
+      units: >
+        fraction-of-stratum surviving, counting the people who die before any
+        hospital. Roughly half of those who reach an operating theatre live
+      src: reasoning
+    toll: major
+    what: >
+      **The event the whole discipline exists to prevent, and it is the first
+      presentation in most of the people it happens to.** Sudden abdominal or
+      back pain, collapse, and death — often at home, often certified as
+      something else. Those who arrive alive get an emergency endovascular or
+      open repair; the survivors are the record's `residue`.
+      **This stratum is the knowledge gap and the delivery gap in the same
+      people.** Nobody knew which of them to operate on, and nobody found them.
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **Open repair** is a laparotomy or retroperitoneal approach with the aorta
+    clamped: incisional hernia, permanent renal impairment, sexual dysfunction
+    from injury to the autonomic plexus overlying the aorta, and rarely colonic
+    ischaemia needing a stoma or paraplegia from spinal cord ischaemia. The
+    recovery is measured in months.
+    **Endovascular repair takes something the register has never had a shape
+    for: an obligation.** The operation is small — groin punctures, no clamp,
+    home in days — and in exchange the patient owes the rest of their life to
+    surveillance imaging, with contrast and radiation, because the graft can
+    leak, migrate or kink and the sac can go on growing silently underneath a
+    repair that is believed to be finished. Roughly one in five needs a
+    reintervention. **EVAR trial 1 at 15 years found aneurysm-related mortality
+    beyond eight years with a hazard ratio of 5.82 (95% CI 1.64-20.65) against
+    open repair**, mainly from secondary sac rupture — the repaired aneurysm
+    killing people years later.
+    **So the toll here is not a nerve or an organ. It is a lifelong requirement
+    to keep being measured, and the harm arrives when the measuring stops.**
+    `ongoing: low` is where the register files that, and `low` does not say it.
+  incidence:
+    value: 0.12
+    units: >
+      fraction-of-treated left with something permanent — renal impairment,
+      sexual dysfunction, hernia, stoma, or a graft complication requiring
+      reintervention. Soft, and it understates the surveillance obligation
+      because that is not an injury
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **An aneurysm found before it ruptures leaves nothing, and that is the whole
+    argument of this record.** The disease is silent, painless and entirely
+    without consequence right up to the event — so the `residue` is not
+    distributed across the treated population, it is concentrated completely in
+    the people whose first symptom was the rupture.
+    Among those: dialysis-dependent renal failure, colonic ischaemia with a
+    permanent stoma, paraplegia from spinal cord ischaemia, abdominal
+    compartment syndrome, and the irreversible deconditioning and cognitive loss
+    of a long intensive-care stay in a person who was often already in their
+    late seventies.
+    **This is the register's cleanest case of `residue` being a function of
+    nothing but timing** — not of the disease's biology, not of the treatment's
+    limits. The same operation, done on a Tuesday instead of after the collapse,
+    leaves none of it.
+  incidence:
+    value: 0.05
+    units: >
+      fraction-of-cured. Low across the treated population and roughly 0.3
+      within the rupture stratum, where all of it sits
+    src: reasoning
+
+window:
+  what: >
+    **THE WIDEST WINDOW IN THE REGISTER, AND ALMOST NOBODY IS INSIDE IT.** An
+    aneurysm takes years to decades to grow from 3.0 cm to the threshold, during
+    all of which a five-minute ultrasound would find it and an operation would
+    end it. Then it ruptures, and the window is minutes.
+    There is no prodrome to catch. No pain, no sign, nothing on examination in
+    most people. The window does not close because the disease got harder to
+    treat — the treatment is identical on both sides of it — **it closes because
+    the patient is dying.**
+    Where screening exists, this reverses: the UK and Sweden invite men at 65
+    and find the aneurysm a decade before it matters. Where it does not, the
+    aneurysm is found incidentally on a scan ordered for something else, or at
+    autopsy.
+  closes_on: rupture
+  caught_in_time:
+    value: 0.30
+    units: >
+      fraction-of-patients whose aneurysm is known before it ruptures, globally.
+      A soft figure spanning two completely different worlds — high in a
+      screened population, near zero where there is no imaging
+    src: reasoning
+
+survival:
+  horizon: 30 days from rupture
+  untreated:
+    value: 0.0
+    units: >
+      fraction alive. A free rupture into the peritoneum is uniformly fatal
+      within minutes to hours; the rare survivor has a contained
+      retroperitoneal leak and is still in the treated arm by the time anyone
+      knows
+    src: recall
+  treated:
+    value: 0.20
+    units: >
+      fraction alive at 30 days counting ALL ruptures, including the majority
+      who die before reaching a hospital. Of those who reach an operating
+      theatre, roughly half survive
+    src: reasoning
+  witness: >
+    **THE HORIZON IS DECLARED ON THE RUPTURE BECAUSE THAT IS THE ONLY EVENT
+    THIS DISEASE HAS.** Having an intact abdominal aortic aneurysm does not
+    shorten a horizon in any way a survival figure can express: for 62% of
+    patients it never does anything at all.
+    **And that makes `gain` read +0.20 for a disease where medicine's actual
+    achievement is enormous and invisible to this axis.** The win is not that
+    ruptures are survived. It is that they do not happen — to the men who were
+    screened, and to the whole population as smoking fell. Neither shows up
+    here, because both act by *removing people from the denominator* and this
+    axis can only measure what happens to the people in it.
+    gaps.md #221 says `gain` is anti-correlated with how much a treatment
+    matters. **This record is the version where `gain` is anti-correlated with
+    the thing that worked.**
+
+moved:
+  - date: 1951
+    axis: intervention
+    from: none
+    to: curative
+    why: >
+      **Charles Dubost resected a ruptured abdominal aortic aneurysm and
+      replaced it with a preserved aortic homograft, and the patient lived.**
+      Before this the diagnosis was a death sentence with a timetable; the
+      operations attempted — wrapping the sac in cellophane to provoke fibrosis,
+      ligation — were palliation of a mechanical problem by non-mechanical
+      means. Replacing the segment is still, seventy-five years later, the only
+      thing that works, and every subsequent entry in this list is a refinement
+      of the delivery route or a failure to find a drug.
+    src: recall
+
+  - date: 1991
+    axis: access
+    from: 0.30
+    to: 0.40
+    why: >
+      **Juan Parodi placed a graft inside an aneurysm through the femoral artery
+      and did not open the abdomen.** Endovascular repair converted a major
+      laparotomy with a weeks-long recovery into a groin procedure, which
+      brought repair within reach of patients who could never have survived the
+      open operation — the old, the frail, the respiratory cripples who are also
+      the people most likely to have an aneurysm, because they smoked.
+      **Filed on `access` rather than `efficacy` deliberately.** It did not make
+      repair work better. It made repair possible for people it had excluded —
+      and then, fifteen years later, took some of that back: see 2016.
+    src: recall
+
+  - date: 1998
+    axis: intervention
+    from: curative
+    to: curative
+    why: >
+      **A NULL MOVE THAT DEFINED THE WHOLE OF PRACTICE, BY SHOWING THAT DOING
+      LESS WAS NOT WORSE.** The UK Small Aneurysm Trial randomised 1090
+      patients with symptomless 4.0-5.5 cm aneurysms to early open surgery or
+      ultrasonographic surveillance. All-cause mortality hazard ratio 0.94
+      (95% CI 0.75-1.17, p=0.56). Thirty-day operative mortality in the
+      surgical arm 5.8%, producing an early survival disadvantage that the later
+      rupture deaths in the surveillance arm only just repaid.
+      **The 5.5 cm threshold that governs this disease worldwide is this trial's
+      result**, and the trial's result is a negative. It is also a statement
+      about measurement dressed as a statement about surgery: operating on that
+      band is neutral *because nobody can tell which patient in it was going to
+      rupture*.
+      Classified `de-implementation` — progress by stopping — alongside
+      `acute-bronchitis|2001` and `sepsis|2011`.
+    src:
+      id: https://pubmed.ncbi.nlm.nih.gov/9853436/
+      retrieved: 2026-11-10
+      quote: >
+        The overall hazard ratio for all-cause mortality in the early-surgery
+        group compared with the surveillance group was 0.94 (95% CI 0.75-1.17,
+        p=0.56). The 30-day operative mortality in the early-surgery group was
+        5.8%, which led to a survival disadvantage for these patients early in
+        the trial.
+
+  - date: 2012
+    axis: prevention
+    from: risk-reduction
+    to: risk-reduction
+    why: >
+      **A NULL MOVE ON A PROGRAMME THAT CUT DEATHS FROM THIS DISEASE BY 42%,
+      AND THE NULL IS THE SCHEMA'S FAULT.** The Multicentre Aneurysm Screening
+      Study randomised 67,770 men aged 65-74 to invitation to a single
+      ultrasound or to nothing. Over 13 years: 224 AAA-related deaths in the
+      invited group against 381 in the control group, a 42% reduction (95% CI
+      31-51), with an overall all-cause mortality reduction of 3% (1-5) and
+      **216 men needing to be invited to save one death.** The UK announced a
+      national programme in 2008; Sweden runs one; the USPSTF recommends a
+      one-time screen for men 65-75 who ever smoked.
+      **It changes no axis.** `prevention` means prophylaxis given to a person;
+      this is a *finding* programme, and what it finds is treated by the
+      intervention already rated. So the single most effective public health act
+      in this disease's history is recorded here as a null move with a
+      citation. Filed `policy` — a national programme — by analogy with
+      `sarcopenia|2016|access`, which is also a null move that created an
+      administrative fact and no capability. **gaps.md #253's fourth instance,
+      and the first where the excluded programme is clinical.**
+    src:
+      id: 10.1002/bjs.8897
+      retrieved: 2026-11-10
+      quote: >
+        Over 13 years, there were 224 AAA-related deaths in the invited group
+        and 381 in the control group, a 42 (95 per cent confidence interval 31
+        to 51) per cent reduction. It was estimated that 216 men need to be
+        invited to screening to save one death over the next 13 years.
+
+  - date: 2016
+    axis: efficacy
+    from: 0.92
+    to: 0.90
+    why: >
+      **A DOWNWARD MOVE, CAUSED BY NOBODY DOING ANYTHING — JUST BY WAITING LONG
+      ENOUGH TO LOOK.** EVAR trial 1 followed 1252 randomised patients for a
+      mean of 12.7 years. Endovascular repair kept its early advantage — total
+      mortality HR 0.61 at 0-6 months, aneurysm-related 0.47 — and then lost it
+      and more: beyond eight years, total mortality HR 1.25 (p=0.048) and
+      **aneurysm-related mortality HR 5.82 (95% CI 1.64-20.65, p=0.0064)**,
+      driven by secondary sac rupture (13 deaths vs 2).
+      **The capability did not change. The estimate of it did, downward, after
+      twelve years of follow-up on a device that had been standard practice for
+      a decade.** Rated here as a small efficacy reduction rather than a toll
+      change because the deaths are from the aneurysm, not from the operation.
+      **On the `how` vocabulary this is the third instance of a value that does
+      not exist** — *long follow-up revised a capability downward*. Compare
+      `burns|2015|access`, whose ledger note says "a study showed the technique
+      does not travel, which none of the eleven values names", and
+      `sarcopenia|1990|intervention`. Filed `measurement` because the gloss
+      admits a registry or a score doing the work, and a fifteen-year randomised
+      follow-up is the closest thing to that. gaps.md #248.
+    src:
+      id: 10.1016/s0140-6736(16)31135-7
+      retrieved: 2026-11-10
+      quote: >
+        beyond 8 years of follow-up open-repair had a significantly lower
+        mortality (adjusted HR 1·25, 95% CI 1·00-1·56, p=0·048 for total
+        mortality; and 5·82, 1·64-20·65, p=0·0064 for aneurysm-related
+        mortality). The increased aneurysm-related mortality in the EVAR group
+        after 8 years was mainly attributable to secondary aneurysm sac rupture
+
+  - date: 2020
+    axis: efficacy
+    from: 0.90
+    to: 0.90
+    why: >
+      **A NULL MOVE, AND THE LAST OF A LONG LINE OF THEM.** N-TA3CT randomised
+      261 patients with small infrarenal aneurysms to doxycycline or placebo for
+      two years, on the strongest preclinical rationale this disease has:
+      matrix metalloproteinase inhibition, an aortic wall visibly destroyed by
+      proteolysis, and a cheap off-patent drug that does it. Growth was
+      identical — 0.36 cm against 0.36 cm, difference 0.0 (95% CI -0.07 to
+      0.07).
+      **Doxycycline joins propranolol, which failed, and ticagrelor, which
+      failed. Metformin is in trials, on the strength of an inverse association
+      with diabetes that nobody can explain.** There has never been a drug for
+      this disease and the first stratum above is what that costs.
+      Filed `molecule` for the agent; the non-move is carried by `from == to`,
+      as in `sarcopenia|2020|efficacy`.
+    src:
+      id: 10.1001/jama.2020.5230
+      retrieved: 2026-11-10
+      quote: >
+        Among patients with small infrarenal abdominal aortic aneurysms,
+        doxycycline compared with placebo did not significantly reduce aneurysm
+        growth at 2 years. These findings do not support the use of doxycycline
+        for reducing the growth of small abdominal aortic aneurysms.
+
+witness:
+  mechanism: >
+    `partial`, and the hole is specific rather than general. What is established:
+    the media of the infrarenal aorta loses elastin and medial smooth muscle
+    cells; there is transmural inflammatory infiltration; matrix
+    metalloproteinases — MMP-2 and MMP-9 prominently — degrade elastin and
+    collagen; intraluminal thrombus and oxidative stress contribute; and the
+    wall thins and dilates under a load it can no longer bear, which is a
+    Laplace-law problem once it starts. Smoking is by far the strongest
+    modifiable association and hypertension has now overtaken it as the larger
+    attributable share of deaths.
+    **THREE NAMED HOLES, AND THEY ARE THE REASON THE RECORD IS NOT
+    `established`:**
+    **Why the infrarenal segment.** This is a disease of a few centimetres of
+    one artery. The segment has fewer medial lamellae, no vasa vasorum in the
+    adult, and distinctive flow — and no account assembles those into why the
+    aorta fails *there* and not above the renals, where the thoracic record's
+    disease lives.
+    **Why diabetes protects.** Diabetic patients have fewer and slower-growing
+    aneurysms, consistently, across many cohorts — an inverse association with a
+    disease that shares every other risk factor with atherosclerosis. It is
+    unexplained, it is the strongest clue in the field, and it is why metformin
+    is now in randomised trials. A protective exposure nobody can account for is
+    a mechanism hole wearing a drug lead's clothes.
+    **Why this aneurysm and not that one.** Growth rates vary several-fold
+    between patients at the same diameter and nothing predicts it. That is
+    `who-progresses` (FND-O-0012) in an artery, and it is the same gap that the
+    `prognostic` rating reports from the clinical side.
+  intervention: >
+    **`curative`, and earned by exclusion of the segment rather than by repair
+    of the tissue.** The aneurysm is not healed. It is bypassed from the inside
+    (an endograft) or cut out and replaced (a tube or bifurcated graft), and the
+    rupture risk goes with it. For the 22% who reach the threshold this is as
+    close to an ending as this register records: no drug, no recurrence of that
+    segment, a defined operation.
+    **For the 62% in the surveillance stratum, `intervention` is `none`, and
+    that is not a provisional rating.** Seventy-five years after the first
+    repair there is no agent that slows aortic dilatation — see `moved` 2020.
+    The entire management of the commonest state of this disease is imaging.
+    **`ongoing: low` is the rating and it is the record's least adequate
+    field.** It is meant to carry the burden of *continuing treatment*, and what
+    continues here is not treatment: it is surveillance, before repair and, for
+    an endovascular repair, for life afterwards. See `toll`.
+
+holes:
+  - >
+    **SPLITTING THE ENTITY MADE A `sourceable` FIELD UNSOURCEABLE, AND THE
+    SOURCING MODEL CANNOT SEE THAT.** `SCHEMA.md` assigns the sourcing tier from
+    the FIELD PATH: everything under `burden.*` is `sourceable`, meaning *a
+    citation settles it*. That is true of the entity GBD publishes — *aortic
+    aneurysm*, thoracic and abdominal together, 172,427 deaths in 2019 — and
+    false of both records that now exist, because no published figure splits
+    them. **The tier is a property of how the entity is carved, not of the field
+    name**, and the carving is this register's own decision. The 2/3-1/3 split
+    used here and in `thoracic-aortic-aneurysm` is `reasoning` and the two
+    records sum to the GBD total by construction. gaps.md #255.
+  - >
+    **The derived `overtreatment risk` flag does not fire on this record and the
+    overtreatment is demonstrated by randomised trial.** The flag needs
+    `prognostic: none`; diameter is a genuinely informative marker, so the
+    honest rating is `partial`. What causes the overtreatment is the base rate,
+    not the marker's quality. The rating is left honest and the gap is written
+    up rather than the rating being bent to make the flag fire. gaps.md #254.
+  - >
+    **The strata fractions are the softest numbers here.** Nobody publishes a
+    lifetime disposition table for all prevalent aneurysms — what share reach
+    the threshold, what share rupture first, what share die of something else
+    with the aneurysm still in place. The screening cohorts could answer it and
+    report it by screen interval rather than by lifetime outcome. If the
+    surveillance stratum is really three quarters rather than 62%, the record's
+    central claim — that most patients get measurement and no treatment — gets
+    stronger, not weaker.
+  - >
+    **A demonstrated, randomised, population-scale programme contributes nothing
+    to this record's verdict.** MASS cut AAA deaths 42%; the UK and Sweden run
+    national programmes; the record reads `prevention: risk-reduction` and the
+    derived capability is unaffected. Two countries with and without screening
+    produce the same record. This is **gaps.md #253's fourth instance** and the
+    first where the upstream programme is clinical and its actor IS a health
+    system — so #253's second half, *"the actor is a food regulator who will
+    never read a disease register"*, does not apply here. The exclusion is
+    purely the schema's.
+  - >
+    **`ylds` absent.** An intact aneurysm causes no disability at all and the
+    disability it does cause — after a ruptured repair — is counted under renal
+    failure, stoma and critical illness. The field is left off rather than given
+    a number, as in `sarcopenia`.
+
+blockers:
+  - kind: knowledge
+    blocks: any medical therapy (would move the surveillance stratum off `none`)
+    what: >
+      **THERE IS NO DRUG, AND THE FAILURES ARE DOCUMENTED RATHER THAN
+      ASSUMED.** Propranolol did not slow growth. Doxycycline, on the best
+      mechanistic rationale the field has, did not slow growth (JAMA 2020,
+      0.36 cm vs 0.36 cm). Ticagrelor did not. Statins and ACE inhibitors have
+      observational support and no randomised effect on diameter. Metformin is
+      in trials because diabetes is inexplicably protective.
+      **What is missing underneath is the mechanism of the wall, not a
+      candidate.** The elastin of the adult aortic media is not replaced once
+      destroyed — there is essentially no elastogenesis in the adult vessel — so
+      even arresting the proteolysis leaves a wall that has already thinned.
+      That is `tissue-repair` in an artery.
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src: reasoning
+    obstacles: [tissue-repair]
+
+  - kind: knowledge
+    blocks: correct selection for elective repair
+    what: >
+      **Nobody can say which aneurysm will rupture, and the consequence is paid
+      in both directions.** Below the threshold, people rupture who were never
+      offered an operation — about half the ruptures in MASS's screened-normal
+      men started from aortas of 2.5-2.9 cm. At the threshold, the UK Small
+      Aneurysm Trial showed that operating is net-neutral, which means a share
+      of those operations were performed on people who would never have
+      ruptured and who paid the full toll.
+      Candidate answers exist and none is in practice: wall stress modelling
+      from patient-specific geometry, growth-rate trajectories, PET imaging of
+      wall inflammation, biomechanical rupture indices. **The register should
+      note that this is the same bottleneck as `in-silico-physiology`
+      (FND-O-0008) arriving as a surgical decision** — a specific aorta
+      simulated well enough to say when it will fail.
+      **That tag is a judgement and it stretches the obstacle's own framing.**
+      FND-O-0008 asks whether a person can be simulated well enough to predict
+      *what a treatment will do to them*. Half the question here is that — does
+      this patient net-benefit from the operation — and half is what the
+      *disease* will do, which is `who-progresses`. Both are tagged for that
+      reason. The stretch is worth recording because these two aneurysm records
+      are that obstacle's **first bottom-up citations**: it has existed as a
+      top-down record with four claims and no disease pointing back at it.
+    who_could: [academic, software, sponsor]
+    scale: null
+    standing: documented
+    src: reasoning
+    obstacles: [who-progresses, in-silico-physiology]
+
+  - kind: diagnosis
+    blocks: elective repair (curative), for the people who rupture undiagnosed
+    what: >
+      **THE TREATMENT IS CURATIVE, THE TEST IS A FIVE-MINUTE ULTRASOUND, AND
+      MOST OF THE PEOPLE WHO DIE OF THIS WERE NEVER SCANNED.** Screening works
+      — MASS, 42% fewer AAA deaths, NNI 216 — and exists as a national
+      programme in a handful of countries. Everywhere else the aneurysm is found
+      incidentally or not at all.
+      **This is the register's largest gap between how good a test is and how
+      often it is used.** There is no cold chain, no patent, no specialist and
+      no consumable: a probe, a sonographer and a list of men turning 65.
+    who_could: [health-system, government, nonprofit]
+    scale: 1e9
+    standing: documented
+    src: reasoning
+
+  - kind: logistics
+    blocks: emergency and elective repair outside high-income settings
+    what: >
+      Elective repair needs cross-sectional imaging, a vascular surgeon or
+      interventionalist, and — for the endovascular route now used for most
+      elective cases — an inventory of sized grafts costing thousands of dollars
+      each, held on a shelf against a case that may not come. Rupture needs all
+      of that within an hour.
+      **So the `access` figure is not one number but a step function**, and the
+      falling age-standardised mortality in high-income countries against rising
+      counts in middle-income ones is what that looks like in GBD.
+      `alleged` because the register has not checked the per-country
+      availability of endograft inventories.
+    who_could: [health-system, government, manufacturer, payer]
+    scale: 1e10
+    standing: alleged
+    src: reasoning
+
+  - kind: policy
+    blocks: screening for women
+    what: >
+      **The programmes that exist invite men.** The UK invites men at 65;
+      the USPSTF recommends a one-time screen for men 65-75 who have ever
+      smoked and declines to recommend routine screening in women. Women have a
+      much lower prevalence, **and rupture at smaller diameters, rupture more
+      often for a given diameter, and die more often after repair.** So the sex
+      with the worse disease is the sex not looked for.
+      **`standing: disputed`, deliberately, and the dispute is about facts
+      rather than values.** The modelling case against screening women is that
+      prevalence is so much lower that a programme would find very little at
+      high cost; the clinical case for it is that the threshold applied to the
+      women who ARE found was derived in men and is probably too high. Both
+      sides are arguing about numbers and the numbers are not settled. The
+      register's job here is to say so rather than to pick.
+    who_could: [government, health-system, academic]
+    scale: 1e8
+    standing: disputed
+    src: reasoning
+
+assertion:
+  id: FND-A-0158
+  rated: 2026-11-10
+  by: [claude, jeremy]

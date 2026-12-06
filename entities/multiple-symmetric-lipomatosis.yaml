@@ -1,0 +1,387 @@
+slug: multiple-symmetric-lipomatosis
+id: FND-D-0164
+name: multiple symmetric lipomatosis
+also: [Madelung's disease, Madelung disease, Launois-Bensaude syndrome, benign symmetric lipomatosis, MSL]
+kind: syndrome
+common: Madelung's disease
+mondo: MONDO:0007908
+residual: false
+contested: false
+
+# ONE OF TWO RECORDS, SPLIT THE WAY MONDO SPLITS IT. The other is
+# `msl-partial-lipodystrophy` (MONDO:1060153). **This one is the classic
+# eponymous disease: alcohol-associated, middle-aged, mechanism unknown, surgery
+# only.** That one is a monogenic mitochondrial disease with a mechanism, a
+# metabolic syndrome around it, and a drug. They share a name and a silhouette
+# and nothing on the ladder.
+#
+# THE SPLIT IS THE POINT, AND IT IS THE SECOND INSTANCE IN A WEEK. `al-amyloidosis`
+# (FND-D-0163) was written on the same principle five days earlier: "amyloidosis"
+# is one word for a family distinguished by which protein misfolds, and a single
+# record would average `intervention` across a cancer and a cardiomyopathy.
+# Here the word is an eponym and the family is distinguished by cause.
+# **In both cases Mondo had already made the split and this register had not.**
+# See `holes` for the schema question that follows, which is not about either
+# disease.
+#
+# AND THE NAME COLLIDES WITH AN UNRELATED DISEASE. "Madelung's deformity" is a
+# congenital wrist deformity of the distal radius, associated with Leri-Weill
+# dyschondrosteosis, Turner syndrome and GNAS variants. Same surname, different
+# organ, different century, no relationship. It is in `also:` on neither record
+# and is named here so a reader who arrives from a search is not misled.
+#
+# Written 2026-11-15.
+
+burden:
+  prevalence:
+    value: 4.0e-5
+    units: >
+      fraction-of-population (ORDER OF MAGNITUDE ONLY, and a placeholder — see
+      note). A figure of roughly 1 in 25,000 circulates in the clinical
+      literature and the register has not traced it to a population study
+    src: unknown
+  note: >
+    **THERE IS NO PREVALENCE POINT ESTIMATE FOR THIS SYNDROME.** The 2021
+    systematic review that is the best epidemiological source available
+    assembled **case series and case reports**, not a population, and reports
+    what was published rather than what exists. Patients were "mostly located in
+    Europe, although some records existed in Asia" — which is a statement about
+    where plastic surgeons write papers, not about where the disease is.
+    What is reliably reported is the shape of who has it: **average age between
+    45 and 65, a strong male predominance, and chronic heavy alcohol use in the
+    large majority.** Case series from Vietnam, Nepal, Ethiopia and China in the
+    last four years all describe the same patient, which argues the distribution
+    is global and the ascertainment is not.
+    `deaths` and `dalys` are deliberately absent. Nobody is counting, GBD does
+    not cover it, and this syndrome mostly does not kill — see `survival`'s
+    absence and the airway exception in `window`.
+
+axes:
+  mechanism: correlates
+  intervention: symptomatic
+  prevention: risk-reduction
+  ongoing: low
+  efficacy:
+    value: 0.65
+    units: >
+      fraction-of-treated with durable relief of the contour deformity and of
+      compressive symptoms. **The number is a recurrence figure read
+      backwards**: a systematic review of the published series gives an overall
+      recurrence rate of **18.3%**, similar after lipectomy and after
+      liposuction, and the remainder is discounted for incomplete debulking of
+      tissue that has no capsule and no edge. **Nothing in this figure is a
+      claim about the disease process**, which is untouched
+    src: reasoning
+  access:
+    value: 0.30
+    units: >
+      fraction-of-patients. Needs a head-and-neck or plastic surgeon willing to
+      stage a large dissection in a vascular field, often with awake fibreoptic
+      intubation, in a patient who frequently has liver disease and a
+      coagulopathy. **It is elective surgery for an appearance in a patient
+      population that is poor, male, dependent and under-served**, which is a
+      combination that does not get operated on in most of the world
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: none
+  predictive: none
+  witness: >
+    **THE DIAGNOSIS IS EASY AND EVERYTHING AFTER IT IS GUESSWORK.** CT or MRI
+    shows non-encapsulated, diffuse adipose tissue infiltrating the subcutaneous
+    and deep fascial planes, symmetrically, with no mass effect of a capsule and
+    no malignant features. There is nothing subtle about it, and `objective` is
+    earned.
+    **`prognostic: none` and it matters.** Nothing says whose masses will keep
+    growing, whose will stop, or whose will reach the airway. The literature is
+    case reports of people who presented with 5.5 kg of cervicothoracic fat
+    effacing the trachea and case reports of people managed by watching, and no
+    instrument separates them in advance.
+    **`predictive: none`** — nothing says who will recur after surgery. The
+    systematic review found recurrence similar between lipectomy and liposuction
+    and complications lower with liposuction but relapse higher, which is a
+    trade-off nobody can aim.
+    With a `minor` toll this derives **neither** the overtreatment nor the futile
+    treatment flag, and that is the right answer: the operation is not harsh
+    enough for the absence of prognosis to be dangerous. **It is also why this
+    record's problem is knowledge and not measurement.** A better test would
+    tell you nothing you could act on, which is `huntington`'s situation
+    inverted — there, perfect measurement and nothing to do; here, nothing to
+    predict and something to do that does not address the disease.
+
+toll:
+  severity: minor
+  permanent: true
+  what: >
+    **UNUSUALLY FOR THIS REGISTER, THE OPERATION TAKES ALMOST NOTHING
+    PERMANENT.** The commonest complications in the published series are
+    **haematoma and seroma**, both transient. What is permanent is scarring
+    across the neck and upper back, occasional injury to cervical cutaneous
+    nerves or the marginal mandibular nerve, and contour irregularity where
+    tissue with no edge was removed up to a judgement.
+    The real risk is intraoperative and is about airway and blood: these are
+    vascular, planeless dissections in patients who often have liver disease,
+    and the staged two-position protocols in the literature exist because doing
+    it in one sitting is dangerous. An Ethiopian series removing 5.5 kg in two
+    stages used awake fibreoptic intubation precisely because the trachea was
+    already effaced.
+    `terms: clean` derives from this and **the derived sentence will be
+    misleading on its own**, as it was for tuberculosis before `residue`
+    existed: a clean toll on a `symptomatic` record reads as reassurance, and
+    what it means here is that the operation is survivable and does not treat
+    the disease.
+  incidence:
+    value: 0.10
+    units: fraction-of-treated (permanent consequence of surgery — scar, contour irregularity, sensory nerve injury)
+    src: reasoning
+
+window:
+  what: >
+    **THE WINDOW IS NOT ABOUT CAPABILITY IMPROVING IF YOU ARE EARLY. IT IS
+    ABOUT THE OPERATION GETTING MORE DANGEROUS IF YOU ARE LATE**, and the
+    register has not held that shape before. Small, confined cervical masses
+    come out in one stage with low risk. Allowed to progress into the
+    mediastinum, the same disease requires staged resection, awake fibreoptic
+    intubation, and management of an airway that is already compromised — and at
+    that point the indication has changed from appearance to breathing.
+    **What the window does not do is change the answer to "is it solved".**
+    Caught early or caught late, the process is untouched and the fat can come
+    back. That is the difference between this record's window and `pku`'s, and
+    it is why `caught_in_time` is doing less work here than anywhere else it
+    appears.
+  closes_on: extension into the upper mediastinum; tracheal effacement; obstructive sleep apnoea refractory to CPAP
+  caught_in_time:
+    value: 0.80
+    units: >
+      fraction-of-patients (presenting before airway or venous compression) —
+      **reasoned from the case literature and weak**, because case reports
+      select for the dramatic and the denominator is unknown
+    src: reasoning
+
+moved:
+  - date: 2021
+    axis: efficacy
+    from: 0.65
+    to: 0.65
+    why: >
+      **A NULL MOVE RECORDED BECAUSE IT IS THE ONLY SYSTEMATIC EVIDENCE THIS
+      DISEASE HAS.** The first systematic review of Madelung disease pooled the
+      published series and put the overall recurrence rate at 18.3%, with
+      lipectomy and liposuction about equal on recurrence, liposuction lower on
+      complications and higher on relapse.
+      Nothing changed. **The value of the entry is that the register's efficacy
+      figure stopped being a recollection and became a pooled number** — and
+      that the pooling revealed the two surgical options to be a wash, which is
+      not what either specialty's case series implied.
+    src:
+      id: 10.1007/s00266-020-02083-5
+      retrieved: 2026-11-15
+      quote: >
+        Overall recurrence rate was 18.3%, with similar recurrence rates after
+        lipectomy and liposuction. Fewer complications occurred after
+        liposuction compared with lipectomy, but relapse was more common after
+        liposuction.
+
+  - date: 2024
+    axis: mechanism
+    from: correlates
+    to: correlates
+    why: >
+      **A NULL MOVE, AND IT IS A REVIEW SAYING SO IN ITS OWN ABSTRACT.** A 2024
+      review in *Adipocyte* set out to summarise the pathogenesis literature and
+      concluded that no clear mechanism was identified. That is unusually candid
+      for a review and it is the single best justification for `mechanism:
+      correlates` in this record: not that the register has not looked, but that
+      the field looked and reported back nothing.
+      **Candidates exist and none is a chain**: impaired adrenergic lipolysis,
+      brown-fat-like origin of the tissue, mitochondrial abnormality, altered
+      hormonal regulation of adipocyte proliferation. The deposits are
+      hyperplastic unilocular adipocytes rather than hypertrophic ones, so this
+      is cells dividing rather than cells filling, which narrows it without
+      closing it.
+    src:
+      id: 10.1080/21623945.2024.2416681
+      retrieved: 2026-11-15
+      quote: >
+        Since the aetiology of the disease is still unclear, surgical
+        intervention by doctors based on clinical experience is currently the
+        main treatment. However, the recurrence rate remains high even after
+        surgical intervention. Therefore, studying the pathogenesis of this
+        disease is particularly important for overcoming this challenge... but no
+        clear mechanism was identified.
+
+witness:
+  mechanism: >
+    `correlates`, and the association is strong, old and causally unresolved.
+    **Chronic heavy alcohol use is present in the large majority of cases** and
+    has been since Launois and Bensaude described the syndrome in 1898; the
+    patients are overwhelmingly men between 45 and 65; metabolic comorbidity
+    (insulin resistance, dyslipidaemia, liver disease, hyperuricaemia) is the
+    rule rather than the exception.
+    **What is absent is any chain from drinking to this particular tissue in
+    this particular distribution.** Alcohol is consumed by hundreds of millions
+    of people and this syndrome is seen in a handful per hundred thousand, so
+    alcohol cannot be sufficient and nothing is known about what else is
+    required. Nor is it necessary: sober patients are reported.
+    The tissue itself is informative and under-used. It is **hyperplastic,
+    unilocular and UCP1-negative** — more adipocytes rather than fuller ones,
+    and not brown fat despite the distribution resembling brown-fat depots. A
+    2024 review of the pathogenesis literature concluded that no clear mechanism
+    has been identified, and this record rates `correlates` on that basis rather
+    than on its own ignorance.
+  intervention: >
+    **Debulking, and it is cosmetic surgery performed for a disease.** Lipectomy
+    or liposuction, frequently staged in two positions, removing kilograms of
+    non-encapsulated fat that has no edge to resect to. It relieves the contour
+    deformity, restores neck movement, relieves dysphagia and dysphonia, and in
+    the airway cases it is the treatment. Recurrence is **18.3%** across the
+    published series.
+    **Alcohol cessation is universally recommended and has never been tested.**
+    Every case report ends with it; no trial, no cohort, no quantified effect on
+    recurrence. `prevention: risk-reduction` is rated on the association alone
+    and is flagged in `holes`.
+    `intervention: symptomatic` is not a close call. **Nothing addresses the
+    process that makes the tissue.** The nearest thing to a candidate is
+    preclinical: aromatase inhibition strongly reduced adipogenesis in cultures
+    derived from a patient's lipomatous tissue in 2026, which is a cell
+    experiment in one patient's cells and is drawn as such.
+
+holes:
+  - >
+    **THE SCHEMA QUESTION THIS PAIR OF RECORDS FORCES, AND IT IS NOT ABOUT
+    EITHER DISEASE.** Mondo is a **hierarchy**: MONDO:1060153 is a *child* of
+    MONDO:0007908, so the term on this record formally includes the patients in
+    `msl-partial-lipodystrophy`. Nordstern is a **flat list of separately
+    rateable entities**, and splitting by mechanism means the parent record
+    over-covers by exactly the child.
+    `al-amyloidosis` hit the identical problem five days earlier and flagged it
+    the same way — the parent term there (MONDO:0019438) includes the localized
+    form that record excludes. **Two instances, which is this corpus's bar.**
+    The minimal move is a field saying *this record is scoped to the parent term
+    minus these slugs*, which nothing in `SCHEMA.md` can currently say and which
+    `check.py` could then verify is a partition rather than a guess.
+  - >
+    **`prevention: risk-reduction` rests on an association and no trial.** Every
+    source recommends alcohol cessation; none measures what it does to
+    recurrence or to progression. If the honest rating is `none`, the argument
+    is that `risk-reduction` should require evidence of risk *reduction* rather
+    than a plausible inverse of a risk factor. **Flagged as a rating call.**
+  - >
+    **Prevalence is a placeholder with `src: unknown`** and the only
+    epidemiological source is a review of case reports. See `burden.note` and
+    the `burden-unknown` obstacle.
+  - >
+    **There is no `survival` block and that is a claim.** The syndrome is
+    described as benign and mostly is, and the counter-examples are real:
+    airway compromise requiring urgent staged resection, and a 2024 case of
+    malignant transformation to liposarcoma with hepatic metastasis and death —
+    with only three such cases found in the literature. **A benign disease with
+    a documented lethal tail has nowhere in this schema to say so**, because
+    `survival` would need a denominator nobody has.
+  - >
+    **The burden is appearance, stigma and often dependence, and none of the
+    three has a field.** The clinical literature names "clinical, esthetic, and
+    psychiatric repercussions" in the same breath; patients present for how they
+    look. The register measures benefit as course alteration (gaps.md #98) and
+    carries no instrument for a disfiguring condition's social cost — the same
+    hole `lupus`'s disparity note and the carer-burden gap sit in.
+
+blockers:
+  - kind: knowledge
+    blocks: anything that addresses the tissue rather than removing it
+    what: >
+      **A FIELD THAT LOOKED FOR THE MECHANISM AND REPORTED BACK THAT IT DID NOT
+      FIND ONE.** There is no account of why these adipocytes proliferate, why
+      symmetrically, why in the cervicothoracic distribution, or what alcohol has
+      to do with it. Without that there is nothing to aim a drug at, which is why
+      a disfiguring, progressive, non-malignant condition is treated by a plastic
+      surgeon with a cannula in 2026.
+      **The tissue is hyperplastic and UCP1-negative** — cells dividing, and not
+      brown fat — so this is a growth-control problem in a tissue nobody thinks
+      of as proliferative, and it is the fourth record to sit on
+      `growth-control` after BPH, fibroids and keloid. **It adds a face those
+      three do not have**: not a growth in an organ and not repair that will not
+      stop, but **one tissue type expanding in the wrong place** — and in the
+      sibling record, expanding in one place while the same tissue is lost in
+      another, in the same patient.
+    who_could: [academic, nonprofit]
+    scale: null
+    standing: documented
+    src:
+      id: 10.1080/21623945.2024.2416681
+      retrieved: 2026-11-15
+      quote: >
+        Since the aetiology of the disease is still unclear... we reviewed and
+        summarized recent research results on the pathogenesis of this disease
+        to provide possible research directions and treatment strategies for
+        this disease, but no clear mechanism was identified.
+    obstacles: [growth-control, no-model-system]
+
+  - kind: candidate-untested
+    blocks: pharmacological suppression of the lipomatous tissue (would be disease-modifying)
+    what: >
+      **THE FIRST PLAUSIBLE DRUG IDEA THIS DISEASE HAS HAD, AND IT IS IN A
+      DISH.** Reasoning that sex hormones drive adipose expansion, a 2026 study
+      took lipomatous and spared subcutaneous tissue from eight patients and
+      exposed patient-derived cells to an aromatase inhibitor, a 5-α-reductase
+      inhibitor and lipoic acid. Adipogenesis was **strongly reduced by
+      exemestane**, more in lipomatous- than in spared-tissue cultures, and
+      slightly reduced by finasteride.
+      That is primary cultures from **one** patient for the drug exposures,
+      with no animal, no patient and no trial. It is recorded as a blocker
+      rather than as capability because what is missing is the entire clinical
+      evaluation — and because a repurposed, off-patent-adjacent oral drug for an
+      orphan disfiguring disease is a textbook `no-sponsor` risk waiting on the
+      other side of it.
+    who_could: [academic, nonprofit, sponsor]
+    scale: 1e7
+    standing: documented
+    src:
+      id: 10.3390/biomedicines14081706
+      retrieved: 2026-11-15
+      quote: >
+        Adipogenesis was slightly reduced by Finasteride and strongly reduced by
+        Exemestane (more in LT- than in SAT- derived primary cultures)...
+        These preliminary results pave the way for the use of aromatase and
+        5-α-reductase inhibition as a potential pharmacological approach.
+
+  - kind: logistics
+    blocks: debulking surgery (symptomatic)
+    what: >
+      **THE OPERATION IS THE WHOLE OF THE CAPABILITY AND IT IS A SPECIALIST
+      OPERATION.** Staged resection of a planeless vascular field in the neck,
+      sometimes with mediastinal extension, sometimes needing awake fibreoptic
+      intubation, in patients with liver disease. The published series come from
+      plastic and craniofacial units in Gdańsk, Hanoi, Addis Ababa and Kathmandu
+      — which demonstrates it can be done in a resource-limited setting and also
+      demonstrates how few places report doing it.
+      And it competes badly for theatre time, because it presents as an
+      appearance complaint until it presents as an airway.
+    who_could: [health-system, government]
+    scale: 1e7
+    standing: alleged
+    src: reasoning
+
+  - kind: adherence
+    blocks: alcohol cessation (prevention, risk-reduction)
+    what: >
+      The one thing every source recommends requires sustained abstinence from a
+      dependence, in a population where the dependence is the strongest
+      associated feature of the disease. **And the register cannot say what
+      abstinence buys**, because nobody has measured it — so this blocker is
+      asking a patient for something difficult in exchange for an unquantified
+      benefit.
+      `alleged`, and deliberately: the claim that cessation alters the course is
+      the one being asserted, and the register's job is to convert it. It also
+      makes this the second record after `cirrhosis` whose dominant upstream
+      cause is the queued `alcohol-use-disorder`.
+    who_could: [health-system, patient-org, government]
+    scale: null
+    standing: alleged
+    src: reasoning
+
+assertion:
+  id: FND-A-0165
+  rated: 2026-11-15
+  by: [claude]

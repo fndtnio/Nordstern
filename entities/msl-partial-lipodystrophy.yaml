@@ -1,0 +1,416 @@
+slug: msl-partial-lipodystrophy
+id: FND-D-0165
+name: multiple symmetric lipomatosis with partial lipodystrophy
+also: [MFN2-associated lipomatosis, MFN2 multiple symmetric lipomatosis, MSL with partial lipodystrophy]
+kind: disease
+mondo: MONDO:1060153
+residual: false
+contested: false
+
+# THE SECOND OF TWO RECORDS, SPLIT THE WAY MONDO SPLITS IT. The other is
+# `multiple-symmetric-lipomatosis` (MONDO:0007908) — the classic eponymous
+# Madelung's disease: alcohol-associated, middle-aged men, mechanism unknown,
+# surgery only. **This one shares the silhouette and almost nothing else.**
+#
+# It is monogenic, recessive, and nearly always the same variant: homozygosity
+# for MFN2 p.Arg707Trp. It is a MITOCHONDRIAL disease — MFN2 encodes mitofusin 2
+# and the same gene causes Charcot-Marie-Tooth neuropathy. And the phenotype is
+# the one the sibling record cannot produce at any parameter value: **fat
+# overgrowing in the upper body WHILE THE SAME TISSUE IS LOST ELSEWHERE**, in
+# the same patient, with leptin paradoxically suppressed in the overgrown tissue.
+#
+# WHY IT IS `kind: disease` WHERE THE SIBLING IS `kind: syndrome`. The sibling is
+# a pattern of deposits with a drinking history attached and no chain. This is a
+# named variant in a named gene with a measured consequence in the affected
+# tissue. **The split in `kind` is the split in the family, and it is the clearest
+# demonstration in the register that the field is doing work.**
+#
+# AND THE RECORD'S FINDING IS A REGULATORY ONE, NOT A SCIENTIFIC ONE. The
+# deficiency is measurable, the replacement hormone is licensed, and the label
+# excludes this population by name. See `blockers`.
+#
+# Written 2026-11-15.
+
+burden:
+  prevalence:
+    value: 1.0e-8
+    units: >
+      fraction-of-population (PLACEHOLDER ONLY — do not compute with it). The
+      largest reported series is **six patients from five families**, found by
+      sequencing MFN2 in 66 people referred for altered fat distribution.
+      Scattered further cases and a handful of compound heterozygotes have been
+      published since
+    src: unknown
+  note: >
+    **THE LITERATURE COUNTS PUBLICATIONS, NOT PATIENTS**, and there are on the
+    order of tens of them worldwide. This is `msmds`'s situation and the same
+    caveat applies: the value above exists to keep the field's shape.
+    **And the ascertainment here has a specific bias worth naming.** These
+    patients are found when somebody sequences MFN2 in a person with odd fat
+    distribution — so they are found in lipodystrophy clinics in France, Denmark,
+    the United Kingdom and Canada, which is where such clinics are. A patient
+    with upper-body fat overgrowth and a thin lower body who never reaches one is
+    recorded as Madelung's disease, which is the sibling record, and the
+    distinction is never made. **The two records' denominators are therefore not
+    independent: this one's missing patients are in that one's case series.**
+    `deaths` and `dalys` absent. Nobody is counting, and see `holes` on the
+    cardiovascular tail.
+
+axes:
+  mechanism: partial
+  intervention: symptomatic
+  prevention: none
+  ongoing: high
+  efficacy:
+    value: 0.35
+    units: >
+      fraction-of-patients in whom the best available care achieves something
+      durable. **Deliberately low and the composition is the point**: debulking
+      works on the masses as it does in the sibling record; the severe insulin
+      resistance, hypertriglyceridaemia and hepatic steatosis respond partially
+      to ordinary metabolic agents aimed at consequences rather than at cause;
+      and the Charcot-Marie-Tooth neuropathy has nothing at all
+    src: reasoning
+  access:
+    value: 0.35
+    units: >
+      fraction-of-patients. **The rated interventions are cheap and the
+      diagnosis is not.** Metformin, statins, fibrates and insulin are
+      available almost everywhere; being identified as having this rather than
+      the sibling disease requires MFN2 sequencing prompted by somebody noticing
+      that the fat is missing as well as excessive. Most of these patients are
+      currently inside the other record
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: none
+  predictive: partial
+  witness: >
+    **`diagnostic: objective` in the strongest sense the register has** — a
+    recessive point variant, p.Arg707Trp, on a sequencing report. Nearly all
+    reported cases are homozygotes for it, with occasional compound
+    heterozygotes including a novel 5.4 kb duplication described in 2026. There
+    is no ambiguity once the test is sent, and the whole difficulty is that it
+    is not sent.
+    The clinical tell that should prompt it is in the record's name: **the
+    lipoatrophy, not the lipomatosis.** Upper-body masses alone are the sibling
+    disease; upper-body masses *with* subcutaneous fat loss elsewhere, low
+    leptin, low adiponectin, hypertriglyceridaemia and insulin resistance — with
+    or without neuropathy — are this one.
+    **`prognostic: none`.** With tens of described patients there is no natural
+    history. Neuropathy severity is reported as "highly variable" within the same
+    genotype, in the same families, which is the most informative negative
+    statement available: the variant does not predict the course even at the
+    level of which organ is affected.
+    **`predictive: partial`, and it is the cruellest row in the record.** Low
+    serum leptin identifies exactly the patients in whom leptin replacement
+    would be expected to work, and it is measured as part of the diagnostic
+    work-up. **The register therefore holds a predictive marker for a treatment
+    these patients are not licensed to receive.** See `blockers`.
+
+toll:
+  severity: minor
+  permanent: true
+  what: >
+    The rated capability is debulking plus ordinary metabolic management, and
+    neither takes much permanently. Surgery costs what it costs in the sibling
+    record — scars across the neck and upper back, contour irregularity in
+    tissue with no edge, occasional sensory nerve injury, with haematoma and
+    seroma as the common transient complications.
+    **The metabolic half of the treatment is where a toll would appear if the
+    treatment were better.** Statins and fibrates in a patient with
+    hypertriglyceridaemia and a mitochondrial myopathy-adjacent genotype are
+    given cautiously; insulin at the doses severe resistance demands drives
+    further weight gain. Neither is a permanent harm of the kind this field is
+    for.
+    `terms: clean` derives, and as in the sibling record **the derived sentence
+    is misleading alone**: nothing here is dangerous because nothing here is
+    doing much.
+  incidence:
+    value: 0.10
+    units: fraction-of-treated (permanent consequence of surgery — scar, contour irregularity, sensory nerve injury)
+    src: reasoning
+
+moved:
+  - date: 2017
+    axis: mechanism
+    from: correlates
+    to: partial
+    why: >
+      **THE PAPER THAT MADE THIS A DISEASE RATHER THAN A SUBSET.** Four further
+      patients with biallelic MFN2 mutations and at least one p.Arg707Trp allele
+      were described with massive adipose overgrowth and suppressed leptin
+      expression. The affected tissue was normal-sized, **UCP1-negative**
+      unilocular adipocytes — so not brown fat — with fragmented mitochondrial
+      networks, disorganised cristae, increased autophagosomes, transcriptional
+      evidence of mitochondrial stress, increased protein synthesis, and
+      **suppressed signatures of cell death**.
+      And the mitochondria were **normal in the same patients' skin
+      fibroblasts**, which is the finding that makes the chain tissue-specific
+      rather than systemic and is why `mechanism` moves to `partial` rather than
+      to `established`: what makes adipose tissue the vulnerable tissue is not
+      explained.
+    src:
+      id: 10.7554/elife.23813
+      retrieved: 2026-11-15
+      quote: >
+        Overgrown tissue was composed of normal-sized, UCP1-negative unilocular
+        adipocytes, with mitochondrial network fragmentation, disorganised
+        cristae, and increased autophagosomes. There was strong transcriptional
+        evidence of mitochondrial stress signalling, increased protein
+        synthesis, and suppression of signatures of cell death in affected
+        tissue, whereas mitochondrial morphology and gene expression were normal
+        in skin fibroblasts.
+
+  - date: 2018
+    axis: diagnostic
+    from: clinical
+    to: objective
+    why: >
+      **THE SERIES THAT ESTABLISHED THE PHENOTYPE AND ITS YIELD.** MFN2 was
+      sequenced in 66 patients referred for altered fat distribution with one or
+      more lipomatous regions; **six patients from five families** carried the
+      homozygous p.Arg707Trp variant — still the largest reported series. All
+      six had both lipomatous masses and a lipodystrophic syndrome: lipoatrophy,
+      low leptin and adiponectin, hypertriglyceridaemia, insulin resistance
+      and/or diabetes, with neuropathy of highly variable severity.
+      **It also gives the register the test's yield in the population worth
+      testing** — roughly one in eleven referrals — which is the number anyone
+      arguing for sequencing in this setting needs.
+    src:
+      id: 10.1016/j.jacl.2018.07.009
+      retrieved: 2026-11-15
+      quote: >
+        We sequenced MFN2 in 66 patients referred for altered fat distribution
+        with one or several lipomas or lipoma-like regions... Six patients from 5
+        families carried a homozygous p.Arg707Trp pathogenic variant,
+        representing the largest reported series of MFN2-associated MSL.
+        Patients presented both lipomatous masses and a lipodystrophic syndrome
+        (lipoatrophy, low leptinemia and adiponectinemia, hypertriglyceridemia,
+        insulin resistance and/or diabetes).
+
+  - date: 2026
+    axis: intervention
+    from: symptomatic
+    to: symptomatic
+    why: >
+      **A NULL MOVE, AND IT IS THE WHOLE POINT OF THIS RECORD.** A patient with
+      an MFN2 mutation and extremely low leptin was given metreleptin — a leptin
+      analogue — and had reduced appetite, **17% weight loss**, improved
+      triglycerides, improved insulin sensitivity and reduced liver fat. That is
+      mechanism-matched replacement of a measured deficiency, working.
+      **The axis does not move, and the reason is not the biology.** It is one
+      patient in one case report, and the drug's label states that safety and
+      effectiveness for the complications of **partial** lipodystrophy *have not
+      been established* — which is this disease by definition. The register's
+      rule is best-*demonstrated*, and a single case against a label that
+      excludes the indication is not a demonstration.
+      Recorded as a null move so that the gap is visible rather than inferred.
+      **It is also the second mechanism-matched hormone replacement in this
+      corpus to be blocked by something other than evidence of effect.**
+    src:
+      id: 10.61409/v12251037
+      retrieved: 2026-11-15
+      quote: >
+        In this case report, we present a patient with an mitofusin 2 mutation
+        causing mitochondrial dysfunction and extremely low leptin. Treatment
+        with metreleptin led to reduced appetite, 17% weight loss, improved
+        triglyceride levels, insulin sensitivity, and reduced liver fat.
+
+witness:
+  mechanism: >
+    `partial`, and the chain is good for three of its four links. Biallelic
+    **MFN2** variants — nearly always homozygous p.Arg707Trp — impair
+    mitofusin-2, a mediator of mitochondrial membrane fusion and of contact
+    between mitochondria and other organelles. In the affected adipose tissue
+    this produces measured mitochondrial pathology: fragmented networks,
+    disorganised cristae, increased autophagosomes, and a transcriptional stress
+    signature with increased protein synthesis and **suppressed cell-death
+    signatures** — adipocytes that proliferate and do not die. Leptin and
+    adiponectin expression are strikingly reduced in the overgrown tissue, which
+    is why these patients are hypoleptinaemic while carrying kilograms of excess
+    fat.
+    **The named hole is tissue selectivity, and it is a real one.** The same
+    patients' skin fibroblasts have normal mitochondrial morphology and gene
+    expression, so the gene is broken everywhere and only some tissues care. Nor
+    is it explained why the same lesion makes fat **grow** in the upper body and
+    **disappear** below — the single most distinctive feature of the disease is
+    the part with no account.
+    **And the model organism data cut across the human phenotype.** In cultured
+    pre-adipocytes, loss of *Mfn1* is pro-adipogenic while loss of *Mfn2*
+    reduces adipocyte markers — the opposite direction to the human overgrowth.
+    Non-redundant roles for the two mitofusins is the current reading;
+    `no-model-system` is tagged on the blocker for that reason.
+  intervention: >
+    **Nothing addresses the cause and the best available care is three borrowed
+    things.** Debulking surgery for the masses, exactly as in the sibling record.
+    Ordinary metabolic management — metformin, insulin at high doses, fibrates
+    and statins — aimed at the consequences of absent leptin rather than at the
+    absence. And nothing for the Charcot-Marie-Tooth neuropathy.
+    `intervention: symptomatic`, and the uncomfortable part is that it would
+    plausibly be `disease-modifying` if one drug were available: see `moved`
+    2026 and the `regulatory` blocker. **The register is recording a disease
+    whose rung is set by a label rather than by a mechanism**, and it is rated
+    on the evidence that exists rather than on the evidence that nearly exists.
+    `prevention: none`. Recessive, present from conception, with no
+    intervention anywhere upstream. Carrier testing within an affected family
+    would be reproductive counselling, which this schema deliberately does not
+    treat as prevention.
+
+holes:
+  - >
+    **THE PARENT-TERM PROBLEM, AND IT IS THE SECOND INSTANCE IN FIVE DAYS.**
+    MONDO:1060153 is a *child* of MONDO:0007908, which the sibling record
+    carries — so that record's term formally includes this record's patients.
+    `al-amyloidosis` hit the same thing on 2026-11-10 (MONDO:0019438 includes
+    the localized form it excludes). Nordstern is a flat list of separately
+    rateable entities and Mondo is a hierarchy, and splitting a record by
+    mechanism makes the parent over-cover by exactly the child. **Two instances
+    is this corpus's bar.** The minimal move is a scope field — *this record is
+    the parent term minus these slugs* — which `check.py` could then verify is a
+    partition rather than a hope.
+  - >
+    **`intervention: symptomatic` is the rating call and it is set by a
+    regulatory sentence.** Metreleptin corrected a measured deficiency in one
+    patient with mechanism-matched results. The label excludes partial
+    lipodystrophy by name. Rated on demonstration, flagged here because the
+    alternative reading — that the best-demonstrated intervention for this
+    disease is leptin replacement and the register should say so — is
+    defensible. **Jeremy's call.**
+  - >
+    **There is no `survival` block and the omission is weaker than the sibling's.**
+    That record's subjects mostly do not die of it. These patients have severe
+    insulin resistance, diabetes, hepatic steatosis and — in the 2026 case —
+    coronary artery disease at 67 with a family history of premature heart
+    disease. **A lipodystrophy's mortality runs through its metabolic
+    complications**, which are in other records, and nothing here can say that
+    a disease kills by making another disease worse.
+  - >
+    **No `residue` block, because the schema forbids one.** `SCHEMA.md` rejects
+    a residue on a record with no capability, and a `symptomatic` record has
+    none. So the permanent neuropathy, the established diabetes and the
+    lipoatrophy itself — all of which persist through everything that is done —
+    have nowhere to be recorded. **The rule is right in general and produces a
+    hole here**, and it is the same hole from the other side as the sibling
+    record's lethal tail.
+  - >
+    Prevalence is a placeholder with `src: unknown`, and this record's missing
+    patients are inside the sibling record's case series. See `burden.note` and
+    the `burden-unknown` obstacle.
+
+blockers:
+  - kind: regulatory
+    blocks: metreleptin, leptin replacement (would be disease-modifying)
+    what: >
+      **THE DEFICIENCY IS MEASURED, THE HORMONE IS LICENSED, AND THE LABEL
+      EXCLUDES THESE PATIENTS BY NAME.** Metreleptin is indicated as replacement
+      therapy for the complications of leptin deficiency in **generalized**
+      lipodystrophy, and its Limitations of Use state that safety and
+      effectiveness for the complications of **partial** lipodystrophy have not
+      been established, and that it is not indicated in metabolic disease
+      without concurrent evidence of generalized lipodystrophy. This disease is
+      a partial lipodystrophy by definition and by its Mondo label.
+      So the position is: these patients have **extremely low leptin** as a
+      measured consequence of a known mutation, the replacement exists, one
+      published case shows it working with mechanism-matched effects, and the
+      approved indication is for a neighbouring disease. The drug also carries a
+      boxed warning for neutralising anti-metreleptin antibodies and for
+      T-cell lymphoma — which is a reason for the label to be careful and not a
+      reason for there to be no route.
+      **What would move it is a route, not a molecule**: an indication extension
+      restricted to genetically confirmed, biochemically hypoleptinaemic partial
+      lipodystrophy, or a named-patient pathway that does not depend on which
+      country the patient is in. In an n-of-tens disease a conventional trial is
+      not available, which is the whole category of problem this blocker kind
+      exists for.
+    who_could: [regulator, sponsor, academic, patient-org]
+    scale: 1e7
+    standing: documented
+    src:
+      id: https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22metreleptin%22
+      retrieved: 2026-11-15
+      quote: >
+        MYALEPT is a leptin analog indicated as an adjunct to diet as
+        replacement therapy to treat the complications of leptin deficiency in
+        patients with congenital or acquired generalized lipodystrophy.
+        Limitations of Use: The safety and effectiveness of MYALEPT for the
+        treatment of complications of partial lipodystrophy have not been
+        established... MYALEPT is not indicated for use in patients with
+        metabolic disease, without concurrent evidence of generalized
+        lipodystrophy.
+
+  - kind: diagnosis
+    blocks: everything, because the disease is inside another record
+    what: >
+      **THESE PATIENTS ARE CURRENTLY DIAGNOSED AS THE SIBLING DISEASE.** Upper-
+      body fat overgrowth in an adult gets called Madelung's disease, and the
+      features that distinguish this — fat *loss* elsewhere, low leptin, low
+      adiponectin, hypertriglyceridaemia, insulin resistance, neuropathy — are
+      each individually attributable to the metabolic comorbidity that classic
+      MSL also carries. Nothing forces the question.
+      The yield of asking is known: **six of 66 referrals** for altered fat
+      distribution, about one in eleven. That is a high yield for a single-gene
+      test, and it changes the answer — it converts an idiopathic cosmetic
+      disorder into a monogenic diagnosis with a family, a neuropathy to look
+      for, a metabolic syndrome to manage actively, and a candidate hormone.
+      This blocker is cheap and it is the one that has to clear before any of
+      the others can even be counted.
+    who_could: [health-system, academic, patient-org]
+    scale: 1e6
+    standing: documented
+    src:
+      id: 10.1016/j.jacl.2018.07.009
+      retrieved: 2026-11-15
+      quote: >
+        We sequenced MFN2 in 66 patients referred for altered fat distribution
+        with one or several lipomas or lipoma-like regions... Six patients from 5
+        families carried a homozygous p.Arg707Trp pathogenic variant.
+
+  - kind: knowledge
+    blocks: why adipose tissue, and why it grows in one depot and vanishes in another
+    what: >
+      The gene is broken in every cell and the mitochondria are normal in
+      fibroblasts from the same patients. Adipose tissue is selectively
+      affected, and within adipose tissue the direction of the effect **reverses
+      by depot** — hyperplasia above, atrophy below — which is the disease's
+      signature and has no account at all.
+      **This is the face of `growth-control` that the register's other three
+      benign-overgrowth records do not have.** BPH and fibroids are growths in
+      an organ; keloid is repair that will not terminate; the sibling record is
+      one tissue expanding where it should not. **This is the same tissue
+      expanding and disappearing in one patient at once**, which makes the
+      obstacle's question *what sets a tissue's set-point by location* rather
+      than *what starts and stops growth*.
+      And the mouse work points the wrong way — Mfn1 loss is pro-adipogenic and
+      Mfn2 loss is not — so there is no model that reproduces the human
+      phenotype to work in.
+    who_could: [academic, nonprofit]
+    scale: null
+    standing: documented
+    src:
+      id: 10.1371/journal.pone.0306243
+      retrieved: 2026-11-15
+      quote: >
+        Loss of Mfn1 but not Mfn2 in cultured pre-adipocyte models is
+        pro-adipogenic. This suggests distinct, non-redundant roles for the two
+        mitofusin orthologues in adipocyte differentiation.
+    obstacles: [growth-control, no-model-system]
+
+  - kind: logistics
+    blocks: debulking surgery (symptomatic)
+    what: >
+      As in the sibling record: staged resection of a planeless vascular field,
+      performed in a small number of plastic and craniofacial units. Here with
+      the added consideration that the patient has a mitochondrial disorder,
+      severe insulin resistance and often a neuropathy, which makes the
+      anaesthetic a different conversation.
+    who_could: [health-system, government]
+    scale: 1e6
+    standing: alleged
+    src: reasoning
+
+assertion:
+  id: FND-A-0166
+  rated: 2026-11-15
+  by: [claude]

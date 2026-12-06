@@ -1,0 +1,498 @@
+slug: narcolepsy-type-1
+id: FND-D-0160
+name: narcolepsy type 1
+also: [narcolepsy with cataplexy, narcolepsy-cataplexy syndrome, hypocretin deficiency syndrome, orexin deficiency]
+common: narcolepsy with cataplexy
+mondo: MONDO:0016158
+kind: disease
+residual: false
+contested: false
+
+# SECOND OF THE THREE MECHANISM-FIRST RECORDS. The rule was: start where a
+# mechanical cause is proven. This is the one where the proof came from
+# counting the cells.
+#
+# In 2000 two groups asked the same question from opposite ends. Nishino and
+# colleagues measured hypocretin in the cerebrospinal fluid of living patients
+# and could not detect it in seven of nine. Thannickal and colleagues counted
+# the neurons in autopsied brains and found **85-95% of them gone**, with the
+# neighbouring cell population intact.
+#
+# **A disease defined by the absence of about seventy thousand neurons** —
+# which is roughly the population of a small town, in a brain of eighty-six
+# billion — and the absence produces an exact, nameable phenotype: you cannot
+# hold the boundary between wakefulness and REM sleep. Sleep intrudes on
+# waking; REM atonia intrudes on emotion, which is cataplexy; waking intrudes
+# on sleep, which is why the nights are worse than the days.
+#
+# AND IN 2026 THE CHAIN WAS TESTED THE ONLY WAY THAT REALLY COUNTS. An oral
+# agonist at the orexin-2 receptor — putting the missing signal back rather
+# than stimulating around its absence — took mean sleep latency from
+# pathological to normal and cut cataplexy by roughly four fifths. A mechanism
+# that predicts a treatment, and then the treatment works, is as close to
+# refutation-proof as this register's `established` gets.
+#
+# Which is also the reason this record sits in a mental-health bucket at all.
+# Narcolepsy was a psychiatric diagnosis for most of the twentieth century;
+# cataplexy at a joke was read as hysteria, and the daytime sleepiness as
+# laziness or depression. It stopped being psychiatric when somebody counted
+# the cells. gaps.md #256.
+
+burden:
+  prevalence:
+    value: 2.5e6
+    units: >
+      people worldwide, from a prevalence usually given as 25-50 per 100,000
+      for the type-1 (hypocretin-deficient) form. **Prevalence here is a
+      function of diagnosis rather than of the disease**, and diagnosis takes
+      years
+    src: reasoning
+  note: >
+    **NO `deaths` FIGURE, AND NOT BECAUSE NOBODY DIES.** This disease kills by
+    road traffic injury and by drowning, and those deaths are certified as road
+    traffic injury and drowning. There is no attribution pathway, so the
+    register either invents a number or carries none, and carries none.
+    `road-injury` sits at the head of the records queue and this is a second
+    reason to write it.
+    **No `ylds` either.** GBD does not publish narcolepsy as a cause, so the
+    disability — which is the entire burden of this disease — has nowhere to
+    go. A condition whose burden is *all* disability, in a register whose
+    disability field is already orphaned, is the sharpest version of a
+    complaint `records-queue.md` has been carrying since the first four
+    non-mortality records.
+
+axes:
+  mechanism: established
+  intervention: suppressive
+  prevention: none
+  ongoing: high
+  efficacy:
+    value: 0.85
+    units: >
+      fraction-of-patients in whom the best demonstrated therapy — an orexin-2
+      receptor agonist — restores normal wakefulness and largely abolishes
+      cataplexy. **This is a phase 3 result, not a prescription**: see `moved`
+      2026 and the `regulatory` blocker. On the older drugs the comparable
+      figure is far lower
+    src: reasoning
+  access:
+    value: 0.15
+    units: >
+      fraction-of-patients. The number describes reach to the *best* therapy
+      and is therefore nearly a statement about a drug that has only just
+      finished trials. Reach to the older tier — modafinil, sodium oxybate,
+      pitolisant — is wider and still gated by a sleep laboratory, a
+      controlled-substance pathway and, in most of the world, a diagnosis that
+      is never made
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: partial
+  witness: >
+    **`diagnostic: objective`, and the objective test is a measurement of the
+    missing molecule itself.** CSF hypocretin-1 at or below 110 pg/mL is
+    diagnostic, and it is one of very few places in medicine where the
+    diagnostic criterion *is* the pathogenesis rather than a proxy for it.
+    `anti-nmda-receptor-encephalitis` is the other record in this bucket where
+    that is true.
+    **And it is routinely not done.** The usual pathway is polysomnography
+    followed by a Multiple Sleep Latency Test, because a lumbar puncture is
+    invasive and the MSLT is reimbursed. The MSLT is less specific, is affected
+    by prior sleep, shift work and medication withdrawal, and is the reason
+    much of the diagnostic delay below is spent in sleep laboratories rather
+    than in front of a needle.
+    **`prognostic: partial`.** Once the neurons are gone the disease is stable
+    — it does not progress, which is unusual and genuinely good news. What
+    cannot be predicted is the course of the first year, when the loss is
+    happening and the phenotype is still arriving.
+    **`predictive: partial`, and the half that works is new.** Hypocretin
+    deficiency now selects for a therapy: an orexin receptor agonist is aimed
+    at exactly the population whose test is positive, which is the shape
+    `cystic-fibrosis` has with CFTR genotype. What is still unpredicted is who
+    responds to which of the older agents, and that is prescribed by trial and
+    error.
+
+toll:
+  severity: minor
+  permanent: true
+  what: >
+    **The drugs take little permanently, and the burden of this disease sits
+    in `ongoing` rather than here.** Sodium oxybate is gamma-hydroxybutyrate:
+    it works, and it is taken in two doses a night, the second requiring the
+    patient to set an alarm and wake up to take it, under a controlled-substance
+    programme, with a real respiratory depression risk in combination with
+    alcohol or opioids. Stimulants carry cardiovascular and dependence
+    questions. Pitolisant carries a QT signal.
+    **One historical toll belongs here because it is the reason the class took
+    twenty-five years.** An earlier orexin agonist, TAK-994, was stopped in
+    phase 2 for hepatotoxicity. The successor's reported adverse events —
+    increased urinary frequency and transient insomnia in a majority — are a
+    very different order of problem, and the register should note that the
+    class's safety record is short.
+  incidence:
+    value: 0.03
+    units: fraction-of-treated left with permanent harm attributable to therapy
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **THE NEURONS ARE GONE AND NOTHING IN THIS RECORD BRINGS THEM BACK.** Every
+    treatment that exists or is in trials replaces the signal or works around
+    its absence; none restores the cells. A patient on an orexin agonist with a
+    normal sleep latency still has 85-95% fewer hypocretin neurons than they
+    were born with, and stopping the drug returns the disease within a day.
+    That is the exact sense in which this record is `suppressive` and not
+    `curative`, and it is why `tissue-repair` is cited.
+    **The second residue is a life, and it is a function of the delay.** Onset
+    is typically in the teens. The years before diagnosis are spent being told
+    you are lazy, being disciplined for sleeping in class, failing exams you
+    had studied for, and — because cataplexy at laughter looks like something
+    else entirely — being assessed for seizures or for a psychiatric disorder.
+    Education and early employment are lost in that interval and treatment does
+    not give them back.
+  incidence:
+    value: 0.6
+    units: >
+      fraction-of-treated whose educational or occupational trajectory was
+      altered before diagnosis. Reasoning, and the softest number here
+    src: reasoning
+
+window:
+  what: >
+    **A REAL WINDOW THAT ESSENTIALLY NOBODY IS INSIDE, AND THE REASON IS NOT
+    DIAGNOSTIC DELAY ALONE.** The hypocretin neurons are destroyed over a
+    period of weeks to months around onset. During that interval there is
+    something to save. By the time cataplexy is unmistakable enough to reach a
+    sleep clinic, the CSF hypocretin is already undetectable and the loss is
+    complete.
+    **And even inside the window there is nothing proven to do.** Immunotherapy
+    at onset has been tried in case reports and small series with no convincing
+    effect, and has never had an adequate trial — which is the
+    `candidate-untested` blocker below, and the most consequential untested
+    thing in this record.
+    So `caught_in_time` is near zero for a reason this register should
+    distinguish from the usual one. `abdominal-aortic-aneurysm` misses its
+    window because nobody looks. This record misses its window because by the
+    time anything is visible, the event is over.
+  closes_on: completion of hypocretin neuron loss, weeks to months after onset
+  caught_in_time:
+    value: 0.02
+    units: >
+      fraction-of-patients identified while hypocretin neurons remain. Near
+      zero, and it would still be near zero if diagnosis were instant, because
+      the phenotype trails the destruction
+    src: reasoning
+
+moved:
+  - date: 1999
+    axis: mechanism
+    from: none
+    to: partial
+    why: >
+      **TWO LABS, TWO SPECIES, TWO DIRECTIONS, ONE ANSWER, WITHIN WEEKS OF EACH
+      OTHER.** Mignot's group, working forward from a hereditary canine
+      narcolepsy that had been bred for a decade, found the defect in the
+      **hypocretin receptor 2** gene. Yanagisawa's group, working backward from
+      a peptide they had purified while deorphaning G-protein-coupled
+      receptors, knocked out **orexin** in mice and found the mice had
+      narcolepsy.
+      Neither was looking for the other's result. A receptor and its ligand,
+      found independently, producing the same disease when either is broken —
+      that is a causal claim that was in no danger of being a correlation.
+    src: recall
+
+  - date: 2000
+    axis: mechanism
+    from: partial
+    to: established
+    why: >
+      **IT CROSSED TO HUMANS IN ONE YEAR, AND BY TWO DIFFERENT MEASUREMENTS.**
+      Nishino and colleagues measured hypocretin in living patients' CSF and
+      could not detect it in seven of nine. Thannickal and colleagues counted
+      the neurons post mortem: **an 85-95% reduction in hypocretin neurons**,
+      with the melanin-concentrating-hormone neurons intermixed among them
+      unaffected — so the loss is cell-type-specific, not regional atrophy —
+      and gliosis in the region, consistent with destruction rather than
+      failure to develop.
+      **Note what the animal work could not supply and the human work did:**
+      most human narcolepsy is not familial, is discordant in identical twins,
+      and carries no mutation in the hypocretin system. The genes were right
+      about the pathway and wrong about the mechanism; the cells had to be
+      counted.
+    src:
+      id: 10.1016/s0896-6273(00)00058-1
+      retrieved: 2026-11-11
+      quote: >
+        Here we show that human narcoleptics have an 85%-95% reduction in the
+        number of Hcrt neurons. Melanin-concentrating hormone (MCH) neurons,
+        which are intermixed with Hcrt cells in the normal brain, are not
+        reduced in number, indicating that cell loss is relatively specific for
+        Hcrt neurons. The presence of gliosis in the hypocretin cell region is
+        consistent with a degenerative process being the cause of the Hcrt cell
+        loss in narcolepsy.
+
+  - date: 2010
+    axis: mechanism
+    from: established
+    to: established
+    why: >
+      **A NULL MOVE, AND THE STRONGEST NATURAL EXPERIMENT THIS DISEASE HAS EVER
+      HAD ARRIVED AS A VACCINE INJURY.** After the 2009 H1N1 pandemic,
+      Scandinavian agencies reported a sharp rise in childhood narcolepsy with
+      cataplexy following an AS03-adjuvanted vaccine — an initial signal of
+      roughly thirteen-fold relative risk, subsequently supported in Finland,
+      Sweden, Ireland, England, France and Canada. The cases were
+      overwhelmingly in children carrying **HLA-DQB1*06:02**, which more than
+      98% of type-1 patients carry and about a quarter of the general
+      population does.
+      **This moves no axis and it is the best evidence the autoimmune account
+      has**: a dated, population-scale immune provocation, in genetically
+      susceptible people, producing the disease. What it still does not supply
+      is the target — no autoantibody has been identified and the T-cell
+      evidence remains suggestive. **The chain from immunity to dead neuron is
+      the hole in this record's mechanism**, and it is upstream of where the
+      entity is defined, which is gaps.md #257.
+      Classified `measurement` in `moved-how.json` with a judgement note: a
+      pharmacovigilance signal did the work, and none of the eleven values
+      names *a population-scale accident that taught us the mechanism*.
+    src: recall
+
+  - date: 2026
+    axis: intervention
+    from: symptomatic
+    to: suppressive
+    why: >
+      **THE MISSING SIGNAL WAS PUT BACK, AND THE LADDER MOVED A RUNG.**
+      Oveporexton (TAK-861), an oral orexin receptor 2-selective agonist, in
+      two phase 3 placebo-controlled trials over 12 weeks: mean sleep latency
+      on the Maintenance of Wakefulness Test rose **14.3 to 19.8 minutes**
+      against **−0.4 to −0.8** on placebo, on a scale where ≥20 minutes is
+      normal; Epworth scores fell **9.7 to 11.8** points against 1.5 to 1.7;
+      and the weekly cataplexy rate fell by a median of **79.0 to 88.8%**
+      against 27.7 to 39.1%.
+      **Why this is a rung change and not a better drug.** Modafinil and
+      amphetamines push on arousal from somewhere else; sodium oxybate
+      consolidates sleep. All of them mask a phenotype and leave the course
+      untouched — `symptomatic`. An orexin-2 agonist supplies the signal the
+      missing neurons used to supply, restoring near-normal function for as
+      long as it is taken, which is `suppressive` as this schema defines it.
+      The course is still untouched: the neurons are still gone.
+      **This is also the cleanest instance in the register of a mechanism
+      paying out as a treatment twenty-six years later.** 1999 found the
+      receptor, 2000 found the missing cells, 2026 agonised the receptor. The
+      register usually records the opposite order — a drug that works, and a
+      mechanism reverse-engineered from it, which is what `schizophrenia`'s
+      witness warns about.
+    src:
+      id: 10.1056/nejmoa2601598
+      retrieved: 2026-11-11
+      quote: >
+        Mean changes from baseline to week 12 in mean sleep latency on the MWT
+        ranged from 14.3 to 19.8 minutes with oveporexton, as compared with
+        -0.4 to -0.8 minutes with placebo (adjusted P<0.001 for all comparisons
+        vs. placebo). [...] Median percent reductions in the weekly cataplexy
+        rate ranged from 79.0 to 88.8% with oveporexton, as compared with 27.7
+        to 39.1% with placebo
+
+witness:
+  mechanism: >
+    **`established`, and this record should say exactly which chain it is
+    rating, because there are two and only one of them is complete.**
+    **The complete one, from the entity to the phenotype.** Hypocretin (orexin)
+    is a hypothalamic neuropeptide that stabilises the boundary between
+    wakefulness and REM sleep. Narcolepsy type 1 *is* its absence — the
+    diagnostic criterion is CSF hypocretin-1 ≤110 pg/mL — and the absence is
+    structural: 85-95% of the neurons that make it are gone, specifically,
+    with the intermixed MCH neurons spared. Every feature follows from the one
+    deficit. Sleep intrudes on waking: sleep attacks. REM atonia intrudes on
+    waking, triggered by emotion: cataplexy. REM imagery intrudes at the
+    boundary: hypnagogic hallucinations and sleep paralysis. Waking intrudes on
+    sleep: the fragmented nights. **And the chain was tested in the direction
+    that can refute it — supply the signal and the phenotype goes — in 2026.**
+    **The incomplete one, upstream.** What kills the neurons is an autoimmune
+    process that has never been directly demonstrated. The evidence is
+    circumstantial and it is strong: >98% carry HLA-DQB1*06:02; associations
+    exist with T-cell receptor alpha; onset follows winter streptococcal and
+    influenza infection; and the 2009-10 vaccine episode is a dated,
+    population-scale provocation producing cases in exactly the susceptible
+    genotype. **But no autoantibody has been identified, and the T-cell work
+    remains suggestive.** Why one in several thousand DQB1*06:02 carriers gets
+    this and the rest do not is `who-progresses` in its purest form — a quarter
+    of the population carries the permissive allele.
+    **SO WHERE DOES THE CHAIN START?** If the entity is *hypocretin deficiency*
+    — which is how it is diagnosed — the chain is complete and `established` is
+    right. If the entity is *the autoimmune disease that destroys hypocretin
+    neurons*, it has a named hole and `partial` is right. The register has no
+    way to say *complete from here, open above here*, and it rates the first
+    reading. That is a judgement, it is arguable, and it is written up as
+    gaps.md #257.
+  intervention: >
+    **`suppressive` since 2026 and `symptomatic` before it, and the distinction
+    is the record's point.** For twenty-five years the drugs pushed on arousal
+    from elsewhere: modafinil, methylphenidate and amphetamines for sleepiness;
+    sodium oxybate, which consolidates fragmented nights and substantially
+    reduces cataplexy; pitolisant, an H3 inverse agonist; antidepressants used
+    off-label for cataplexy alone. All of them useful, none of them addressed
+    at the deficit.
+    An orexin-2 receptor agonist is addressed at the deficit, and the phase 3
+    results are a near-normalisation rather than an improvement — sleep latency
+    into the normal range, cataplexy down by four fifths. **What it is not is a
+    cure**, and the reason is in `residue`: the cells that made the peptide are
+    gone, the drug is taken twice a day indefinitely, and stopping it returns
+    the disease.
+    **`ongoing: high` is rated on the old tier and may fall.** Sodium oxybate
+    at its worst means waking in the night, on schedule, to take a controlled
+    substance, forever, alongside scheduled daytime naps, driving restrictions
+    and the social management of cataplexy. If an oral agonist replaces that
+    regimen the rating should move, and the register should wait for prescribing
+    rather than for a trial report before moving it.
+
+holes:
+  - >
+    **THE `established` RATING DEPENDS ON WHERE THE ENTITY IS CUT, AND THE
+    SCHEMA CANNOT EXPRESS THAT.** The chain from hypocretin loss to the
+    phenotype is complete and was tested by replacement. The chain from
+    whatever provokes the immunity to the dead neuron is not. Because the
+    entity is *defined* by the deficiency, the open part sits upstream of the
+    record's own subject, and `mechanism` has one value for both. A stricter
+    reading rates `partial`. **Flagged, not settled** — gaps.md #257.
+  - >
+    **`efficacy: 0.85` is a trial result for a drug that may not be
+    prescribable.** The schema asks for best-demonstrated and this is honestly
+    that, but the register has NOT checked approval or availability in any
+    jurisdiction, and a reader could take the number for a description of care.
+    The `regulatory` blocker says so and is `alleged` for that reason.
+  - >
+    **No `deaths` and no `ylds`, on a disease that kills people on roads and
+    whose entire burden is disability.** The deaths are certified as traffic
+    injury; GBD publishes no narcolepsy cause. So this record contributes
+    nothing to `knowledge_gap` or `delivery_gap` and is invisible in every
+    burden-weighted view, which is the non-mortality complaint from
+    `records-queue.md` arriving in a record that also has a mechanism, a drug
+    and a trial.
+  - >
+    **Nobody has properly tested whether the neurons can be saved.** The window
+    exists for weeks to months; immunotherapy at onset has been tried in case
+    reports and never in an adequate trial. The reason is structural rather
+    than scientific — by the time the diagnosis is secure the window has shut,
+    so the trial would have to enrol on suspicion. That is a real design
+    problem and it is not an excuse for the absence of an answer.
+  - >
+    **Mondo's label is not this record's name.** `MONDO:0016158` is
+    *narcolepsy-cataplexy syndrome*, and its own definition notes it is also
+    known as narcolepsy type 1 and is distinct from the hereditary form
+    `MONDO:0008062`. The identifier is right and the register's name is the
+    clinically current one; the mismatch is recorded here rather than resolved
+    by renaming the record.
+
+blockers:
+  - kind: candidate-untested
+    blocks: preserving hypocretin neurons at onset
+    what: >
+      **THE ONE INTERVENTION THAT COULD CHANGE THE COURSE HAS NEVER HAD AN
+      ADEQUATE TRIAL.** If the destruction is immune-mediated and takes weeks to
+      months, immunotherapy during it should save neurons. Case reports and
+      small series of steroids, IVIG and plasma exchange at onset exist and are
+      not interpretable.
+      **The obstacle is enrolment, not pharmacology.** A trial would have to
+      recruit patients whose diagnosis is not yet secure, during an interval
+      defined retrospectively, for an endpoint — CSF hypocretin preserved —
+      that requires a lumbar puncture in a child. Hard, and not impossible, and
+      not done in twenty-five years.
+      `documented` on the absence: no randomised trial of immunotherapy at
+      onset has been reported.
+    who_could: [academic, nonprofit, sponsor]
+    scale: 1e8
+    standing: documented
+    src: reasoning
+
+  - kind: knowledge
+    blocks: prevention, and any account of who gets it
+    what: >
+      **A quarter of the population carries the permissive HLA allele and
+      roughly one in three thousand people has this disease.** The autoimmune
+      account has strong circumstantial support — the allele, the seasonal and
+      post-infectious onset, the 2009-10 vaccine episode — and no demonstrated
+      effector: no autoantibody, no confirmed autoreactive T-cell target.
+      Until that is found there is nothing to screen for, nothing to interrupt,
+      and no way to tell a DQB1*06:02 carrier anything useful.
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src: reasoning
+    obstacles: [who-progresses, protective-immunity]
+
+  - kind: knowledge
+    blocks: restoring the neurons — the only route to `curative`
+    what: >
+      **Every therapy in this record, including the new one, replaces a signal
+      and leaves the cells dead.** Returning hypocretin neurons means either
+      regenerating a specific hypothalamic population or transplanting one, and
+      neither exists. The target is unusually well defined for this kind of
+      problem — a small, anatomically localised, chemically identified
+      population — which is an argument that this disease would be a good first
+      case rather than a hopeless one.
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src: reasoning
+    obstacles: [tissue-repair]
+
+  - kind: diagnosis
+    blocks: everything, for years per patient
+    what: >
+      **The symptoms are read as character before they are read as disease.**
+      Daytime sleepiness in a teenager is laziness, depression or a phone;
+      cataplexy at a joke looks like fainting, a seizure, or something
+      psychological. The interval from onset to diagnosis is routinely
+      described in years, and `residue` says what is spent in it.
+      The objective test — CSF hypocretin — is definitive and invasive, so the
+      usual pathway is a sleep laboratory and an MSLT, which needs a bed, a
+      technician, a night and a day, and medication withdrawal beforehand.
+      `alleged` because the register has not sourced a delay figure, and the
+      commonly quoted ones vary widely by country and decade.
+    who_could: [health-system, patient-org, academic]
+    scale: 1e8
+    standing: alleged
+    src: reasoning
+
+  - kind: regulatory
+    blocks: the orexin agonist that this record's `efficacy` is rated on
+    what: >
+      **The efficacy figure above comes from two phase 3 trials reported in
+      2026, and the register has not established that anyone can be prescribed
+      the drug.** Best-demonstrated is the schema's rule and this is honestly
+      the best demonstrated; it is also, as of this rating, a trial result.
+      The class's history is relevant: an earlier orexin agonist was halted in
+      phase 2 for hepatotoxicity, so the regulatory question is not a formality.
+      **`alleged` deliberately, and this is exactly the entry the `standing`
+      field exists for** — a claim about what regulators will or will not
+      allow, asserted and not checked. Converting it is a ten-minute job for
+      whoever reads this next.
+    who_could: [regulator, sponsor, payer]
+    scale: 1e8
+    standing: alleged
+    src: reasoning
+
+  - kind: logistics
+    blocks: diagnosis and all therapy outside high-income systems
+    what: >
+      A sleep laboratory, an MSLT, a CSF assay, and a controlled-substance
+      prescribing pathway for sodium oxybate. In most of the world none of
+      these exists for a non-fatal condition, and a disease that does not kill
+      directly does not compete for them.
+      `alleged`: the register has not counted sleep-laboratory capacity against
+      expected prevalence.
+    who_could: [health-system, government, nonprofit]
+    scale: 1e9
+    standing: alleged
+    src: reasoning
+
+assertion:
+  id: FND-A-0161
+  rated: 2026-11-11
+  by: [claude, jeremy]

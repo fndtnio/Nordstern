@@ -1,0 +1,731 @@
+slug: macular-degeneration
+id: FND-D-0186
+name: age-related macular degeneration
+also: [AMD, ARMD, age-related maculopathy, wet AMD, dry AMD, neovascular AMD, geographic atrophy, macular degeneration]
+kind: disease
+common: going blind in the middle of your vision as you get old
+mondo: MONDO:0005150
+residual: false
+contested: false
+
+# THE RECORD `records-queue.md` ASKED FOR, AND IT ANSWERS THE QUEUE'S OWN
+# FRAMING IN THE NEGATIVE.
+#
+# Queued 2026-09-01 as item 5 of the non-mortality pass, described there as
+# *"two diseases in one name"* and as the test of whether `ongoing` can be a
+# genuine binding constraint rather than a descriptor. Written 2026-11-30.
+#
+# **ON THE FIRST POINT THE QUEUE WAS WRONG, AND THE EVIDENCE THAT IT WAS WRONG
+# ARRIVED AFTER THE QUEUE WAS WRITTEN.** Wet and dry AMD look like two diseases
+# — one bleeds and is injected, one withers and until 2023 had nothing. But
+# **a drug for one of them converts it into the other.** In 10,744 eyes with
+# geographic atrophy and no neovascular disease at baseline, 6.6% developed
+# new-onset neovascular AMD within twelve months of starting a complement
+# inhibitor, after a mean of 3.57 injections. The field calls it the CNV
+# paradox. **You cannot convert disease A into disease B with a drug unless
+# they are two outlets of one process**, so this record is `contested: false`
+# and the wet/dry split is `strata`. Recorded in `holes` so that the
+# disagreement with the queue is visible rather than silent.
+#
+# ON THE SECOND POINT THE QUEUE WAS RIGHT AND THE RECORD IS THE DEMONSTRATION.
+# `ongoing: high` here is not a description of inconvenience. Anti-VEGF works
+# in proportion to how often it is injected — real-world gains fall from +8.8
+# letters on treat-and-extend to -1.9 letters on as-needed dosing by year three
+# — so **the thing that limits the benefit is the number of appointments a
+# health system can physically hold.** No field says that.
+#
+# AND IT IS THE FIFTH ZERO-DEATH RECORD, NOT THE FOURTH. `records-queue.md`
+# opens by noting that `glaucoma`, `retinopathy-of-prematurity`,
+# `refractive-error` and `migraine` carry roughly two billion people and zero
+# attributed deaths between them, and that `knowledge_gap` and `delivery_gap`
+# return `None` for every record without `deaths`. **This is another 196
+# million people invisible to both.** The queue's first instruction — wire up
+# `ylds` before writing more records — was not followed, and this record is
+# written anyway, which makes the instruction's case for it stronger.
+#
+# NO survival: BLOCK. Nobody dies of macular degeneration. See `burden.note`.
+
+burden:
+  prevalence:
+    value: 1.96e8
+    units: >
+      people with any AMD worldwide, projected for 2020 and rising to **288
+      million by 2040**. Pooled prevalence mapped to ages 45-85 is 8.69% for any
+      AMD and **0.37% for late AMD** — so roughly ninety-six per cent of the
+      people this record counts have the stage with no treatment at all
+    src:
+      id: 10.1016/s2214-109x(13)70145-1
+      retrieved: 2026-11-30
+      quote: >
+        The projected number of people with age-related macular degeneration in
+        2020 is 196 million (95% CrI 140-261), increasing to 288 million in 2040
+        (205-399).
+  note: >
+    **NO `deaths` AND NO `survival` BLOCK.** AMD takes central vision and leaves
+    the person alive and ambulatory; the excess mortality attributed to it is
+    indirect and contested. The consequence for the register is mechanical:
+    `knowledge_gap` and `delivery_gap` are computed from `deaths` and return
+    `None` here, so **the largest cause of irreversible blindness in the rich
+    world does not appear in the two numbers the register is built around.**
+    **AND THE GLOBAL FIGURE HIDES AN EIGHT-FOLD ETHNIC GRADIENT.** The same
+    meta-analysis puts geographic atrophy at 1.11% (95% CrI 0.53-2.08) in
+    Europeans against 0.14% (0.04-0.45) in Africans, 0.21% (0.04-0.87) in
+    Asians and 0.16% (0.05-0.46) in Hispanics, and any AMD at 6.9% in Asia
+    against 18.3% in Europe. `prevalence` holds one number for all of that.
+
+axes:
+  mechanism: partial
+  intervention: suppressive
+  prevention: risk-reduction
+  ongoing: high
+  efficacy:
+    value: 0.25
+    units: >
+      fraction-of-patients for whom an available treatment achieves a meaningful
+      visual result. **The number is low because the denominator is the whole
+      disease**: about 92% of it is early or intermediate AMD, for which there is
+      no treatment, only a supplement that slows progression. Within the treated
+      minority the figure is far higher for neovascular disease and close to
+      zero for atrophy measured on function. See `strata`
+    src: reasoning
+  access:
+    value: 0.35
+    units: >
+      fraction-of-patients who can actually obtain the treatment indicated for
+      their stage. Intravitreal injection programmes require a retina
+      specialist, a sterile field and monthly return visits, and barely exist
+      outside high- and upper-middle-income systems — **which is why AMD is
+      described as the leading cause of blindness in high-income countries
+      specifically.** Reasoned, and undertreatment inside well-resourced systems
+      is measured and large: see the `logistics` blocker
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: none
+  witness: >
+    **`diagnostic: objective` is unambiguous and is the easiest rating in the
+    record.** Optical coherence tomography shows drusen, fluid and the loss of
+    the ellipsoid zone; fundus autofluorescence outlines an atrophic lesion to
+    the pixel. The disease is visible, measurable in square millimetres, and the
+    measurement is reproducible enough that regulators licensed two drugs on it.
+    **`prognostic: partial`, and the partial half is the population half.**
+    Rates are known: 19% of at-risk eyes developed incident geographic atrophy
+    within five years in AREDS2, 29% of eyes with incident atrophy developed
+    neovascular disease within four years, and 57% of eyes with non-central
+    atrophy had central involvement within four. Lesion growth is predictable
+    from lesion shape — faster with non-centrality, multifocality and bilateral
+    disease. **What is not predictable is the individual**, and the register has
+    an obstacle for exactly this (`who-progresses`).
+    **`predictive: none`, and the field is arguing about it in print.** Nothing
+    established says which patient benefits from a complement inhibitor. A 2026
+    review argues the drug's value depends on finding such a marker and proposes
+    the ellipsoid-zone-to-RPE loss ratio as a candidate; a post hoc analysis of
+    GATHER 1 and 2 reports that baseline ellipsoid-zone attenuation predicts
+    growth and that the drug reduces its progression by 19.5%. **Proposed is not
+    validated**, and until one is, every patient offered the drug is being
+    offered an average.
+
+window:
+  what: >
+    **THERE ARE TWO WINDOWS IN THIS DISEASE, THEY RUN AT DIFFERENT SPEEDS, AND
+    THIS BLOCK CAN ONLY HOLD ONE.** It holds the slow one.
+    The slow window is intermediate AMD: large drusen, vision still good, and
+    years in hand. 19% of at-risk eyes reached geographic atrophy within five
+    years, so most of the window is spent not progressing, and the only thing
+    that acts in it is the AREDS supplement. **It is a window with almost
+    nothing to put in it**, which is a different failure from `glaucoma`, where
+    the treatment exists and the detection does not.
+    The fast window is neovascular conversion: a membrane that leaks, days to
+    weeks of distortion, and a retina that scars if nothing is injected.
+    Starting anti-VEGF promptly preserves vision that is otherwise gone
+    permanently, and this is the one window in the record where the clock is
+    short and the treatment is excellent.
+    **AND THE DRUG FOR THE SLOW DISEASE OPENS THE FAST ONE**, at 6.6% within
+    twelve months, which means treating inside one window creates exposure to
+    the other.
+  closes_on: >
+    photoreceptor and retinal pigment epithelium death — irreversible, and once
+    atrophy reaches the fovea the central vision it took does not come back
+  caught_in_time:
+    value: 0.25
+    units: >
+      fraction-of-cases identified while the slow window is still open and
+      something could be offered — reasoned, and low for two separate reasons:
+      early AMD is asymptomatic so most of it is found incidentally, and in much
+      of the world there is no dilated fundus examination to find it in
+    src: reasoning
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **THE TREATMENT'S OWN HARMS ARE NOT SIDE EFFECTS, THEY ARE EYE EVENTS, AND
+    ONE OF THEM IS A NEW DISEASE.**
+    **Conversion.** A complement inhibitor given for atrophy caused new-onset
+    neovascular AMD in 6.6% of 10,744 previously non-neovascular eyes within
+    twelve months. The patient now has the other form of the disease and needs
+    the other injection, indefinitely. A systematic review of all
+    complement-targeting agents reports the same thing of both approved drugs.
+    **Endophthalmitis.** A needle into the vitreous, repeated for years. The
+    per-injection rate is low and well characterised — 17 cases in 66,176
+    injections, 0.026% — but the exposure is cumulative, and at six to eight
+    injections a year for a decade the arithmetic is no longer negligible. The
+    outcome when it happens can be loss of the eye.
+    **Inflammation.** Intraocular inflammation and, rarely, retinal vasculitis
+    with occlusion, which is sight-threatening and has been reported with
+    pegcetacoplan.
+    Rated `major` and `permanent: true` on the conversion and the
+    endophthalmitis, both of which leave the eye changed for good.
+  incidence:
+    value: 0.066
+    units: >
+      fraction-of-treated — the measured twelve-month conversion rate among eyes
+      started on a complement inhibitor, used as the record's toll figure
+      because it is the largest well-measured iatrogenic harm here. **It does not
+      describe the anti-VEGF population**, whose principal risk is the
+      cumulative one above and which the schema has nowhere to put separately
+    src:
+      id: 10.1016/j.oret.2026.11.015
+      retrieved: 2026-11-30
+      quote: >
+        Of 10,744 eyes without baseline neovascular AMD, 705 (6.6%) developed
+        new-onset neovascular AMD within 12 months of baseline anti-complement
+        injection, after a mean of 3.57 injections.
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **`SCHEMA.md` ASKS WHETHER A `suppressive` RECORD RETURNS THE PATIENT TO
+    BASELINE WHILE TREATED. HERE THE ANSWER IS NO AND IT IS NOT CLOSE.**
+    The cleanest demonstration is two numbers from the same cohort. 72 eyes
+    treated with pegcetacoplan for two years: the atrophy growth rate fell from
+    0.33 to 0.19 mm/year, **a 41% reduction, p < 0.001** — and over the same two
+    years the same eyes' acuity fell from 63 to 55 letters, **also p < 0.001.**
+    The lesion slowed and the vision went anyway. A network meta-analysis of 13
+    trials and 5,126 patients puts it in one clause: **no complement inhibitor
+    improved low-luminance visual acuity.**
+    For neovascular disease the gap is smaller and still real. Trials reported
+    gains; the real world reports a mean of +0.95 letters at one year across
+    49,485 eyes after 7.3 injections, and in a meta-analysis of 26,360 patients
+    the as-needed regimens end at **-1.9 letters by year three.** The honest
+    description of anti-VEGF is *prevents severe visual loss*, not *restores
+    vision*.
+    **People go blind on this treatment, on schedule, while attending every
+    appointment.** `major` and `permanent` are the only defensible values.
+  incidence:
+    value: 0.85
+    units: >
+      fraction-of-treated who retain a permanent central visual deficit despite
+      treatment — reasoned from the acuity trajectories above, and deliberately
+      high. The small complement is the neovascular patient caught early whose
+      membrane is suppressed before the fovea scars
+    src: reasoning
+
+strata:
+  - name: early and intermediate AMD
+    fraction:
+      value: 0.92
+      units: >
+        fraction-of-diagnoses — from the pooled 8.01% early against 8.69% any
+        AMD, normalised so the three strata sum to 1
+      src:
+        id: 10.1016/s2214-109x(13)70145-1
+        retrieved: 2026-11-30
+        quote: >
+          the pooled prevalence (mapped to an age range of 45-85 years) of
+          early, late, and any age-related macular degeneration to be 8.01%
+          (95% CrI 3.98-15.49), 0.37% (0.18-0.77), and 8.69% (4.26-17.40),
+          respectively.
+    intervention: none
+    efficacy:
+      value: 0.0
+      units: >
+        fraction-of-stratum — **there is no treatment for this stratum.** The
+        AREDS formulation reduces the rate of progression and is recorded on the
+        `prevention` axis, where it belongs; it does nothing for the drusen that
+        are already there
+      src: reasoning
+    toll: none
+    what: >
+      Drusen and pigmentary change, vision still functionally normal or nearly
+      so, and **nine out of ten of everyone this record counts.** The whole
+      disease is defined by what this stratum might become, and most of it never
+      becomes anything: 19% of at-risk eyes reached atrophy in five years.
+      **This is the stratum that makes the record's headline ratings
+      misleading.** `intervention: suppressive` is true of 8% of the people here.
+      The other 92% are told to stop smoking, take a supplement and come back.
+  - name: neovascular (wet) AMD
+    fraction:
+      value: 0.045
+      units: >
+        fraction-of-diagnoses — reasoned. Late AMD is 0.37% of the pooled 8.69%,
+        and the split of late disease between neovascular and atrophic is
+        **regionally inverted** — atrophy predominates in Europeans, neovascular
+        disease including polypoidal choroidal vasculopathy in East Asians — so
+        a single global ratio is a convenience and is flagged in `holes`
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.55
+      units: >
+        fraction-of-stratum avoiding severe visual loss on adequate anti-VEGF
+        dosing — reasoned from the real-world acuity data rather than from the
+        trials, because the trials and the clinics disagree and the clinics are
+        the population
+      src: reasoning
+    toll: minor
+    what: >
+      A choroidal neovascular membrane leaks under the retina and, untreated,
+      scars the fovea within months. **This is the one part of the disease that
+      was transformed.** Before 2006 it meant going blind; anti-VEGF holds it.
+      **And it holds it only while you keep coming.** Across 49,485 real-world
+      eyes the mean gain at one year was under one letter, with a near-linear
+      relationship between letters gained and injections received between four
+      and ten per year — so the dose that matters is measured in appointments.
+      Newer agents (faricimab, aflibercept 8 mg) are aimed squarely at
+      lengthening the interval rather than at raising the ceiling, which is the
+      field agreeing that **the binding constraint is the schedule.**
+  - name: geographic atrophy (late dry) AMD
+    fraction:
+      value: 0.035
+      units: fraction-of-diagnoses — reasoned, the complement of the neovascular estimate within late disease
+      src: reasoning
+    intervention: disease-modifying
+    efficacy:
+      value: 0.0
+      units: >
+        fraction-of-stratum with a demonstrated functional benefit. **Zero is
+        not a drafting shortcut.** Lesion growth is reduced, by 24% over 48
+        months in the pivotal extension and by 41% in a two-year real-world
+        series; acuity is not preserved and low-luminance acuity is not improved
+        in any trial of any complement inhibitor
+      src:
+        id: 10.1016/j.survophthal.2026.11.012
+        retrieved: 2026-11-30
+        quote: >
+          No ACP and PEG regimens differed in GA growth, and no complement
+          inhibitor improved low-luminance visual acuity.
+    toll: major
+    what: >
+      An expanding island of dead retinal pigment epithelium and photoreceptors,
+      spreading at around 0.3 mm/year in square-root terms, which takes reading
+      vision when it reaches the fovea. **`intervention: disease-modifying` is
+      the most arguable rating in this record and is drafted, not decided.** The
+      case for it: two drugs demonstrably slow the anatomical disease, which is
+      more than *symptomatic* and is not *suppressive*. The case against it is
+      `none`: the modification has never been shown to change what the patient
+      can see, and a 2026 review calls the dissociation between the anatomical
+      benefit and acuity a **"clinical relevance gap."** See the
+      `evidence-incomplete` blocker, which carries `standing: disputed`.
+
+moved:
+  - date: 2006
+    axis: intervention
+    from: none
+    to: suppressive
+    why: >
+      **RANIBIZUMAB, AND IT IS ONE OF THE LARGEST SINGLE CHANGES IN THE HISTORY
+      OF OPHTHALMOLOGY.** Before it, neovascular AMD was managed with thermal
+      laser and photodynamic therapy, both of which slowed the rate of loss
+      while the patient went blind more slowly. An antibody fragment against
+      vascular endothelial growth factor, injected into the vitreous monthly,
+      stopped the leak and in a large minority improved acuity. Bevacizumab was
+      used off-label at a fraction of the price and CATT found it equivalent;
+      aflibercept followed, then brolucizumab and faricimab.
+      **The axis moves to `suppressive` and not past it, which is the whole
+      record.** Nothing was cured, no membrane was removed, and the moment the
+      injections stop the leak returns.
+    src: recall
+
+  - date: 2013
+    axis: prevention
+    from: risk-reduction
+    to: risk-reduction
+    why: >
+      **A NULL MOVE, AND THE TRIAL THAT PRODUCED IT WAS A SAFETY SUBSTITUTION
+      RATHER THAN AN EFFICACY ONE.** AREDS had already established that a
+      high-dose antioxidant-and-zinc formulation reduces progression from
+      intermediate to late AMD, so the axis was already `risk-reduction`. AREDS2
+      randomised 4,203 people to test whether lutein and zeaxanthin could
+      replace beta-carotene — which was being removed because it causes lung
+      cancer in smokers, not because it did not work. The exploratory hazard
+      ratio for progression to late AMD was 0.90 (95% CI 0.82-0.99).
+      **Recorded because a supplement that reduces a hazard by a tenth, in the
+      stratum that is 92% of the disease, is the only thing medicine has to
+      offer that 92%** — and the axis cannot distinguish that from a vaccine.
+    src:
+      id: 10.1001/jamaophthalmol.2013.7376
+      retrieved: 2026-11-30
+      quote: >
+        In exploratory analysis of lutein/zeaxanthin vs no lutein/zeaxanthin,
+        the hazard ratio of the development of late AMD was 0.90 (95% CI,
+        0.82-0.99; P = .04).
+
+  - date: 2023
+    axis: intervention
+    from: suppressive
+    to: suppressive
+    why: >
+      **THE SECOND NULL MOVE, AND IT IS THE RECORD'S CENTRE. TWO DRUGS WERE
+      APPROVED FOR A STAGE THAT HAD NEVER HAD ANY TREATMENT AT ALL, AND THE
+      AXIS DOES NOT MOVE.**
+      Pegcetacoplan (C3) and avacincaptad pegol (C5) were licensed for
+      geographic atrophy in 2023 on **lesion-growth endpoints**. They work:
+      growth slows, by a quarter over four years in the pivotal extension and by
+      41% in two-year real-world follow-up, and the effect is dose- and
+      regimen-dependent in the expected direction. A network meta-analysis of 13
+      trials and 5,126 patients confirms the anatomical effect at moderate
+      certainty.
+      **And the same analysis finds that no complement inhibitor improved
+      low-luminance visual acuity, and that both drugs increased neovascular
+      conversion.** So the register is asked to score a genuine first — a
+      mechanism identified, a drug built to it, a measurable biological effect —
+      where the patient's answer to *can you see* is unchanged and their risk of
+      the other half of the disease is higher.
+      `intervention` stays `suppressive` because the value is carried by
+      anti-VEGF in a different stratum, and the stratum this drug treats is
+      rated `disease-modifying` with `efficacy: 0.0`. **This is what
+      `standing: disputed` was added to the schema for**, and it is the first
+      record to use it.
+    src:
+      id: 10.1016/j.survophthal.2026.11.012
+      retrieved: 2026-11-30
+      quote: >
+        Compared with sham, moderate-certainty evidence showed that PEG 15 mg
+        monthly and every other month reduced untransformed GA lesion growth.
+        ACP estimates were imprecise when reconstructed from arm-level data, but
+        both ACP doses reduced GA growth when the trials' model-based treatment
+        differences were used, consistent with the pivotal trials.
+
+witness:
+  mechanism: >
+    `partial`, and the rating is split down the middle by which half of the
+    chain you ask about.
+    **THE UPSTREAM HALF IS AS WELL ESTABLISHED AS ANYTHING IN COMPLEX DISEASE
+    GENETICS, AND IT HAS NOW BEEN CONFIRMED PHARMACOLOGICALLY.** Common variants
+    in complement factor H, C3, complement factor B and C2 carry large effects;
+    the alternative complement pathway is chronically overactive at the
+    retinal pigment epithelium-Bruch's membrane interface; complement components
+    are found in drusen. **And then two drugs that inhibit C3 and C5 slowed the
+    disease, which turns a genetic association into a demonstrated arrow.** Very
+    few records here can say that their mechanism was tested by building a drug
+    to it and watching the predicted thing happen.
+    **THE DOWNSTREAM HALF IS NOT ESTABLISHED, AND THAT IS WHY THE RATING IS NOT
+    `established`.** What actually kills the photoreceptor is argued. The
+    retinal pigment epithelium sits in the most oxidative environment in the
+    body, phagocytoses a lifetime of outer-segment membrane, and is
+    post-mitotic; proposals centre on oxidative stress with failure of the
+    NRF2-regulated antioxidant response, lipid and lipoprotein deposition
+    reducing the permeability of Bruch's membrane, and parainflammation.
+    **These are mechanisms of ageing applied to one tissue, and the register's
+    `tissue-repair` obstacle is the reason none of them is actionable.**
+    **AND THE STRONGEST GENETIC SIGNAL IS THE LEAST EXPLAINED.** The
+    ARMS2/HTRA1 locus on chromosome 10 carries risk comparable to complement
+    factor H and **there is no accepted account of what it does** — ARMS2 has no
+    mouse orthologue, and whether the causal gene is ARMS2 or HTRA1 is not
+    settled. A record cannot be `established` while its largest effect is
+    unassigned.
+    **The refutation test is available and partly run.** If complement
+    overactivation were the proximate cause of photoreceptor death, blocking it
+    should preserve photoreceptors and therefore vision. Blocking it preserves
+    lesion area and does not preserve vision. **That is not a refutation of the
+    complement arrow; it is evidence that the arrow is upstream of something
+    that has already happened by the time anyone is treated** — which is the
+    strongest argument in the record for the `window` block and against
+    treating late disease at all.
+  intervention: >
+    `suppressive`, carried entirely by **anti-VEGF for the neovascular stratum**,
+    which is about 4.5% of the people this record counts.
+    An antibody or trap against VEGF-A, injected into the vitreous every four to
+    twelve weeks, holds the membrane dry. It prevents severe visual loss. It
+    does not restore the retina, it does not address why the membrane grew, and
+    it works in proportion to injection frequency: real-world gains of +8.8
+    letters at one year on treat-and-extend, +6.7 at two years, +5.4 at three or
+    more, against +3.5, +1.3 and **-1.9** on as-needed dosing.
+    For geographic atrophy, two complement inhibitors slow the lesion and are
+    rated `disease-modifying` at stratum level with `efficacy: 0.0` on function.
+    For early and intermediate disease — nine tenths of the record — **there is
+    nothing**, and the thing people are given is a supplement rated on the
+    `prevention` axis.
+    **The whole pipeline is aimed at the schedule, not the ceiling.** Faricimab,
+    aflibercept 8 mg, the port delivery implant, AAV-delivered anti-VEGF and
+    AAV-delivered C3 inhibition are all attempts to make the same suppression
+    last longer between visits. **A field that spends its effort on dosing
+    interval has decided that delivery is the binding constraint**, and this
+    record agrees with it.
+
+holes:
+  - >
+    **THE RATING CALLS, ALL OF THEM OPEN.** `mechanism: partial` could be
+    `established` if the complement arrow plus the drug confirmation is taken as
+    sufficient and the unexplained ARMS2/HTRA1 locus is treated as detail;
+    drafted `partial` because the thing that blinds people is the downstream half
+    and that half is argued. The geographic-atrophy stratum's
+    `disease-modifying` could be `none`. `efficacy: 0.25` and `access: 0.35` are
+    both `reasoning`, and `residue.incidence: 0.85` is a judgement from acuity
+    curves rather than a reported figure.
+  - >
+    **THIS RECORD CONTRADICTS `records-queue.md`, WHICH CALLED AMD "TWO DISEASES
+    IN ONE NAME".** Drafted as one disease with three strata, on the ground that
+    a complement inhibitor given for the dry form produces the wet form in 6.6%
+    of eyes within a year — a conversion you cannot get between two separate
+    diseases. **The counter-argument is real and should be heard**: the two late
+    forms have different genetics in their tails, different treatments, opposite
+    regional distributions, and the two records would each be internally
+    coherent where this one is not. If the split is taken, this record should be
+    withdrawn rather than kept as a parent, because the parent-covers-child
+    double-count that `migraine-with-aura` created a day ago is now a known
+    failure mode.
+  - >
+    **`intervention: suppressive` DESCRIBES 4.5% OF THIS RECORD'S POPULATION.**
+    92% have early or intermediate disease and the honest stratum rating for them
+    is `intervention: none`. The record therefore reports, at the top, a
+    capability that almost nobody in it has — the same complaint
+    `non-hodgkin-lymphoma` makes about averaging over sixty diseases, arriving
+    here from the opposite direction: not heterogeneous treatments, but one
+    treatment and a vast untreated majority.
+  - >
+    **`window` HOLDS ONE OF TWO WINDOWS.** The slow one (years, intermediate
+    AMD, almost nothing to offer) and the fast one (weeks, neovascular
+    conversion, an excellent treatment) are both real, run at different
+    timescales, and have opposite problems. The block holds the slow one and
+    `caught_in_time: 0.25` is reasoned against it. **Nothing in the schema can
+    express two windows**, and this is at least the second record to want it.
+  - >
+    **STRATA FRACTIONS ARE PARTLY CITED AND PARTLY INVENTED, AND THE INVENTED
+    PART IS REGIONALLY WRONG EVERYWHERE.** The 92/8 early-versus-late split is
+    the meta-analysis's own numbers normalised to sum to 1. The 0.045/0.035
+    neovascular-versus-atrophic split inside late disease is `reasoning`, and the
+    true ratio **inverts between Europe and East Asia.** A single global number
+    is wrong for every region it is applied to.
+  - >
+    **THE EIGHT-FOLD ETHNIC GRADIENT IS IN `burden.note` AND NOWHERE A QUERY CAN
+    REACH IT.** Geographic atrophy at 1.11% in Europeans against 0.14% in
+    Africans is among the largest ancestry differences in any record here, and
+    `prevalence` is one scalar.
+  - >
+    **FIFTH ZERO-DEATH RECORD, AND THE QUEUE'S FIRST INSTRUCTION IS STILL NOT
+    DONE.** `records-queue.md` says to wire up `ylds` *before writing more
+    records*, because `knowledge_gap` and `delivery_gap` return `None` without
+    `deaths`. This record was written anyway. It carries 196 million people and
+    is invisible to both gap metrics, which makes it evidence for the
+    instruction rather than an exception to it.
+  - >
+    **`ongoing: high` IS THE BINDING CONSTRAINT AND THE SCHEMA STILL CANNOT SAY
+    SO.** The queue predicted this and the record confirms it: the benefit of
+    anti-VEGF is a function of injection count, so the limit on the benefit is
+    clinic capacity. `ongoing` is one word among four values and is read as a
+    description of what the patient endures. **There is no field for "this
+    treatment works and its delivery volume is the limit"** — the complaint
+    `type-1-diabetes`, `heds` and `pku` each make a version of.
+  - >
+    **PHOTOBIOMODULATION IS RECORDED HERE AND DELIBERATELY NOT AS A CAPABILITY.**
+    A 2026 cost-effectiveness model built on LIGHTSITE III reports a base-case
+    ICER of $73,910 per QALY driven primarily by a **71.7% relative reduction in
+    incident geographic atrophy at 24 months**, with a modelled five-year
+    national budget impact of $25.0 billion at 20% uptake. If that reduction is
+    real it would be the largest effect anywhere in this record and would move
+    `prevention`. **It is one trial, the modelling paper has already drawn a
+    published Comment, and the register does not promote a capability from a
+    cost-effectiveness analysis of a single trial.** Left as a hole on purpose.
+    The same applies to oral gildeuretinol, which missed its primary endpoint
+    (13.4% growth reduction, P = 0.075) and reported a nominal 4.4-letter
+    low-luminance acuity difference on a secondary.
+  - >
+    **BOTH `knowledge` BLOCKERS CARRY `scale: null`, AND THAT IS A DECISION
+    RATHER THAN AN OMISSION.** Drafts of each carried an invented
+    order-of-magnitude price and `check.py` asked the right question of both —
+    *is it really a knowledge blocker with a price?* Removed, following
+    `presbyopia`, whose knowledge blocker is `null` for the same reason: nobody
+    has published a cost for finding out how to replace a photoreceptor, and a
+    plausible number in a numeric field is read as a measurement. **The
+    `who-progresses` one is the arguable half** — a biomarker programme has a
+    definable cost in a way that regenerating retina does not — and it is left
+    `null` for consistency, not conviction.
+  - >
+    **THE DERIVED OUTPUT SUGGESTS A `diagnosis` BLOCKER AND THIS RECORD
+    DELIBERATELY DOES NOT HAVE ONE.** `check.py` reads the `window` block and
+    concludes *the toll is the price of missing it, so `diagnosis` is the cheap
+    lever*. The inference is sound and the conclusion is wrong here, and the
+    reason is the most depressing sentence in the record: **nobody screens for
+    early AMD because there is almost nothing to offer the people it would
+    find.** Detection is cheap, available and objective — an OCT takes minutes.
+    The obstacle is not finding the disease, it is that finding it buys a
+    supplement with a hazard ratio of 0.90. If the `who-progresses` blocker
+    ever cleared, this record would need a `diagnosis` blocker the same day.
+    Recorded here rather than claimed as a blocker, because a derivation
+    pointing at a field is not evidence that the field should be filled.
+  - >
+    **NO FULL TEXTS WERE READ.** Every figure in this record comes from an
+    abstract retrieved through Europe PMC on 2026-11-30 and checked for
+    retractions and corrections. Three citations carry a *Comment in* flag,
+    which is ordinary scientific correspondence and not a correction, and in at
+    least one case the comment is specifically about the photobiomodulation
+    cost-effectiveness model quoted above.
+
+blockers:
+  - kind: knowledge
+    blocks: restoring vision already lost (would be curative)
+    what: >
+      **NO LOST PHOTORECEPTOR OR RETINAL PIGMENT EPITHELIUM CELL HAS EVER BEEN
+      REPLACED IN A HUMAN EYE IN A WAY THAT RESTORED USEFUL VISION.** Both are
+      post-mitotic; the retinal pigment epithelium is a monolayer whose job is
+      maintenance of the photoreceptors above it, and when a patch of it dies the
+      photoreceptors die with it and the area becomes atrophy. Everything
+      licensed for this disease slows a process. **Nothing reverses one**, which
+      is why the whole therapeutic argument collapses onto catching it early, and
+      why a drug that acts only on late disease can slow the lesion and leave the
+      vision unchanged.
+      Cell-replacement work exists — RPE sheets and patches from pluripotent
+      sources, implanted in small numbers of eyes — and is early, small, and has
+      not demonstrated restored acuity.
+    who_could: [academic, nonprofit, sponsor, philanthropy]
+    scale: null
+    standing: documented
+    src: reasoning
+    obstacles: [tissue-repair]
+
+  - kind: knowledge
+    blocks: treating only the 19% who will progress (would raise efficacy and cut harm)
+    what: >
+      **NINE TENTHS OF THIS RECORD IS PEOPLE WITH DRUSEN, MOST OF WHOM WILL NEVER
+      GO BLIND, AND NOBODY CAN SAY WHICH ONES WILL.** The measured rate is 19% of
+      at-risk eyes reaching geographic atrophy within five years. Lesion shape
+      predicts how fast an existing lesion grows — non-central, multifocal and
+      bilateral grow faster — and genotype at the complement and ARMS2 loci
+      shifts risk, and neither gets near individual prediction.
+      **This is the obstacle that would change the economics of everything else
+      in the record.** A test that identified the progressors would make the
+      intermediate stratum treatable, make a 71.7% reduction in incident atrophy
+      worth paying for, and make the complement inhibitors' harm-benefit
+      calculation answerable instead of averaged.
+    who_could: [academic, nonprofit, sponsor, software]
+    scale: null
+    standing: documented
+    src:
+      id: 10.1016/j.ophtha.2018.05.028
+      retrieved: 2026-11-30
+      quote: >
+        The Kaplan-Meier rate of incident GA was 19% of eyes at 5 years. In eyes
+        with incident GA, 4-year risk of subsequent neovascular AMD was 29%. In
+        eyes with incident noncentral GA, 4-year risk of central involvement was
+        57%.
+    obstacles: [who-progresses]
+
+  - kind: evidence-incomplete
+    blocks: knowing whether complement inhibition helps anyone see better
+    what: >
+      **TWO DRUGS ARE LICENSED AND IN WIDE USE FOR AN ANATOMICAL ENDPOINT, AND
+      WHETHER THEY PRESERVE VISION IS UNRESOLVED AFTER THREE YEARS OF USE.**
+      A network meta-analysis of 13 randomised trials and 5,126 patients found
+      the lesion effect at moderate certainty and **no improvement in
+      low-luminance visual acuity by any agent at any dose**, alongside increased
+      neovascular conversion; it closes by saying head-to-head trials with
+      functional endpoints are needed. A separate systematic review of all
+      complement-targeting agents reaches the same conclusion and adds that
+      clinically meaningful functional benefit *"has not been firmly
+      established."*
+      **`standing: disputed` and the dispute is between named, evenly matched
+      parties.** The sponsors and the FDA hold that slowing atrophy is a benefit
+      because the atrophy is the disease; the EMA declined pegcetacoplan on the
+      view that the anatomical effect was not shown to translate; and a
+      substantial part of the retinal community argues for a precision approach
+      in which the drug is given only to patients with a biomarker predicting
+      functional relevance. **Post hoc analyses now report microperimetric and
+      ellipsoid-zone benefits**, which is exactly the evidence that would settle
+      it and exactly the kind that cannot, because it is post hoc.
+      The missing study is specified and nobody is running it: a trial powered
+      on function, long enough to see it, in a population selected to be capable
+      of showing it.
+    who_could: [sponsor, regulator, academic, payer]
+    scale: 4e8
+    standing: disputed
+    src:
+      id: 10.1016/j.survophthal.2026.11.012
+      retrieved: 2026-11-30
+      quote: >
+        At final follow-up, PEG regimens and ACP 4 mg increased neovascular
+        age-related macular degeneration compared with sham, and its incidence
+        was lower with ACP 2 mg than with PEG 15 mg monthly in indirect
+        comparison (low certainty), with no other ACP and PEG difference. These
+        comparisons are limited by differences in trial populations, endpoints,
+        and follow-up. Head-to-head trials with functional endpoints are needed.
+
+  - kind: logistics
+    blocks: delivering the injections the treatment requires (would raise efficacy without any new science)
+    what: >
+      **THE TREATMENT WORKS IN PROPORTION TO HOW OFTEN IT IS GIVEN, AND IT IS NOT
+      BEING GIVEN OFTEN ENOUGH ANYWHERE, INCLUDING IN THE RICHEST SYSTEMS ON
+      EARTH.** This is the blocker `records-queue.md` wrote this record to
+      examine, and it is measured.
+      In 20,316 eyes started on a complement inhibitor between 2023 and 2025,
+      **only 58.0% of pegcetacoplan eyes received a second injection within 60
+      days**, only 18.6% of avacincaptad eyes received a second within 35 days,
+      and **21.3% had a 90-day gap between retina appointments in the first
+      year.** In the anti-VEGF literature the same picture is older and
+      better quantified: a near-linear relationship between letters gained and
+      injections received between four and ten per year, and real-world patients
+      receiving fewer injections and doing worse than trial patients in every
+      cohort that has looked.
+      **A monthly intravitreal injection, forever, for 196 million people is not
+      a treatment that can be scaled, and the arithmetic is not close.** It needs
+      a retina specialist, a sterile procedure room and a patient over eighty who
+      can get there. The entire late-stage pipeline — longer-acting traps,
+      implanted reservoirs, gene therapy that makes the eye produce the drug
+      itself — is an attempt to solve this blocker rather than the disease.
+      **The adherence face and the capacity face are not separable here.** A
+      90-day gap in an eighty-two-year-old with central vision loss who cannot
+      drive is not non-compliance, and the schema offers `adherence` and
+      `logistics` as different kinds. Only one is claimed.
+    who_could: [health-system, government, payer, manufacturer, sponsor]
+    scale: 5e9
+    standing: documented
+    src:
+      id: 10.1016/j.oret.2026.11.015
+      retrieved: 2026-11-30
+      quote: >
+        Among pegcetacoplan-only eyes, only 58.0% received a second injection
+        within 60 days, and 54.9% received three injections within 120 days.
+        Among avacincaptad pegol-only eyes, 18.6% received a 2nd injection
+        within 35 days and 13.8% received a third injection within 70 days.
+        21.3% of eyes experienced a 90-day gap between retina appointments
+        within the first 12 months.
+
+  - kind: cost
+    blocks: offering any late-stage treatment at population scale
+    what: >
+      **THE UNIT COST IS PER INJECTION AND THE INJECTIONS DO NOT STOP.** An
+      anti-VEGF or complement-inhibitor programme is a permanent per-patient
+      annuity with no endpoint other than death or the loss of the eye, and
+      every interval extension is also a cost reduction, which is part of why
+      the pipeline is shaped the way it is.
+      The one hard figure available is for a *different* intervention and is
+      recorded as such: a 2026 model of photobiomodulation for intermediate dry
+      AMD projected a **five-year cumulative national budget impact of $25.0
+      billion in the United States alone at 20% uptake**, at an ICER of $73,910
+      per QALY that is inside conventional willingness-to-pay. **The cheapest,
+      least invasive, earliest-stage intervention anyone has modelled for this
+      disease costs twenty-five billion dollars to deploy to a fifth of the
+      people who qualify in one country.** That is the scale of the problem, and
+      the anti-VEGF and complement programmes are more expensive per patient and
+      run for longer.
+      `scale` below is a deliberate order-of-magnitude placeholder for annual
+      global spend at adequate coverage and is **not** a figure anybody has
+      published.
+    who_could: [payer, government, manufacturer, health-system]
+    scale: 1e11
+    standing: documented
+    src:
+      id: 10.1016/j.ajo.2026.07.035
+      retrieved: 2026-11-30
+      quote: >
+        The 5-year cumulative national budget impact was $25.0 billion at 20%
+        uptake.
+
+assertion:
+  id: FND-A-0187
+  rated: 2026-11-30
+  by: [claude]

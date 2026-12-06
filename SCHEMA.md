@@ -719,6 +719,78 @@ science is done and nobody is carrying it.* That list is the register's most
 directly actionable output — the things a nonprofit could take off the board — and
 it is derived, so it cannot be padded by enthusiasm.
 
+## `closed` — avenues that are dead
+
+Optional. A **list** of avenues to the cure that were tried and are over.
+
+`blockers` says what stands in the way. `closed` says **what was tried, what
+ended it, and what the failure left behind** — which until now had no home at
+all. The register could record that an obstacle's *stated reason* was `refuted`
+(measles has the one example) and had no way to say *this route to the answer is
+dead, stop walking down it*.
+
+```yaml
+closed:
+  - claim: >
+      What somebody believed would work, stated as the bet it actually was.
+    date: 2025
+    ended_by: >
+      The trial, counterexample or barrier that ended it, with its numbers.
+    scope: candidate
+    standing: disputed
+    left: >
+      What survives the failure — a method, a cohort, an endpoint, a narrower
+      question. Or the word `nothing`.
+    src: {id: ..., retrieved: ..., quote: ...}
+```
+
+**`scope` is why the block earns its place.** The three widths license completely
+different conclusions:
+
+| scope | what is dead | what it says about the neighbours |
+|---|---|---|
+| `candidate` | this agent, this dose, this population | **nothing** |
+| `class` | the mechanistic class, for this indication | the class is closed |
+| `approach` | the strategy, whatever the molecule | the branch is clear |
+
+**A `candidate` closure read as a `class` closure is how a field talks itself out
+of a live avenue; a `class` closure read as a `candidate` closure is how it wastes
+a decade.** The first entry written proves the field was necessary rather than
+decorative: exenatide's phase 3 in Parkinson's was negative, and lixisenatide's
+phase 2 in the same disease was positive. One number does not close the other.
+
+**`standing` is the blockers' enum, reused.** It pays for itself twice:
+
+- **`disputed`** — the evidence that killed the avenue is itself under question.
+  Needed on day one: the trial that closed exenatide now carries a Lancet
+  Expression of Concern.
+- **`refuted`** — *this was thought dead and that was wrong.* The resurrection
+  slot, which a graveyard needs and usually does not have.
+
+**`left` is required and may be the single word `nothing`.** An avenue that left
+behind a method, a cohort or an endpoint is not the same loss as one that left
+nothing, and a reader deciding where to spend needs the difference. Making the
+field optional would let that distinction go silently unrecorded, which is the
+one thing this block exists to prevent.
+
+**Nothing is derived from `closed`, deliberately.** A graveyard that fed a score
+would become a place to park things to make a number look better. It is a record
+and only a record. The checker warns on exactly one thing — a `class` or
+`approach` closure whose `src` is not a citation — because telling a field to stop
+work on `reasoning` is the only way this block could do real harm.
+
+### The boundary against a `refuted` blocker
+
+These two look similar and are different objects, so the rule is written down.
+
+- A blocker with `standing: refuted` says **the stated reason an obstacle exists
+  is false.** Measles: the obstacle (low uptake) is entirely real and still
+  standing; what is refuted is the claim that MMR causes autism.
+- A `closed` entry says **a route to the cure is dead.** No actor, no cost, no
+  `who_could` — there is nothing to clear.
+
+A blocker is something to act on. A closed entry is something to stop acting on.
+
 ## Holes and provenance
 
 ```yaml

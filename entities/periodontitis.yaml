@@ -1,0 +1,724 @@
+slug: periodontitis
+id: FND-D-0172
+name: Periodontitis
+also: [periodontal disease, gum disease, chronic periodontitis, severe periodontitis, pyorrhoea]
+common: gum disease that dissolves the bone holding the teeth in
+mondo: unresolved
+kind: disease
+residual: false
+contested: false
+
+# THE REGISTER'S FIRST DENTAL DISEASE, AND IT ARRIVES AT ONE BILLION PEOPLE.
+# Severe periodontitis is among the most prevalent conditions on earth and
+# Nordstern has held nothing about the mouth except `noma` — which is an
+# emergency in a malnourished child — and the oral cancers. That is not a
+# judgement about importance. It is what happens when a register is assembled
+# from the diseases medicine talks about, and dentistry is somewhere else.
+#
+# **THE CENTRE OF THIS RECORD IS THAT TREATMENT ARRESTS AND DOES NOT REVERSE.**
+# Scaling, root planing and surgery remove the biofilm and the inflamed tissue
+# settles. The bone does not come back. Attachment that was lost stays lost, and
+# a tooth that was lost stays lost. So **the amount of disease a person ends up
+# with is fixed by how much destruction happened before anybody looked** — and
+# periodontitis does not hurt, which is why most of it is found late or never.
+# The window and the residue are the same fact stated twice.
+#
+# AND THE SECOND FACT IS THAT THE TREATMENT IS A BEHAVIOUR. Axelsson's thirty
+# year cohort lost between 0.4 and 1.8 teeth per person, with only 21 teeth in
+# the whole study lost to progressive periodontitis or caries — on a programme of
+# professional maintenance plus daily mechanical plaque control performed by the
+# patient. **The efficacy figure in this record is a figure about a thing people
+# do twice a day for the rest of their lives**, and the register's `efficacy`
+# axis was built for things done to patients.
+
+burden:
+  prevalence:
+    value: 1.0e9
+    units: >
+      people with **severe** periodontitis worldwide. The figure is for severe
+      disease only; adding moderate disease would roughly double it, and
+      gingivitis — which is reversible and is not this record — is close to
+      universal
+    src:
+      id: https://www.who.int/news/item/18-11-2022-who-highlights-oral-health-neglect-affecting-nearly-half-of-the-world-s-population
+      retrieved: 2026-11-24
+      quote: >
+        Severe gum disease – a major cause of total tooth loss – is estimated to
+        affect 1 billion people worldwide.
+  ylds:
+    value: 6.9e6
+    units: >
+      YLD/year, GBD 2021 — **and the uncertainty interval is 2.77 to 14.11
+      million, a fivefold range on the only burden number this disease has that
+      is comparable to anything else in the register**
+    src:
+      id: 10.1371/journal.pone.0337994
+      retrieved: 2026-11-24
+      quote: >
+        In 2021, there were 6,903.28 thousand YLDs (95% uncertainty interval
+        [UI]: 2,772.28-14,106.18 thousand) attributed to severe periodontitis
+        globally.
+  deaths:
+    value: 0.0
+    units: >
+      deaths/year directly attributed. **Not an approximation — periodontitis
+      does not appear in mortality statistics at all.** Whether it contributes
+      to deaths through the cardiovascular and diabetic associations is the
+      record's largest open question and is not counted anywhere
+    src: reasoning
+  note: >
+    **A DISEASE OF PURE DISABILITY, MEASURED BADLY, IN A SYSTEM THAT COUNTS
+    DEATHS.** Three quarters of the people affected live in low- and
+    middle-income countries, and the YLD interval spans a factor of five because
+    the underlying prevalence surveys require somebody to put a graduated probe
+    into six sites around every tooth in a representative population sample.
+    Almost nowhere does that at national scale, so the global figure is modelled
+    from the countries that do.
+    **AND THE DOWNSTREAM BURDEN IS IN SOMEBODY ELSE'S ROW.** Complete tooth loss
+    affects on the order of 350 million people and severe periodontitis is a
+    major cause of it; the disability of edentulism — chewing, speech,
+    nutrition, appearance — is counted as edentulism and not as this. The
+    register has the same decomposition problem it has with `diabetes` and
+    retinopathy, with the difference that here the downstream row is not in the
+    register either.
+
+axes:
+  mechanism: partial
+  intervention: suppressive
+  prevention: risk-reduction
+  ongoing: moderate
+  efficacy:
+    value: 0.70
+    units: >
+      fraction-of-patients in whom full guideline therapy plus indefinite
+      maintenance arrests progression and retains the dentition. **A JUDGEMENT
+      OVER THREE INCOMPATIBLE NUMBERS** — see the first hole. Pocket closure at
+      the site level is far lower, and tooth retention over decades under ideal
+      maintenance is far higher
+    src: reasoning
+  access:
+    value: 0.08
+    units: >
+      fraction-of-patients worldwide who actually receive staged periodontal
+      therapy with lifelong professional maintenance. **The lowest access figure
+      in the register that is not about a drug**, and it is low for a structural
+      reason rather than a logistical one: dentistry sits outside health
+      coverage in most of the world
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: none
+  witness: >
+    **THE DIAGNOSIS IS A RULER, WHICH IS WHY IT IS `objective`, AND THE
+    CLASSIFICATION BUILT ON THE RULER DOES NOT AGREE WITH ITSELF.**
+    Probing depth, bleeding on probing, clinical attachment level and
+    radiographic bone loss are physical measurements taken with a graduated
+    probe and an X-ray. There is no biomarker and none is needed for the
+    diagnosis: the disease is loss of attachment, and attachment is measured
+    directly. **That makes this one of the few records in the register where
+    `diagnostic: objective` means literally objective rather than
+    "there is a test".**
+    **`prognostic: partial` IS THE 2018 GRADING SYSTEM AND ITS HONESTY ABOUT
+    ITSELF.** Grade A, B and C are an explicit attempt to rate progression rate,
+    and the primary criterion is *indirect* — bone loss divided by age — because
+    nothing measures the rate directly in a patient seen once. It is better than
+    the 1999 classification it replaced, which conflated rate with age by
+    calling the fast form "early-onset", and it is a proxy.
+    **AND THE CLASSIFICATION IS UNRELIABLE IN THE HANDS THAT USE IT.** Ten
+    general dentists classifying twenty-five cases with purpose-built software
+    agreed with the reference diagnosis on the complete case definition in
+    **53.6%** of cases — stage was reliable, grade less so, extent not at all.
+    A staging system that is reproducible in a periodontology department and a
+    coin-flip in general practice is a measurement problem the register has no
+    field for, because `diagnostic` rates the existence of the test and not the
+    variance of the reader.
+    **`predictive: none` AND IT IS NOT FOR WANT OF TREATMENTS TO CHOOSE
+    BETWEEN.** Non-surgical instrumentation, repeat instrumentation, access-flap
+    surgery, regenerative procedures and adjunctive antimicrobials are all
+    available, the guideline sequences them by residual pocket depth after the
+    previous step, and **nothing identifies in advance which patient needs which
+    one.** The algorithm is: do the cheap thing, measure again in three months,
+    escalate where it did not work. That is a reasonable protocol and it is the
+    absence of a predictive test, not a substitute for one.
+
+toll:
+  severity: minor
+  permanent: true
+  what: >
+    **THE TREATMENT MAKES THE TEETH LOOK LONGER AND THAT IS NOT REVERSIBLE.**
+    Resolving inflammation shrinks swollen gingiva back onto a bone level that
+    has already fallen, so successful therapy *reveals* the recession the disease
+    caused. Patients routinely report that treatment made things worse to look
+    at, and they are describing something real. Exposed root surfaces bring
+    dentine sensitivity and a raised risk of root caries, and surgical access
+    flaps add more of both.
+    **`minor` AND `permanent: true`, WHICH IS AN UNCOMFORTABLE PAIR.** Nothing
+    is taken that the patient was using — chewing, speech and health are
+    unaffected or improved — but recession, sensitivity and root exposure do not
+    resolve, and they are the price of the thing that worked. Rated `minor`
+    because the register reserves `major` for function lost, and recorded as
+    permanent because it is.
+  incidence:
+    value: 0.60
+    units: >
+      fraction-of-treated-patients left with visible recession, exposed root
+      surface or dentine sensitivity. **Expected rather than adverse** in anyone
+      instrumented for deep pockets, which is why it is high; patients treated
+      at an early stage with shallow pockets largely escape it
+    src: reasoning
+
+residue:
+  # `major` AND THE WHOLE RECORD TURNS ON IT. Periodontal therapy is
+  # anti-inflammatory and antimicrobial; it is not regenerative. Alveolar bone
+  # and periodontal attachment that were destroyed before treatment began do not
+  # return — regenerative procedures work in particular defect geometries and
+  # are not a general answer — and extracted teeth are replaced by prosthetics
+  # rather than restored. A patient whose periodontitis is successfully treated
+  # keeps a reduced but healthy periodontium for life, which is the field's own
+  # phrase and is an accurate description of a permanent deficit.
+  severity: major
+  permanent: true
+  what: >
+    **A REDUCED BUT HEALTHY PERIODONTIUM IS THE GOOD OUTCOME, AND IT IS A
+    PERMANENT DEFICIT.** Successful treatment arrests the destruction at whatever
+    level it had reached. The attachment does not grow back, the bone does not
+    fill in, and the teeth that were lost stay lost — replaced, if the patient
+    can pay, by bridges, dentures or implants, none of which is the tooth.
+    **So the residue is a function of the delay**, which is what the `window`
+    says, and the reason this record's window and residue are the same
+    observation: there is no point at which the damage becomes recoverable, so
+    every month of undiagnosed disease is converted directly into permanent
+    deficit.
+    **AND THE RESIDUE KEEPS A PERSON IN TREATMENT FOREVER.** A reduced
+    periodontium is more vulnerable than an intact one, which is why maintenance
+    is indefinite rather than a course. The register's `suppressive` rating is
+    usually a statement about a drug that must keep being taken; here it is a
+    statement about a person who must keep being seen.
+  incidence:
+    value: 0.70
+    units: >
+      fraction-of-treated-patients left with permanent attachment loss. **It is
+      effectively everybody who had the disease**, since the diagnosis requires
+      attachment loss to have occurred; the figure is below 1.0 only to reflect
+      the earliest-stage cases in whom the loss is small enough to be
+      clinically unimportant
+    src: reasoning
+
+window:
+  what: >
+    **THE WINDOW IS BEFORE THE BONE GOES, AND THE DISEASE IS SILENT WHILE IT IS
+    OPEN.** Periodontitis is painless through most of its course. It does not
+    ache, it rarely swells dramatically, and the bleeding it causes is widely
+    read by patients as evidence of brushing too hard. By the time a tooth is
+    loose or a gap has opened, the bone that held it has gone and no treatment
+    returns it.
+    **SO THIS IS THE REGISTER'S CLEAREST CASE OF A WINDOW CLOSED BY ABSENCE OF
+    LOOKING RATHER THAN BY BIOLOGY**, and in that it is the same shape as
+    `eosinophilic-oesophagitis`, whose stricture risk rises with diagnostic
+    delay. The difference is that EoE's patients present with symptoms and are
+    misattributed; **these patients have nothing to present with.** The only
+    thing that opens the window is a routine examination by somebody holding a
+    probe — which is to say, the window is held open by a health system
+    behaviour and not by a clinical decision.
+    **AND IT IS WIDE.** The disease takes decades. A person examined at thirty
+    and treated has a different mouth at seventy from one first examined at
+    fifty-five. That is an enormous amount of time in which a cheap, objective,
+    low-technology measurement would have changed the outcome, and the register
+    should read the `caught_in_time` figure as a statement about dental coverage
+    rather than about the disease.
+  closes_on: >
+    the loss of alveolar bone and periodontal attachment, which does not return —
+    treatment arrests the destruction at the level it has reached, so the window
+    closes continuously and never slams
+  caught_in_time:
+    value: 0.20
+    units: >
+      fraction-of-cases reached before clinically significant attachment loss.
+      **A judgement, and the weakest number in the record.** It follows from
+      severe disease being most prevalent where routine dental examination is
+      least available, and from the disease being asymptomatic until it is not
+    src: reasoning
+
+strata:
+  # THE STRATA ARE THE CLEANEST NATURAL HISTORY EVER RECORDED FOR THIS DISEASE
+  # AND THEY COME FROM A POPULATION THAT NOBODY COULD ASSEMBLE TODAY. 480 male
+  # tea plantation workers in Sri Lanka, examined six times between 1970 and
+  # 1985, with no exposure to any dental prevention or treatment and — because
+  # the population was virtually caries-free — every missing tooth attributable
+  # to periodontitis. It is the experiment the field could never run on purpose,
+  # and the fractions below are its result rather than a global estimate.
+  - name: rapid progression
+    fraction:
+      value: 0.08
+      units: fraction-of-people-with-periodontitis (Löe's RP group)
+      src:
+        id: 10.1111/j.1600-051x.1986.tb01487.x
+        retrieved: 2026-11-24
+        quote: >
+          Natural history of periodontal disease in man. Rapid, moderate and no
+          loss of attachment in Sri Lankan laborers 14 to 46 years of age.
+    intervention: suppressive
+    efficacy:
+      value: 0.40
+      units: fraction-of-stratum arrested with teeth retained
+      src: reasoning
+    toll: minor
+    what: >
+      **THE DISEASE, AND IT IS A TWELFTH OF THE PEOPLE WHO HAVE IT.** Roughly 9 mm
+      of mean attachment loss by age 35, tooth loss beginning at 20 and
+      continuing for the next twenty-five years. This is the group that loses its
+      dentition, the group the specialist clinics see, and **the group that
+      nothing identifies in advance.** Rated `0.40` because these are today's
+      stage III and IV grade C patients, in whom deep pockets close after
+      instrumentation in roughly a quarter of sites and the guideline's own
+      endpoints are acknowledged to be unreachable in some teeth.
+  - name: moderate progression
+    fraction:
+      value: 0.81
+      units: fraction-of-people-with-periodontitis (Löe's MP group)
+      src:
+        id: 10.1111/j.1600-051x.1986.tb01487.x
+        retrieved: 2026-11-24
+        quote: >
+          Natural history of periodontal disease in man. Rapid, moderate and no
+          loss of attachment in Sri Lankan laborers 14 to 46 years of age.
+    intervention: suppressive
+    efficacy:
+      value: 0.80
+      units: fraction-of-stratum arrested with teeth retained
+      src: reasoning
+    toll: minor
+    what: >
+      **FOUR MILLIMETRES BY THIRTY-FIVE, WITH NO CARE AT ALL.** The large middle
+      group, in whom the disease progresses slowly enough that ordinary dental
+      attendance arrests it comfortably and most teeth survive a normal
+      lifespan. **This is the stratum that makes the population figures look
+      manageable and it is not where the burden is.**
+  - name: no progression beyond gingivitis
+    fraction:
+      value: 0.11
+      units: fraction-of-people-with-periodontitis (Löe's NP group)
+      src:
+        id: 10.1111/j.1600-051x.1986.tb01487.x
+        retrieved: 2026-11-24
+        quote: >
+          Natural history of periodontal disease in man. Rapid, moderate and no
+          loss of attachment in Sri Lankan laborers 14 to 46 years of age.
+    intervention: none
+    efficacy:
+      value: 0.0
+      units: fraction-of-stratum needing anything
+      src: reasoning
+    toll: none
+    what: >
+      **UNDER A MILLIMETRE OF ATTACHMENT LOSS BY THIRTY-FIVE, HAVING NEVER
+      BRUSHED THEIR TEETH OR SEEN A DENTIST.** One in nine of this cohort had
+      gingivitis and heavy calculus for fifteen years and did not develop
+      periodontitis. `intervention: none` here means *nothing is required*, and
+      it is the opposite of what the same value means in `prion-disease` or
+      `rabies`.
+      **THIS STRATUM IS THE WHOLE ARGUMENT OF THE RECORD.** Given the same
+      bacteria, the same calculus and the same complete absence of care, a tenth
+      of people do not get the disease and a twelfth lose their teeth to it. The
+      biofilm is necessary and it is nowhere near sufficient, and what accounts
+      for the difference is unknown.
+
+moved:
+  - date: 1986
+    axis: mechanism
+    from: partial
+    to: partial
+    why: >
+      **A NULL MOVE ON THE RATING AND THE MOST IMPORTANT FINDING IN THE FIELD.**
+      Before Löe's Sri Lanka cohort, periodontitis was understood as the
+      universal consequence of accumulated plaque, progressing in everybody at a
+      rate set by how dirty their teeth were — which is why the 1999
+      classification still called the aggressive form "early-onset", attributing
+      a rate difference to age.
+      Six examinations over fifteen years of 480 men with no dental care at all
+      produced three groups instead of one: **8% rapid, 81% moderate, 11% who
+      never progressed past gingivitis.** Same bacteria, same calculus, same
+      nothing done about it, opposite outcomes.
+      **The rating does not move because one incomplete account replaced
+      another.** What causes the destruction became clearer and what determines
+      who suffers it became an explicit unknown, which is worse than the
+      confident wrong answer it displaced and is the reason this record rates
+      `partial` rather than `established` forty years later.
+    src:
+      id: 10.1111/j.1600-051x.1986.tb01487.x
+      retrieved: 2026-11-24
+      quote: >
+        This paper describes the initiation, rate of progress of periodontal
+        disease and consequent tooth loss in a population never exposed to any
+        programs or incidents relative to prevention and treatment of dental
+        diseases. The group consisted of 480 male laborers at two tea
+        plantations in Sri Lanka.
+  - date: 2018
+    axis: measurement
+    from: partial
+    to: objective
+    why: >
+      **THE DIAGNOSIS GOT A CASE DEFINITION, WHICH IT HAD NOT PREVIOUSLY HAD.**
+      The 2017 World Workshop replaced the 1999 classification with staging by
+      severity and complexity, and grading by progression rate. Its stated
+      design goal was a system that *"can be adapted as new evidence emerges"*,
+      and its concrete achievement was separating *how bad it is* from *how fast
+      it is going* — two things the previous scheme ran together.
+      **Recorded as a measurement move and not a prognostic one**, because grade
+      is the part that has not delivered: it estimates rate from bone loss over
+      age because nothing measures rate in a patient seen once, and `prognostic`
+      stays `partial` for that reason.
+    src:
+      id: 10.1002/jper.18-0006
+      retrieved: 2026-11-24
+      quote: >
+        Stage I to IV of periodontitis is defined based on severity (primarily
+        periodontal breakdown with reference to root length and
+        periodontitis-associated tooth loss), complexity of management (pocket
+        depth, infrabony defects, furcation involvement, tooth hypermobility,
+        masticatory dysfunction) and additionally described as extent (localized
+        or generalized).
+  - date: 2022
+    axis: intervention
+    from: suppressive
+    to: suppressive
+    why: >
+      **TREATING THE MOUTH LOWERS HbA1c, AND THIS IS THE ONE PLACE A SYSTEMIC
+      CLAIM ABOUT PERIODONTITIS HAS BEEN TESTED BY INTERVENTION RATHER THAN
+      OBSERVED.** The Cochrane update doubled its included studies to 35 trials
+      and 3,249 participants and changed its own conclusion: moderate-certainty
+      evidence of an absolute HbA1c reduction of **0.43% at three to four
+      months**, holding at 0.30% at six months.
+      For scale, that is in the range of adding an oral glucose-lowering agent,
+      achieved by cleaning below the gumline.
+      **A null move on the ladder and a real one on what the ladder is worth.**
+      The treatment did not become curative; it became a treatment for something
+      other than teeth. **Every other systemic association this disease
+      carries — cardiovascular disease, adverse pregnancy outcome, rheumatoid
+      arthritis — remains association, and this result is the reason not to
+      dismiss them.**
+    src:
+      id: 10.1002/14651858.CD004714.pub4
+      retrieved: 2026-11-24
+      quote: >
+        We now have moderate-certainty evidence that periodontal treatment using
+        subgingival instrumentation improves glycaemic control in people with
+        both periodontitis and diabetes by a clinically significant amount when
+        compared to no treatment or usual care.
+
+witness:
+  mechanism: >
+    **WHAT IS ESTABLISHED IS THAT THE PATIENT DOES THE DAMAGE.** The destruction
+    of bone and attachment in periodontitis is not bacterial digestion of tissue;
+    it is the host's own inflammatory response — cytokines, RANKL-driven
+    osteoclast activity and matrix metalloproteinases — provoked and sustained by
+    a subgingival biofilm it cannot clear. That inversion is the field's central
+    insight and it is solid: the bacteria are necessary and the immune system is
+    the effector.
+    **WHAT IS ESTABLISHED SECOND IS THAT THE BIOFILM IS A COMMUNITY AND NOT A
+    PATHOGEN.** The specific-plaque era looked for the causative organism and did
+    not find one. The current account is polymicrobial synergy and dysbiosis, in
+    which a keystone species — *Porphyromonas gingivalis* above all — reorganises
+    the community toward a pathogenic state while remaining a small fraction of
+    it. **That is a framework with good supporting data and it has never been
+    tested the way a causal claim should be, because nobody can remove one
+    species from a living community and watch what happens.**
+    **WHAT IS NOT ESTABLISHED IS WHY THIS PERSON.** Smoking and diabetes are
+    strong, replicated, dose-dependent risk factors and they do not account for
+    Löe's three groups. Heritability estimates are substantial and no variant
+    explains much. **The register rates `partial` for exactly the reason the
+    1986 study is recorded as a null move: the effector chain is understood and
+    the determinant of severity is not.**
+  intervention: >
+    **MECHANICAL REMOVAL, IN STEPS, FOREVER — AND IT WORKS BETTER THAN ITS
+    REPUTATION.** Step 1 is oral hygiene instruction, risk-factor control and
+    professional plaque removal. Step 2 is subgingival instrumentation. Step 3
+    is repeat instrumentation or surgical access for pockets that did not close.
+    Step 4 is indefinite supportive care at intervals set by risk. The stated
+    endpoint is pocket closure — probing depth ≤4 mm with no bleeding on
+    probing — and the guideline concedes that these endpoints *"may not be
+    achievable in all teeth in severe Stage III periodontitis patients."*
+    **THE SITE-LEVEL NUMBERS ARE MODEST AND THE PATIENT-LEVEL NUMBERS ARE
+    GOOD, AND BOTH ARE TRUE.** Pooled across 27 prospective studies,
+    non-surgical therapy moved sites deeper than 5 mm from 28.2% to 11.7% and
+    left a mean of **14.1 residual pockets ≥5 mm per patient**; roughly 62% of
+    4–5 mm pockets close and only about 26% of pockets ≥6 mm do. Against that,
+    Axelsson's thirty-year maintenance cohort lost 0.4 to 1.8 teeth per person,
+    with twenty-one teeth lost to progressive periodontitis or caries across the
+    whole study.
+    **RECONCILING THOSE IS THE WHOLE JUDGEMENT IN THIS RECORD.** Residual
+    pockets are not the same as lost teeth: a reduced periodontium under
+    surveillance is stable for decades. `suppressive` is met in the register's
+    own terms — near-normal function, indefinitely, on treatment, with relapse
+    if it stops — and the relapse is well documented, because the moment
+    maintenance lapses the biofilm and the destruction return.
+  prevention: >
+    **`risk-reduction`, AND THE REGISTER SHOULD NOT RATE IT HIGHER DESPITE
+    TOOTHBRUSHING BEING THE MOST SUCCESSFUL PUBLIC HEALTH BEHAVIOUR IN
+    HISTORY.** Daily mechanical plaque control prevents gingivitis, and
+    gingivitis precedes periodontitis, so the chain looks like prophylaxis.
+    It is not one, and Löe's cohort is why: 8% of men who had never brushed
+    their teeth lost their dentition and 11% of the same men did not get the
+    disease at all. **Hygiene changes the odds; it does not determine the
+    outcome.**
+    Smoking is the dominant modifiable risk factor and cessation reduces risk
+    and improves treatment response. Glycaemic control matters and the arrow
+    runs both ways, which the 2022 Cochrane result establishes from the dental
+    side. **What does not exist is anything that prevents periodontitis in the
+    susceptible** — no vaccine, no host-modulating prophylaxis, nothing aimed at
+    the 8%, in part because nobody can identify them until the bone is gone.
+  ongoing: >
+    `moderate`. A large, well-organised academic field with its own journals,
+    guidelines and classification machinery, which is nonetheless small relative
+    to the burden and structurally separated from the rest of biomedical
+    research by the same division that keeps dentistry out of health coverage.
+    Active lines: host modulation, regeneration of the periodontal attachment,
+    the systemic associations, and selective antimicrobial approaches aimed at
+    the community rather than at sterilising it.
+    **The honest summary is that the research effort is proportionate to
+    dentistry's budget rather than to a billion people**, and that the most
+    consequential paper in the field is forty years old and was an observation
+    rather than an experiment.
+
+holes:
+  - >
+    **`efficacy: 0.70` AVERAGES THREE NUMBERS THAT MEASURE DIFFERENT THINGS, AND
+    THE REGISTER HAS ONE AXIS.** Pocket closure at the site level is roughly
+    26–62% depending on depth. Patients reaching the guideline's stated endpoint
+    at every site are a minority. Tooth retention over thirty years under ideal
+    maintenance is near-total. **These are not degrees of the same success; they
+    are three different definitions of what the treatment is for**, and the
+    field uses the first for trials, the second for guidelines and the third for
+    patients. A second instance of the problem `peripheral-nerve-injury` raised
+    about sensory and motor recovery.
+  - >
+    **THE STRATA ARE 480 SRI LANKAN MALE TEA PLANTATION WORKERS, EXAMINED
+    BETWEEN 1970 AND 1985.** They are the best natural history this disease has
+    and they are a single-sex, single-occupation, single-cohort,
+    virtually-caries-free population that no ethics committee would permit
+    anybody to assemble now. **The fractions 8/81/11 are a result, not a global
+    estimate**, and applying them to a billion people in 2026 is an
+    extrapolation the record makes with its eyes open.
+  - >
+    **`deaths: 0.0` AND A YLD FIGURE WITH A FIVEFOLD UNCERTAINTY INTERVAL.** In
+    any mortality-weighted ranking this record is invisible; in a YLD-weighted
+    ranking it is present with an error bar that spans 2.77 to 14.11 million.
+    **That is the third record in a week whose conclusion was limited by burden
+    measurement rather than by biology** — the gene-editing pass could not weigh
+    a modality because the records it helps lack burden figures, and
+    `eosinophilic-oesophagitis` has no YLD at all. The pattern now deserves its
+    own gaps.md entry rather than three separate mentions.
+  - >
+    **THE SYSTEMIC ASSOCIATIONS ARE EITHER MOST OF THIS DISEASE'S BURDEN OR NONE
+    OF IT, AND ONE TRIAL SET POINTS IN ONE DIRECTION.** The Cochrane HbA1c result
+    is interventional, replicated across 35 trials and moderate-certainty.
+    Cardiovascular disease, adverse pregnancy outcomes and rheumatoid arthritis
+    are associations with plausible mechanisms and no comparable interventional
+    evidence. If they are causal, this record's burden is understated by an
+    unknown and possibly large factor; if they are confounded by smoking,
+    deprivation and diabetes, it is not. **The register cannot hold "this
+    disease's burden may be mostly in other rows" and that is what this record
+    needs to say.**
+  - >
+    **TWO OBSTACLES WERE DELIBERATELY NOT TAGGED AND THE REASONS DIFFER.**
+    `tissue-repair` (FND-O-0002) is a genuine fit — the residue here is destroyed
+    bone and attachment that does not return, which is that obstacle's exact
+    subject — and it is left for Jeremy because it is a rating decision.
+    `microbiome-control` (FND-O-0018) is also a genuine fit and was left for a
+    second reason: **it was under discussion in the same session this record was
+    written**, and tagging it here would have been this record supplying a
+    citation to an argument made an hour earlier.
+  - >
+    **`access: 0.08` IS MINE AND THE SOURCE SUPPORTS THE DIRECTION, NOT THE
+    MAGNITUDE.** WHO states that *"Only a small percentage of the global
+    population is covered by essential oral health services"* and that oral care
+    *"requires high out-of-pocket expenditures"*, with three in four affected
+    people in low- and middle-income countries. **None of that is a number.** The
+    figure also conflates two different failures — no dentist, and a dentist
+    whose work is not covered — which the register cannot separate.
+  - >
+    **THE TREATMENT IS PARTLY A BEHAVIOUR AND THE REGISTER HAS NO WAY TO SAY
+    SO.** Axelsson's result is inseparable from patients performing mechanical
+    plaque control daily for thirty years in a single private practice with
+    scheduled recall. `efficacy` was designed for interventions done to a
+    patient, `access` for whether they can obtain one, and `adherence` is a
+    blocker kind rather than an axis. **A disease whose principal therapy is an
+    action the patient takes twice a day does not fit the schema**, and the 0.70
+    silently includes an adherence assumption that no other record in the
+    corpus has to make.
+  - >
+    **`diagnostic: objective` HIDES A READER-VARIANCE PROBLEM.** The measurement
+    is a ruler and the classification built on it was reproduced correctly by
+    general dentists in 53.6% of cases. The register rates whether a test
+    exists; it has no field for whether the people using it agree. This is
+    `ki67-measures-what`'s complaint from the opposite end — there the number is
+    reliable and its meaning is unclear; here the meaning is clear and the
+    number depends on who takes it.
+  - >
+    **NO MONDO IDENTIFIER WAS ASSIGNED.** Left `unresolved` rather than guessed.
+    `mondo_sync.py` should resolve it, and the choice matters in the way
+    `prion-disease`'s did: there are distinct Mondo terms for periodontitis,
+    chronic periodontitis and aggressive periodontitis, and this record is the
+    family.
+
+blockers:
+  - kind: knowledge
+    obstacles: [who-progresses]
+    blocks: knowing which patient will lose their teeth, before they lose them
+    what: >
+      **A TWELFTH OF PEOPLE WITH THIS DISEASE LOSE THEIR DENTITION AND NOTHING
+      SAYS WHICH TWELFTH.** Löe's cohort is the cleanest statement of the problem
+      anywhere in the register: identical exposure, no care, three outcomes, and
+      forty years later the determinant is still unknown. Smoking and diabetes
+      are real and insufficient. Heritability is substantial and unlocalised.
+      **The clinical consequence is specific and expensive.** Because severity
+      cannot be predicted, the 2018 grading system estimates progression rate
+      from bone loss divided by age — which is to say it infers the rate from
+      the damage already done. **A patient is assigned to the fast group by
+      having already been fast.** Every preventive decision in this disease is
+      therefore made retrospectively, and the 8% are identified at the point
+      where the thing worth preventing has happened.
+      **Tagged `who-progresses`, which is this record's single obstacle tag and
+      should be reviewed rather than inherited.** The fit is unusually exact —
+      that obstacle's own text asks about *"a shared insult and a divergent
+      outcome, with the divergence unexplained and unpredicted"*, and this is
+      that sentence with a probe in it. Everything else here carries
+      `obstacles: []`.
+    who_could: [academic, nonprofit, philanthropy, government]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: diagnosis
+    obstacles: []
+    blocks: finding a painless disease before it has taken the bone
+    what: >
+      **THE TEST IS A METAL STICK, COSTS NOTHING, AND IS NOT PERFORMED ON MOST OF
+      THE WORLD.** Periodontal examination requires a graduated probe and a few
+      minutes per patient. There is no reagent, no cold chain, no instrument to
+      maintain and no laboratory. **This is the cheapest diagnostic in the
+      register and the access figure is 0.08.**
+      The disease gives the patient no reason to seek it out. It does not hurt,
+      and the bleeding it causes is widely interpreted as a brushing fault. By
+      the time a symptom exists — mobility, drifting, a gap, an abscess — the
+      bone is gone and the treatment that follows arrests rather than repairs.
+      **And where examination does happen, the classification does not reproduce
+      reliably.** Ten general dentists using purpose-built software agreed with
+      a reference case definition on the complete classification in **53.6%** of
+      cases; stage was substantial, grade weaker, extent not reliable in any
+      pairwise comparison. **So the diagnostic blocker here is not a missing
+      test. It is nobody looking, and inconsistent reading when they do** —
+      which makes it the opposite of most entries under this kind.
+    who_could: [health-system, government, academic, patient-org]
+    scale: 1.0e10
+    standing: documented
+    src: recall
+
+  - kind: policy
+    obstacles: []
+    blocks: a billion people, by putting the mouth outside the health system
+    what: >
+      **DENTISTRY IS NOT IN HEALTH COVERAGE, AND THAT IS A DECISION RATHER THAN A
+      CONSTRAINT.** WHO states that *"Only a small percentage of the global
+      population is covered by essential oral health services"* and that oral
+      health care *"requires high out-of-pocket expenditures."* In the United
+      States, Medicare has historically excluded routine dental care; in most
+      universal systems dental provision is partial, means-tested or absent;
+      almost nowhere is periodontal maintenance funded as chronic disease care.
+      **The clinical absurdity is sharp.** This disease has an objective test
+      costing almost nothing, a staged treatment that works, and a measurable
+      effect on glycaemic control in diabetes — and the person who needs it pays
+      for it themselves, if they can, in a building separate from the one that
+      manages their diabetes. **Nordstern has no other record where the
+      intervention is this cheap, this effective and this systematically
+      unfunded.**
+      **Recorded as `policy` rather than `cost` because the price is not the
+      obstacle; the category is.** A periodontal maintenance appointment is
+      cheaper than most of what the same health system funds without argument.
+      It is unfunded because teeth were historically a separate profession, and
+      the separation outlived its reason.
+    who_could: [government, payer, legislator, health-system, patient-org]
+    scale: 5.0e10
+    standing: documented
+    src: recall
+
+  - kind: adherence
+    obstacles: []
+    blocks: a therapy that only works if the patient performs it twice a day for life
+    what: >
+      **THE REGISTER'S PUREST ADHERENCE BLOCKER, BECAUSE THE PATIENT IS NOT
+      TAKING THE TREATMENT — THEY ARE ADMINISTERING IT.** Daily interdental and
+      sulcular plaque control is the intervention, not an adjunct to it.
+      Professional instrumentation removes what has accumulated; whether it
+      re-accumulates is decided at home, every day, for the rest of the
+      patient's life. Axelsson's thirty-year result — 0.4 to 1.8 teeth lost per
+      person, twenty-one teeth lost to disease across the entire study — is a
+      measurement of what the treatment achieves **when that behaviour is
+      sustained with scheduled professional recall in a single private
+      practice.**
+      **The supportive-care half is an adherence problem of a second kind.**
+      Maintenance intervals of three to six months, indefinitely, for an
+      asymptomatic condition, paid out of pocket. Attendance decays, and
+      recurrence follows attendance rather than biology.
+      **This is why `efficacy: 0.70` is doing something no other efficacy figure
+      in the register does**: it embeds an assumption about sustained patient
+      behaviour over decades, and the published figure it rests on comes from the
+      most favourable setting anybody has reported.
+    who_could: [health-system, academic, software, patient-org]
+    scale: 1.0e9
+    standing: documented
+    src: recall
+
+  - kind: cost
+    obstacles: []
+    blocks: the people with the most disease paying the most for the least care
+    what: >
+      **THREE IN FOUR AFFECTED PEOPLE ARE IN LOW- AND MIDDLE-INCOME COUNTRIES
+      AND THE CARE IS BOUGHT PRIVATELY.** Staged periodontal therapy is
+      labour-intensive by construction — hours of chairside time per patient
+      across multiple visits, then indefinite recall — so its cost scales with
+      skilled clinical time and cannot be driven down by manufacturing the way a
+      drug's can.
+      **The cost structure is the reason the modality cannot be scaled the way a
+      vaccine is**, and it interacts with the policy blocker: where it is not
+      covered, the population that most needs it is precisely the population
+      least able to buy hours of professional time. **The result is an inverse
+      care gradient steeper than almost anything else in the register**, on a
+      disease where the diagnostic step is nearly free.
+    who_could: [payer, government, health-system, manufacturer]
+    scale: 1.0e11
+    standing: documented
+    src: recall
+
+  - kind: logistics
+    obstacles: []
+    blocks: there being nobody holding a probe
+    what: >
+      **THE WORKFORCE IS WHERE THE DISEASE ISN'T.** Dentists and hygienists are
+      concentrated in high-income urban settings, trained in long programmes and
+      distributed by private-practice economics rather than by need. Periodontal
+      maintenance is delivered by hygienists in the systems that have them and
+      by nobody in the systems that do not.
+      **What makes this a logistics blocker rather than a cost one is that the
+      task is delegable and largely undelegated.** Probing, scaling and hygiene
+      instruction do not require a dentist, and task-shifting to trained
+      auxiliaries is the standard answer in every other area of primary care
+      with this shape. **A record whose diagnosis is a ruler and whose therapy is
+      mechanical should be the easiest thing in the register to push down the
+      workforce pyramid**, and the barrier is professional scope rather than
+      capability.
+      **`documented` FOR THE MALDISTRIBUTION AND NOT FOR THE REMEDY.** That the
+      workforce sits away from the burden is not in dispute. That task-shifting
+      would fix it is contested by the professions whose scope it would change,
+      and this record is not the place that settles it.
+    who_could: [health-system, government, academic, nonprofit]
+    scale: 2.0e10
+    standing: documented
+    src: reasoning
+
+assertion:
+  id: FND-A-0173
+  rated: 2026-11-24
+  by: [claude, jeremy]

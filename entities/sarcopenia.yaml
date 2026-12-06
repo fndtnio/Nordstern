@@ -1,0 +1,440 @@
+slug: sarcopenia
+id: FND-D-0156
+name: sarcopenia
+also: [age-related muscle loss, age-related sarcopenia, sarcopenic muscle wasting, low muscle strength and mass of ageing]
+kind: disease
+common: muscle loss of ageing
+mondo: unresolved
+residual: false
+contested: true
+
+# THE REGISTER'S FIRST RECORD OF AN AGEING PROCESS THAT BECAME A DISEASE BY
+# COMMITTEE, AND IT IS THE CLEANEST TEST OF WHAT "DISEASE" MEANS HERE.
+#
+# `contested: true` — not because anyone doubts that old people lose muscle, but
+# because the entity's BOUNDARY is the whole dispute. Two things make that
+# concrete and both are checkable:
+#
+#   1. On 1 October 2016 it was assigned ICD-10-CM M62.84 and became billable.
+#      Nothing changed in anybody's muscle.
+#   2. MONDO HAS NO TERM FOR IT. Checked 2026-11-10 against OLS: zero hits in
+#      Mondo, while SNOMED, EFO (EFO:1000653), MeSH (D055948) and NCIT
+#      (C186726) all carry one. A disease ontology that merges DOID, OMIM,
+#      Orphanet, NCIt and ICD still does not list a thing ICD coded ten years
+#      ago. `mondo: unresolved`, and the absence is the record's own argument.
+#
+# Second record in two days where the borrowed-identifier policy meets an
+# ontology that carves differently; `non-typhoidal-salmonellosis` was the first.
+# Two instances is this corpus's usual bar.
+
+burden:
+  prevalence:
+    value: 1.0e8
+    units: >
+      people worldwide, order of magnitude and **set by a cut-off rather than by
+      biology**. Published prevalence runs 10-27% of older adults depending on
+      the criteria used
+    src: reasoning
+  note: >
+    **THE PREVALENCE IS A PROPERTY OF THE DEFINITION AND THERE IS A CONTROLLED
+    EXPERIMENT PROVING IT.** Applied to the same Danish cohort, the original
+    EWGSOP criteria gave a male prevalence of **31.9%** and the revised EWGSOP2
+    criteria gave **12.0%** — the same men, the same muscles, the same day. The
+    handgrip cut-off moved from 30 kg to 27 kg and two-thirds of the disease
+    disappeared.
+    No other record in this register can state its burden and its definition as
+    the same sentence this plainly. `osteoporosis` comes closest with its T-score
+    and does not have a natural experiment attached.
+
+axes:
+  mechanism: partial
+  intervention: disease-modifying
+  prevention: risk-reduction
+  ongoing: high
+  efficacy:
+    value: 0.70
+    units: >
+      fraction-of-patients achieving a clinically meaningful gain in strength and
+      physical performance on supervised progressive resistance training. **High,
+      and it is the one number in this record that is not contested** — the
+      intervention works, in the old, in the frail, and quickly
+    src: reasoning
+  access:
+    value: 0.15
+    units: >
+      fraction-of-patients. **The most effective intervention in this record
+      costs nothing and almost nobody receives it.** Supervised, progressive,
+      sustained resistance training for sarcopenic elders is not a service most
+      health systems provide, is not reimbursed as a treatment in most of them,
+      and is not what a person is offered after the fall that led to the
+      diagnosis
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: none
+  witness: >
+    **The instruments are objective and the thresholds are conventions**, and
+    conflating those two is how this entity gets argued about. A handgrip
+    dynamometer and a DXA scan return real numbers; EWGSOP2 made low **strength**
+    the primary criterion rather than low mass — a substantive correction, since
+    strength predicts outcomes better than mass does — and set grip cut-offs at
+    27 kg for men and 16 kg for women, against EWGSOP's 30 and 20.
+    **Different consensus groups use the same variables and different lines.**
+    EWGSOP2 and AWGS2 measure the same things and disagree on where disease
+    begins, and a Swedish study found prevalence depended more on the cut-off
+    than on which definition was used. The measurement is good. The
+    **diagnosis** is a committee's decision about a continuous variable, which is
+    what `contested: true` is recording.
+    `prognostic: partial` is genuinely earned: grip strength is among the better
+    population-level predictors of mortality and disability there is, and it is
+    markedly less informative about any individual.
+    `predictive: none` is the clinically expensive one. **Resistance-training
+    non-response is well described and nothing predicts it**, so an older person
+    is enrolled in a demanding programme with no way to know in advance whether
+    they are one of the people it will not help.
+
+strata:
+  - name: primary (age-related)
+    fraction:
+      value: 0.75
+      units: fraction-of-patients
+      src: reasoning
+    intervention: disease-modifying
+    efficacy:
+      value: 0.70
+      units: fraction-of-stratum (meaningful gain in strength and performance)
+      src: reasoning
+    toll: none
+    what: >
+      Muscle lost on the ordinary trajectory of ageing, with no second cause.
+      Training works and the decline continues underneath it.
+
+  - name: secondary (disease-, inactivity- or drug-associated)
+    fraction:
+      value: 0.25
+      units: fraction-of-patients
+      src: reasoning
+    intervention: disease-modifying
+    efficacy:
+      value: 0.60
+      units: fraction-of-stratum
+      src: reasoning
+    toll: none
+    what: >
+      Cancer, organ failure, prolonged bed rest, malnutrition — and newly, and
+      at a scale nobody has counted, **drug-associated loss during GLP-1 weight
+      reduction.** This stratum matters because a large part of it is
+      **iatrogenic and therefore preventable by changing the prescription**,
+      which makes its capability different from the primary stratum's even
+      though the axes read the same.
+      The fractions here are reasoning and are the softest numbers in the record.
+
+toll:
+  severity: none
+  permanent: true
+  what: >
+    **The best intervention takes nothing permanent, and recording that honestly
+    is part of the record's argument.** Supervised progressive resistance
+    training carries a small risk of musculoskeletal injury and that is the whole
+    of it. There is no approved drug for sarcopenia, so there is no drug toll to
+    report — which is unusual in this register and is a fact about the field
+    rather than about the disease.
+  incidence:
+    value: 0.0
+    units: fraction-of-treated (permanent harm attributable to therapy)
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **Motor units lost to denervation do not come back.** Training makes the
+    surviving fibres larger and the surviving units fire better, and that is
+    where most of the strength gain comes from; it does not reinnervate what has
+    already dropped out. So a person trained at eighty recovers function without
+    recovering the structure, and the ceiling is set by how much was lost before
+    anyone looked.
+    The other half is what happened while the diagnosis was being missed: the
+    fall, the fracture, the hospital admission, and the loss of independence that
+    frequently does not reverse even when strength does.
+  incidence:
+    value: 0.2
+    units: fraction-of-treated (function not restored to pre-decline baseline)
+    src: reasoning
+
+window:
+  what: >
+    **The trajectory is largely set before the disease is diagnosable.** Peak
+    muscle mass is reached in early adulthood and the whole of the rest is
+    decline from it, so the most effective moment to act is decades before any
+    criterion is met — and at that moment there is no patient, no diagnosis and
+    nothing to bill.
+    At the other end, the window is clinical: sarcopenia is usually found after
+    a fall, and by then the person is deconditioned by the admission that
+    followed. Training an eighty-five-year-old works and recovers less than
+    training the same person at seventy would have.
+  closes_on: cumulative motor unit loss; the fall and admission that usually prompt the diagnosis
+  caught_in_time:
+    value: 0.15
+    units: >
+      fraction-of-patients identified before a fall or a hospital admission. A
+      soft estimate and probably generous — screening is not routine anywhere
+    src: reasoning
+
+moved:
+  - date: 1990
+    axis: intervention
+    from: none
+    to: disease-modifying
+    why: >
+      **TEN FRAIL NURSING-HOME RESIDENTS, MEAN AGE NINETY, LIFTED WEIGHTS FOR
+      EIGHT WEEKS.** Fiatarone and colleagues reported strength gains averaging
+      **174% (±31%)** in the nine who completed, midthigh muscle area up 9.0%,
+      and tandem gait speed up 48%; two subjects who needed canes at baseline
+      stopped needing them. A larger randomised trial in 100 nursing-home
+      residents followed and found mean strength gains of 113%.
+      **This is the single largest effect size in this record and it is not a
+      product.** It overturned a belief that muscle in the very old was
+      unresponsive, and it remains the best treatment available thirty-six years
+      later.
+      **Note what the `how` vocabulary does with it.** `moved-how.json` has
+      eleven values and none of them is *a prescribed behaviour*: `molecule` is
+      wrong, `hardware` is wrong, `iteration` implies a tool used better and
+      there was no tool. Second instance after `botulism`'s ventilator of the
+      corpus wanting a value it does not have.
+    src:
+      id: https://pubmed.ncbi.nlm.nih.gov/2342214/
+      retrieved: 2026-11-10
+      quote: >
+        Strength gains averaged 174% +/- 31% (mean +/- SEM) in the 9 subjects who
+        completed training. Midthigh muscle area increased 9.0% +/- 4.5%. Mean
+        tandem gait speed improved 48% after training.
+
+  - date: 2016
+    axis: access
+    from: 0.15
+    to: 0.15
+    why: >
+      **A NULL MOVE, AND IT IS THE REASON THIS RECORD EXISTS.** On 1 October 2016
+      sarcopenia was assigned ICD-10-CM **M62.84** and became a billable
+      diagnosis. The argument for coding it was precisely that a code creates
+      patients, trials, reimbursement and attention.
+      **Ten years on, nothing in this record has moved.** No approved drug, no
+      screening programme, no reimbursed exercise pathway, and an `access`
+      figure that is a guess because nobody delivers the treatment. The code was
+      a necessary condition and it was not a sufficient one, and the register
+      should be able to say that about an entity whose creation it can date.
+    src: recall
+
+  - date: 2020
+    axis: efficacy
+    from: 0.70
+    to: 0.70
+    why: >
+      **THE SURROGATE MOVED SIX PERCENT AND THE PATIENTS DID NOT.** Bimagrumab,
+      an activin type II receptor antibody, was tested against optimised standard
+      of care in 180 adults over seventy with sarcopenia. **Lean body mass rose
+      6.0% over placebo (P<0.001).** The primary functional endpoint, SPPB, gave
+      1.34 against placebo's 1.03 (P=0.134); the six-minute walk difference was
+      not significant (P=0.163).
+      **And the detail that belongs in this record above all others: by the end
+      of the trial a majority of participants in BOTH arms no longer met
+      sarcopenia criteria.** The disease dissolved in the placebo group, because
+      the criterion is a line on a continuum and ordinary standard-of-care
+      attention pushed people over it.
+      This is **gaps.md #252** arriving in a record written four days after that
+      entry: a mechanistically validated target, a surrogate that moves hard, and
+      no demonstrated benefit to a person.
+    src:
+      id: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2771858
+      retrieved: 2026-11-10
+      quote: >
+        bimagrumab was safe, well-tolerated and increased LBM by 6.0% over
+        placebo (P<0.001)
+
+  - date: 2026
+    axis: prevention
+    from: risk-reduction
+    to: risk-reduction
+    why: >
+      **A NULL MOVE WITH REAL MOMENTUM BEHIND IT, AND THE REASON PHARMA SUDDENLY
+      CARES.** Semaglutide at 2.4 mg produced about 15.7% weight loss at 72 weeks
+      with a **7.4% reduction in total body lean mass**; adding bimagrumab gave
+      22.1% weight loss with only a 2.9% lean reduction, and took the fat share
+      of weight lost from 71.8% to 92.8% (BELIEVE, phase 2, *Nature Medicine*
+      2026).
+      **The drug that failed to help sarcopenic elders is being repurposed to
+      stop a different drug from causing sarcopenia**, which is a sharper comment
+      on the field than anything this record could write. And the same gap is
+      still open: functional endpoints remain sparse, so **muscle preserved has
+      still not been shown to be function preserved.**
+      Filed under `prevention` and as a null move because nothing is approved and
+      no population is protected.
+    src: recall
+
+witness:
+  contested: >
+    **Nobody disputes that old people lose muscle. The dispute is whether that
+    is a disease, and where it starts.** The parties, and what each actually
+    says:
+    **The consensus groups, against each other.** EWGSOP (2010) and its revision
+    **EWGSOP2** (2019) in Europe, **AWGS** in Asia, and the **FNIH** and **SDOC**
+    projects in the United States have each published operational definitions.
+    They measure substantially the same variables and set different cut-offs,
+    and EWGSOP2 additionally demoted muscle mass and promoted muscle strength to
+    the primary criterion. The result is that the same person is sarcopenic
+    under one definition and healthy under another, and a Swedish study found
+    the cut-off mattered more than the definition.
+    **The coders, against the ontologists.** WHO's ICD-10-CM assigned **M62.84**
+    on 1 October 2016, which is the act that made this a disease in the
+    administrative sense. **Mondo still has no term for it** — checked 2026-11-10,
+    zero hits — while SNOMED, EFO, MeSH and NCIT all do. The disease ontology
+    this register borrows from has not accepted an entity ICD created a decade
+    ago.
+    **The geriatricians, against the category.** The standing objection is that
+    this is the medicalisation of ageing: that low strength in an old person is
+    a continuous risk factor like blood pressure, that calling it a disease
+    serves trials and reimbursement rather than patients, and that the clinically
+    useful construct is **frailty**, which sarcopenia overlaps heavily and does
+    not cleanly sit inside or outside.
+    **The register's own position**, stated so it can be argued with: an ageing
+    process becomes a disease here when somebody draws a threshold and treats
+    people past it, which is also true of `osteoporosis`'s T-score and of
+    `hypertension`. Sarcopenia meets that test. It is marked `contested` because
+    its threshold is **less settled than theirs**, not because it is less real.
+  mechanism: >
+    `partial`, with many named contributors and no settled chain. Motor unit
+    remodelling and denervation with incomplete reinnervation; anabolic
+    resistance, in which the same protein load produces less muscle protein
+    synthesis than it would have at thirty; satellite cell depletion;
+    mitochondrial dysfunction; chronic low-grade inflammation; declining
+    anabolic hormones; and reduced physical activity, which is both cause and
+    consequence and cannot be disentangled observationally.
+    **What is missing is why the rate differs so much between people.** Two
+    eighty-year-olds with the same activity and the same diet can be twenty
+    years apart in muscle, and nothing accounts for it — which is
+    `who-progresses` in a tissue that obstacle does not currently name.
+    **This record deliberately does not claim sarcopenia is a scheduled
+    shutdown.** Unlike thymic involution, there is no clean developmental
+    schedule here and much of the decline tracks disuse, so `programme-restart`
+    (FND-O-0019) is NOT cited. That is a judgement and it is arguable.
+  intervention: >
+    **Progressive resistance training, and essentially nothing else.** It
+    increases strength and muscle mass in old and frail people, reliably, over
+    weeks, and the effect sizes are large by the standards of anything in this
+    register. Protein intake above the standard recommendation helps as an
+    adjunct and does little alone. Vitamin D corrects a deficiency where one
+    exists and is not a treatment for this.
+    **There is no approved drug anywhere in the world.** Testosterone and other
+    anabolic agents increase mass with safety problems and unconvincing function
+    data; growth hormone increases mass and not strength; myostatin and activin
+    pathway agents increase mass without, so far, moving function. The pattern
+    across all of them is the same and it is the one `moved` 2020 records.
+    **`ongoing: high` is rated on an activity rather than a drug**, which is
+    unusual here: the treatment is two or three supervised sessions a week,
+    indefinitely, and stopping reverses it within months.
+
+holes:
+  - >
+    **WHETHER `intervention: disease-modifying` OR `suppressive` IS A LIVE
+    JUDGEMENT AND IT CHANGES THE DERIVED CAPABILITY.** The parity argument says
+    `suppressive`: `osteoporosis` is rated that way, the underlying loss
+    continues there too, its drugs must also be taken indefinitely, and function
+    is largely maintained while treatment continues. The argument for
+    `disease-modifying`, which this record takes, is that osteoporosis's agents
+    have randomised evidence against the hard outcome — fracture — and
+    resistance training's evidence against disability, falls and mortality is
+    weaker than its evidence on strength. **Flagged rather than settled.**
+  - >
+    **`ylds: null` is a hole and a deliberate one.** The disability this causes
+    is real and is counted elsewhere, under falls, fractures and frailty, so the
+    register cannot size the entity without double-counting something. That is
+    gaps.md #160's containment problem arriving in a record whose whole burden is
+    disability.
+  - >
+    **Nobody has counted GLP-1-associated muscle loss.** The secondary stratum's
+    fraction is reasoning, and the live clinical question — how many of the
+    people now losing 7% of lean mass will meet sarcopenia criteria, and whether
+    it matters functionally — has a protocol and no data. If that number is
+    large, this record's burden and its stratum fractions are both wrong.
+  - >
+    **The register has no way to say that an entity's prevalence is a property of
+    its threshold.** `contested: true` records that the definition is disputed
+    and carries no number. The Danish 31.9%-against-12.0% comparison is the
+    sharpest fact in this record and it lives in a prose note where nothing can
+    read it. **This is #172's neighbourhood** — an entity defined by a number —
+    and it is a different case: not a surrogate the treatments bypass, but a
+    **cut-off that creates and destroys the disease**.
+
+blockers:
+  - kind: logistics
+    blocks: progressive resistance training (disease-modifying)
+    what: >
+      **THE TREATMENT WORKS, COSTS ALMOST NOTHING, AND IS NOT DELIVERED.** It
+      needs equipment, supervision, progression and sustained attendance by
+      people who are old, often frail, frequently unable to travel, and not
+      enrolled in anything. Most health systems have no pathway: it is not a
+      prescription, it is rarely reimbursed as a treatment, and the person who
+      would run it does not exist in most establishments.
+      **This is the register's clearest `orphaned`-shaped case where the thing
+      nobody is carrying is not a drug.** The `access` figure of 0.15 is a
+      statement about services, not about science.
+    who_could: [health-system, government, payer, nonprofit]
+    scale: 1e9
+    standing: documented
+    src: reasoning
+
+  - kind: knowledge
+    blocks: any pharmacological treatment
+    what: >
+      **Every agent that increases muscle mass has failed to increase function**,
+      across testosterone, growth hormone and the myostatin/activin pathway. The
+      field's working assumption — more muscle is more function — is the exact
+      assumption the bimagrumab trial tested and did not confirm, and nobody has
+      an alternative target.
+      What is missing underneath is the mechanism: there is no account of why the
+      same mass produces less force in an old person, which is where the deficit
+      actually sits.
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src: reasoning
+    obstacles: [who-progresses]
+
+  - kind: diagnosis
+    blocks: everything, because nobody is screened
+    what: >
+      **Sarcopenia is almost always found after the fall it caused.** Grip
+      strength takes thirty seconds and a dynamometer costs very little, and it
+      is not measured routinely in primary care anywhere. The `window` above says
+      the useful moment is years earlier; the diagnostic pathway guarantees it is
+      missed.
+      `alleged` rather than `documented` because the register has not checked how
+      many systems have screening recommendations on paper versus in practice.
+    who_could: [health-system, software, academic]
+    scale: 1e8
+    standing: alleged
+    src: reasoning
+
+  - kind: regulatory
+    blocks: drug development for this indication
+    what: >
+      **There is no agreed regulatory endpoint for a sarcopenia drug**, and
+      `moved` 2020 is what that looks like in practice: lean body mass is
+      measurable, movable and not accepted as sufficient; SPPB and gait speed are
+      accepted and did not move. A sponsor must therefore power a trial on a
+      functional endpoint in a frail elderly population over a long follow-up,
+      which is expensive and has failed before.
+      **The ICD code of 2016 was supposed to be the fix for this and was not** —
+      see that `moved` entry.
+    who_could: [regulator, sponsor, academic]
+    scale: 1e8
+    standing: alleged
+    src: reasoning
+
+assertion:
+  id: FND-A-0157
+  rated: 2026-11-10
+  by: [claude, jeremy]

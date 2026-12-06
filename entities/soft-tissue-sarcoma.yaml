@@ -1,0 +1,645 @@
+slug: soft-tissue-sarcoma
+id: FND-D-0181
+name: soft tissue sarcoma
+also: [STS, leiomyosarcoma, liposarcoma, undifferentiated pleomorphic sarcoma, synovial sarcoma, angiosarcoma, malignant peripheral nerve sheath tumour]
+kind: disease
+residual: false
+contested: false
+
+# **A DISEASE CATEGORY DEFINED BY WHAT IT IS NOT, AND EVERY ADVANCE IN IT HAS
+# COME FROM A SUBTYPE LEAVING.**
+#
+# "Soft tissue sarcoma" means a malignant tumour of mesenchymal tissue that is
+# not a carcinoma, not a lymphoma, not a melanoma and not bone. Seventy to eighty
+# histological subtypes with different cells of origin, different genetics,
+# different natural histories and different drug sensitivities, grouped because
+# of what they are not. **The Glossary's `cancer-associated fibroblast` card
+# calls its own subject "a conclusion disguised as a label"; this is a whole
+# disease category with that structure**, and `fibroblast` makes the same
+# complaint about the cell.
+#
+# THE CATEGORY'S OWN HISTORY IS THE ARGUMENT AGAINST IT. **`gist` was inside
+# this bucket until 1998**, classified as "leiomyosarcoma of the gut" and
+# treated with the doxorubicin that does nothing to it. Recognising it as a
+# distinct KIT-driven entity took it out of the bucket and transformed it.
+# Synovial sarcoma left next, in a different direction: an engineered T-cell
+# therapy against MAGE-A4 produced responses in 43% of heavily treated patients
+# and was approved in 2024 — **the first engineered cell therapy approved for
+# any solid tumour, and it works in one subtype of this category and no other.**
+#
+# SO THE RECORD EXISTS TO SAY SOMETHING THE SUBTYPE RECORDS CANNOT. **Fifty
+# years of trials in "soft tissue sarcoma" produced one regimen with a 20%
+# response rate, and the progress came from dismantling the category.** The
+# register should expect this record to shrink.
+
+burden:
+  incidence:
+    value: 4.5e-5
+    units: >
+      cases per person-year, all ages and all subtypes — **recalled, not
+      sourced.** Roughly 4 to 5 per 100,000 a year, which makes this category an
+      order of magnitude commoner than the bone sarcomas and the largest sarcoma
+      entry in the register. The figure is sensitive to what is counted:
+      including `gist`, desmoid tumours and dermatofibrosarcoma moves it
+      substantially
+    src: recall
+  deaths:
+    value: 5.0e4
+    units: >
+      deaths/year worldwide — **order of magnitude only and mine**, from a
+      recalled incidence and a recalled mortality fraction. The category's
+      heterogeneity makes a single mortality fraction close to meaningless:
+      well-differentiated liposarcoma almost never kills and angiosarcoma almost
+      always does
+    src: reasoning
+  note: >
+    **THE BURDEN NUMBER IS AN ARTEFACT OF A CLASSIFICATION DECISION**, and that
+    is the honest headline for this block. The incidence depends on whether
+    `gist` is counted here, whether locally aggressive tumours that do not
+    metastasise are counted as cancers, and on how many lesions a health system
+    biopsies.
+    **And the diagnosis itself is unreliable at the point of care.** Review of
+    sarcoma specimens by specialist pathologists changes the diagnosis in a
+    substantial minority of cases — the subtype, the grade, or whether it is a
+    sarcoma at all — which means both the numerator and the subtype distribution
+    in any non-specialist series are soft. Referral to a sarcoma centre improves
+    survival, and part of that is the pathology.
+
+axes:
+  mechanism: partial
+  intervention: curative
+  prevention: none
+  ongoing: moderate
+  efficacy:
+    value: 0.60
+    units: >
+      fraction-of-patients (alive at 5 years, all subtypes and stages) —
+      **recalled, and an average over populations with almost nothing in
+      common.** Localised, completely resected, low-grade disease is largely
+      cured; metastatic disease has a median survival of roughly 12 to 18 months
+      on doxorubicin-based chemotherapy and that number has barely moved in
+      thirty years
+    src: recall
+  access:
+    value: 0.40
+    units: >
+      fraction-of-patients (managed by a sarcoma multidisciplinary service with
+      specialist pathology, planned surgery and radiotherapy). **The
+      access-limiting factor is not a drug.** It is being operated on by someone
+      who knew what the lump was before they cut: unplanned excision of an
+      undiagnosed sarcoma — the "whoops" procedure — compromises margins and
+      outcome, and happens routinely
+    src: reasoning
+
+survival:
+  horizon: 5 years from diagnosis
+  untreated:
+    value: 0.05
+    units: >
+      fraction alive with a high-grade localised sarcoma left untreated.
+      **Historical and inferential, not a trial arm**: untreated high-grade
+      soft-tissue sarcoma grows locally and metastasises to lung. Low-grade and
+      well-differentiated tumours are a different story entirely and some are
+      compatible with long survival untreated, which is part of why this
+      category's averages mislead
+    src: reasoning
+  treated:
+    value: 0.60
+    units: >
+      fraction alive at 5 years across subtypes and stages with modern
+      multidisciplinary management — surgery with adequate margins,
+      radiotherapy for high-grade or deep tumours, and chemotherapy for the
+      subtypes that respond
+    src: recall
+  witness: >
+    **THE SURVIVAL BLOCK FOR THIS RECORD IS A WARNING ABOUT AVERAGES.** The
+    category contains tumours that essentially never kill and tumours that
+    essentially always do; a single five-year figure is a statement about the
+    subtype mix of whatever series produced it.
+    What is robust across series is the shape: **the cure comes from surgery and
+    radiotherapy, and the systemic therapy barely moves survival.** Adjuvant
+    chemotherapy in localised high-grade disease has been tested repeatedly with
+    results that sit on the boundary of significance, which is why practice
+    differs between countries — one of the few places in the register where the
+    standard of care genuinely depends on which continent the patient is on, for
+    reasons of evidence interpretation rather than money.
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: partial
+  witness: >
+    **DIAGNOSTIC is `objective` AND THE RATING FLATTERS IT.** Diagnosis is
+    histological with increasing molecular support — specific translocations
+    define synovial sarcoma, myxoid liposarcoma, alveolar soft part sarcoma and
+    others; *MDM2* amplification separates well-differentiated liposarcoma from
+    a benign lipoma; loss of INI1 defines epithelioid sarcoma. Those are
+    objective tests with yes-or-no answers.
+    **What is not objective in practice is the subtype**, and expert review
+    changes the diagnosis in a substantial minority of referred cases. With
+    seventy to eighty entities, many rare enough that a general pathologist sees
+    one in a career, **"objective" describes the test and not the result.** The
+    register has no way to record that a diagnosis is objective in principle and
+    unreliable in the field, which is a different problem from `cellulitis`,
+    where there is no test at all.
+    **PROGNOSTIC is `partial`.** Grade, size, depth and subtype drive risk, and
+    nomograms built on them (Sarculator and its relatives) predict outcome
+    better than stage alone and are used to select patients for chemotherapy.
+    They are population instruments and do not identify the individual.
+    **PREDICTIVE is `partial`, AND IT IS IMPROVING FOR ONE REASON: THE CATEGORY
+    IS BEING TAKEN APART.** Histology now selects therapy — trabectedin and
+    eribulin in liposarcoma and leiomyosarcoma, tazemetostat in INI1-deficient
+    epithelioid sarcoma, MAGE-A4-directed T cells in synovial sarcoma,
+    imatinib in the disease that used to be called gut leiomyosarcoma. **Every
+    one of those is a subtype-specific answer, and none of them works in "soft
+    tissue sarcoma".**
+
+window:
+  what: >
+    **THE WINDOW IS THE FIRST OPERATION AND IT IS ROUTINELY WASTED.** A deep,
+    growing, painless soft-tissue mass larger than about five centimetres is a
+    sarcoma until proven otherwise, and it is frequently shelled out as a
+    presumed lipoma or cyst by a surgeon who had not imaged it or biopsied it.
+    That unplanned excision leaves microscopically positive margins — **R1
+    resection complicates 15% to 30% of sarcoma operations and independently
+    worsens local recurrence and overall survival** — and the salvage is a
+    wider re-excision through a contaminated field, often with radiotherapy that
+    would not otherwise have been needed.
+    **So the capability that changes is not a drug's and not the tumour's. It is
+    whether the right operation happened the first time**, which makes this one
+    of the few windows in the register that closes by a decision rather than by
+    biology. The remedy is a referral rule, and it is written in every guideline
+    and widely ignored.
+  closes_on: >
+    an unplanned excision through the tumour, or distant metastasis. The first
+    is preventable by a referral pathway and the second mostly is not
+  caught_in_time:
+    value: 0.55
+    units: >
+      fraction-of-cases (localised disease reaching a sarcoma service before any
+      attempt at excision) — reasoned, and the number this record would most
+      like measured, because unlike most of the register's windows it is a
+      pure health-system variable
+    src: reasoning
+
+strata:
+  - name: localised, completely resected, low to intermediate grade
+    fraction:
+      value: 0.45
+      units: fraction-of-cases
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.85
+      units: fraction-of-stratum (alive at 5 years)
+      src: recall
+    toll: major
+    what: >
+      Surgery with adequate margins, with radiotherapy where margins or depth
+      demand it. **Most of these patients are cured and the cost is functional**:
+      a resected muscle compartment, radiotherapy fibrosis, joint stiffness,
+      lymphoedema. Well-differentiated liposarcoma of the limb sits at the
+      benign end of this stratum and almost never metastasises, which is part of
+      why the survival figure is high.
+  - name: localised, high grade, large or deep
+    fraction:
+      value: 0.30
+      units: fraction-of-cases
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.50
+      units: >
+        fraction-of-stratum (alive at 5 years) — roughly half will develop
+        metastatic disease despite complete local treatment, which is the
+        central unsolved problem in this category
+      src: recall
+    toll: major
+    what: >
+      Surgery, radiotherapy, and a decision about chemotherapy that the evidence
+      does not settle. **Half of these patients are already seeded at diagnosis
+      and nothing identifies them**, so adjuvant chemotherapy is given to
+      everybody or nobody depending on the country and the nomogram. Retroperitoneal
+      tumours are the worst version: they present large, they cannot be removed
+      with a margin because of the organs around them, and local recurrence
+      rather than metastasis is what kills.
+  - name: metastatic or unresectable
+    fraction:
+      value: 0.25
+      units: fraction-of-cases
+      src: reasoning
+    intervention: disease-modifying
+    efficacy:
+      value: 0.20
+      units: >
+        fraction-of-stratum responding to doxorubicin-based chemotherapy, with
+        median overall survival of roughly 12 to 18 months. **Adding ifosfamide
+        raises the response rate and does not extend survival**, which is the
+        category's defining null
+      src: recall
+    toll: major
+    what: >
+      **THE STRATUM WHERE THE CATEGORY FAILS AND THE SUBTYPES SUCCEED.**
+      Doxorubicin has been the first-line treatment since the 1970s. What has
+      changed is entirely subtype-specific: trabectedin and eribulin for
+      liposarcoma and leiomyosarcoma, pazopanib for non-adipocytic sarcoma,
+      tazemetostat for epithelioid sarcoma, and MAGE-A4-directed engineered T
+      cells for synovial sarcoma with a 43% response rate in heavily pretreated
+      patients.
+      **Olaratumab belongs here as a warning.** A phase 2 trial reported an
+      11.8-month overall survival benefit added to doxorubicin — a larger effect
+      than anything in this disease's history — and the confirmatory phase 3
+      trial was completely negative. The drug was withdrawn. It is the clearest
+      instance in the register of a randomised phase 2 result in a rare disease
+      being chance.
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **THE TOLL IS MOSTLY MECHANICAL AND PERMANENT, AND IT IS PAID FOR A CURE
+    THAT USUALLY WORKS.** Resecting a sarcoma means removing the muscle
+    compartment around it. Patients lose strength and range of movement
+    permanently; radiotherapy adds fibrosis, joint contracture, lymphoedema,
+    fracture risk in the irradiated bone, and wound complications that are
+    substantially worse when radiotherapy is given before surgery rather than
+    after. Amputation is still necessary for some tumours. Retroperitoneal
+    resections take kidneys, colon and nerves with the specimen.
+    **The chemotherapy toll is the familiar anthracycline one** — cardiotoxicity
+    with a cumulative ceiling — and ifosfamide adds renal and neurological
+    toxicity for a response-rate gain that does not extend life.
+    **AND THE SECOND-CANCER LOOP IS UNUSUALLY VISIBLE IN THIS CATEGORY**, because
+    radiation-induced sarcoma and angiosarcoma in a lymphoedematous or
+    irradiated limb are themselves soft-tissue sarcomas. **This record is a
+    late complication of other records' treatments, including its own**, which
+    is the fifth instance of a relation the register cannot express.
+  incidence:
+    value: 0.65
+    units: >
+      fraction-of-survivors with permanent functional consequences — limb
+      function, lymphoedema, fibrosis, or organ loss after retroperitoneal
+      surgery. Reasoned, and lower than the bone sarcomas' because many tumours
+      are superficial and small
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    What the tumour itself destroys or displaces before anyone intervenes:
+    infiltrated muscle and nerve, a compressed or encased major vessel, a bowel
+    or ureter obstructed by a retroperitoneal mass. **In a limb, by the time a
+    high-grade sarcoma is diagnosed it has frequently grown around the
+    neurovascular bundle**, and whether the limb can be saved was decided by the
+    tumour rather than by the surgeon.
+    As in `rhabdomyosarcoma`, separating this from `toll` is a judgement:
+    the compartment that comes out contains tumour-infiltrated tissue and
+    uninvolved tissue taken for margin, and no examination apportions the
+    resulting deficit.
+  incidence:
+    value: 0.25
+    units: >
+      fraction-of-patients with deficit attributable to the tumour rather than
+      its treatment — reasoned, carrying the attribution problem above
+    src: reasoning
+
+moved:
+  - date: 1998
+    axis: mechanism
+    from: none
+    to: partial
+    why: >
+      **A SUBTYPE LEFT THE CATEGORY AND BECAME CURABLE, WHICH IS THE ONLY
+      MECHANISM BY WHICH THIS RECORD HAS EVER IMPROVED.** Gastrointestinal
+      stromal tumours were classified here as smooth-muscle tumours of the gut
+      and treated with doxorubicin, which does nothing to them. Identifying
+      *KIT* activation separated them out; imatinib followed in 2001; see `gist`.
+      The entry is filed on `mechanism` because what changed was the category's
+      internal structure rather than any treatment for what remained. **The
+      lesson the register should take is structural: "soft tissue sarcoma"
+      improved by becoming smaller**, and the same move is still available — the
+      bucket still contains dozens of entities being treated as one.
+    src: recall
+  - date: 2012
+    axis: efficacy
+    from: 0.20
+    to: 0.20
+    why: >
+      **THE CATEGORY'S DEFINING NULL: MORE CHEMOTHERAPY, MORE RESPONSES, NO MORE
+      SURVIVAL.** Adding ifosfamide to doxorubicin in advanced soft-tissue
+      sarcoma improved the response rate and progression-free survival in a
+      large randomised trial and did not improve overall survival, at a
+      substantial cost in toxicity.
+      It is the cleanest demonstration in the register that **a response rate is
+      not an outcome**, and it set the first-line standard — doxorubicin
+      alone — that still holds more than a decade later. Where the combination
+      is used, it is for the patient in whom shrinking the tumour is the
+      immediate goal, which is a legitimate and different objective.
+    src: recall
+  - date: 2019
+    axis: efficacy
+    from: 0.20
+    to: 0.20
+    why: >
+      **THE MOST INSTRUCTIVE FAILURE IN SARCOMA DRUG DEVELOPMENT.** A randomised
+      phase 2 trial of olaratumab plus doxorubicin reported an overall survival
+      advantage of 11.8 months — implausibly large for this disease, and larger
+      than any effect in its history. The drug received accelerated approval.
+      The confirmatory phase 3 trial, with roughly five times the patients, found
+      no difference at all, and the drug was withdrawn.
+      **Nothing was done wrong and that is the point.** A randomised phase 2 in
+      a rare, heterogeneous disease produced a chance result of a magnitude
+      everybody wanted to believe. The register should keep this against
+      `validation-throughput` (FND-O-0016): in a disease where the minimum
+      informative trial is larger than the enthusiasm that funds it, **a
+      positive small trial is weak evidence no matter how large the effect.**
+    src: recall
+  - date: 2024
+    axis: intervention
+    from: disease-modifying
+    to: disease-modifying
+    why: >
+      **THE FIRST ENGINEERED CELL THERAPY APPROVED FOR A SOLID TUMOUR, AND IT
+      WORKS IN ONE SUBTYPE OF THIS CATEGORY.** Afamitresgene autoleucel —
+      autologous T cells carrying a receptor against MAGE-A4, restricted to
+      particular HLA types — was approved for advanced synovial sarcoma. Of 44
+      evaluable patients the overall response rate was 43.2%, with a median
+      duration of response of about six months.
+      The axis does not move, because this is one subtype, the responses are not
+      yet durable, and the patient must have the right HLA type and a
+      MAGE-A4-expressing tumour. **It is here because it is the second proof of
+      the record's thesis**: the category produced nothing in fifty years and
+      its subtypes are now producing approvals, one at a time, by different
+      mechanisms. `ewing-sarcoma` is a plausible next candidate for the same
+      technology.
+    src:
+      id: 10.1158/1078-0432.ccr-25-0595
+      retrieved: 2026-11-25
+      quote: >
+        Of the 44 efficacy-evaluable patients, the overall response rate was
+        43.2% (95% confidence interval, 28.
+  - date: 2026
+    axis: access
+    from: 0.40
+    to: 0.40
+    why: >
+      **THE COMMONEST SURGICAL FAILURE IN THIS DISEASE HAS BEEN QUANTIFIED AND
+      NOBODY HAS TRIALLED A FIX.** Microscopically positive margins complicate
+      15% to 30% of soft-tissue sarcoma resections and independently worsen both
+      local recurrence and overall survival — and **no randomised trial has ever
+      targeted that population.**
+      The axis does not move because nothing changed; the entry records that a
+      large, measured, health-system-generated harm has no trial behind its
+      management. Whether to re-excise, to irradiate, or to accept the margin is
+      decided by opinion. For a register that rates `access` as whether a patient
+      receives effective treatment, **this is the case where the treatment was
+      received and was done wrong.**
+    src:
+      id: 10.1007/s11864-026-01410-3
+      retrieved: 2026-11-25
+      quote: >
+        Microscopically positive surgical margins (R1) complicate 15-30% of soft
+        tissue sarcoma (STS) resections and independently worsen local recurrence
+        and overall survival, yet no randomised trial has targeted the R1
+        population
+
+witness:
+  mechanism: >
+    `partial`, and the rating is about the category rather than about any tumour
+    in it. **There is no mechanism of "soft tissue sarcoma" because it is not a
+    disease.** What exists is two genetic classes, and the split is clean enough
+    to organise the whole field.
+    **TRANSLOCATION-DRIVEN SARCOMAS** have simple genomes and a single fusion:
+    *SS18::SSX* in synovial sarcoma, *FUS::DDIT3* in myxoid liposarcoma,
+    *ASPSCR1::TFE3* in alveolar soft part sarcoma, *EWSR1* fusions in several.
+    These are young people's tumours, the fusions are usually transcription
+    factors, and **they are undruggable for the reasons `ewing-sarcoma` sets
+    out** — which is why the first real win in this group came from immunology
+    rather than pharmacology.
+    **COMPLEX-GENOME SARCOMAS** — undifferentiated pleomorphic sarcoma,
+    leiomyosarcoma, most high-grade tumours of older adults — look like
+    `osteosarcoma`: structural chaos, *TP53* and *RB1* loss, no recurrent
+    driver, no target to find.
+    **So this record's two halves are the two failure modes of the other sarcoma
+    records**, and `gist` is the third case that escaped by having a kinase.
+    What is genuinely unknown at the category level: the cell of origin for most
+    subtypes, why mesenchymal tumours metastasise almost exclusively to lung, and
+    why half of completely resected high-grade tumours were already seeded.
+  intervention: >
+    `curative` for localised disease, by surgery, and the word belongs to the
+    surgeon rather than to any drug. **Wide excision with a negative margin,
+    plus radiotherapy for high-grade, deep or large tumours**, cures the
+    majority of localised sarcoma. Radiotherapy before surgery gives better
+    long-term function and more wound complications; after surgery, the reverse.
+    **SYSTEMIC THERAPY IS THE WEAK HALF AND HAS BEEN FOR FIFTY YEARS.**
+    Doxorubicin alone remains first-line for advanced disease; adding ifosfamide
+    improves response without improving survival; adjuvant chemotherapy in
+    high-grade localised disease sits on the edge of significance and is used in
+    some countries and not others.
+    **EVERYTHING THAT WORKS NOW IS SUBTYPE-SPECIFIC**: trabectedin and eribulin
+    in liposarcoma and leiomyosarcoma, pazopanib in non-adipocytic sarcoma,
+    tazemetostat in INI1-deficient epithelioid sarcoma, MAGE-A4-directed T cells
+    in synovial sarcoma, imatinib in the entity that left to become `gist`.
+    **The therapeutic history of this category is the history of its
+    dissolution**, and treating it as one disease is the reason the trials were
+    uninformative.
+  prevention: >
+    `none` for the category, with three small and genuinely preventable
+    fractions worth naming.
+    **Radiation-induced sarcoma** arises in a previously irradiated field years
+    to decades later, most visibly as angiosarcoma of the breast after
+    radiotherapy — so part of this record is a late consequence of curing
+    `breast-cancer` and of treating the other sarcomas. **Lymphoedema-associated
+    angiosarcoma** (Stewart-Treves) follows chronic lymphoedema, which connects
+    it to `lymphatic-filariasis` and to `cellulitis`'s residue. **And
+    neurofibromatosis type 1** carries a substantial lifetime risk of malignant
+    peripheral nerve sheath tumour, which is the one group where surveillance is
+    both possible and performed.
+    There is no screening test for the sporadic majority and no modifiable
+    exposure.
+  ongoing: >
+    `moderate`, and the direction has changed in a way the other sarcoma records'
+    has not. **Trials are increasingly subtype-restricted**, which is slower and
+    harder to fund and is the only approach that has produced an approval in
+    this category in two decades. Cell therapy is the most active area after the
+    2024 synovial sarcoma approval, with other MAGE-A4 and NY-ESO-1 directed
+    programmes behind it.
+    Against that, the structural problems are getting worse rather than better:
+    seventy to eighty entities, a few thousand patients a year each in the
+    largest health systems, and **the arithmetic of `validation-throughput` says
+    most of these subtypes will never have a randomised trial of their own.**
+    The olaratumab failure is what happens when the field tries to shortcut that.
+
+holes:
+  - >
+    **THIS RECORD SHOULD GET SMALLER AND THE REGISTER CANNOT REPRESENT THAT.**
+    `gist` left this category in 1998 and is now a separate record with a
+    separate rating. Synovial sarcoma has its own approved therapy; epithelioid
+    sarcoma has its own drug; liposarcoma and leiomyosarcoma have theirs. **Each
+    of those is a candidate record, and when one is written this record's
+    ratings become averages over an even more residual remainder.** There is no
+    field saying *this entity is a parent of those*, no way to mark a record as
+    a bucket whose members are leaving, and no mechanism to recompute the
+    averages when they do. gaps.md #256's selection-effect finding about the
+    mental-health bucket is the same problem in another specialty.
+  - >
+    **`diagnostic: objective` IS TRUE OF THE TEST AND FALSE OF THE PRACTICE.**
+    Expert review changes the sarcoma diagnosis in a substantial minority of
+    referred cases, among seventy to eighty entities many pathologists will see
+    once. The enum has no value for *the test is objective and the answer is
+    frequently wrong*, which is a third distinct diagnostic failure mode after
+    `cellulitis` (no test exists) and `osteosarcoma` (the test works and the
+    action does not). **Three records have now wanted a diagnostic axis the
+    schema does not have.**
+  - >
+    **EVERY NUMBER EXCEPT TWO IS `recall`.** Incidence, deaths, all stratum
+    fractions, all survival figures, the median survival in advanced disease and
+    the doxorubicin response rate are from clinical knowledge. The two cited
+    facts are the synovial sarcoma response rate and the R1 margin frequency.
+    **The olaratumab story, which this record leans on hard as an argument about
+    evidence, is told from recall and not from either trial report** — the
+    effect size, the approval and the withdrawal are stated from memory and
+    should be verified before this record is relied on.
+  - >
+    **THE 43.2% RESPONSE QUOTE IS TRUNCATED IN THE SOURCE AS RETRIEVED.** The
+    abstract text returned the confidence interval as "(95% confidence interval,
+    28." and the quote is reproduced as retrieved rather than silently
+    completed. The duration-of-response figure is likewise cut off at "6." in
+    the source and is stated in the prose as "about six months" from that
+    fragment, which is an inference.
+  - >
+    **THE CATEGORY'S AVERAGE SURVIVAL IS A STATEMENT ABOUT ITS MIX, NOT ABOUT
+    ITS BIOLOGY.** Well-differentiated liposarcoma barely kills; angiosarcoma
+    barely spares. The 0.60 efficacy figure and the 0.60 treated-survival figure
+    are averages over populations with nothing clinically in common, and every
+    derived value in the register — reach, delivery, capability — inherits
+    that. **For a bucket record those derived numbers may be actively
+    misleading rather than merely imprecise**, and the register has no way to
+    mark a value as an average over incommensurable groups.
+  - >
+    **RETROPERITONEAL SARCOMA IS ARGUABLY A DIFFERENT DISEASE AND IS INSIDE THE
+    SECOND STRATUM.** It presents large because there is room to grow, cannot be
+    resected with a true margin because of the organs it sits against, and kills
+    by local recurrence rather than by metastasis — the opposite failure mode
+    from limb sarcoma. It is lumped here for the same reason `osteosarcoma`'s
+    third stratum pools three populations: the register's strata are a flat
+    partition and splitting would produce fragments.
+
+blockers:
+  - kind: knowledge
+    obstacles: []
+    blocks: treating a category instead of a disease
+    what: >
+      **THE PRIMARY OBSTACLE IN THIS RECORD IS A CLASSIFICATION, NOT A
+      BIOLOGY.** Seventy to eighty entities with different drivers, cells of
+      origin and drug sensitivities have been enrolled in common trials for
+      fifty years, and the result is one first-line drug from the 1970s with a
+      20% response rate. Every therapeutic advance has come from pulling a
+      subtype out: `gist` and imatinib, epithelioid sarcoma and tazemetostat,
+      synovial sarcoma and engineered T cells.
+      **The obstacle is that the subtypes are too small to study
+      individually** — which is `validation-throughput`'s floor problem, and the
+      reason the field keeps running pooled trials it knows are uninformative.
+      The ways out are structural rather than scientific: basket and umbrella
+      designs keyed to molecular features, international registries with common
+      data standards, and regulatory willingness to accept smaller and
+      non-randomised evidence in entities where a randomised trial is
+      arithmetically impossible.
+      `scale: null` — money does not create patients.
+    who_could: [academic, regulator, sponsor, government, nonprofit]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    obstacles: [who-progresses]
+    blocks: knowing which completely resected high-grade sarcoma is already seeded
+    what: >
+      **HALF OF PATIENTS WITH A COMPLETELY RESECTED HIGH-GRADE SOFT-TISSUE
+      SARCOMA WILL DEVELOP METASTATIC DISEASE, AND NOTHING SAYS WHICH.** The
+      consequence is visible in practice: adjuvant chemotherapy for this group
+      sits on the edge of statistical significance, so it is given routinely in
+      some countries and almost never in others, and both positions are
+      defensible from the same evidence.
+      A marker that identified the seeded half would resolve a fifty-year
+      argument and spare the other half an anthracycline. Nomograms do it at the
+      population level and not the individual one; circulating tumour DNA is the
+      obvious candidate and is harder here than in the fusion-driven sarcomas
+      because most high-grade adult sarcomas have no single recurrent lesion to
+      track.
+      `scale: null` — the cohorts exist.
+    who_could: [academic, sponsor, health-system]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: logistics
+    obstacles: []
+    blocks: the first operation being the right one
+    what: >
+      **A MEASURED, COMMON, PREVENTABLE HARM WITH NO TRIAL BEHIND ITS
+      MANAGEMENT.** Microscopically positive margins complicate 15% to 30% of
+      sarcoma resections, independently worsen local recurrence and survival, and
+      **no randomised trial has ever targeted that population.** A large share
+      of it originates in unplanned excision of an undiagnosed lump by a
+      non-specialist — image it, biopsy it, refer it is in every guideline.
+      The remedy is a referral pathway and a rule about what a deep mass over
+      five centimetres means, which is organisational and cheap. **This is the
+      register's clearest example of a blocker that is neither a discovery nor a
+      drug nor money**, and it sits in the same family as `cellulitis`'s
+      diagnosis blocker: the barrier is a decision made by a clinician without
+      the information, under no particular pressure to get it right.
+    who_could: [health-system, government, academic, nonprofit]
+    scale: 5.0e7
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    obstacles: []
+    blocks: anything systemic that works
+    what: >
+      **DOXORUBICIN HAS BEEN FIRST-LINE SINCE THE 1970s AND THE RESPONSE RATE IS
+      ABOUT 20%.** Adding ifosfamide improved response and not survival. The
+      most promising addition in the category's history, olaratumab, showed an
+      11.8-month survival benefit in randomised phase 2 and nothing at all in
+      phase 3.
+      The honest statement is that **the complex-genome sarcomas have no target
+      and the translocation sarcomas have an undruggable one**, so there is no
+      category-wide systemic strategy to pursue. What is working is immunological
+      and subtype-restricted — engineered T cells against MAGE-A4 in synovial
+      sarcoma, with a 43% response rate — and checkpoint inhibition works in a
+      minority of subtypes and not as a class effect.
+      `scale: null` — this is the biology, not the budget.
+    who_could: [academic, sponsor, manufacturer, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: diagnosis
+    obstacles: []
+    blocks: getting the subtype right where the patient actually is
+    what: >
+      The diagnosis determines everything downstream — whether to give
+      chemotherapy, which agent, whether a cell therapy is possible, what the
+      prognosis is — and **expert review changes it in a substantial minority of
+      referred cases.** With seventy to eighty entities, most pathologists
+      encounter many of them once or never.
+      This is a different failure from a missing test: the tests exist and are
+      objective, and the problem is the distribution of expertise. The remedies
+      are known and partially implemented — mandatory specialist review before
+      treatment, central reference pathology, molecular confirmation of
+      translocation-defined entities, and now computational pathology, which is
+      a genuinely plausible fit for a task that is pattern recognition over rare
+      classes.
+      **The register should note that this blocker is about where knowledge is
+      rather than whether it exists**, which is a shape it has little
+      vocabulary for.
+    who_could: [health-system, academic, manufacturer, government]
+    scale: 1.0e8
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0182
+  rated: 2026-11-25
+  by: [claude, jeremy]

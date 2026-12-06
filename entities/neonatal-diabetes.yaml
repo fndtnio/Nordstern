@@ -1,0 +1,584 @@
+slug: neonatal-diabetes
+id: FND-D-0162
+name: Neonatal diabetes mellitus
+also: [NDM, permanent neonatal diabetes, PNDM, transient neonatal diabetes, TNDM, monogenic diabetes of infancy, KATP neonatal diabetes]
+common: diabetes in a baby, caused by one broken switch
+mondo: MONDO:0016391
+kind: disease
+residual: false
+contested: false
+
+# THE REGISTER'S CLEANEST PROOF THAT KNOWING THE MECHANISM PAYS, AND IT IS A
+# CHANNEL.
+#
+# Diabetes diagnosed before six months of age is almost never type 1. It is
+# monogenic, and in roughly half of permanent cases the gene encodes a subunit
+# of one ion channel: `KCNJ11` (Kir6.2) or `ABCC8` (SUR1), the two halves of the
+# beta cell's ATP-sensitive potassium channel.
+#
+# THE CHAIN IS SHORT ENOUGH TO STATE IN FOUR STEPS. Glucose enters the beta
+# cell and is metabolised; ATP rises; ATP closes the KATP channel; the cell
+# depolarises and insulin is released. An activating mutation leaves the channel
+# **stuck open**. The cell cannot depolarise however much glucose arrives, and no
+# insulin comes out. The beta cells are present and full of insulin. Nothing is
+# destroyed, nothing is autoimmune. A switch is jammed.
+#
+# AND THE PAYOFF WAS TOTAL. Sulfonylureas close that channel by binding SUR1
+# directly, by a route that does not need ATP — so they bypass the defect
+# exactly. In 2006, 90% of a cohort came off insulin injections entirely and
+# onto an oral tablet, with BETTER glycaemic control than they had before.
+# Ten years on, 93% were still off insulin, and **no severe hypoglycaemia in 809
+# patient-years.** The drug is old, oral and cheap.
+#
+# WHAT THIS RECORD DOES NOT CLAIM. It does not claim the gain is a survival
+# gain: insulin made that in 1922 and the 2006 discovery moved nobody from dead
+# to alive. It claims something the register's axes struggle to hold — that the
+# same people, with the same life expectancy, stopped injecting. See `holes`.
+# It also does not claim the switch fixes everything: the same channel is in
+# neurons and muscle, and the neurological features of the severe mutations
+# largely do not reverse.
+
+burden:
+  incidence:
+    value: 1.1e3
+    units: >
+      new cases/year worldwide, reasoning from a quoted incidence of roughly
+      1 in 90,000 to 1 in 160,000 live births against ~130 million births.
+      **Soft at both ends** — the incidence figures in the literature are drawn
+      from high-income registries where every infant with hyperglycaemia is
+      investigated
+    src: reasoning
+  prevalence:
+    value: 6.0e4
+    units: >
+      people alive with it worldwide, reasoning: near-normal life expectancy on
+      treatment, accumulated over a lifetime. **The number of people who KNOW
+      they have it is far smaller**, and that gap is this record's subject
+    src: reasoning
+  deaths:
+    value: 3.0e2
+    units: >
+      deaths/year, reasoning and very soft. A neonate in diabetic ketoacidosis
+      dies without insulin, so the figure is a statement about insulin access
+      and about how fast hyperglycaemia is recognised in an infant, not about
+      the disease
+    src: reasoning
+  note: >
+    **THE RECOGNISED PREVALENCE IS NOT THE PREVALENCE, AND THE DIFFERENCE IS
+    PEOPLE ON THE WRONG TREATMENT.** Everyone diagnosed with diabetes in
+    infancy before genetic testing existed was called type 1 and put on insulin
+    for life. Many are still on it. They are counted in the `type-1-diabetes`
+    record, not this one, and the only thing separating them from a tablet is a
+    test nobody has ordered.
+    **So `prevalence` here is an estimate of a population, and the register's
+    usual proxy — how many people carry the diagnosis — would understate it by
+    an unknown factor.** This is the inverse of `wilsons-disease`'s problem:
+    there, sequencing found more genotypes than there are patients and nobody
+    knows if they are ill. Here the genotypes are unambiguously ill and are
+    filed under another disease.
+
+axes:
+  mechanism: established
+  intervention: suppressive
+  prevention: none
+  ongoing: moderate
+  efficacy:
+    value: 0.70
+    units: >
+      fraction-of-patients achieving near-normal glycaemic control on the right
+      treatment. Reasoning over the strata: 0.38 KATP without CNS features at
+      0.93, 0.10 KATP with CNS features at 0.40, 0.20 transient at 0.85, 0.32
+      other permanent at 0.45
+    src: reasoning
+  access:
+    value: 0.30
+    units: >
+      fraction-of-patients. **The access problem is not the drug — glibenclamide
+      is a cheap off-patent tablet — it is the test.** Reaching the treatment
+      requires somebody to think "under six months, so sequence it", and then a
+      laboratory that can
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: good
+  predictive: good
+  witness: >
+    **THIS IS PROBABLY THE BEST MEASUREMENT BLOCK IN THE REGISTER, AND IT IS
+    WORTH SAYING WHY RATHER THAN JUST RATING IT.**
+    `diagnostic: objective` — a glucose, then a gene panel. There is no
+    judgement anywhere in it.
+    `prognostic: good` — **the genotype tells you the course before it
+    happens.** A 6q24 abnormality means the diabetes will remit in infancy and
+    has a roughly even chance of returning around puberty. A `KCNJ11` mutation
+    means permanent. Specific severe `KCNJ11` variants predict developmental
+    delay and epilepsy. The register rates `good` sparingly and this earns it.
+    `predictive: good` — **and this is the rare one.** The genotype predicts
+    which treatment will work, in advance, with a hit rate around 90%. Not a
+    risk score, not an enrichment factor: a test that says *this patient will
+    come off insulin and that one will not*, before anything is tried. Compare
+    the `predictive` ratings elsewhere in the register, where the field has
+    mostly managed to say which patients are more likely to respond on average.
+    **The honest qualification is that transfer success also depends on how
+    long the patient has been diabetic**, so the prediction decays with the
+    delay — which is a fact about the health system, not about the test, and it
+    is in `window`.
+
+strata:
+  - name: KATP channel (KCNJ11 / ABCC8), no neurological features
+    fraction:
+      value: 0.38
+      units: fraction-of-patients
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.93
+      units: >
+        fraction-of-stratum off insulin on sulfonylurea alone at ten years
+      src:
+        id: doi:10.1016/S2213-8587(18)30106-2
+        retrieved: 2026-11-12
+        quote: >
+          75 (93%) of 81 participants remained on sulfonylurea therapy alone
+    toll: minor
+    what: >
+      **The stratum the record exists for.** A jammed switch, a tablet that
+      un-jams it, and a child who stops injecting. Median HbA1c 8.1% before
+      transfer, 6.4% at a median of 10.3 years after, on a sulfonylurea dose
+      that *falls* over time (0.30 to 0.23 mg/kg/day). No severe hypoglycaemia
+      in 809 patient-years of the whole cohort, against 45% of a comparison
+      type 1 cohort having at least one episode.
+      This is what a solved disease looks like when the register is allowed to
+      say so, and the ladder still calls it `suppressive`. See `holes`.
+
+  - name: KATP channel with neurological features (DEND / iDEND)
+    fraction:
+      value: 0.10
+      units: fraction-of-patients
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.40
+      units: >
+        fraction-of-stratum with a good overall outcome — the glycaemia is
+        corrected in nearly all of them and the neurology is not
+      src: reasoning
+    toll: major
+    what: >
+      **The same channel is in neurons and in skeletal muscle, and the severe
+      mutations jam it there too.** Developmental delay, epilepsy, muscle
+      weakness — DEND syndrome, or iDEND without the epilepsy. Sulfonylureas
+      reach the brain and help: 18 of 38 patients with CNS features improved at
+      transfer. But improvement was **incomplete in 17 of those 18**, and 64%
+      of the whole cohort still had CNS features at ten years.
+      **The stratum that keeps this record honest.** The mechanism is fully
+      understood, the drug hits the right target in the right tissue, and the
+      damage is largely already done.
+
+  - name: transient (6q24 imprinting)
+    fraction:
+      value: 0.20
+      units: fraction-of-patients
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.85
+      units: fraction-of-stratum reaching remission in infancy
+      src: reasoning
+    toll: minor
+    what: >
+      Over-expression of an imprinted locus on chromosome 6q24. Insulin for
+      weeks to months, then **it goes away on its own** — and in roughly half
+      it comes back around puberty as a diabetes that often responds to oral
+      agents. The register has very few entities that remit spontaneously and
+      then relapse on a schedule, and the axes have no way to say so: rated
+      `suppressive` because insulin is given while it lasts, which describes
+      the treatment and not the disease.
+
+  - name: other permanent (INS, pancreatic agenesis, Wolcott-Rallison, IPEX, GCK)
+    fraction:
+      value: 0.32
+      units: fraction-of-patients
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.45
+      units: >
+        fraction-of-stratum with good control on insulin — the type 1 answer,
+        with the type 1 burden, in a baby
+      src: reasoning
+    toll: major
+    what: >
+      **Where the lever does not exist.** Misfolded proinsulin (`INS`), a
+      pancreas that never formed (`GATA6`, `PTF1A`), Wolcott-Rallison with its
+      skeletal dysplasia and liver failure, IPEX with its autoimmunity.
+      Lifelong insulin from the first weeks of life, and in several of these a
+      syndrome that diabetes is only one part of.
+      **Genetic testing is as valuable here as in the KATP stratum and for the
+      opposite reason**: it tells the family there is no tablet, and it names
+      what else is coming.
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **TWO PERMANENT TOLLS AND NEITHER IS CAUSED BY THE TREATMENT**, which is
+    unusual in this register.
+    The first is neurological, in the DEND stratum: developmental delay and
+    epilepsy from the same channel defect, present before any treatment starts
+    and largely not reversed by it.
+    The second is the presentation itself. A neonate with diabetes presents
+    dehydrated, failing to thrive, or in ketoacidosis, and severe DKA in an
+    infant can leave neurological injury of its own. Recognition is slow
+    because nobody expects diabetes in a six-week-old.
+    **And a third that the field caused and has mostly stopped causing**:
+    decades of insulin injections in people who did not need them, with the
+    hypoglycaemia that goes with it. That is in `residue`.
+  incidence:
+    value: 0.15
+    units: >
+      fraction-of-patients left with permanent harm — neurological features of
+      the severe KATP mutations, or injury from the presenting illness
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **THE YEARS ON INSULIN DO NOT COME BACK, AND NEITHER DO THE COMPLICATIONS
+    THEY BOUGHT.** A patient diagnosed in 1985, called type 1, injecting four
+    times a day until somebody sequenced them in 2010, gets the tablet in 2010.
+    They do not get the twenty-five years back, and the retinopathy and
+    nephropathy accumulated in that time are permanent: 9% of the ten-year
+    cohort had microvascular complications.
+    **The transfer also gets harder the longer the wait**, so the delay is not
+    merely a cost in time — it reduces the chance the switch works at all.
+    And the CNS features persist. The Bowman cohort's own summary is the
+    sentence this record should carry: *"CNS features persisted despite
+    long-term treatment with sulfonylureas, contrasting with the excellent
+    glycaemic response."*
+  incidence:
+    value: 0.45
+    units: >
+      fraction-of-patients with permanent residue — persisting CNS features,
+      microvascular damage accumulated before transfer, or a childhood spent on
+      an unnecessary treatment
+    src: reasoning
+
+window:
+  what: >
+    **TWO WINDOWS, AND THE REGISTER USUALLY ONLY HAS ONE.**
+    *The transfer window.* Whether a patient can come off insulin depends on
+    the specific mutation **and on how long they have been diabetic.** Every
+    year on insulin before the gene is read lowers the odds the tablet will
+    work. This is a window that closes at a rate set by how long it takes
+    somebody to order a test — not by biology, not by funding, by a habit of
+    mind.
+    *The neurological window.* The channel is jammed in developing neurons from
+    before birth. Sulfonylureas started early appear to help more; started late
+    they correct the glucose and leave the brain. The 47% who improved mostly
+    improved incompletely.
+    **The rule that closes both is one sentence long and costs nothing:
+    diabetes diagnosed under six months of age gets sequenced.** The register
+    holds few interventions this cheap — compare `wilsons-disease`, where the
+    lever is a slit lamp that every eye clinic already owns.
+  closes_on: >
+    duration of insulin treatment before genetic diagnosis; neurodevelopment in
+    the severe KATP mutations
+  caught_in_time:
+    value: 0.35
+    units: >
+      fraction-of-patients genetically diagnosed early enough for the transfer
+      to work well and the neurology to benefit. Reasoning, and weak — it is
+      high in countries with an established testing pathway and near zero in
+      most of the world
+    src: reasoning
+
+survival:
+  horizon: 10 years from diagnosis
+  untreated:
+    value: 0.0
+    units: >
+      fraction alive. **An infant with diabetes and no insulin dies**, of
+      ketoacidosis or dehydration, within weeks. This is one of the few zeroes
+      the register can write without hedging
+    src: recall
+  treated:
+    value: 0.97
+    units: >
+      fraction alive on insulin or sulfonylurea. Close to the background
+      mortality of childhood in the setting providing the treatment
+    src: reasoning
+  witness: >
+    **A `gain` of +0.97, and the record must immediately say who earned it:
+    insulin, in 1922.** The KATP discovery of 2004 and the sulfonylurea
+    transfer of 2006 moved **nobody** from dead to alive. Everybody in this
+    record was already surviving.
+    **That is the point, and it is the thing the register measures worst.**
+    What 2006 did was take ninety per cent of a population off four injections
+    a day and put them on a tablet, with better control and no severe
+    hypoglycaemia. Survival: unchanged. Efficacy: already high, because insulin
+    works. The axes register one of the most complete mechanism-to-treatment
+    stories in medicine as a small move in `ongoing` and nothing else.
+    See `holes`; this is the record's main finding about the schema rather than
+    about the disease.
+
+moved:
+  - date: 1922
+    axis: intervention
+    from: none
+    to: suppressive
+    why: >
+      **Insulin, and the whole of the survival gain in this record.** An
+      infant with diabetes stopped being an infant who died. Nothing specific
+      to neonatal diabetes was understood — it was not distinguished from type
+      1 and would not be for eighty years — but the treatment that works for
+      two thirds of this record's patients today arrived here.
+      Filed `molecule`.
+    src: recall
+
+  - date: 2004
+    axis: mechanism
+    from: correlates
+    to: established
+    why: >
+      **The channel.** Gloyn, Pearson, Antcliff and Hattersley found
+      heterozygous activating mutations in `KCNJ11`, encoding Kir6.2, in 10 of
+      29 patients with permanent neonatal diabetes — and showed the mutations
+      made the KATP channel less sensitive to ATP, so it stays open. A disease
+      explained down to a single subunit of a single channel, with the
+      electrophysiology in the same paper.
+      Filed `knowledge`. It changed no treatment on the day it was published,
+      and it is the reason the next entry exists two years later.
+    src:
+      id: doi:10.1056/NEJMoa032922
+      retrieved: 2026-11-12
+      quote: >
+        Activating Mutations in the Gene Encoding the ATP-Sensitive
+        Potassium-Channel Subunit Kir6.2 and Permanent Neonatal Diabetes
+
+  - date: 2006
+    axis: efficacy
+    from: 0.45
+    to: 0.70
+    why: >
+      **NINETY PER CENT OF THEM STOPPED INJECTING.** Pearson and colleagues
+      transferred patients with Kir6.2 mutations from insulin to oral
+      sulfonylureas: **44 of 49 (90%) successfully discontinued insulin**, and
+      glycaemic control improved rather than degraded. The drug binds SUR1 and
+      closes the channel by a route that does not require ATP — so it does not
+      work around the defect, it corrects it.
+      **Two years from the gene to the tablet, with no new molecule.** The
+      sulfonylureas were seventy years old and sitting on the shelf; what was
+      missing was knowing who to give them to. Filed `knowledge`, not
+      `molecule`, and that classification is the argument this record makes.
+    src:
+      id: doi:10.1056/NEJMoa061759
+      retrieved: 2026-11-12
+      quote: >
+        Switching from Insulin to Oral Sulfonylureas in Patients with Diabetes
+        Due to Kir6.2 Mutations
+
+  - date: 2018
+    axis: efficacy
+    from: 0.70
+    to: 0.70
+    why: >
+      **It held for a decade, which is the entry most registers would not
+      bother to make.** An international cohort followed 81 patients for a
+      median of 10.2 years: 93% still on sulfonylurea alone, HbA1c 6.4%, the
+      dose falling rather than rising, and **no severe hypoglycaemia in 809
+      patient-years** against 45% of a comparison type 1 cohort.
+      The same study is why the DEND stratum is rated as it is: CNS features
+      persisted. Filed `knowledge` — nothing changed except what is known, and
+      durability is exactly the thing a 49-patient result cannot establish.
+      Recorded with `from` equal to `to` deliberately: this moved certainty,
+      not the axis.
+    src:
+      id: doi:10.1016/S2213-8587(18)30106-2
+      retrieved: 2026-11-12
+      quote: >
+        No reports of severe hypoglycaemia were recorded in 809 patient-years
+        of follow-up for the whole cohort
+
+witness:
+  mechanism: >
+    **`established`, and it is the shortest complete chain in the register.**
+    Glucose enters the beta cell through GLUT; glycolysis and oxidative
+    phosphorylation raise the ATP:ADP ratio; ATP binds Kir6.2 and closes the
+    KATP channel; potassium stops leaving; the membrane depolarises;
+    voltage-gated calcium channels open; calcium triggers exocytosis of insulin
+    granules. An activating mutation in `KCNJ11` or `ABCC8` reduces the
+    channel's ATP sensitivity, so step three fails and every step after it
+    fails with it.
+    **The chain is testable in the direction that refutes it, and the test was
+    done.** If the lesion is a channel that will not close, then a drug that
+    closes it by another route should restore insulin secretion — and it does,
+    in 90% of patients, within days. A mechanism that predicts a specific old
+    drug will work in a specific genotype, and is then shown to, is not an
+    association.
+    **The hole is in the neurons.** The same channel is expressed in brain and
+    muscle, and why sulfonylureas correct the beta cell almost completely while
+    leaving the CNS features largely in place is not settled — insufficient
+    drug reaching the target, a developmental window already closed, or
+    irreversible structural consequence. The three have different implications
+    and the register cannot choose between them.
+  intervention: >
+    **`suppressive`, and this is the rating most likely to be wrong.**
+    The case for `suppressive`: the mutation is still there, the channel is
+    still faulty, the tablet is taken every day for life, and stopping it
+    brings the diabetes back. By the register's own definition that is
+    suppression, and it is the same reasoning that rates `wilsons-disease`
+    suppressive.
+    **The case against is that the ladder cannot see the difference between
+    this and a hard suppressive.** The treatment is one cheap oral tablet, at a
+    dose that falls over time, with better control than the alternative and no
+    severe hypoglycaemia in 809 patient-years. Compare the other `suppressive`
+    records: lifelong chelation with 24-hour urine collections, monthly
+    intraocular injections, daily antiretrovirals with resistance monitoring.
+    The ladder calls them the same thing.
+    **`ongoing: moderate` is doing all the work of distinguishing them, and it
+    is one word with four values.** Rated `moderate` rather than `low` because
+    it is a child, the dose is weight-based and needs revisiting as they grow,
+    and the failure mode is an adolescent who stops — the `pku` problem.
+    **`prevention: none`** and it is not arguable: the mutations are
+    overwhelmingly de novo, so there is nothing to screen and nobody to warn.
+    The only thing resembling prevention here is prenatal counselling after an
+    index case, which applies to a small minority.
+
+holes:
+  - >
+    **THE REGISTER HAS NO AXIS FOR "SAME SURVIVAL, TRANSFORMED LIFE", AND THIS
+    IS THE RECORD THAT PROVES IT.** The 2006 transfer is one of the most
+    complete mechanism-to-treatment stories in modern medicine, and the axes
+    record it as a move within `efficacy` plus a notch in `ongoing`. Nothing
+    says *these people stopped injecting four times a day*. `heds`, `pku`,
+    `type-1-diabetes` and `macular-degeneration` all carry a version of this
+    complaint and none of them states it as cleanly, because in all of those
+    the treatment burden is the status quo rather than something that was
+    lifted. **This is two instances short of nothing and one instance of the
+    sharpest possible form.**
+  - >
+    **The strata fractions are reasoning and they are the weakest numbers
+    here.** Published series disagree substantially: KATP mutations are quoted
+    at 38% of one 1,020-patient series diagnosed under six months and at over
+    half of permanent cases in other reviews, and the permanent-to-transient
+    split depends on the cohort's referral route. The four fractions are
+    internally consistent and externally soft.
+  - >
+    **`prevalence` is an estimate of a population, not a count of a
+    diagnosis**, because an unknown number of these patients are recorded as
+    type 1 diabetes and counted in that record. The register has no way to say
+    *this entity's members are filed under another entity* — the mirror of
+    `atrial-fibrillation`'s complaint that its residue lives in `stroke`
+    (gaps.md #160), arriving from the diagnostic side.
+  - >
+    **`deaths` is close to fabricated and is flagged rather than omitted.**
+    There is no mortality series for neonatal diabetes as an entity; the number
+    is reasoning about insulin access in infancy. It should be sourced or
+    dropped, and the register's rule is that `unrated` is never `unsolved`.
+  - >
+    **Whether this should be one record or two is genuinely unsettled.**
+    Transient 6q24 disease and permanent KATP disease share an age at onset and
+    a diagnostic pathway and almost nothing else — different genetics,
+    different course, different answer to "is it solved". They are held
+    together here because the clinical act that matters is the same gene panel
+    ordered on the same infant. `epilepsy` makes the same compromise and says
+    so.
+
+blockers:
+  - kind: diagnosis
+    blocks: everything — the treatment is cheap, oral, old, and arrives decades late
+    what: >
+      **A TABLET EXISTS AND THE PATIENT IS ON INJECTIONS BECAUSE NOBODY
+      SEQUENCED THEM.** The rule that would fix this is one sentence —
+      *diabetes diagnosed before six months of age is genetically tested* — and
+      it is not reliably applied anywhere outside a handful of health systems.
+      Infants are labelled type 1, started on insulin, and followed for decades
+      by clinicians with no reason to revisit the label.
+      **The cost of the error compounds**: transfer success falls with
+      duration, so the delay does not merely postpone the benefit, it erodes
+      it. And the people most affected were diagnosed before 2004, are now
+      adults, and have left paediatric care.
+      `alleged` because the register has not sourced what fraction of eligible
+      patients are tested in any named system, nor checked which guidelines
+      already require it. **That is a findable number and it is the single most
+      valuable thing to look up about this record.**
+    who_could: [health-system, academic, patient-org, government]
+    scale: 1e8
+    standing: alleged
+    src: reasoning
+    obstacles: [who-progresses]
+
+  - kind: knowledge
+    blocks: the neurological half of the severe mutations
+    what: >
+      **Why the drug rescues the beta cell and not the brain.** Sulfonylureas
+      improved CNS features in 47% of those who had them and the improvement
+      was incomplete in nearly all; 64% still had CNS features at ten years.
+      Three explanations compete — insufficient drug at the neuronal channel, a
+      developmental window that shut before birth, or structural damage already
+      done — and they imply different actions: a better-penetrating drug,
+      earlier treatment, or neither.
+      Nothing distinguishes them, and the stratum affected is the one with the
+      worst outcome in the record.
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src: reasoning
+
+  - kind: logistics
+    blocks: genetic testing outside well-resourced systems
+    what: >
+      The diagnosis needs sequencing of a panel, interpretation by somebody who
+      has seen these variants, and a result fast enough to matter in an infant.
+      Specialist centres have offered free testing to clinicians worldwide for
+      years, which is a genuinely unusual arrangement and has carried much of
+      the world's diagnostic load.
+      **An arrangement that depends on one centre's research funding is not
+      infrastructure**, and the register has a name for that shape — see the
+      five records whose drug supply rests on a corporate donation. Whether it
+      applies here is a claim about this programme's funding that has not been
+      checked, so it is `alleged` and the link is not asserted.
+    who_could: [health-system, government, academic, nonprofit, philanthropy]
+    scale: 1e8
+    standing: alleged
+    src: reasoning
+
+  - kind: regulatory
+    blocks: giving the right dose to an infant
+    what: >
+      **Sulfonylureas are licensed for adults with type 2 diabetes and come as
+      adult tablets.** Treating a neonate means an off-label indication, an
+      off-label age, and a liquid formulation that is typically compounded by a
+      pharmacy rather than manufactured. A licensed paediatric formulation has
+      been pursued and is not universally available.
+      The consequence is not that patients go untreated — pharmacies compound
+      it — but that dosing accuracy, availability and reimbursement vary by
+      hospital for a drug the register otherwise describes as cheap and simple.
+      `alleged`: the register has not checked current licensing status by
+      jurisdiction.
+    who_could: [regulator, manufacturer, sponsor, health-system]
+    scale: 1e7
+    standing: alleged
+    src: reasoning
+
+  - kind: cost
+    blocks: insulin, for the strata that still need it
+    what: >
+      A third of this record's patients have no tablet available to them and
+      need insulin from the first weeks of life, in every country. Where insulin
+      supply is unreliable the disease is still lethal, which is what the
+      `deaths` figure is actually measuring.
+      This blocker is inherited wholesale from `type-1-diabetes` and is recorded
+      here because the strata that need it are not the ones this record is
+      otherwise about.
+    who_could: [payer, government, manufacturer, nonprofit]
+    scale: 1e9
+    standing: documented
+    src: reasoning
+
+assertion:
+  id: FND-A-0163
+  rated: 2026-11-12
+  by: [claude]

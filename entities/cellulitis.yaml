@@ -1,0 +1,602 @@
+slug: cellulitis
+id: FND-D-0176
+name: cellulitis
+also: [erysipelas, non-purulent skin and soft tissue infection, skin and soft tissue infection, SSTI]
+kind: disease
+residual: false
+contested: false
+
+# **A CHEAP CURE ATTACHED TO A GUESS, WHICH IS THE OPPOSITE FAILURE FROM MOST OF
+# THIS REGISTER.**
+#
+# Nearly every record here has the same shape: the diagnosis is solid and the
+# treatment is missing or partial. Cellulitis inverts it. A week of a generic
+# antibiotic that has been off patent for decades cures the episode in the large
+# majority of patients — and **roughly a third of the people admitted and
+# treated for it do not have it.** There is no test. There are no validated
+# diagnostic criteria. The decision is made by looking at a leg.
+#
+# THE BOUNDARY WITH `mrsa` IS DELIBERATE AND IT IS CLINICAL, NOT EDITORIAL. That
+# record already holds a `skin and soft tissue infection` stratum whose prose
+# reads *"Abscesses, boils, cellulitis — and the main treatment is a scalpel."*
+# **That is the PURULENT half**: a collection, usually *Staphylococcus aureus*,
+# drained. This record is the NON-PURULENT half: diffuse spreading infection of
+# the dermis and subcutis, predominantly β-haemolytic streptococci, nothing to
+# drain, antibiotics or nothing. The two halves take different organisms and
+# different treatment, and the register held only one of them.
+#
+# AND THE BEST AVAILABLE INCIDENCE FIGURE CANNOT TELL THEM APART. See the burden
+# note and the second hole: the source below counts *"abscesses/cellulitis/other
+# SSTIs"* as one category, so the number this record is rated on includes the
+# disease the register already filed somewhere else.
+
+burden:
+  incidence:
+    value: 0.0257
+    units: >
+      episodes per person-year in England (25.7 per 1000 person-years of
+      observation, 2010-2020, from 4 million episodes in linked primary care,
+      hospital and mortality data). **THE CATEGORY IS NOT THIS DISEASE**: the
+      source counts abscesses, cellulitis and other SSTIs together, and the
+      abscess half belongs to `mrsa`. No global and no cellulitis-specific
+      figure was found
+    src:
+      id: 10.1017/s0950268826101666
+      retrieved: 2026-11-25
+      quote: >
+        The incidence of abscesses/cellulitis/other SSTIs (25.7) was the most
+        frequent, followed by chronic ulcers (4.7) and surgical site infections
+        (2.8).
+  deaths:
+    value: 1600.0
+    units: >
+      deaths/year, **England only, and this is arithmetic rather than a
+      measurement** — 4 million episodes over 11 years is about 364,000 a year,
+      against a reported SSTI mortality of 0.4% to 0.5% mostly in hospitalised
+      patients. The multiplication is mine, the two inputs are cited, and the
+      denominator ambiguity is recorded in the third hole. **No global figure
+      exists**
+    src: reasoning
+  note: >
+    **THIS DISEASE IS COMMON, CHEAP TO TREAT AND ESSENTIALLY UNCOUNTED, AND THE
+    REGISTER SAID SO BEFORE IT HAD A RECORD FOR IT.** `mrsa` states plainly that
+    *skin and soft tissue infections are essentially uncounted*, and two
+    searches for a cellulitis-specific global burden returned only the skin and
+    subcutaneous group as a whole — 41.9 million DALYs across fifteen conditions,
+    with cellulitis named among the contributors to cutaneous mortality and no
+    number attached to it.
+    What *is* measured, and measured well, is the health-system footprint in one
+    country. Of 0.4 million SSTI hospitalisations in England over the study
+    period, about 62.8% were for the abscess/cellulitis group; recurrence within
+    twelve months of a first episode ran at 19.5%; and incidence in people with
+    a previous SSTI was 109.8 per 1000 person-years against 33.1 overall.
+    **That last pair is the disease's engine stated as a number: having had it
+    once is the strongest risk factor for having it again.**
+
+axes:
+  mechanism: established
+  intervention: curative
+  prevention: risk-reduction
+  ongoing: low
+  efficacy:
+    value: 0.90
+    units: >
+      fraction-of-patients (episode resolved with an appropriate antibiotic) —
+      high and genuinely so; the uncertainty is not whether the drug works but
+      for how long and by which route, neither of which is well evidenced
+    src: reasoning
+  access:
+    value: 0.85
+    units: >
+      fraction-of-patients (receiving an effective antibiotic) — flucloxacillin
+      and penicillin are among the cheapest and most widely distributed drugs on
+      earth. **RATED HIGH, AND THE FAILURE HERE RUNS THE OTHER WAY**: the
+      register's access axis asks whether people who need the treatment get it,
+      and the documented problem in this disease is people who do not need it
+      getting it anyway. See the fourth hole
+    src: reasoning
+
+measurement:
+  diagnostic: clinical
+  prognostic: partial
+  predictive: none
+  witness: >
+    **DIAGNOSTIC is `clinical`, AND THIS RECORD IS THE REGISTER'S CLEANEST CASE
+    OF THE ENUM BEING TOO COARSE.** Thirty-four records rate `clinical`. In
+    almost all of them the reason is that the test is unavailable, unaffordable
+    or too slow — noma, trachoma and typhoid in settings without laboratories;
+    sepsis, snakebite and botulism where the decision cannot wait. **Cellulitis
+    is diagnosed by eye in the best-resourced hospitals on earth, with every
+    test in the building available, because there is no test to order.**
+    There is no imaging finding, no biomarker and no microbiological
+    confirmation in most patients: blood cultures are positive in a small
+    minority and a swab of intact skin means nothing. A 2019 systematic review
+    went looking for validated diagnostic criteria for lower-limb cellulitis and
+    reported that none had been developed. The consequence has been measured:
+    30.5% of patients admitted from an emergency department with lower-extremity
+    cellulitis turned out to have something else — stasis dermatitis,
+    lipodermatosclerosis, contact dermatitis, gout, deep vein thrombosis —
+    conditions the literature now calls *pseudocellulitis*.
+    **PROGNOSTIC is `partial`, and what it can do is predict recurrence rather
+    than severity.** Prior episodes, oedema, obesity, venous insufficiency and
+    tinea pedis all raise risk, and the England data put incidence after a first
+    SSTI at more than three times the population rate. What nothing predicts is
+    which patient needs admission, which is the decision that actually costs
+    money, and which patient's episode will convert into permanent lymphoedema.
+    **PREDICTIVE is `none` and the register's enum makes that look worse than it
+    is.** There is essentially one treatment, so there is little to select
+    between — an argument for `n/a`. It is rated `none` instead because
+    selection *is* a live question in the one place a choice exists:
+    prophylaxis. PATCH I found that penicillin prevented recurrence while taken,
+    and the patients least likely to benefit were those with oedema, higher body
+    mass index and more previous episodes. **The intervention works least well
+    in the people whose disease is worst**, and nothing operationalises that.
+
+strata:
+  - name: first episode in a leg that was otherwise well
+    fraction:
+      value: 0.70
+      units: fraction-of-cases
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.95
+      units: fraction-of-stratum (episode resolved on oral antibiotics)
+      src: reasoning
+    toll: minor
+    what: >
+      A break in the skin — a crack between the toes from tinea, an insect bite,
+      a venous ulcer, a shaving nick, often nothing anyone can find — and
+      β-haemolytic streptococci spreading through dermal lymphatics. Fever and a
+      spreading red, hot, tender, poorly demarcated area, usually on one leg.
+      **Oral antibiotics, at home, and it resolves.** This stratum is the reason
+      the record rates `curative`, and most of it never reaches a hospital.
+  - name: recurrent cellulitis on a damaged lymphatic bed
+    fraction:
+      value: 0.25
+      units: >
+        fraction-of-cases — anchored on the cited 19.5% recurrence within twelve
+        months of a first SSTI, rounded up because the England follow-up window
+        is one year and recurrence continues past it
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.55
+      units: >
+        fraction-of-stratum (recurrence prevented while prophylaxis is taken) —
+        PATCH I's hazard ratio of 0.55, and the benefit ends with the drug
+      src: reasoning
+    toll: minor
+    what: >
+      **THE DISEASE EATS ITS OWN DEFENCES, AND THIS STRATUM IS WHERE THE RECORD
+      STOPS BEING CURABLE.** Each episode scars dermal lymphatics; impaired
+      lymphatic drainage leaves protein-rich fluid that cannot clear bacteria;
+      the next episode arrives more easily and does more damage. Oedema, obesity
+      and venous disease all feed in. Incidence in people with a previous SSTI is
+      109.8 per 1000 person-years against 33.1 overall.
+      For this stratum the honest axis value is `suppressive`, not `curative`:
+      each episode is cured and the disposition is not. **The permanent
+      lymphoedema in `residue` is produced here**, and `lymphatic-filariasis`
+      holds the same cycle from a different cause — its acute attacks are this
+      phenomenon under another name.
+  - name: severe or systemically unwell, requiring admission
+    fraction:
+      value: 0.05
+      units: >
+        fraction-of-cases — a reasoned figure. The denominator problem is real:
+        62.8% of 0.4 million English SSTI hospitalisations were in this disease's
+        category, but hospitalisations are not cases and a large share of them
+        are the misdiagnosed
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.90
+      units: fraction-of-stratum (resolved with intravenous then oral antibiotics)
+      src: reasoning
+    toll: minor
+    what: >
+      Rapid spread, systemic sepsis, immunosuppression, or a leg that has failed
+      oral treatment. Intravenous antibiotics, usually in hospital, sometimes at
+      home through an outpatient parenteral service. Mortality is low — the
+      English data put SSTI-attributable mortality at 0.4% to 0.5%, almost all
+      of it in hospitalised patients — but it is not zero, and this is the
+      stratum where it sits.
+      **WHAT IS NOT IN THIS STRATUM IS NECROTISING FASCIITIS**, which is a
+      different disease with a different operation, no record in this register,
+      and the thing every clinician assessing a red leg is actually afraid of.
+
+toll:
+  severity: minor
+  permanent: false
+  what: >
+    Flucloxacillin or penicillin for five to fourteen days. Rash, nausea,
+    diarrhoea; *Clostridioides difficile* in a small fraction, more often in the
+    old and the hospitalised; rarely anaphylaxis. Among the lightest treatment
+    tolls in the register for the people who have the disease.
+    **THE INTERESTING TOLL IS NOT PAID BY THIS DISEASE'S PATIENTS.** The
+    misdiagnosed third get the same antibiotics, and the consequences have been
+    costed: of 52 patients admitted primarily for a cellulitis they did not
+    have, 92.3% received unnecessary antibiotics, and the national projection was
+    more than 9000 nosocomial infections, 1000 to 5000 *C. difficile* infections
+    and 2 to 6 cases of anaphylaxis a year. **The register has nowhere to put
+    harm done to people who do not have the disease**, which is the first hole.
+  incidence:
+    value: 0.03
+    units: >
+      fraction-of-treated left with a clinically significant adverse effect —
+      mostly antibiotic-associated diarrhoea; permanent harm is rarer still and
+      concentrated in *C. difficile*
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **CHRONIC LYMPHOEDEMA, AND IT IS THE SAME TISSUE DAMAGE THAT CAUSES THE NEXT
+    EPISODE.** Repeated cellulitis destroys dermal lymphatics; the leg swells
+    permanently, the skin thickens, and in advanced cases becomes
+    elephantiasis-like. It needs lifelong compression, it does not resolve when
+    the infection does, and there is no treatment that restores a lymphatic bed.
+    Rated `major` on that basis even though a single episode usually leaves
+    nothing.
+    This is the register's second route to the same destination:
+    `lymphatic-filariasis` records *"15 to 17 million people with lymphoedema"*
+    and notes that established lymphoedema is not reversed by clearing the
+    infection. **Whether a scarred lymphatic bed can ever be restored is
+    FND-O-0027's question asked in a different tissue.**
+  incidence:
+    value: 0.07
+    units: >
+      fraction-of-patients (permanent lymphoedema attributable to cellulitis) —
+      a reasoned estimate concentrated almost entirely in the recurrent stratum,
+      and the number the register would most like sourced
+    src: reasoning
+
+# **NO `window` BLOCK, FOR THE SAME REASON AS `scabies`.** The schema's test is
+# whether CAPABILITY changes with timing, and for the ordinary episode it does
+# not: a leg treated on day four is cured as readily as one treated on day one.
+# What accumulates with delay is lymphatic damage, which is in `residue`, and
+# systemic sepsis, which is `sepsis`'s record. **The price of delay here is real
+# and is largely paid on other records** — and one of those records,
+# necrotising fasciitis, does not exist yet.
+
+moved:
+  - date: 2013
+    axis: prevention
+    from: risk-reduction
+    to: risk-reduction
+    why: >
+      **THE FIRST RANDOMISED EVIDENCE THAT RECURRENCE CAN BE PREVENTED, AND THE
+      SAME TRIAL SHOWED THE PREVENTION DOES NOT STICK.** PATCH I randomised 274
+      patients with two or more previous episodes across 28 UK and Irish
+      hospitals to penicillin 250 mg twice daily or placebo for twelve months.
+      During prophylaxis, 22% recurred against 37% on placebo, hazard ratio
+      0.55, number needed to treat 5.
+      **Then the drug stopped and the groups converged exactly.** The axis does
+      not move because the quoted finding is simultaneously the field's best
+      prevention result and a demonstration that it is suppression rather than
+      prevention: nothing about the leg was changed, only the bacteria on it
+      while the tablets lasted. For the recurrent stratum this is why the
+      intervention value is `suppressive`.
+    src:
+      id: 10.1056/nejmoa1206300
+      retrieved: 2026-11-25
+      quote: >
+        During the no-intervention follow-up period, there was no difference
+        between groups in the rate of a first recurrence (27% in both groups).
+  - date: 2017
+    axis: diagnostic
+    from: clinical
+    to: clinical
+    why: >
+      **NOTHING MOVED ON THE AXIS. WHAT ARRIVED WAS THE SIZE OF THE ERROR, AND
+      ITS PRICE.** A cross-sectional study of patients admitted from an emergency
+      department with lower-extremity cellulitis found that nearly a third had
+      something else, that most of those did not need to be in hospital at all,
+      and that almost all of them were given antibiotics they did not need —
+      then put a national number on it: 50,000 to 130,000 unnecessary
+      hospitalisations and $195 million to $515 million a year in the United
+      States.
+      **This is the record's centre and it is a measurement rather than a
+      treatment.** It is also the clearest instance in the register of a
+      diagnostic failure that is a public-health problem in its own right: the
+      antibiotics given to people without the disease are part of what
+      `amr-infection` is about.
+    src:
+      id: 10.1001/jamadermatol.2016.3816
+      retrieved: 2026-11-25
+      quote: >
+        Of 259 patients, 79 (30.5%) were misdiagnosed with cellulitis, and 52 of
+        these misdiagnosed patients were admitted primarily for the treatment of
+        cellulitis. Forty-four of the 52 (84.6%) did not require hospitalization
+        based on ultimate diagnosis, and 48 (92.3%) received unnecessary
+        antibiotics.
+  - date: 2019
+    axis: diagnostic
+    from: clinical
+    to: clinical
+    why: >
+      **A SYSTEMATIC REVIEW WHOSE RESULT WAS AN ABSENCE.** Two databases were
+      searched for diagnostic criteria or tools developed for lower-limb
+      cellulitis. The review's own title states what it found. **A disease
+      responsible for 62.8% of a country's SSTI hospitalisations has no
+      validated diagnostic criteria**, which is a different and more fixable
+      problem than a missing biomarker: criteria can be built out of signs that
+      are already being recorded.
+    src:
+      id: 10.1111/bjd.17857
+      retrieved: 2026-11-25
+      quote: >
+        Furthermore, 31% of patients admitted from the emergency department with
+        suspected lower-limb cellulitis have been misdiagnosed, with incorrect
+        treatment potentially resulting in avoidable hospital admission and the
+        prescription of unnecessary antibiotics.
+  - date: 2024
+    axis: diagnostic
+    from: clinical
+    to: clinical
+    why: >
+      **CANDIDATES EXIST AND THE AXIS STILL DOES NOT MOVE.** Surface thermal
+      imaging and the ALT-70 prediction model — asymmetry, leukocytosis,
+      tachycardia, age 70 or over — were validated against the task of
+      separating cellulitis from pseudocellulitis. Both are cheap, neither needs
+      a laboratory, and a thermal camera is a consumer-grade device.
+      The axis stays `clinical` because a validated prediction model is not a
+      test, and because nothing has yet been shown to change admission decisions
+      in practice. **This is the record's strongest candidate-untested position**
+      and it is unusual in the register: the barrier is not discovery, it is
+      adoption of two things that already work.
+    src:
+      id: 10.1001/jamadermatol.2024.0091
+      retrieved: 2026-11-25
+      quote: >
+        Cellulitis is misdiagnosed in up to 30% of cases due to mimic conditions
+        termed pseudocellulitis. The resulting overuse of antibiotics is a
+        threat to patient safety and public health.
+
+witness:
+  mechanism: >
+    `established`, and the chain is short. **A breach in the epidermis** — a
+    fissure between the toes from tinea pedis, a venous or diabetic ulcer, an
+    insect bite, an injection site, or nothing anyone can identify — **lets
+    bacteria into the dermis**, predominantly β-haemolytic streptococci
+    (*Streptococcus pyogenes* and groups B, C and G) and, where the infection is
+    purulent, *Staphylococcus aureus*. **The organisms spread laterally through
+    dermal lymphatics** rather than forming a collection, which is why the
+    margin is poorly demarcated and why there is nothing to drain. **The host
+    response produces the signs**: cytokine release, neutrophil recruitment,
+    vasodilation and capillary leak, giving the erythema, warmth, oedema and
+    tenderness, with fever and a raised white count when it is systemic. The
+    redness is the patient's immune system, not the bacteria.
+    **AND THE CHAIN CLOSES ON ITSELF, WHICH IS THE PART THAT MATTERS
+    CLINICALLY.** Each episode scars dermal lymphatics; impaired lymphatic
+    drainage leaves protein-rich interstitial fluid that clears bacteria poorly;
+    the next inoculum establishes more easily and damages more. Lymphoedema is
+    therefore both the strongest risk factor and the commonest permanent
+    consequence. That loop is widely accepted and **has never been quantified**
+    — see the second blocker.
+    What `established` does not cover: the organism is unidentified in the
+    majority of individual patients, because blood cultures are positive in a
+    small minority and a swab of unbroken skin means nothing. **So the mechanism
+    is known at the level of the disease and unknown at the level of the
+    patient**, which is why the fifth hole argues for `partial`.
+  intervention: >
+    `curative` for the episode, and cheaply. An appropriate antibiotic —
+    flucloxacillin where staphylococci are plausible, penicillin where the
+    picture is streptococcal — resolves the large majority. The drugs are decades
+    off patent and among the most widely available on earth.
+    **WHAT IS NOT SETTLED IS EVERY PRACTICAL PARAMETER**: five days or ten,
+    oral or intravenous, hospital or home. Elevation and treating the entry
+    point (tinea, ulcer care, compression for oedema) matter and are
+    inconsistently done. The third blocker is about the fact that none of this
+    needs a discovery, only a trial nobody sponsors.
+    For the recurrent stratum the honest word is `suppressive`: the episode is
+    cured, the leg is not.
+  prevention: >
+    `risk-reduction`, and the evidence is unusually clean for a cheap
+    intervention. PATCH I: penicillin 250 mg twice daily cut recurrence from 37%
+    to 22% while taken, number needed to treat 5 — **and the groups converged
+    once the drug stopped.** Treating tinea pedis, compression for lymphoedema
+    and venous disease, skin care, and weight reduction are all sensible and
+    thinly evidenced by comparison.
+    Not `prophylaxis`, because nothing prevents a first episode in a well leg,
+    and not `none`, because the trial exists. **The register's enum cannot say
+    "works only while being taken"**, which is why the 2013 entry is a `moved`
+    that does not move.
+  ongoing: >
+    `low`, and arguably the most under-researched common disease in this
+    register. There is real activity — prophylaxis trials, duration and route
+    trials, the 2024 thermal-imaging and ALT-70 validation, antibiotic
+    stewardship work in emergency departments — but it is thin against a disease
+    responsible for roughly 63% of a country's skin-infection hospitalisations.
+    **The reason is visible in the blocker list: every open question here is
+    about a generic drug, a clinical decision, or a camera.** Nothing in this
+    record would ever be a product, so nothing in it has a sponsor.
+
+holes:
+  - >
+    **THE MOST IMPORTANT NUMBER IN THIS RECORD CANNOT BE WRITTEN ANYWHERE IN
+    IT.** Roughly a third of the people treated for this disease do not have it.
+    `strata` partition patients *who have the disease*, so the misdiagnosed are
+    not a stratum; `measurement.diagnostic` is an enum with four values and no
+    room for a proportion; and `toll` describes what treatment costs the people
+    who have the disease, not what it costs the people who do not. The 30.5%
+    lives in prose in a `moved` entry and in this hole. **A `measurement`
+    sub-field for the error rate of the diagnosis — how often the label is
+    wrong, where it has been measured — would be a real addition and this is the
+    record that forces the question.**
+  - >
+    **THE CITED INCIDENCE INCLUDES A DISEASE THE REGISTER ALREADY HOLDS.** The
+    best available source counts *"abscesses/cellulitis/other SSTIs"* as one
+    category at 25.7 per 1000 person-years, and the abscess half is `mrsa`'s
+    `skin and soft tissue infection` stratum. So this record's `burden.incidence`
+    overlaps an existing record by an unknown amount, the overlap cannot be
+    quantified from the source, and **nothing in the schema can express
+    "this figure is shared with that record."** The boundary between the two is
+    asserted in this record's header comment and enforced by nothing.
+  - >
+    **THE DEATHS FIGURE IS MY ARITHMETIC AND IT IS ENGLAND ONLY.** 4 million
+    episodes over 11 years, times a reported 0.4% to 0.5% SSTI mortality, gives
+    about 1,600 a year. Both inputs are cited and the multiplication is not: the
+    mortality proportion's denominator is *SSTI and related complications* and
+    may not be episodes, the figure is dominated by hospitalised patients, and
+    deaths in cellulitis are frequently attributed to `sepsis` instead.
+    **No global figure was found for a disease this common**, which is the
+    `burden-unknown` tag on the fourth blocker doing real work rather than
+    decorative work.
+  - >
+    **`access` IS RATED 0.85 AND THE DISEASE'S DOCUMENTED PROBLEM IS THE
+    OPPOSITE OF POOR ACCESS.** The axis asks what fraction of people who need
+    the treatment get it; here the answer is most of them, and the measured harm
+    is in the people who get it *without* needing it. The register has no axis
+    for over-treatment, and `delivery` will therefore read well for a disease
+    that wastes between $195 million and $515 million a year in one country.
+    This is the mirror of gaps.md #254's overtreatment flag, arriving from the
+    diagnostic side rather than the screening side.
+  - >
+    **`mechanism: established` IS GENEROUS AND SHOULD BE CHECKED FIRST.** What is
+    established is the pathophysiology in general: a skin breach, β-haemolytic
+    streptococci, spread through dermal lymphatics, host inflammatory response.
+    What is not established is the organism in the individual patient — cultures
+    are positive in a small minority, so almost all treatment is empirical — or
+    why one person with the same leg and the same breach recurs four times and
+    another never does. `partial` is defensible. The call is Jeremy's and it is
+    the first thing to review in this record.
+  - >
+    **THE RECURRENT STRATUM RATES `suppressive` INSIDE A `curative` RECORD AND
+    THAT TENSION IS THE DISEASE.** Every individual episode is cured. The
+    disposition that produces episodes is not touched, and PATCH I's convergence
+    after stopping is the proof. The register resolves the record to `curable`
+    on the strength of the common stratum, which is arithmetically right and
+    reads wrong for the quarter of patients who will be back.
+  - >
+    **WRITTEN WITHOUT READING A PRIMARY DIAGNOSTIC-CRITERIA PAPER IN FULL.** The
+    five citations are abstracts and metadata retrieved through Europe PMC on
+    2026-11-25, each checked for retraction or expression of concern and clean at
+    that date. The prose about organisms, duration and route is `src: recall` and
+    would not survive a specialist reading unchanged. **No necrotising fasciitis
+    record exists**, which means this record's most dangerous differential has
+    nowhere to point.
+
+blockers:
+  - kind: diagnosis
+    obstacles: []
+    blocks: telling this disease from the things that look exactly like it
+    what: >
+      **THERE IS NO TEST, AND AS OF 2019 THERE WERE NO VALIDATED CRITERIA
+      EITHER.** A red, hot, swollen leg is produced by stasis dermatitis,
+      lipodermatosclerosis, contact dermatitis, gout, deep vein thrombosis and
+      half a dozen other things, and the measured consequence is that 30.5% of
+      patients admitted for lower-extremity cellulitis have one of them instead.
+      The cost has been quantified in one country: 50,000 to 130,000 unnecessary
+      hospitalisations, $195 million to $515 million, and a projected 1000 to
+      5000 *C. difficile* infections a year.
+      **WHAT MAKES THIS BLOCKER UNUSUAL IS THAT THE CANDIDATES ARE CHEAP AND
+      ALREADY VALIDATED.** Thermal imaging and the ALT-70 score were tested
+      against exactly this task in 2024. Neither needs a laboratory or a
+      reagent. So the barrier is not discovery: it is that nobody has shown an
+      admission decision changing, and nobody owns the problem — dermatology
+      sees the misdiagnosed after the fact, emergency medicine makes the call
+      under time pressure, and infectious diseases is consulted about the
+      antibiotic rather than the diagnosis.
+      A point-of-care device or a criteria set embedded in an emergency pathway
+      would resolve most of this, and the money saved in one country would pay
+      for the trial many times over.
+    who_could: [academic, health-system, manufacturer, sponsor, government]
+    scale: 3.0e7
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    obstacles: [who-progresses]
+    blocks: knowing who will recur, and why a leg stops defending itself
+    what: >
+      Two people present with the same first episode in the same leg with the
+      same break in the skin. One never returns; one is back three times in two
+      years and ends with permanent lymphoedema. **Prior episodes, oedema,
+      obesity, venous disease and tinea pedis all raise risk and none of them
+      identifies the individual** — the register's recurring shape, and the
+      reason this blocker carries `who-progresses`.
+      The mechanistic half is just as open. Each episode damages dermal
+      lymphatics and impaired drainage invites the next, which is a plausible and
+      widely repeated loop that nobody has quantified: how much lymphatic
+      function one episode costs, whether there is a threshold, and whether the
+      damage is ever recoverable. **That last question is FND-O-0027 in a
+      different tissue**, and if the answer there is no, then prophylaxis is the
+      only lever this disease will ever have for the recurrent stratum.
+      `scale: null` — cohort work with lymphatic imaging is fundable, and the
+      answer cannot be bought directly.
+    who_could: [academic, sponsor, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: evidence-incomplete
+    obstacles: []
+    blocks: how long to treat, by which route, and who needs a bed
+    what: >
+      **A DISEASE THIS COMMON, TREATED WITH DRUGS THIS OLD, AND THE THREE
+      DECISIONS THAT DRIVE ALL THE COST ARE POORLY EVIDENCED.** Five days or
+      ten. Oral or intravenous. Hospital, outpatient parenteral service, or
+      home. Practice varies by country and by hospital, five to fourteen days
+      are all defensible from guidelines, and 62.8% of England's SSTI
+      hospitalisations are in this disease's category.
+      This is not a knowledge gap of the hard kind: the trials are
+      straightforward, cheap, and would need no new molecule. **They are not
+      done because there is no sponsor for a question about generic antibiotics**
+      — which makes this blocker a close relative of the next one and a clean
+      instance of FND-O-0016's complaint that the gate is sized for new products
+      rather than for the questions that matter.
+    who_could: [academic, sponsor, health-system, government, philanthropy]
+    scale: 2.0e7
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    obstacles: [burden-unknown]
+    blocks: knowing how much of this there is anywhere outside a few rich countries
+    what: >
+      **THE REGISTER HAS NO GLOBAL FIGURE FOR ONE OF THE COMMONEST BACTERIAL
+      INFECTIONS IN MEDICINE.** The GBD skin and subcutaneous group is reported
+      as a whole; cellulitis is named as a contributor to cutaneous mortality
+      without a number; and the best population data found — England, 11 years,
+      4 million episodes — lumps cellulitis with abscess and cannot be
+      disaggregated.
+      `mrsa` already filed this complaint: *skin and soft tissue infections are
+      essentially uncounted.* The consequence is not academic. Without a
+      denominator, the saving from fixing the diagnosis is unknown outside the
+      United States and England, and a condition that is probably among the
+      largest avoidable antibiotic consumers on earth cannot be ranked against
+      anything.
+      `scale: null` — this is a data problem, not a purchase.
+    who_could: [academic, government, health-system, nonprofit]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: adherence
+    obstacles: []
+    blocks: a prevention that only works while it is being taken
+    what: >
+      PATCH I's result is unambiguous in both directions: penicillin twice a day
+      cut recurrence by nearly half while it was taken, and the groups converged
+      once it stopped. **So the only proven prevention for the recurrent stratum
+      is indefinite**, in a population that is older, frequently has several
+      other prescriptions, and whose motivation decays with the time since the
+      last episode.
+      The blocker is `adherence` rather than `knowledge` because the question is
+      not what to do. It is that the thing to do is a tablet taken twice a day
+      for years to prevent an event that may not come, with the patients least
+      likely to respond — those with oedema, higher BMI, and the most previous
+      episodes — being exactly those asked to persist longest.
+      **The way out is not better adherence. It is a treatment aimed at the
+      lymphatic damage**, which is the preceding blocker's unanswered half.
+    who_could: [health-system, academic, patient-org]
+    scale: 5.0e6
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0177
+  rated: 2026-11-25
+  by: [claude, jeremy]

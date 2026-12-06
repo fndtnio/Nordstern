@@ -1,0 +1,543 @@
+slug: wilsons-disease
+id: FND-D-0161
+name: Wilson's disease
+also: [Wilson disease, hepatolenticular degeneration, progressive lenticular degeneration, ATP7B deficiency, copper storage disease]
+common: copper poisoning from the inside
+mondo: MONDO:0010200
+kind: disease
+residual: false
+contested: false
+
+# THIRD OF THE THREE MECHANISM-FIRST RECORDS, AND THE ONE WHERE THE MECHANISM
+# IS AN ELEMENT.
+#
+# A broken copper pump. `ATP7B` on chromosome 13 encodes an ATPase that loads
+# copper onto caeruloplasmin and excretes the surplus into bile. Lose it and
+# copper accumulates: first in the liver, then spilling into the blood and
+# depositing in the basal ganglia, the cornea, the kidney. **You can see it in
+# the eye** — a ring of copper at the corneal limbus, named for Kayser and
+# Fleischer, visible on a slit lamp in minutes.
+#
+# WHY IT BELONGS IN A MENTAL-HEALTH BUCKET AND NOT ONLY IN A LIVER ONE. A
+# substantial share of patients present psychiatrically — personality change,
+# disinhibition, falling school performance, mood disorder, sometimes frank
+# psychosis — in their teens or twenties, which is also when primary
+# psychiatric illness presents. They are treated as psychiatric patients for
+# months to years while copper accumulates in a part of the brain that does not
+# recover. **The diagnosis is a blood test, a urine collection and a look at
+# the eye**, and the thing standing between the patient and it is which clinic
+# they walked into.
+#
+# AND IT IS THE OLDEST PROOF IN THIS BUCKET. Described in 1912, the metal
+# identified in 1948, an oral treatment in 1956, the gene in 1993. **A disease
+# that was uniformly fatal became survivable seventy years ago, with a cheap
+# small molecule**, and the register's `gain` figure here is among the largest
+# it holds.
+
+burden:
+  prevalence:
+    value: 2.5e5
+    units: >
+      people worldwide with clinically recognised disease, from the classical
+      figure of roughly 1 in 30,000. **See the note: the genetic prevalence is
+      several times higher and the discrepancy is unexplained**
+    src: reasoning
+  deaths:
+    value: 6.0e3
+    units: >
+      deaths/year, reasoning and soft. Untreated symptomatic disease is
+      uniformly fatal, so the figure is dominated by the undiagnosed, who are
+      certified as cirrhosis, acute liver failure or a movement disorder
+    src: reasoning
+  note: >
+    **THE GENETIC PREVALENCE IS ABOUT FOUR TIMES THE CLINICAL ONE, AND NOBODY
+    KNOWS WHICH NUMBER IS THE DISEASE.** Sequencing `ATP7B` in population
+    cohorts predicts a frequency of pathogenic genotypes on the order of 1 in
+    7,000, against a clinically observed 1 in 30,000. Three readings and the
+    register cannot choose between them: most of those people are undiagnosed
+    and will present later or never; or penetrance is genuinely incomplete and
+    a pathogenic genotype is not the disease; or the variant classification is
+    too generous.
+    **Each reading implies a different action** — find them, stop calling it a
+    Mendelian disease, or re-curate the variants — and that is why the
+    discrepancy is in `burden` rather than buried in `holes`. It is also the
+    same shape as `sarcopenia`'s cut-off problem seen from the genetic side:
+    the prevalence is a property of where you draw the line, except that here
+    the line is a variant-pathogenicity call rather than a handgrip threshold.
+
+axes:
+  mechanism: established
+  intervention: suppressive
+  prevention: prophylaxis
+  ongoing: high
+  efficacy:
+    value: 0.80
+    units: >
+      fraction-of-patients in whom lifelong copper removal arrests progression
+      and maintains a normal life. Markedly higher in the hepatic and
+      presymptomatic strata and lower in the neurological one, where a share
+      never fully recover and some are made permanently worse by the treatment
+      itself
+    src: reasoning
+  access:
+    value: 0.30
+    units: >
+      fraction-of-patients. The drugs are old and some are cheap; the diagnosis
+      needs caeruloplasmin, a 24-hour urinary copper collection, a slit lamp
+      and often liver histology or sequencing, and the monitoring needs
+      repeating those for life
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: partial
+  witness: >
+    **`diagnostic: objective`, with a caveat the record should carry: no single
+    test makes the diagnosis.** Low serum caeruloplasmin, raised 24-hour
+    urinary copper, Kayser-Fleischer rings on slit-lamp examination, raised
+    hepatic copper on biopsy, and `ATP7B` sequencing are combined in a scoring
+    system (Leipzig, 2001) precisely because each one alone has false positives
+    and false negatives. Caeruloplasmin is an acute-phase reactant and can be
+    normal; the rings are present in nearly all neurological cases and often
+    absent in hepatic ones.
+    **The point stands anyway, and it is the one this bucket is about.** The
+    tests are measurements of a metal, not judgements about a person. Compared
+    with the `clinical` rating every primary psychiatric record in this
+    register carries, a combination of objective assays that a committee
+    weights is a different kind of object entirely.
+    **`prognostic: partial`.** Treated and adherent, the outlook is close to
+    normal life expectancy; untreated it is death. The useful prognostic fact
+    is binary and about adherence, and what cannot be predicted is which organ
+    a given patient will present with or how completely their neurological
+    deficits will reverse.
+    **`predictive: partial`, and the gap in it does real harm.** Up to one in
+    five patients with neurological presentation **deteriorate when
+    penicillamine is started** — the drug mobilises copper and some of it goes
+    to the brain — and in a minority that deterioration never reverses.
+    Nothing predicts who. The field's response has been to change the
+    first-line agent in neurological patients rather than to find the
+    predictor, which is a reasonable workaround and not an answer.
+
+strata:
+  - name: hepatic presentation
+    fraction:
+      value: 0.40
+      units: fraction-of-patients
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.88
+      units: fraction-of-stratum (progression arrested, normal life maintained)
+      src: reasoning
+    toll: minor
+    what: >
+      Raised transaminases found incidentally, chronic hepatitis, or
+      established cirrhosis. **The stratum where treatment works best and the
+      liver's regenerative capacity is on the register's side**: decompensation
+      can reverse on chelation in a way that almost nothing else in hepatology
+      does. Established cirrhosis does not reverse, which is the `window`.
+
+  - name: neurological and psychiatric presentation
+    fraction:
+      value: 0.45
+      units: fraction-of-patients
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.70
+      units: >
+        fraction-of-stratum with substantial neurological recovery and a normal
+        life
+      src: reasoning
+    toll: major
+    what: >
+      Dysarthria, dystonia, tremor, parkinsonism, dysphagia — and, in a large
+      share, a **psychiatric prodrome that comes first**: personality change,
+      disinhibition, deteriorating school or work performance, depression,
+      occasionally psychosis. Basal ganglia damage on MRI.
+      **This is the stratum the record exists for.** It has the longest
+      diagnostic delay, the worst recovery, and the only toll in the record
+      that is caused by starting treatment. Improvement takes one to three
+      years and is frequently incomplete.
+
+  - name: fulminant hepatic failure — transplanted
+    fraction:
+      value: 0.15
+      units: fraction-of-patients
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.85
+      units: fraction-of-stratum surviving transplantation
+      src: reasoning
+    toll: major
+    what: >
+      **The one stratum that is genuinely CURED, and it is cured by an accident
+      of where the defective protein is expressed.** `ATP7B` does its job in
+      hepatocytes. Replace the liver and copper handling normalises
+      permanently — no chelation, no zinc, no monitoring of urinary copper.
+      A gene therapy for the metabolic defect, performed with a scalpel.
+      The price is the usual one: a transplant, and lifelong immunosuppression
+      in exchange for lifelong chelation. Often an emergency, in a young person,
+      frequently a woman, presenting with acute liver failure and Coombs-negative
+      haemolysis — a combination that should trigger the diagnosis and
+      frequently does not until the transplant pathology reports it.
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **THE TREATMENT CAN PERMANENTLY WORSEN THE PATIENT IT IS GIVEN TO, AND THAT
+    IS THE REGISTER'S SHARPEST `toll` IN THIS BUCKET.** Starting penicillamine
+    in a neurologically affected patient causes paradoxical deterioration in
+    roughly one in ten to one in five; most recover, and some are left worse
+    than they started, permanently. The mechanism is believed to be rapid
+    mobilisation of hepatic copper into the circulation and thence into the
+    brain, which is a coherent account and has not stopped it happening.
+    Penicillamine's other toxicities are immunological and well documented:
+    membranous nephropathy, a lupus-like syndrome, Goodpasture's, myasthenia,
+    elastosis perforans serpiginosa. Trientine and zinc are better tolerated
+    and partly displaced it for that reason.
+    In the transplanted stratum the toll is the transplant: lifelong
+    immunosuppression, with its infection and malignancy burden.
+  incidence:
+    value: 0.12
+    units: >
+      fraction-of-treated left with permanent harm from therapy — irreversible
+      neurological worsening on chelation initiation, a penicillamine immune
+      complication, or the consequences of immunosuppression
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **COPPER COMES OUT; WHAT IT DESTROYED STAYS DESTROYED.** Cirrhosis
+    established before diagnosis does not reverse, and carries its usual
+    lifelong hepatocellular carcinoma surveillance. Neurological deficits
+    improve substantially over one to three years and frequently stop short:
+    residual dysarthria and dystonia are common, and a share of patients never
+    regain the function they had before the delay.
+    **The third residue is the one that belongs to this bucket.** Years spent
+    being treated as a psychiatric patient — school abandoned, work lost,
+    relationships broken, sometimes an involuntary admission and a diagnosis on
+    a record — and the copper being removed afterwards does not return any of
+    it. `narcolepsy-type-1` carries the same shape, and so does
+    `anti-nmda-receptor-encephalitis`: three records in a row where part of the
+    permanent damage is what was done to the patient while the cause was
+    unknown.
+  incidence:
+    value: 0.40
+    units: >
+      fraction-of-treated with permanent hepatic or neurological residue, or an
+      educational and occupational trajectory lost before diagnosis
+    src: reasoning
+
+window:
+  what: >
+    **THE PUREST WINDOW IN THE REGISTER AFTER PKU, AND THE SAME SHAPE.** A
+    sibling identified presymptomatically and started on zinc or trientine
+    never develops the disease at all — normal liver, normal brain, normal
+    life. The same person found after the dysarthria starts gets most of it
+    back and not all. The same person found in fulminant liver failure gets a
+    transplant or dies.
+    **One disease, one treatment, three different answers to "is it solved",
+    and the only variable is when somebody looked.**
+    What spends the time is the presentation. A seventeen-year-old whose
+    personality has changed and whose grades have collapsed is a psychiatric
+    referral in every health system on earth, and the specialty that sees them
+    does not order a caeruloplasmin. **The register should note how cheap the
+    lever is**: the examination that would have found it is a slit lamp, which
+    is in every ophthalmology clinic, and the test is a blood sample.
+  closes_on: established cirrhosis; neuronal loss in the basal ganglia
+  caught_in_time:
+    value: 0.30
+    units: >
+      fraction-of-patients found presymptomatically or before irreversible
+      hepatic or neurological damage — overwhelmingly the screened siblings of
+      an index case
+    src: reasoning
+
+survival:
+  horizon: 10 years from symptom onset
+  untreated:
+    value: 0.0
+    units: >
+      fraction alive. **Symptomatic Wilson's disease before 1956 was uniformly
+      fatal** — this is one of the few places the register can write a zero
+      without hedging, because the natural history was documented over four
+      decades before anything existed to alter it
+    src: recall
+  treated:
+    value: 0.90
+    units: >
+      fraction alive on lifelong chelation or zinc, with adherence. Adherence
+      is the whole of the variance: stopping treatment causes relapse that is
+      often fulminant and sometimes fatal
+    src: reasoning
+  witness: >
+    **A `gain` of +0.90, which puts this record among the largest in the
+    register, and it was bought in 1956 with a cheap oral small molecule.**
+    Compare human African trypanosomiasis at +0.950 — the register's largest —
+    and note what the two have in common: a small population, a decisive
+    treatment, and almost nobody arguing about them.
+    **The horizon is from symptom onset rather than from diagnosis, and that is
+    deliberate**, because diagnosis is the variable this record is about. Dated
+    from diagnosis, the treated figure would be higher and the record would
+    conceal the years in which the damage was done.
+    **And the number conceals an adherence cliff rather than a biological
+    one.** This is a disease where a young person who feels entirely well must
+    take tablets on an empty stomach, several times a day, for sixty years, to
+    prevent something they have never experienced. The failures are not
+    treatment failures.
+
+moved:
+  - date: 1912
+    axis: mechanism
+    from: none
+    to: correlates
+    why: >
+      **Samuel Alexander Kinnier Wilson's thesis described the entity and tied
+      its two halves together** — progressive lenticular degeneration, a
+      familial nervous disease, *associated with cirrhosis of the liver*. A
+      movement disorder and a liver disease in the same young patients, in
+      families. He had the association and no cause; the lenticular nuclei and
+      the liver being damaged together is the observation everything else was
+      built on.
+    src: recall
+
+  - date: 1948
+    axis: mechanism
+    from: correlates
+    to: partial
+    why: >
+      **The cause is a metal.** Cumings measured copper in the liver and brain
+      of affected patients and found it grossly elevated, and proposed that the
+      disease is copper intoxication — and, in the same work, proposed
+      chelation as the treatment. A cause that arrives with its own therapeutic
+      implication is rare, and the therapeutic implication took eight years to
+      become a usable drug.
+    src: recall
+
+  - date: 1956
+    axis: intervention
+    from: none
+    to: suppressive
+    why: >
+      **A UNIFORMLY FATAL DISEASE BECAME A TREATABLE ONE, WITH AN ORAL TABLET,
+      AND THE FIELD RESISTED IT.** John Walshe found that penicillamine — a
+      degradation product of penicillin, then a curiosity — chelated copper and
+      could be given by mouth. The previous agent, BAL, was an intramuscular
+      injection developed as an arsenical-warfare antidote and was barely
+      tolerable.
+      The reception is part of the record: Walshe's own later account is titled
+      *"The story of penicillamine: a difficult birth"*. **This register's
+      `standing` field exists to test claims that a working thing was blocked,
+      and here is an instance from seventy years ago where the claim is made by
+      the person who did the work.**
+      Filed `molecule`.
+    src: recall
+
+  - date: 1993
+    axis: mechanism
+    from: partial
+    to: established
+    why: >
+      **`ATP7B` was cloned, and the chain closed from gene to element to
+      organ.** A copper-transporting P-type ATPase on chromosome 13, expressed
+      in hepatocytes, which loads copper onto caeruloplasmin and moves the
+      surplus into bile. Lose it and both halves fail at once: caeruloplasmin
+      is low because it is not loaded, and copper accumulates because it is not
+      excreted — **which is why the diagnostic test is a low caeruloplasmin in
+      a disease of copper excess**, a fact that confuses everyone the first
+      time and is a direct readout of the mechanism.
+      More than six hundred pathogenic variants are now described, which is the
+      same discovery that produced the prevalence discrepancy in `burden`.
+      Filed `knowledge`: it explained what was already treatable and changed no
+      treatment, which is the cleanest example of that value in the ledger.
+    src: recall
+
+witness:
+  mechanism: >
+    **`established`, and it is the most chemically explicit chain in this
+    bucket.** `ATP7B` encodes a copper-transporting ATPase in the hepatocyte
+    with two jobs: load copper onto apo-caeruloplasmin for export to the blood,
+    and move surplus copper into bile for excretion. Biliary excretion is the
+    body's *only* meaningful route for getting rid of copper. Lose the protein
+    and copper accumulates in the liver until the liver's storage capacity is
+    exceeded, then spills into the circulation as non-caeruloplasmin-bound
+    copper and deposits where it will: basal ganglia, Descemet's membrane in
+    the cornea, renal tubules. Each clinical feature is a deposit site.
+    **The chain is testable in the direction that can refute it, and the test
+    is the treatment.** Remove the copper and the disease arrests; much of the
+    neurological damage reverses; the liver can recover from decompensation.
+    Replace the hepatocytes by transplant and copper handling normalises
+    permanently. Stop treatment and it returns. A mechanism that can be turned
+    off and on by removing and restoring the implicated substance is not an
+    association.
+    **THE NAMED HOLE IS GENOTYPE-PHENOTYPE, AND IT IS LARGE.** Two siblings
+    with identical `ATP7B` genotypes can present one with liver failure at
+    eight and the other with dystonia at thirty, and nothing accounts for it.
+    Modifier genes, dietary copper and iron, and chance have all been proposed
+    and none established. This record rates `established` anyway, on the
+    reasoning that the chain from cause to phenotype is complete and what is
+    unexplained is *which* phenotype — the same judgement `msmds` makes from
+    the other side, where every organ IS explained by one step. **It is
+    arguable, and it is `who-progresses` in a metabolic disease.**
+  intervention: >
+    **`suppressive`, and deliberately not `curative`, with one stratum that
+    is.** Lifelong copper removal: penicillamine or trientine to chelate and
+    excrete it, zinc to block intestinal absorption by inducing
+    metallothionein, and a low-copper diet that matters less than any of them.
+    The gene is still broken, the pump is still absent, and stopping treatment
+    causes relapse — often within months, sometimes as fulminant liver failure,
+    sometimes fatally. That is the definition of `suppressive`.
+    **The transplanted stratum is `curative` and it is worth saying why**, not
+    least because it is an argument about where a disease lives. `ATP7B`'s job
+    is done in the liver. Give the patient a liver that has it and the
+    metabolic defect is gone for good — no chelation, no monitoring. The
+    disease is systemic in its damage and hepatic in its cause, and the
+    treatment that addresses the cause cures it.
+    **`ongoing: high` and the rating is about a young person's whole life.**
+    Tablets several times daily, penicillamine an hour away from food, for
+    sixty years, with 24-hour urine collections to prove adherence, to prevent
+    a disease they have never felt. `pku` is the nearest comparison in the
+    register and the comparison is close enough to be useful: both are
+    childhood-onset metabolic diseases where the treatment is lifelong, the
+    patient feels well, and the failure mode is a teenager who stops.
+
+holes:
+  - >
+    **THE PREVALENCE DISCREPANCY IS UNRESOLVED AND IT CHANGES WHAT THE DISEASE
+    IS.** Genetic prevalence from `ATP7B` sequencing runs several times the
+    clinical figure. If those people have undiagnosed disease, this record's
+    `burden` is a large underestimate and the `diagnosis` blocker is the
+    biggest thing in it. If penetrance is incomplete, then a pathogenic
+    genotype is not the disease and the register is carrying a Mendelian
+    assumption that the sequencing broke. Nothing here can hold *"the entity's
+    size depends on whether a genotype counts"*, which is #172's
+    neighbourhood arriving from genetics rather than from a surrogate.
+  - >
+    **`prevention: prophylaxis` is rated on a population of siblings.** Family
+    screening after an index case genuinely prevents the phenotype outright —
+    the PKU standard — but **there is no newborn or population screening
+    programme for Wilson's disease anywhere**, despite a treatable,
+    presymptomatically detectable, otherwise fatal condition being the textbook
+    case for one. So the rating is true of everyone it reaches and reaches
+    almost nobody, and the register has no way to say that about `prevention`:
+    there is no coverage figure anywhere in the schema (gaps.md #109).
+  - >
+    **Nothing predicts paradoxical neurological worsening on chelation**, and
+    the field changed its first-line drug rather than find the predictor. That
+    is a defensible clinical response and it leaves a measurement gap unclosed:
+    a patient who is going to be made permanently worse is identified by being
+    made permanently worse.
+  - >
+    **The strata fractions and the `deaths` figure are reasoning.** Presenting
+    phenotype proportions vary substantially between published series and with
+    the age of the cohort, and the mortality figure is dominated by the
+    undiagnosed, who by construction are not counted as this disease.
+  - >
+    **`moved` carries no citations.** Four dated entries, all `src: recall`,
+    spanning 1912 to 1993 — the oldest chronology in the mental-health bucket
+    and the least sourced. The primary literature is findable and was not
+    fetched; `source_moved.py` exists for exactly this.
+
+blockers:
+  - kind: diagnosis
+    blocks: everything — the treatment is old, cheap and arrives after the damage
+    what: >
+      **A TREATABLE DISEASE THAT PRESENTS TO THE ONE SPECIALTY THAT WILL NOT
+      TEST FOR IT.** A teenager or young adult with personality change,
+      declining performance, mood disturbance or psychosis is referred to
+      psychiatry. Caeruloplasmin is not a psychiatric screening test, a slit
+      lamp is not in a psychiatric clinic, and a 24-hour urine collection is
+      not part of any mental-health pathway. Delays of months to years are
+      routinely described, and `residue` says what is spent in them.
+      **The lever is unusually cheap even by this register's standards**: a
+      serum caeruloplasmin costs very little, and the strongest single physical
+      sign is visible through an instrument every eye clinic owns. What is
+      missing is a rule saying who gets tested — plausibly every first-episode
+      psychosis or unexplained movement disorder under forty.
+      `alleged` because the register has not sourced a delay figure or tested
+      whether any guideline already says this.
+    who_could: [health-system, academic, patient-org]
+    scale: 1e8
+    standing: alleged
+    src: reasoning
+    obstacles: [who-progresses]
+
+  - kind: knowledge
+    blocks: predicting the phenotype, and predicting harm from treatment
+    what: >
+      **Two unpredictabilities, both consequential.** Which organ a given
+      genotype will strike, and when — siblings with identical variants
+      diverge by decades and by organ, and no modifier has been established.
+      And who will deteriorate neurologically when chelation starts: up to one
+      in five of the neurological stratum, permanently in some, with no
+      predictor.
+      The first governs whether presymptomatic surveillance can be tailored;
+      the second governs which drug a patient is started on, a decision
+      currently made by presentation alone.
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src: reasoning
+    obstacles: [who-progresses]
+
+  - kind: policy
+    blocks: population or newborn screening
+    what: >
+      **The textbook case for newborn screening is not screened for anywhere.**
+      The condition is treatable, presymptomatic detection converts a fatal
+      disease into a normal life, and the treatment is an old oral drug — the
+      criteria that justified screening for PKU. What is missing is a cheap
+      reliable newborn assay: caeruloplasmin in dried blood spots performs
+      poorly in neonates, and `ATP7B` sequencing runs straight into the
+      variant-interpretation problem in `burden`.
+      **So the blocker is partly technical and partly that nobody has pushed
+      it**, and the register should not pretend to know the ratio.
+      `alleged` deliberately — this is precisely the kind of *"it could be done
+      and the system won't"* claim that `standing` exists to stop being
+      repeated unchecked.
+    who_could: [government, health-system, academic, regulator]
+    scale: 1e8
+    standing: alleged
+    src: reasoning
+
+  - kind: cost
+    blocks: trientine, and chelation continuity in some systems
+    what: >
+      **An off-patent chelator for a rare disease is exactly the shape of drug
+      that gets repriced**, and trientine has been the subject of repeated
+      pricing controversy in several countries, with patients reporting
+      interruptions in a treatment where interruption causes relapse.
+      `alleged`, and flagged as a target: the prices and the dates are public
+      and the register has not pulled them. Converting this one to `documented`
+      or `refuted` is a sourcing job, not a judgement.
+    who_could: [payer, manufacturer, government, regulator]
+    scale: 1e7
+    standing: alleged
+    src: reasoning
+
+  - kind: logistics
+    blocks: diagnosis and lifelong monitoring outside well-resourced systems
+    what: >
+      Caeruloplasmin, 24-hour urinary copper, slit-lamp examination, sometimes
+      liver biopsy with quantitative hepatic copper or `ATP7B` sequencing — and
+      then the same monitoring repeated for sixty years to verify adherence and
+      avoid over-chelation. A rare disease needing a lifelong specialist
+      relationship is poorly served by every health system and not served at
+      all by most.
+      `alleged`: the register has not counted where quantitative copper assays
+      are available.
+    who_could: [health-system, government, nonprofit]
+    scale: 1e9
+    standing: alleged
+    src: reasoning
+
+assertion:
+  id: FND-A-0162
+  rated: 2026-11-11
+  by: [claude, jeremy]

@@ -1,0 +1,969 @@
+slug: testicular-cancer
+id: FND-D-0182
+name: testicular cancer
+also: [testicular germ cell tumour, TGCT, seminoma, non-seminomatous germ cell tumour, NSGCT, germ cell neoplasia in situ, GCNIS]
+mondo: unresolved
+kind: disease
+residual: false
+contested: false
+
+# **THE ONLY WIDELY METASTATIC SOLID TUMOUR THAT MEDICINE CURES, AND NOBODY KNOWS
+# WHY IT IS CURABLE.**
+#
+# Read that sentence twice, because the register has nothing else like it. A man
+# with non-seminoma in his lungs, liver and brain is cured, in the majority, by
+# four cycles of a 1978 platinum salt, two other old cytotoxics and an operation.
+# Lung, pancreas, stomach, breast, colon — spread is the end of curative intent
+# in every one of them. Here it is not.
+#
+# **AND THE MECHANISM OF THE CURE IS NOT ESTABLISHED.** Germ cell tumours have
+# among the lowest mutational burdens in oncology, no recurrent druggable driver,
+# and no targeted therapy. What they have is an inherited embryonic property:
+# they mount a DNA damage response, they cannot repair interstrand crosslinks
+# properly, and the cell kills itself rather than tolerating the damage. That is
+# the best account available and the 2015 review that states it is a review of
+# *resistance*, because sensitivity itself has never been nailed down.
+#
+# SO THIS RECORD IS THE REGISTER'S COUNTEREXAMPLE TO ITS OWN IMPLICIT PREMISE.
+# `gist` is the clean case for mechanism-first medicine: driver found, inhibitor
+# recognised, disease transformed. **This record is the opposite and it worked
+# better.** Cisplatin was found by screening metal salts for antibacterial
+# activity and noticing the bacteria stopped dividing; Einhorn put it into
+# metastatic testis cancer in 1974-77 and cured people. Mechanism arrived — and
+# has still not fully arrived — half a century after the cure.
+#
+# **`mechanism: partial` IN THE MOST CURABLE CANCER IN MEDICINE IS THEREFORE NOT
+# A DEFECT OF THE RECORD. IT IS THE FINDING.** Cure does not require mechanism.
+# The register should be able to say that out loud, because every argument for
+# funding mechanism research implicitly denies it.
+#
+# THE SECOND HALF OF THE RECORD IS THE BILL. These men are in their twenties and
+# thirties and they live another forty or fifty years, carrying cisplatin.
+# Hearing loss, neuropathy, Raynaud's, hypogonadism, infertility, hypertension,
+# dyslipidaemia, cardiovascular disease and second cancers — and the one licensed
+# otoprotectant is indicated for *localised* disease, which excludes the man with
+# metastases who receives the most cisplatin of anyone.
+#
+# THE THIRD HALF — AND IT IS THE REASON THIS RECORD MATTERS TO ENGPASS — IS THAT
+# NOTHING HAS HAPPENED SINCE 1987. Every subsequent gain is de-escalation, risk
+# stratification or a marker. The five percent who die of this now would have
+# died of it in 1990, by the same route, and no new agent has reached them. **A
+# solved disease stopped moving, and the people in its unsolved tail were left
+# where the solution found them.**
+
+burden:
+  incidence:
+    value: 9.0e-6
+    units: >
+      cases per person-year, whole-population denominator — 72,040 new cases in
+      2022 against a world population of about eight billion. **Per man-year it
+      is roughly double that**, and the register has no way to carry a
+      sex-restricted denominator (the same defect `uterine-cancer`,
+      `cervical-cancer`, `penile-cancer` and `prostate-cancer` have). The
+      geographic spread is extreme and real: Western Europe runs at 8.67 per
+      100,000 against a world rate of 1.69
+    src:
+      id: 10.1016/j.urology.2026.10.020
+      retrieved: 2026-11-25
+      quote: >
+        In 2022, 72,040 new TC cases and 9068 deaths occurred worldwide,
+        corresponding to an ASIR of 1.69 and an ASMR of 0.21 per 100,000.
+        Incidence was highest in Europe, particularly Western Europe (ASIR, 8.67
+        per 100,000), whereas mortality was highest in Latin America and the
+        Caribbean (ASMR, 0.58 per 100,000).
+  deaths:
+    value: 9.1e3
+    units: >
+      deaths/year worldwide, 2022. **The smallest death count of any cancer in
+      this register and the largest gap between what is possible and what
+      happens.** Nine thousand deaths from a disease that is cured in more than
+      nineteen of twenty men who reach competent care
+    src:
+      id: 10.1016/j.urology.2026.10.020
+      retrieved: 2026-11-25
+      quote: >
+        ASIR correlated positively with HDI (ρ = 0.776), whereas MIR was
+        strongly inversely correlated with HDI (ρ = -0.897).
+  note: >
+    **THE MORTALITY-TO-INCIDENCE RATIO IS CORRELATED WITH DEVELOPMENT AT ρ =
+    −0.897, AND THAT IS THE MOST IMPORTANT NUMBER IN THIS FILE.** The register
+    keeps separating biology from delivery and usually has to argue for the
+    split. Here it is measured: incidence rises with the Human Development Index
+    and death-per-case falls with it, almost monotonically. The drugs are generic
+    and on the WHO essential medicines list. **Where men die of this, they die of
+    where they are.**
+    **AND THE INCIDENCE IS RISING, FOR NO KNOWN REASON, FOR DECADES.** The US
+    age-standardised rate went from 4.71 to 6.22 per 100,000 between 1992 and
+    2021, rising in every racial and ethnic group, fastest in Hispanic men. The
+    leading account is the testicular dysgenesis hypothesis — a fetal origin,
+    possibly involving endocrine-disrupting exposures in utero — which would make
+    this a disease whose incidence is set before birth by something nobody has
+    identified. **The register's `prevention: none` rating is a direct
+    consequence of that ignorance and not of the disease being unpreventable.**
+    The low-HDI incidence figures are also partly an ascertainment artefact: a
+    young man who dies undiagnosed of a retroperitoneal mass is not in a
+    registry, so the true MIR gradient is probably steeper than the measured one
+    and in the same direction.
+
+axes:
+  mechanism: partial
+  intervention: curative
+  prevention: none
+  ongoing: low
+  efficacy:
+    value: 0.95
+    units: >
+      fraction-of-patients (alive at 5 years, all stages, competent modern
+      management) — **the highest efficacy value in any cancer record in this
+      register**, and it includes men who presented with visceral metastases
+    src:
+      id: 10.1200/jco.2012.43.4431
+      retrieved: 2026-11-25
+      quote: >
+        Since the introduction of cisplatin-based chemotherapy in the late
+        1970s, the 5-year survival rate has increased considerably, and it is
+        currently above 95%.
+  access:
+    value: 0.65
+    units: >
+      fraction-of-patients (reaching orchiectomy, correct staging, tumour
+      markers, a full cisplatin-based regimen without dose compromise, and
+      structured follow-up imaging). **Higher than most cancer records because
+      every drug is generic and the operation is simple**; limited by the four
+      things that are not cheap — a pathologist who can call the subtype,
+      cross-sectional imaging repeatedly over five years, the supportive care to
+      give BEP on schedule, and a centre that has seen enough of it. Anchored on
+      the measured MIR/HDI gradient in `burden.note`
+    src: reasoning
+
+survival:
+  horizon: 5 years from diagnosis of metastatic non-seminoma
+  untreated:
+    value: 0.05
+    units: >
+      fraction alive. **Era against era, not a randomised arm.** Before
+      cisplatin, metastatic non-seminoma killed almost everyone within two years;
+      the actinomycin-D and vinblastine-bleomycin regimens of the early 1970s
+      produced some durable remissions in a small minority. There was never a
+      placebo arm and there should not have been
+    src: recall
+  treated:
+    value: 0.90
+    units: >
+      fraction alive at 5 years, weighted across the three IGCCCG prognostic
+      groups (96% good, 89% intermediate, 67% poor) with good-risk disease the
+      largest. **This is the register's largest untreated-to-treated interval in
+      any solid tumour**
+    src:
+      id: 10.1093/jjco/hyae011
+      retrieved: 2026-11-25
+      quote: >
+        In 2021, the International Germ Cell Cancer Collaborative Group
+        (IGCCCG) Update Consortium reported improved overall survival (OS) rates
+        in a modern cohort of metastatic non-seminoma testis cancer patients
+        within each of the IGCCCG prognosis groups (96% in good vs. 89% in
+        intermediate vs. 67% in poor), compared to the previous IGCCCG
+        publication (92% in good vs. 80% in intermediate vs. 48% in poor).
+  witness: >
+    **THE IGCCCG UPDATE IS A QUIET AND REMARKABLE RESULT AND THE REGISTER SHOULD
+    READ IT CAREFULLY.** Survival improved inside *every* prognostic group
+    between the 1997 classification and the 2021 update — good 92→96,
+    intermediate 80→89, poor 48→67 — and **no new drug was introduced in that
+    interval.** The same three agents, the same four cycles. What changed was
+    centralisation, supportive care, surgical management of residual masses,
+    salvage strategy, and the fact that the groups themselves let clinicians
+    stop under-treating the middle.
+    **An eighteen-point absolute gain in the poor-risk group with no new
+    molecule is the strongest evidence in this register that the delivery of an
+    existing cure is a therapeutic frontier in its own right** — the same
+    argument `childhood-all` makes from fifty years of cooperative-group trials,
+    arriving here from a registry instead.
+    The number the register cannot hold: these are *overall* survival figures in
+    men who then live another four decades, and the survival block's horizon
+    stops at five years. **For this disease the five-year endpoint is the
+    beginning of the interesting part.**
+
+measurement:
+  diagnostic: objective
+  prognostic: good
+  predictive: partial
+  witness: >
+    **DIAGNOSTIC is `objective`** — ultrasound of the testis, then histology of
+    the orchiectomy specimen, with isochromosome 12p as a near-universal
+    cytogenetic signature. The entity is not in doubt in the way `cellulitis` or
+    `soft-tissue-sarcoma` is.
+    **PROGNOSTIC is `good`, AND IT IS EARNED RATHER THAN NOMINAL.** The IGCCCG
+    classification sorts metastatic patients into three groups by primary site,
+    non-pulmonary visceral metastases and marker levels, and **the groups choose
+    the number of cycles.** A prognostic tool that is actually used to decide
+    treatment intensity is rarer in this register than the `good` ratings
+    suggest — `osteosarcoma` has a prognostic measurement that changes nothing.
+    **PREDICTIVE is `partial`, AND THE HONEST READING IS THAT THERE IS ONLY ONE
+    DRUG CLASS TO PREDICT FOR.** What exists is real: AFP, hCG and LDH are
+    genuine blood markers, used for staging, for response, and for detecting
+    relapse before it is visible — and the *rate* of marker decline during the
+    first cycle identifies patients who should be intensified. What does not
+    exist is any molecular test that selects between agents, because there are no
+    agents to select between.
+    **AND THE REGISTER SHOULD RECORD THE MARKER THAT IS BETTER AND IS NOT USED.**
+    Circulating miR-371a-3p outperforms AFP and hCG for diagnosis and monitoring,
+    has a certified assay, and is not in routine practice. The field says so in
+    print. **This is a measurement that has already been validated and has not
+    been adopted** — a different failure from every other measurement gap in this
+    register, which are failures to *have* the test.
+    **STAGE I FOLLOW-UP CONTAINS THE SHARPEST SMALL FACT IN THE FILE.** In 924
+    Danish men on surveillance for stage I seminoma, relapses were found by
+    imaging, by markers, and by the man himself — and not once by the
+    examination the follow-up visit exists to perform.
+
+window:
+  what: >
+    **A LUMP IN A TESTIS IS THE MOST ACCESSIBLE CANCER SIGN IN MEDICINE AND IT IS
+    ROUTINELY MISSED FOR MONTHS.** The window is the interval between a man
+    noticing a painless testicular swelling and an orchiectomy, and crossing it
+    converts stage I — cured in ninety-nine of a hundred by an operation and
+    watchful waiting — into IGCCCG poor-risk disease, cured in two of three by
+    four cycles of cisplatin with a lifelong bill attached.
+    **THE REASONS THE WINDOW CLOSES ARE NOT MEDICAL.** Young men do not present.
+    Testicular pain and swelling are treated as epididymo-orchitis and given
+    antibiotics. The demographic — men aged fifteen to forty — is the group with
+    the lowest contact with health services of any in this register, and the
+    tumour doubles fast enough that the delay is measured in weeks that matter.
+    A Mexican cohort found a quarter of men delayed more than six months, that
+    delay carried a tenfold mortality odds, and that every death in the series
+    was in stage IIIC disease.
+    **This is `noma`'s structure in an adult cancer**: a cheap intervention, a
+    short interval, a catastrophic other side, and nothing in place to catch it.
+  closes_on: >
+    non-pulmonary visceral metastasis and the marker levels that define
+    IGCCCG intermediate and poor risk. Once the disease is in liver, bone or
+    brain, cure remains possible — which is what makes this disease unique — but
+    it costs four cycles instead of none and a third of poor-risk men still die
+  caught_in_time:
+    value: 0.70
+    units: >
+      fraction-of-cases (presenting with clinical stage I disease) — reasoned
+      from the stratum split, and much lower where men present late. Rising
+      across high-income registries as stage migration continues, and this is
+      one of the few windows in the register where the trend is favourable
+      without any intervention having been designed
+    src: reasoning
+
+strata:
+  - name: clinical stage I (seminoma and non-seminoma), surveillance after orchiectomy
+    fraction:
+      value: 0.70
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.99
+      units: >
+        fraction-of-stratum cured, counting salvage — about one in six relapses
+        on surveillance and almost all of those are cured by chemotherapy at
+        relapse
+      src: recall
+    toll: minor
+    what: >
+      **THE LARGEST STRATUM, AND WHAT MADE IT BETTER WAS GIVING PEOPLE NOTHING.**
+      Orchiectomy, then surveillance: no adjuvant radiotherapy, no adjuvant
+      carboplatin, no retroperitoneal lymph node dissection, just imaging and
+      markers for five years. Cure is effectively universal. **Historically this
+      group received adjuvant para-aortic radiotherapy, which cured them and gave
+      a measurable minority a second cancer of the stomach or bladder twenty
+      years later.**
+      The sixteen percent who relapse are treated then and cured then, which is
+      the whole argument: treating everyone to catch one in six inflicts a
+      lifelong toll on five men who were already cured. **The register's
+      overtreatment flag belongs on the historical version of this stratum and
+      the field fixed it without being able to predict anything.**
+      Risk models exist and do not help much. The best validated one reaches a
+      C-index of 0.66 and its authors report that clinical utility was limited
+      anyway — see `who-progresses`.
+  - name: metastatic, IGCCCG good risk
+    fraction:
+      value: 0.16
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.96
+      units: fraction-of-stratum (5-year overall survival, IGCCCG Update)
+      src:
+        id: 10.1093/jjco/hyae011
+        retrieved: 2026-11-25
+        quote: >
+          96% in good vs. 89% in intermediate vs. 67% in poor
+    toll: major
+    what: >
+      Three cycles of BEP, or four of EP. **Cure in nineteen of twenty men with
+      cancer in their lungs**, which is a sentence that could not be written
+      about any other solid tumour in this register.
+      The toll is `major` and not `minor` because this is where the forty-year
+      bill starts: three cycles is 300 mg/m² of cisplatin, enough for permanent
+      high-frequency hearing loss in a substantial minority and measurable
+      cardiovascular and second-cancer excess decades out.
+  - name: metastatic, IGCCCG intermediate risk
+    fraction:
+      value: 0.05
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.89
+      units: fraction-of-stratum (5-year overall survival, IGCCCG Update)
+      src: recall
+    toll: major
+    what: >
+      Four cycles of BEP. The group whose survival moved most relative to effort
+      — 80% to 89% between the 1997 classification and the 2021 update with no
+      new drug — largely because the classification stopped them being treated as
+      good-risk.
+  - name: metastatic, IGCCCG poor risk
+    fraction:
+      value: 0.06
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.67
+      units: fraction-of-stratum (5-year overall survival, IGCCCG Update)
+      src: recall
+    toll: catastrophic
+    what: >
+      Non-pulmonary visceral metastases, a mediastinal primary, or very high
+      markers. Four cycles of BEP, intensified where markers fall too slowly,
+      then surgical resection of everything that is left — retroperitoneum,
+      lung, liver, occasionally brain.
+      **A third of these men die, and the two thirds who live have had the
+      heaviest cytotoxic exposure in this register outside bone-marrow
+      transplantation.** `toll: catastrophic` is a judgement and it is meant:
+      bleomycin lung, renal impairment, deafness, neuropathy, hypogonadism, and
+      a second malignancy risk that is still rising when they are sixty.
+  - name: platinum-refractory or multiply relapsed
+    fraction:
+      value: 0.03
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.35
+      units: >
+        fraction-of-stratum achieving durable remission with salvage — TIP or
+        VeIP conventional-dose salvage, or sequential high-dose chemotherapy with
+        autologous stem-cell rescue, plus surgery wherever disease can be cut out
+      src: recall
+    toll: catastrophic
+    what: >
+      **THE STRATUM WHERE THE MOST CURABLE CANCER IN MEDICINE IS STILL FATAL, AND
+      IT HAS HAD NO NEW DRUG EVER.** Salvage is a rearrangement of the same
+      cytotoxics, at higher dose, with stem-cell rescue. Checkpoint inhibitors
+      were tried and failed: germ cell tumours have almost no mutational burden
+      and almost no neoantigen, so the one modality that transformed melanoma and
+      lung cancer in the same decade does nothing here.
+      **THE PARTITION IS DISHONEST AND THE RECORD SHOULD SAY SO.** These men came
+      out of the three metastatic strata above after first-line therapy failed,
+      so they are counted twice in reality and once here. The register's strata
+      partition patients by presentation; this one partitions by endpoint. It is
+      in the file anyway because the alternative is a record in which the people
+      who die of testicular cancer do not appear.
+      First genuinely new modality in forty years: claudin-6 directed cell
+      therapy, in early-phase trials, in the teratomatous and chemoresistant
+      disease that surgery cannot reach.
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **THE CURE IS DELIVERED AT TWENTY-SEVEN AND PAID FOR UNTIL SEVENTY, AND THIS
+    FIELD IS THE REASON THE RECORD EXISTS RATHER THAN THE EFFICACY NUMBER.** The
+    survivorship literature states the arithmetic directly: diagnosis before
+    forty, another forty to fifty years to live, and second malignant neoplasms
+    and cardiovascular disease as the commonest potentially life-threatening late
+    effects, typically arriving more than a decade after treatment.
+    **THE ORCHIECTOMY** — a testis, permanently, in every patient. Prosthesis
+    optional, fertility usually preserved by the other side, and `toll: none` is
+    not available to this record for that reason alone.
+    **CISPLATIN, AND IT DOES NOT LEAVE.** Serum platinum is measurable twenty
+    years after the last infusion and higher long-term levels track with worse
+    neuro- and ototoxicity. **Permanent high-frequency hearing loss**, tinnitus,
+    **peripheral neuropathy**, Raynaud's phenomenon, reduced glomerular
+    filtration. **BLEOMYCIN** can cause irreversible pulmonary fibrosis and
+    occasionally kills during treatment.
+    **THE METABOLIC AND VASCULAR LAYER, WHICH IS LARGER THAN ANYONE EXPECTED.** A
+    survivorship clinic screening men a median of eleven years out found
+    hypertension in 40%, dyslipidaemia in 55.6%, hypogonadism in about 45% and
+    raised BMI in 52% — most of it found *by the screening*, not by the patient.
+    A 2026 cohort of 1,759 survivors with a median baseline age of 37 found
+    excess cardiovascular events predicted by routine risk equations, worst after
+    four cycles of etoposide-cisplatin.
+    **AND THE SECOND CANCERS ARE THE `catastrophic` LAYER.** Roughly double the
+    background risk, from both the chemotherapy and the historical radiotherapy,
+    arriving in the fourth and fifth decades of survival. In the Irish
+    survivorship series every death among the survivors was a second malignancy.
+    **THE FIELD RATES `major` AND THE TRUE SHAPE IS TWO SEVERITIES, WHICH
+    SCHEMA.md SAYS CANNOT BE HELD** — a `major` toll in the great majority of
+    treated men sitting over a `catastrophic` toll in a minority, exactly the
+    structure `head-neck-cancer` named in its own `toll` field. The stratum-level
+    `toll` values carry what the record-level field cannot.
+    **AND THE ONE LICENSED REMEDY IS INDICATED FOR SOMEBODY ELSE.** Sodium
+    thiosulfate prevents cisplatin-induced hearing loss and is approved for
+    children with **localised** solid tumours, because of a concern that it might
+    blunt the chemotherapy in disseminated disease. **The man with metastatic
+    non-seminoma receives more cisplatin than almost anyone alive and is outside
+    the indication.** `hearing-loss` records that cisplatin deafens a large share
+    of treated children; it does not record this.
+  incidence:
+    value: 0.60
+    units: >
+      fraction-of-treated left with permanent treatment-attributable harm —
+      reasoned, and dominated by the orchiectomy itself plus measurable hearing
+      loss, neuropathy, hypogonadism and metabolic consequences in the
+      chemotherapy-treated two thirds. The `catastrophic` sub-layer — second
+      malignancy, cardiovascular death, bleomycin lung — is perhaps a tenth of
+      that and takes thirty years to count
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **WHAT THE DISEASE LEAVES IS THE OTHER TESTIS, AND IT WAS PROBABLY ABNORMAL
+    BEFORE THE CANCER.** The testicular dysgenesis hypothesis holds that germ
+    cell tumour, impaired spermatogenesis, cryptorchidism and hypospadias are
+    manifestations of one fetal disturbance of gonadal development. Roughly half
+    of men present with impaired semen quality **at diagnosis, before any
+    treatment**, and the contralateral testis carries germ cell neoplasia in situ
+    — the precursor lesion — in about seven percent of men biopsied, with a
+    metachronous second tumour in around two percent nationwide.
+    So a cured man is left with: a single gonad of frequently reduced function, a
+    lifetime risk of a second primary in it, subfertility that may predate the
+    cancer, and hypogonadism in a large minority that is part treatment and part
+    whatever caused the tumour. **He is also left with surveillance** — imaging
+    and markers for five years, then survivorship screening indefinitely, in a
+    man who feels entirely well.
+    **THE ATTRIBUTION IS GENUINELY UNRESOLVED AND THE SCHEMA FORCES A CHOICE.**
+    Subfertility in a testicular cancer survivor is some unknown mixture of the
+    fetal lesion that caused the tumour, the tumour itself, the orchiectomy and
+    the cisplatin. `residue` and `toll` are supposed to separate what the disease
+    left from what the cure cost, and in this record **the disease and the cure
+    damage the same organ by different routes and no study can apportion it.**
+    This is the first record where that boundary is not drawable even in
+    principle.
+  incidence:
+    value: 0.45
+    units: >
+      fraction-of-cured with lasting consequences attributable to the disease and
+      its substrate rather than its treatment — anchored on the pre-treatment
+      semen-quality finding and the hypogonadism prevalence, and **the least
+      defensible number in this file** because the apportionment above cannot be
+      done
+    src: reasoning
+
+moved:
+  - date: 1977
+    axis: intervention
+    from: none
+    to: curative
+    why: >
+      **THE SINGLE LARGEST MOVE ON THIS AXIS ANYWHERE IN THE REGISTER.** Einhorn
+      and Donohue gave cisplatin, vinblastine and bleomycin to men with
+      disseminated testicular cancer at Indiana and cured the majority of them.
+      Before it, metastatic non-seminoma was uniformly fatal within about two
+      years; after it, most men were alive and disease-free, and remain so.
+      **Nothing about the discovery was mechanistic.** Cisplatin came out of an
+      observation that platinum electrodes inhibited bacterial division; it was
+      developed as a general cytotoxic; and it turned out that this tumour, of
+      all tumours, cannot survive it. Etoposide replaced vinblastine in the
+      mid-1980s, reducing neuromuscular toxicity at equal or better efficacy, and
+      BEP has been the standard of care from then until now.
+      **THE DATE IS THE LAST TIME A NEW AGENT CHANGED THIS DISEASE.** Everything
+      below is schedule, selection, surgery or measurement.
+    src: recall
+  - date: 1997
+    axis: prognostic
+    from: none
+    to: good
+    why: >
+      **THE IGCCCG CLASSIFICATION, AND IT IS A MEASUREMENT THAT BECAME A
+      TREATMENT DECISION.** Pooled data from thousands of men produced three
+      prognostic groups defined by primary site, non-pulmonary visceral
+      metastases and marker levels — and the groups were immediately used to set
+      the number of cycles.
+      **A prognostic instrument that reliably tells a clinician to give less is
+      scarce in this register.** `osteosarcoma` has a prognostic measurement that
+      changes nothing; `childhood-all` has MRD, which does the same job as this
+      and is the closest analogue. The companion seminoma analysis of the same
+      era identified non-pulmonary visceral metastases and LDH as the independent
+      factors.
+    src: recall
+  - date: 2021
+    axis: efficacy
+    from: 0.9
+    to: 0.95
+    why: >
+      **SURVIVAL IMPROVED IN EVERY PROGNOSTIC GROUP AND NO NEW DRUG WAS
+      INVOLVED.** The IGCCCG Update, from a modern cohort, reported 96% / 89% /
+      67% against the 1997 classification's 92% / 80% / 48% — an eighteen-point
+      absolute gain in the poor-risk group, which is the largest improvement in
+      this file since cisplatin itself.
+      **WHAT MOVED WAS EVERYTHING EXCEPT THE MOLECULES**: centralisation into
+      high-volume centres, supportive care good enough to deliver BEP on
+      schedule, aggressive surgery of residual masses, better salvage, and the
+      prognostic groups themselves preventing under-treatment of the middle
+      group. A North American population-based cohort then reproduced the shape
+      of it at 94% / 87% / 65%.
+      **This is the register's cleanest instance of delivery functioning as
+      therapy.** `efficacy` is the right axis and it is also the wrong one,
+      because nothing about the treatment's power changed — only the proportion
+      of men who received it properly.
+    src:
+      id: 10.1093/jjco/hyae011
+      retrieved: 2026-11-25
+      quote: >
+        We hypothesized that a similar survival improvement may apply to a
+        contemporary North-American population-based cohort of non-seminoma
+        testis cancer patients.
+  - date: 2024
+    axis: toll
+    from: catastrophic
+    to: major
+    why: >
+      **THE DE-ESCALATION OF STAGE I DISEASE, WHICH IS THE ONLY THING THAT HAS
+      IMPROVED THIS DISEASE IN THIRTY-FIVE YEARS AND IT IMPROVED IT BY DOING
+      LESS.** Seventy percent of men are diagnosed with clinical stage I disease.
+      They used to receive adjuvant para-aortic radiotherapy or a cycle of
+      carboplatin or a retroperitoneal lymph node dissection; they now receive
+      surveillance. Cure is unchanged at essentially one hundred percent, and the
+      second cancers, the cardiovascular risk and the retrograde ejaculation are
+      gone for five men out of six who were never going to relapse.
+      **The axis moves because the register-level toll genuinely fell**, and the
+      field reached it without being able to predict who would relapse — by
+      accepting that treating the relapse when it declares itself is better than
+      treating everyone in case. The published position is now simply
+      *surveillance for all*.
+      **gaps.md should note what this cost nobody**: the largest toll reduction
+      in the record required no discovery, no molecule and no new test, and the
+      register has no field that records "the improvement was the removal of a
+      treatment."
+    src:
+      id: 10.1016/j.euf.2024.05.017
+      retrieved: 2026-11-25
+      quote: >
+        Given the remarkably high cure rates for clinical stage (CS) I
+        testicular cancer, the toxicities and risks of adjuvant treatments, the
+        cost effectiveness of surveillance, and the lack of reliable biomarkers
+        to predict relapse, surveillance should be recommended for all patients
+        with CS I testicular cancer.
+  - date: 2026
+    axis: diagnostic
+    from: objective
+    to: objective
+    why: >
+      **A BETTER MARKER EXISTS, IS CERTIFIED, AND IS NOT USED. THE AXIS DOES NOT
+      MOVE BECAUSE PRACTICE DID NOT.** Circulating miR-371a-3p detects germ cell
+      tumour with higher sensitivity and specificity than AFP and hCG, works in
+      seminoma — which AFP does not — and tracks disease in follow-up. The
+      investigators state the position plainly: robust data, strong potential,
+      not implemented in routine clinical practice.
+      **THIS IS A DIFFERENT KIND OF GAP FROM THE REST OF THE REGISTER.** Almost
+      every measurement hole here is an absence: no test exists. This one is a
+      test that exists, has been validated repeatedly, has a commercial assay,
+      and has not crossed into care in roughly a decade. The relevant obstacle is
+      not knowledge and not cost; it is that nobody owns the step between a
+      validated biomarker and a guideline, and the register has no field for
+      that.
+      Recorded as a null move for the same reason `cellulitis` records three:
+      **the register should be able to show where evidence arrived and nothing
+      happened.**
+    src:
+      id: 10.1111/andr.70283
+      retrieved: 2026-11-25
+      quote: >
+        Despite robust data showing strong potential to improve diagnosis and
+        disease monitoring in testicular germ cell tumors (TGCTs), miR-371a-3p
+        testing has not yet been implemented in routine clinical practice.
+
+witness:
+  mechanism: >
+    `partial`, and the rating has two halves that fail in opposite directions.
+    **THE ORIGIN IS WELL UNDERSTOOD AND IT IS FETAL.** A primordial germ cell or
+    gonocyte fails to differentiate during fetal development and persists in the
+    testis as **germ cell neoplasia in situ** — the precursor lesion, present
+    from birth, which then progresses after puberty into seminoma or
+    non-seminoma. Gain of the short arm of chromosome 12 as isochromosome 12p is
+    near-universal and is the diagnostic cytogenetic signature. The embryonic
+    pluripotency programme is retained: OCT4, NANOG, and the capacity of
+    embryonal carcinoma to differentiate into any of the three germ layers, which
+    is literally what a teratoma is.
+    **THE DRIVER IS NOT ESTABLISHED, AND THAT IS UNUSUAL FOR A TUMOUR THIS WELL
+    STUDIED.** Germ cell tumours carry among the lowest somatic mutation burdens
+    in oncology. *KIT* and *KRAS* mutations occur in a minority of seminomas;
+    there is no recurrent oncogene whose removal would stop the disease, and no
+    targeted therapy has ever worked. The disease is driven by aneuploidy and by
+    an inherited developmental state rather than by a mutated pathway. **It is
+    `ewing-sarcoma`'s problem without even a fusion to aim at** — and unlike
+    Ewing it is cured anyway, which is the whole argument of this record.
+    **AND THE MECHANISM THAT MATTERS MOST — WHY IT DIES TO CISPLATIN — IS THE
+    LEAST SETTLED THING IN THE FILE.** The best account has two components:
+    germ cell tumours activate a DNA damage response readily but are deficient in
+    the repair pathways that would fix a platinum crosslink, and embryonal
+    carcinoma cells mount a hypersensitive apoptotic response to that damage
+    through p53 and the pro-apoptotic BH3 proteins. Both halves are supported.
+    Neither is established. **The review that states it most clearly is a review
+    of resistance**, because sensitivity has been approached through its failures
+    for twenty years.
+    **THE STAKES OF THAT GAP ARE NOT LOCAL.** If the reason a germ cell tumour
+    cannot tolerate a crosslink were fully understood, the next question is
+    whether the state can be induced in a tumour that currently tolerates one.
+    That is the most valuable unanswered question in this record and arguably in
+    this register's cancer records, and it is being pursued mainly as a
+    resistance problem in a rare disease.
+  intervention: >
+    `curative`, without the awkwardness the rating carries in `gist`,
+    `ewing-sarcoma` or `cellulitis`. **Metastatic disease is cured here, not
+    controlled**, and men finish treatment and stop being patients.
+    **Stage I:** radical inguinal orchiectomy, then surveillance.
+    **Metastatic:** three or four cycles of bleomycin, etoposide and cisplatin by
+    IGCCCG group, then surgical resection of any residual mass — because residual
+    teratoma is chemoresistant, keeps growing, and has to be cut out.
+    **Relapse after first line:** conventional-dose TIP or VeIP, or sequential
+    high-dose chemotherapy with autologous stem-cell rescue, plus surgery
+    wherever possible.
+    **THE CEILING IS THAT THE SEQUENCE IS ONE IDEA REPEATED.** Every line is
+    platinum, or platinum at higher dose, or the same cytotoxics rearranged.
+    Checkpoint blockade failed — too few mutations, too few neoantigens — and the
+    first genuinely different modality to reach patients is claudin-6 directed
+    cell therapy, in early trials, four decades after BEP.
+    **WHICH MEANS THE TAIL OF THIS DISEASE HAS BEEN STATIONARY FOR MY WHOLE
+    LIFETIME AND THE REGISTER SHOULD SAY SO IN THE RECORD WITH THE HIGHEST
+    EFFICACY VALUE IN IT.** Being mostly solved is why nothing came.
+  prevention: >
+    `none`, and it is the most frustrating `none` in the register because **the
+    precursor lesion is detectable and the natural history is known.** Germ cell
+    neoplasia in situ can be found on testicular biopsy, it is present years
+    before the tumour, and a large share of men who have it progress. The
+    contralateral testis of a man with one germ cell tumour carries it in about
+    seven percent.
+    **So why is there no prevention?** Because the only way to find it is to
+    biopsy a testis; the population at risk is tens of millions of young men; the
+    lesion is rare in them; and the treatment for it — orchiectomy or scrotal
+    irradiation — destroys the organ's function in a man who might never have
+    developed cancer. **The intervention is worse than the disease in anyone you
+    cannot select**, which is `who-progresses` stated in a gonad.
+    **The identifiable risk groups are real and small**: cryptorchidism, a
+    first-degree family history, prior germ cell tumour, infertility, testicular
+    microlithiasis with other risk factors, and disorders of sex development.
+    Contralateral biopsy in men already diagnosed is the one place where finding
+    the lesion and acting on it is defensible, and even there it is practised in
+    some countries and not others.
+    **AND PRIMARY PREVENTION WOULD REQUIRE KNOWING WHY INCIDENCE HAS DOUBLED.**
+    If the testicular dysgenesis hypothesis is right, the exposure is prenatal,
+    happened decades before the tumour, and has not been identified. Nothing can
+    be prevented until it is.
+  ongoing: >
+    `low`, and the rating is about the patient rather than the research.
+    Treatment is finite — an operation, or three to four months of chemotherapy —
+    and then it stops. There is no indefinite therapy, no daily tablet, no
+    `gist`-style suppression. That is the correct reading of this axis and it is
+    the only cancer record in the register that earns it.
+    **BUT THE FIELD'S ACTIVITY SPLITS IN TWO AND THE AXIS CANNOT SHOW IT.**
+    Survivorship and de-escalation research is busy: marker validation, reduced
+    cycles, platinum-free regimens for stage II, otoprotection, pharmacogenomics
+    of ototoxicity, cardiovascular risk prediction in survivors. **Therapeutic
+    research for the men who die is close to dormant** — no new agent in forty
+    years, a resistance literature that is mostly cell lines, and a handful of
+    early-phase cell-therapy trials.
+    **One axis, two opposite answers, and the register prints `low`.** The
+    honest sentence is that research effort in this disease has followed the
+    survivors and not the dead, which is a rational response to the numbers and
+    is also why the last five percent has not moved.
+
+holes:
+  - >
+    **`mechanism: partial` IS THE RECORD'S CENTRAL CLAIM AND IT IS A JUDGEMENT
+    CALL THAT COULD GO EITHER WAY.** The case for `established`: the cell of
+    origin, the precursor lesion, the fetal timing and the i12p signature are all
+    solid, which is more than most cancer records can say. The case for `partial`,
+    which I took: there is no driver, and the mechanism of its curability — the
+    single most consequential fact about the disease — is supported and not
+    settled. **A reader could reasonably say the register is penalising a disease
+    for having been cured before it was understood.** Jeremy's call.
+  - >
+    **THE PLATINUM-REFRACTORY STRATUM IS NOT A PARTITION AND I PUT IT IN ANYWAY.**
+    Those men are already counted in the three metastatic strata; this stratum
+    sorts by what happened after treatment rather than by how they presented, so
+    the five fractions sum to one only by convention. `ewing-sarcoma` has the same
+    defect for the same reason. **The register has no way to express a stratum
+    that is a downstream state rather than a presenting group**, and the
+    alternative here was a record in which nobody dies.
+  - >
+    **THE ⧉ FLAG WILL FIRE AND THIS IS THE SIXTH RECORD IN THREE DAYS.** Four
+    strata resolve `curative` and the refractory stratum is `suppressive`. The
+    record-level rating is `curative` on the strength of ninety-seven percent of
+    patients, which is more defensible than in `cellulitis`, `ewing-sarcoma` or
+    `gist` and is the same malformation.
+  - >
+    **`toll` AND `residue` DAMAGE THE SAME ORGAN AND NOTHING CAN APPORTION IT.**
+    About half of men have impaired semen quality before treatment, so
+    subfertility in a survivor is some unmeasurable mixture of the fetal lesion
+    that caused the tumour, the orchiectomy and the cisplatin. **`residue.
+    incidence: 0.45` is the least defensible number in this file** and I have
+    said so in the field itself rather than quietly rounding it.
+  - >
+    **THE REGISTER NOW HAS CISPLATIN TOXICITY IN SEVEN RECORDS AND NO RELATION
+    FOR IT.** `hearing-loss` is a disease in this register that this record's
+    treatment causes, and `hearing-loss` names cisplatin without naming a single
+    record that administers it. Add `childhood-all`, `osteosarcoma`,
+    `head-neck-cancer`, `nasopharyngeal-carcinoma`, `bladder-cancer`. gaps.md
+    #160 already records that nothing links iatrogenic harm to the record that
+    inflicts it; **this is its sixth arrival and the first where an approved
+    remedy exists and is indicated for the wrong population.**
+  - >
+    **ACCESS IS 0.65 AND THE EVIDENCE FOR IT IS A CORRELATION COEFFICIENT.** The
+    MIR/HDI figure of ρ = −0.897 is the strongest delivery evidence in any record
+    here, and it is an ecological correlation across 185 countries, not a measure
+    of how many men reach treatment. The components I reasoned from — pathology,
+    repeat imaging, supportive care, centre volume — are not separately measured
+    anywhere I could find.
+  - >
+    **THE DEATH COUNT MAY BE THE MOST UNDERSTATED IN THE REGISTER AND IN A
+    DIRECTION THAT FLATTERS MEDICINE.** A young man in a low-registration
+    setting who dies of an undiagnosed retroperitoneal mass is not counted as
+    testicular cancer, and the measured incidence in those countries is lowest
+    where the MIR is worst. **Both halves of the burden block are biased the same
+    way.**
+  - >
+    **NO CITATION FOR THE CENTRAL HISTORICAL CLAIM.** That no new agent has
+    reached this disease since etoposide entered the regimen in the mid-1980s is
+    stated from clinical knowledge, not retrieved. It is the record's thesis and
+    it is `recall`. **It should be verified against a regulatory approval list
+    before this record is quoted on it**, because if it is wrong the record's
+    argument changes shape.
+  - >
+    **CHILDHOOD AND EXTRAGONADAL GERM CELL TUMOURS ARE NOT IN THIS RECORD.**
+    Paediatric germ cell tumours, mediastinal primaries — which carry the worst
+    prognosis of any presentation and are in the IGCCCG poor-risk group by
+    definition — ovarian germ cell tumours, and intracranial germinomas are the
+    same biology in different places with different outcomes. The register holds
+    the testis and calls it the disease.
+
+blockers:
+  - kind: knowledge
+    obstacles: []
+    blocks: why this tumour dies to cisplatin, and whether the property can be induced elsewhere
+    what: >
+      **THE HIGHEST-LEVERAGE UNANSWERED QUESTION IN ANY CANCER RECORD IN THIS
+      REGISTER, AND IT IS BEING ASKED BACKWARDS.** One tumour type, of all of
+      them, cannot survive a platinum crosslink. The working account is that germ
+      cell tumours activate a damage response readily, are deficient in
+      interstrand crosslink repair and homologous recombination, and — in
+      embryonal carcinoma particularly — mount a hypersensitive p53-dependent
+      apoptotic response rather than attempting repair. **That is an embryonic
+      property, retained.**
+      If it were fully characterised, the question becomes whether the state can
+      be imposed on a tumour that currently tolerates damage: suppress the repair
+      capacity, lower the apoptotic threshold, and a resistant tumour might
+      behave like a seminoma. **That is a mechanism of cure, available for
+      transplant, in a register where every other cancer record's blocker is a
+      missing target.**
+      It is pursued almost entirely as a *resistance* problem — why the 3% fail —
+      because that is where the clinical need in this disease sits. The question
+      of why the 95% succeed has no owner, because in this disease it is not a
+      problem.
+      `scale: null` — cell lines, patient-derived models and the cohorts all
+      exist; what is missing is anyone framing the curable case as the thing to
+      be explained.
+    who_could: [academic, sponsor, philanthropy]
+    scale: null
+    standing: documented
+    src:
+      id: 10.1111/andr.299
+      retrieved: 2026-11-25
+      quote: >
+        Firstly, GCT readily activate a DNA damage response, but show deficits
+        in several damage repair pathways. In particular, they have been found to
+        have defects in interstrand crosslink repair and in homologous
+        recombination (HR). Secondly, GCT, especially embryonal carcinoma (EC)
+        cells, show a hypersensitive apoptotic response to DNA damage, which
+        activates p53, and leads to up-regulation of the pro-apoptotic factors
+        Noxa, Puma and Fas in non-resistant EC.
+
+  - kind: knowledge
+    obstacles: []
+    blocks: the three percent who are platinum-refractory, for whom nothing has arrived in forty years
+    what: >
+      **THE UNSOLVED TAIL OF THE MOST SOLVED CANCER, AND IT HAS NEVER HAD A DRUG
+      OF ITS OWN.** Salvage is the same cytotoxics rearranged or escalated with
+      stem-cell rescue. Checkpoint inhibition failed on first principles: a tumour
+      with one of the lowest mutation burdens in oncology presents almost nothing
+      for a T cell to recognise. The resistance literature names real mechanisms —
+      increased nucleotide excision repair capacity, loss of OCT4, elevated MDM2,
+      global DNA hypermethylation, neddylation — and none has produced a
+      treatment.
+      **THE OBSTACLE IS PARTLY ARITHMETIC AND SHOULD BE STATED THAT WAY.** Three
+      percent of a disease with 72,000 cases a year is about two thousand men
+      worldwide. No commercial programme is built for that, the academic trials
+      are small and sequential, and the one modality that is genuinely new —
+      claudin-6 directed cell therapy — arrived because claudin-6 is a target in
+      several commoner tumours too. **The men who die of testicular cancer are
+      beneficiaries of other people's markets or they are nobody's.**
+      `scale: null` — a biology problem wrapped in a market-size problem.
+    who_could: [academic, sponsor, philanthropy, patient-org]
+    scale: null
+    standing: documented
+    src:
+      id: 10.1038/s41416-023-02247-5
+      retrieved: 2026-11-25
+      quote: >
+        Patients suffering from cisplatin-resistant TGCTs are facing very poor
+        prognosis demanding novel therapeutic options.
+
+  - kind: knowledge
+    obstacles: [who-progresses]
+    blocks: which stage I man will relapse, and therefore who is being over-watched rather than over-treated
+    what: >
+      **THE REGISTER'S OVERTREATMENT QUESTION, IN THE ONE DISEASE THAT ALREADY
+      SOLVED IT BY GIVING UP ON PREDICTION.** Roughly one in six men on
+      surveillance for stage I seminoma relapses, and nobody can say which. The
+      field's response was to stop treating all of them and treat the relapse
+      when it declares — the right answer, and it works, and it left a different
+      cost in place: five years of CT surveillance, radiation exposure in a
+      twenty-five-year-old, clinic visits, scan anxiety, and loss to follow-up in
+      exactly the demographic least likely to attend.
+      The best validated prediction model — tumour size, rete testis invasion,
+      lymphovascular invasion — reaches a C-index of 0.66 and its own validators
+      report that clinical utility was limited across the risk-adapted scenarios
+      they tested. **A model that discriminates slightly better and changes no
+      decision is the characteristic output of this obstacle.**
+      And the instrument that might actually do it is sitting unimplemented:
+      miR-371a-3p in follow-up, which could in principle replace a share of the
+      imaging. `scale: null` — the cohorts and the assay exist.
+    who_could: [academic, health-system, sponsor]
+    scale: null
+    standing: documented
+    src:
+      id: 10.1002/ijc.70647
+      retrieved: 2026-11-25
+      quote: >
+        The Boormans model outperformed the conventional model (C-index 0.66 vs.
+        0.61; Δ0.06, p < 0.001). Despite improved discrimination, clinical
+        utility was limited across risk-adapted treatment scenarios compared
+        with the conventional model.
+
+  - kind: logistics
+    obstacles: []
+    blocks: a young man getting to an orchiectomy before the disease leaves the scrotum
+    what: >
+      **THE CHEAPEST CANCER WINDOW IN THE REGISTER AND IT IS ROUTINELY MISSED.** A
+      painless testicular lump, in a man who can feel it himself, examined by any
+      clinician with hands, confirmed by a fifteen-minute ultrasound. A quarter of
+      men in a Mexican tertiary cohort had been symptomatic for more than six
+      months before orchiectomy; delay beyond six months carried a tenfold odds of
+      death; every death in that series was in stage IIIC disease.
+      **WHAT BLOCKS IT IS NOT A TECHNOLOGY.** Men aged fifteen to forty have the
+      least contact with health services of any group here. The symptom is
+      embarrassing. The commonest misdiagnosis is epididymo-orchitis, treated with
+      antibiotics and reviewed in a fortnight that becomes three months.
+      Self-examination campaigns have never been shown to shift stage
+      distribution, and no country screens.
+      **THE ASYMMETRY IS THE ARGUMENT.** Catching it at stage I means an
+      operation and five years of scans. Missing it means four cycles of
+      cisplatin, a third chance of death in the poor-risk group, and forty years
+      of late effects in the survivors. **Nothing in medicine has a better ratio
+      between the cost of looking and the cost of not looking**, and this is
+      `noma`'s structure transplanted into an adult cancer in a rich country.
+      `scale` is an order-of-magnitude guess at the cost of a serious primary-care
+      and public-awareness programme across high-incidence countries.
+    who_could: [health-system, government, nonprofit, patient-org]
+    scale: 2.0e8
+    standing: documented
+    src:
+      id: 10.1016/j.clgc.2026.102666
+      retrieved: 2026-11-25
+      quote: >
+        Median age was 26 years; 53.4% had non-seminomatous histology and 25.6%
+        had diagnostic delay > 6 months. All 13 deaths occurred in stage IIIC
+        disease, while 56/57 delayed patients progressed.
+
+  - kind: no-sponsor
+    obstacles: []
+    blocks: an approved otoprotectant reaching the patients who receive the most cisplatin
+    what: >
+      **THE REGISTER'S CLEANEST CASE OF A REMEDY THAT EXISTS AND IS LICENSED FOR
+      SOMEBODY ELSE.** Sodium thiosulfate prevents cisplatin-induced hearing loss
+      and is approved for children with **localised** solid tumours. The
+      restriction exists because of a concern — raised by the survival data in one
+      paediatric trial — that it might reduce the chemotherapy's effect in
+      disseminated disease.
+      **So the indication excludes metastatic disease, which is precisely where
+      the cisplatin dose is highest.** A man with IGCCCG poor-risk non-seminoma
+      receives four cycles, is in his twenties, will live another forty or fifty
+      years, and is outside the label. The register holds `hearing-loss` as a
+      disease with its own record and its own toll; this blocker is the first
+      place where two records' interests are in direct conflict and the conflict
+      is adjudicated by a label written for a different population.
+      **`kind: no-sponsor` RATHER THAN `knowledge` OR `regulatory`, AND THE CHOICE
+      IS THE ARGUMENT.** The question — does thiosulfate blunt cure in
+      disseminated germ cell tumour, or does it not — is answerable by a
+      randomised trial in adults, and the answer would either widen the label or
+      close the question. Nobody has run it because the disease is rare, the drug
+      is old and generic, the hearing endpoint is cheap but the survival endpoint
+      takes a decade, and the men affected are cured and discharged. **The gap is
+      not ignorance and it is not the regulator; it is that no party's interest
+      covers the trial.**
+      `scale` is a reasoned guess at a randomised otoprotection trial with
+      audiometric and survival endpoints in metastatic germ cell tumour.
+    who_could: [academic, sponsor, government, patient-org]
+    scale: 4.0e7
+    standing: documented
+    src:
+      id: 10.3389/fonc.2024.1336714
+      retrieved: 2026-11-25
+      quote: >
+        These include: the choice of the formulation; the timing, both that of
+        the STS in relation to cisplatin as well as the timing of the cisplatin
+        infusion itself; the dosing; the challenge left by the definition of
+        localized versus disseminated disease and the difference in indication
+        for STS, between cisplatin treated patients and those receiving another
+        platinum chemotherapeutic agent, carboplatin.
+
+  - kind: knowledge
+    obstacles: []
+    blocks: forty years of survivorship that nobody can predict or prevent
+    what: >
+      **THE CURE IS DELIVERED IN FOUR MONTHS AND THE BILL ARRIVES OVER FORTY
+      YEARS, AND ALMOST NONE OF IT IS PREDICTABLE AT THE BEDSIDE.** The
+      survivorship literature is clear about the shape — second malignant
+      neoplasms and cardiovascular disease as the commonest life-threatening late
+      effects, typically more than ten years out — and close to useless about the
+      individual. Which man loses his hearing is partly pharmacogenomic and the
+      variants identified so far explain a fraction. Which man has a myocardial
+      infarction at fifty is addressed with general population risk equations
+      borrowed from cardiology. Which man develops a second cancer is unknown.
+      **AND THE MEASURED BURDEN IS LARGE AND MOSTLY SILENT.** A survivorship
+      clinic screening men a median of eleven years after diagnosis found
+      hypertension in 40%, dyslipidaemia in 55.6%, hypogonadism in about 45% and
+      raised BMI in 52% — the majority diagnosed *by the screening*, including
+      coronary disease in men who had not complained.
+      **What is missing is not a drug. It is the ability to tell a
+      twenty-seven-year-old what his cure will cost him and to act on it in
+      advance.** Testosterone replacement, cardiovascular prevention, audiometric
+      monitoring and dose individualisation are all available and are applied
+      reactively because nothing stratifies risk up front. `scale: null` — the
+      cohorts are large, mature and already assembled; this is a question of
+      analysis and of somebody owning the survivor.
+    who_could: [academic, health-system, government, patient-org]
+    scale: null
+    standing: documented
+    src:
+      id: 10.1007/s00520-025-09447-0
+      retrieved: 2026-11-25
+      quote: >
+        Most common conditions after 5 years of diagnosis were hypertension
+        (40%), dyslipidaemia (55.6%), hypogonadism (~ 45%), and high BMI (52%).
+
+assertion:
+  id: FND-A-0183
+  rated: 2026-11-25
+  by: [claude]

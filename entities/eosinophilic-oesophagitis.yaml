@@ -1,0 +1,631 @@
+slug: eosinophilic-oesophagitis
+id: FND-D-0171
+name: Eosinophilic oesophagitis
+also: [EoE, eosinophilic esophagitis, allergic oesophagitis]
+common: food allergy that scars the swallowing tube
+mondo: unresolved
+kind: disease
+residual: false
+contested: false
+
+# THE RECORD WHERE THE DAMAGE IS A FUNCTION OF THE DIAGNOSTIC DELAY, AND THE
+# DELAY IS SIX YEARS.
+#
+# EoE is a food-driven type-2 inflammation confined to the oesophagus. Left
+# alone it does not kill; it narrows. The inflammatory phase causes trouble
+# swallowing, and over years the wall remodels into fixed fibrostenotic
+# stricture — and the single best predictor of whether a patient has a stricture
+# when they are finally diagnosed is **how long it took to diagnose them.**
+# One analysis of nearly a hundred candidate risk factors found that only the
+# length of diagnostic delay was significantly associated with stricture at
+# diagnosis; stricture prevalence rises from 17.2% at a delay of nought to two
+# years to 70.8% beyond twenty. The median delay is about six years.
+#
+# So this is the register's cleanest instance of a disease whose severity is
+# manufactured by the health system's own latency. Not by poverty, not by
+# biology, not by a missing drug — by the gap between the first symptom and the
+# endoscope. `caught_in_time` is doing the heaviest lifting of any field here.
+#
+# AND IT IS THE RECORD THAT BREAKS ITS OWN EFFICACY NUMBER. The pivotal trial
+# ran two dupilumab schedules. Weekly and every-other-week produced the SAME
+# histologic remission — 59% and 60% — and only the weekly arm improved
+# symptoms; the fortnightly arm's dysphagia score moved -0.51 (95% CI -5.42 to
+# 4.41), which is nothing. **Identical surrogate, opposite clinical result, in
+# one randomised comparison.** Every efficacy figure in this file is a count of
+# eosinophils, and that trial is the proof that counting them is not the same as
+# knowing whether the patient can swallow. See `measurement`.
+#
+# WHY IT WAS WRITTEN NOW, stated so it is not mistaken for evidence. A
+# hypothesis paper published 2026-11-20 (Smith et al., *Allergy*) reported that
+# a mitochondrial clearance programme was reduced in all thirteen independent
+# EoE cohorts it examined — the strongest signal in a study whose broader claim
+# about allergy its own abstract declined to support. **That is a reason to
+# write the record, not a finding in it.** Nothing in the axes below rests on
+# it, and `holes` says what it would take for it to matter.
+
+burden:
+  prevalence:
+    value: 3.2e6
+    units: >
+      people, a global extrapolation from a pooled prevalence of 40.04 per
+      100,000 — and the extrapolation is the weakest number in this record.
+      **The pooled figure comes from 15 countries and is overwhelmingly
+      high-income**, and this is a disease that cannot be diagnosed without an
+      endoscope and a pathologist. Where there are no endoscopes there are no
+      cases, so the global figure is partly a map of endoscopy
+    src:
+      id: 10.1016/j.cgh.2023.06.005
+      retrieved: 2026-11-21
+      quote: >
+        The global pooled incidence and prevalence of EoE were 5.31 cases per
+        100,000 inhabitant-years (95% CI, 3.98-6.63; number of studies, 27;
+        sample population, 42,191,506) and 40.04 cases per 100,000
+        inhabitant-years (95% CI, 31.10-48.98; number of studies, 20; sample
+        population, 30,467,177), respectively.
+  incidence:
+    value: 4.3e5
+    units: >
+      new cases/year, from the same pooled incidence of 5.31 per 100,000 and
+      carrying the same high-income bias. **The trend is the part worth
+      trusting**: pooled prevalence rose from 8.18 per 100,000 in 1976-2001 to
+      74.42 in 2017-2022, roughly ninefold, and an independent Asian
+      meta-analysis found 19.8 rising to 73.0 between 2005-2009 and 2015-2019.
+      Expanded diagnostic criteria and more endoscopy explain part of that and
+      not a ninefold part
+    src:
+      id: 10.1016/j.cgh.2023.06.005
+      retrieved: 2026-11-21
+      quote: >
+        The pooled prevalence of EoE gradually increased from 1976 to 2022
+        (1976-2001; 8.18; 95% CI, 3.67-12.69 vs 2017-2022; 74.42; 95% CI,
+        39.66-109.19 cases per 100,000 inhabitant-years).
+  deaths:
+    value: 0.0
+    units: >
+      EoE does not kill. The acute emergency is food impaction needing urgent
+      endoscopy, and oesophageal perforation during impaction or dilation is
+      rare and reported rather than counted
+    src: reasoning
+  note: >
+    **THE BURDEN BELONGS IN YLDs AND THE REGISTER CANNOT CARRY IT.** A disease
+    of swallowing, lifelong, with no mortality is almost pure disability — and
+    `ylds` is absent here because GBD does not report EoE separately. Four
+    records in this register have a YLD figure. This one should and cannot, so
+    every burden-weighted ranking in the corpus will treat it as weightless.
+
+axes:
+  mechanism: partial
+  intervention: suppressive
+  prevention: none
+  ongoing: high
+  efficacy:
+    value: 0.6
+    units: >
+      fraction-of-treated achieving **histologic remission** (≤6 eosinophils per
+      high-power field) on weekly dupilumab — 60% in part A and 59% in part B
+      against 5% and 6% on placebo. **This is a surrogate and the record says so
+      twice**: the trial's own fortnightly arm reached the same 60% with no
+      symptom benefit at all, and a 2026 network meta-analysis of eleven trials
+      could not rank any two active treatments against each other
+    src:
+      id: 10.1056/NEJMoa2205982
+      retrieved: 2026-11-21
+      quote: >
+        In Part A, histologic remission occurred in 25 of 42 patients (60%) who
+        received weekly dupilumab and in 2 of 39 patients (5%) who received
+        placebo (difference, 55 percentage points; 95% confidence interval [CI],
+        40 to 71; P<0.001).
+  access:
+    value: 0.12
+    units: >
+      fraction-of-patients (diagnosed, and on a treatment that holds) — judged,
+      and the ceiling is set before any drug: **diagnosis requires upper
+      endoscopy with biopsy and a pathologist who counts eosinophils**, so in
+      most of the world the disease is undiagnosable rather than untreated.
+      Among the diagnosed, swallowed topical steroids are cheap and dupilumab is
+      a biologic at biologic prices, and dietary elimination needs a dietitian
+      that most clinics do not have
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: none
+  witness: >
+    **THE DIAGNOSIS IS OBJECTIVE AND COSTS AN ENDOSCOPY, AND THAT SENTENCE IS
+    THE WHOLE RECORD.** The criterion is a peak count of ≥15 eosinophils per
+    high-power field in oesophageal mucosa, with endoscopic findings and
+    symptoms. It is a genuinely objective test — and it is a camera down the
+    throat and a biopsy, which is why the median patient waits about six years
+    for it, and why the register rates `access` on diagnosis rather than on
+    treatment. **There is no non-invasive test**, and monitoring is the same
+    procedure again, because remission is defined histologically.
+    **`prognostic: partial`, and the split is unusual.** At population level the
+    natural history is known with a number attached: untreated disease
+    progresses to fibrostenosis at roughly 9% added stricture risk per year
+    undiagnosed. For an individual it predicts nothing, because the variable
+    that carries the risk is **how long the system took to find them** — a
+    property of the clinic, not of the patient. The register has no axis for a
+    prognostic factor that is not about the person.
+    **`predictive: none`, AND THE PIVOTAL TRIAL IS WHY.** Nothing measurable
+    says which treatment to use. Worse, the endpoint everything is measured on
+    came apart in the trial that established the drug: **weekly and fortnightly
+    dupilumab produced the same histologic remission (59% and 60%) and only
+    weekly improved dysphagia**, the fortnightly arm moving -0.51 on a 0-84
+    scale with a confidence interval straddling zero. Same eosinophil count,
+    different patients' experience. A 2026 network meta-analysis of 11 trials
+    and 829 participants then reported that *"no comparison between 2 active
+    treatments reached statistical significance in any histologic network"* —
+    so the field has several treatments, one surrogate that does not track
+    symptoms, and no way to rank them.
+
+toll:
+  severity: minor
+  permanent: false
+  what: >
+    The price of control, and it is paid continuously because nothing cures.
+    Swallowed topical steroids risk oesophageal candidiasis and are a lifelong
+    daily act. Dupilumab is a weekly injection, indefinitely. **Empiric
+    elimination diets are the toll the register is worst at seeing**: removing
+    six food groups from a child's life is a nutritional, social and
+    psychological intervention, needs a dietitian to do safely, and is
+    reintroduced food by food with an endoscopy after each — so the diet's cost
+    is measured in procedures as well as in meals. Elemental formula, the
+    strictest version, replaces eating.
+    And **monitoring is itself the toll**: because remission is histological,
+    confirming it means repeat endoscopy, in children under general
+    anaesthesia.
+    Rated `minor` and `permanent: false` because stopping treatment stops the
+    toll — which is only true because stopping treatment also returns the
+    disease.
+  incidence:
+    value: 0.35
+    units: >
+      fraction-of-treated paying a toll worth recording — judged: those on
+      elimination diets or on long-term steroids or biologics, as against the
+      subset controlled by a proton pump inhibitor alone
+    src: reasoning
+
+residue:
+  # `major` RATHER THAN `minor`, AND THE CHECKER SETTLED IT. `TERMS` maps a
+  # `minor` residue to `clean`, so rating this `minor` made the derivation
+  # report `restored` — the register saying these patients get back to the state
+  # they were in before. With a fixed stricture in roughly a third of them,
+  # needing repeated dilation, and adapted eating for life, that is false. The
+  # derived value is now `disease-residue`: the treatment works on the
+  # inflammation and the scarring was already done.
+  severity: major
+  permanent: true
+  what: >
+    **FIBROSTENOSIS, WHICH IS WHAT THE DELAY BUYS.** Years of inflammation
+    remodel the oesophageal wall into fixed narrowing. Dilation opens it
+    mechanically and is often repeated; the fibrosis itself is not reversed by
+    any treatment, and whether early anti-inflammatory therapy prevents it is
+    inferred from the delay studies rather than demonstrated.
+    The lived residue is a lifetime of adapted eating — extended chewing,
+    avoiding meat and bread, drinking with every mouthful, eating last and
+    slowest at the table. The pivotal trial names this directly: dysphagia
+    *"often involves debilitating manifestations that can be masked by
+    behavioural adaptations including extended chewing of food."* **A patient
+    who has adapted completely reports few symptoms and still has the disease**,
+    which is part of why the delay is six years.
+  incidence:
+    value: 0.35
+    units: >
+      fraction-of-patients with fixed stricture — judged from the delay-stratified
+      figures (17.2% at a delay under two years, 70.8% beyond twenty) against a
+      median delay of about six years
+    src: reasoning
+
+window:
+  what: >
+    **THE WINDOW IS THE DIAGNOSTIC DELAY, AND IT IS THE ONLY RECORD HERE WHERE
+    THE CLOCK IS RUN ENTIRELY BY THE HEALTH SYSTEM.**
+    The disease has two phases. The inflammatory phase is treatable and
+    reversible. The fibrostenotic phase is not. The transition is gradual and
+    time-dependent, and the evidence is a dose-response: in a Swiss series
+    stricture prevalence rose with the length of diagnostic delay **from 17.2%
+    at nought to two years to 70.8% beyond twenty years**, and a Dutch
+    multicentre cohort estimated roughly **9% added stricture risk for every
+    additional year undiagnosed**. An analysis of nearly a hundred candidate
+    risk factors found that **only the length of diagnostic delay** was
+    significantly associated with stricture at diagnosis.
+    **And the delay is enormous**: a median of about six years in one series,
+    a mean of 7±8 years in the Dutch cohort.
+    So the arithmetic runs the wrong way round from every other window in this
+    register. Elsewhere the disease sets the deadline and medicine tries to
+    arrive inside it. Here **the deadline is set by how long medicine takes to
+    look**, and the patient spends it adapting their chewing.
+    **WHAT MAKES IT UNUSUAL IS THAT THE LEVER IS FREE.** There is no discovery
+    in the way. The test exists, is objective, and is performed in every
+    endoscopy suite in the high-income world. What is missing is the thought —
+    biopsying a normal-looking oesophagus in a young adult with difficulty
+    swallowing.
+  closes_on: >
+    the transition from inflammation to fixed fibrostenotic stricture, which is
+    gradual and measured in years of undiagnosed disease rather than in a stage
+  caught_in_time:
+    value: 0.6
+    units: >
+      fraction-of-cases diagnosed before fixed stricture — judged as the
+      complement of the stricture-at-diagnosis estimate. **Note that even at a
+      delay under two years, 17.2% already had strictures**, so this number has
+      a ceiling well below 1 that no reduction in delay would remove
+    src: reasoning
+
+moved:
+  - date: 1993
+    axis: mechanism
+    from: none
+    to: correlates
+    why: >
+      **THE DISEASE BECAME AN ENTITY.** Dysphagia with oesophageal eosinophilia
+      was separated from reflux in the early 1990s by independent case series —
+      a clinical picture that did not respond to acid suppression and had a
+      distinctive histology. Before that, these patients had reflux that did not
+      get better.
+      A move worth recording because the register's `entity` obstacle class
+      exists for exactly this state, and because the ninefold rise in prevalence
+      since then is measured from a baseline that was partly an absence of the
+      diagnosis rather than an absence of the disease.
+    src: recall
+  - date: 2022
+    axis: intervention
+    from: symptomatic
+    to: suppressive
+    why: >
+      **THE FIRST DRUG EVER APPROVED FOR THIS DISEASE, AND IT IS AN ANTIBODY
+      AGAINST A CYTOKINE PAIR.** Dupilumab blocks IL-4 and IL-13 signalling;
+      weekly dosing produced histologic remission in 60% against 5% on placebo,
+      with a dysphagia-score improvement of -12.32 points. Before this,
+      everything used was off-label: proton pump inhibitors, swallowed asthma
+      steroids, and food elimination.
+      **It is a genuine move and it is `suppressive` rather than higher**,
+      because it is an indefinite weekly injection against a disease that
+      returns when it stops. The approval changed what medicine can do about
+      EoE; it did not change what EoE is.
+    src:
+      id: 10.1056/NEJMoa2205982
+      retrieved: 2026-11-21
+      quote: >
+        Among patients with eosinophilic esophagitis, subcutaneous dupilumab
+        administered weekly improved histologic outcomes and alleviated symptoms
+        of the disease.
+  - date: 2026
+    axis: efficacy
+    from: 0.6
+    to: 0.6
+    why: >
+      **A NULL MOVE: MORE TRIALS, NO RANKING.** A network meta-analysis pooled
+      eleven randomised trials, 829 participants and 27 treatment arms covering
+      dupilumab, several swallowed-steroid formulations, a proton pump inhibitor
+      and placebo. Everything active beat placebo. **Nothing beat anything
+      else** — *"No comparison between 2 active treatments reached statistical
+      significance in any histologic network"* — and the authors describe their
+      own findings as *"hypothesis-generating only"*, noting networks that were
+      *"sparse and star-shaped, with zero or near-zero placebo event rates"* and
+      safety comparisons that were underpowered.
+      Recorded as a null move because this is what the register's
+      `evidence-incomplete` blocker looks like when somebody finally does the
+      arithmetic: a decade of trials, every one against placebo, and a clinician
+      choosing between a cheap steroid and an expensive antibody with no
+      evidence that distinguishes them.
+    src:
+      id: 10.1097/MD.0000000000051186
+      retrieved: 2026-11-21
+      quote: >
+        No comparison between 2 active treatments reached statistical
+        significance in any histologic network. Safety networks were
+        underpowered and could not exclude clinically meaningful differences
+        between treatments.
+  - date: 2026
+    axis: mechanism
+    from: partial
+    to: partial
+    why: >
+      **A NULL MOVE, AND THE FIRST SPECIFIC ANSWER THIS RECORD HAS BEEN OFFERED
+      TO ITS OWN *WHY THE OESOPHAGUS* QUESTION.** A hypothesis paper proposes
+      that allergic disease begins **outside-in**: that epithelial barrier and
+      **bioenergetic** failure precedes and drives type-2 deviation rather than
+      following it, with mitochondrial DNA escaping into the cytosol, cytosolic
+      sensing through STING, and the immune response arriving fourth in a
+      five-layer chain.
+      **THE EVIDENCE FOR THIS DISEASE SPECIFICALLY IS THE STRONGEST IN THE
+      PAPER.** Re-analysing public transcriptomic series, the mitochondrial
+      clearance limb was reduced in **thirteen of thirteen** oesophageal
+      cohorts — HIF1A Hedges' *g* −1.94, BNIP3 −1.98 — and MAVS fell in ten of
+      thirteen. A direction holding in every cohort at effect sizes near two is
+      not a marginal finding. It is a candidate reply to the question this
+      record already files as a blocker: the trigger foods pass through the
+      whole gut and only this organ reacts, and *CAPN14* restates the question
+      rather than answering it. **The proposed answer is that this epithelium
+      cannot clear its own damaged mitochondria.**
+      **THE AXIS DOES NOT MOVE, FOR FOUR REASONS, AND THEY ARE WHY THIS IS A
+      NULL AND NOT A GAIN.**
+      *It is a re-analysis, not an experiment.* 116 case-control cohorts drawn
+      from 110 published series; no new tissue, no new patients, no perturbation.
+      *The multiplicity is severe and the paper reports it.* **Of 212 module
+      estimates, nine survived false-discovery correction, and two of those nine
+      are type-2 positive controls** — seven novel signals from 212 tests.
+      *The broad claim fails on its own data.* The paper states that general
+      mitochondrial suppression across allergic tissue *"was not supported"*:
+      present here and in atopic dermatitis, **absent in nasal polyposis and in
+      established asthma**, conditional in allergic rhinitis. Whatever this is,
+      it is not a unified cause of allergy, and the authors say so.
+      *Direction is unestablished.* An epithelium under chronic type-2
+      inflammation might fail energetically **because** of the inflammation. The
+      paper's closing sentence concedes exactly this, and it is quoted below.
+      **WHAT WOULD MOVE THE AXIS**, stated so the next sweep can look for it:
+      the same mitophagy deficit in **uninvolved** oesophageal epithelium, or in
+      tissue sampled before disease onset — the design the authors say they
+      intend. The paper's one non-inflamed result is in skin, rests on a single
+      series, and the authors report that pooled across nine series the
+      directions *"largely hold without reaching significance."*
+      **AND THE MOST USEFUL THING IN IT IS A STATEMENT ABOUT INSTRUMENTS RATHER
+      THAN ABOUT BIOLOGY.** The authors write that this layer *"is also the least
+      measured: standard immune panels carry almost none of these genes, and no
+      genome-wide association study has implicated the mitochondrial genome or
+      its nuclear regulators."* **That is a field saying in print that it has
+      never looked where it now proposes the cause lies**, because the available
+      panels point one level up. gaps.md #259 is about a register that cannot
+      record which level a block sits on; this is that problem arriving as a
+      measurement gap in a specific disease, from the authors themselves.
+    src:
+      id: 10.1111/all.70532
+      retrieved: 2026-11-26
+      quote: >
+        Broad suppression of mitochondrial programmes across allergic tissues
+        was not supported: the phenotype is tissue-dependent, present in
+        eosinophilic oesophagitis and atopic dermatitis, absent in nasal
+        polyposis and established asthma and conditional in allergic rhinitis.
+        Prospective and experimental studies must establish temporal and causal
+        relationships.
+
+witness:
+  mechanism: >
+    **`partial`, and the split is the same one `food-allergy` has: the effector
+    chain is solid and the origin is not.**
+    What is established: EoE is a food-antigen-driven type-2 inflammation
+    restricted to the oesophagus. IL-4 and IL-13 are load-bearing, and the proof
+    is therapeutic — blocking their shared receptor subunit clears the
+    eosinophils in six patients in ten. Removing the food works too, and
+    reintroducing it brings the disease back, which is as close to a causal
+    experiment as a clinic performs. The downstream chain to fibrosis runs
+    through IL-13-driven remodelling of the oesophageal wall.
+    **What is partial, and it is most of what matters:**
+    *Why the oesophagus.* The commonest trigger foods are everyday ones, met by
+    the whole gut, and only one organ reacts. The genetics point the same way —
+    the strongest EoE-specific risk locus is *CAPN14*, which is expressed in
+    oesophageal epithelium — but an organ-specific risk gene restates the
+    question rather than answering it.
+    *Why the rise.* Ninefold in four decades is not a genetic event. Expanded
+    criteria and more endoscopy account for part of it and cannot account for
+    that.
+    *Why this person.* `food-allergy`'s open question, in a second organ: of all
+    the people eating wheat and milk, these ones built an eosinophilic
+    oesophagus. History of atopy is reported in 57.2% of Asian EoE patients,
+    which makes atopy a strong association and not an explanation.
+  intervention: >
+    **`suppressive`, and the word is exact: four things work and not one of them
+    ends the disease.** Stop any of them and the eosinophils come back.
+    *Proton pump inhibitors* put a subset into remission, which is historically
+    confusing because responsiveness to acid suppression was once the criterion
+    used to EXCLUDE this diagnosis.
+    *Swallowed topical corticosteroids* — asthma steroids swallowed instead of
+    inhaled, later formulated properly as budesonide orodispersible tablets.
+    Cheap and effective.
+    *Dietary elimination* — empiric removal of the common trigger groups, or
+    elemental formula at the extreme. The most mechanistically direct treatment
+    available and the hardest to live on.
+    *Dupilumab*, the only approved drug, 2022.
+    *Dilation* for established stricture, which treats the residue and not the
+    disease, mechanically and repeatedly.
+    **The clinical question is therefore which of four suppressions to choose,
+    and the 2026 network meta-analysis says the evidence cannot answer it.**
+    That is an unusual place for a field to be: not short of treatments, short
+    of comparisons.
+  prevention: >
+    **`none`, and it is the honest rating rather than a harsh one.** There is no
+    intervention shown to stop a person developing EoE. The analogy that would
+    be reached for is `food-allergy`'s — the LEAP trial, early introduction of
+    peanut, which genuinely works for IgE-mediated peanut allergy — and it has
+    not been shown to prevent this disease, which is not IgE-mediated in the
+    same way and does not involve the same foods.
+    The environmental candidates offered for the ninefold rise — processed diet,
+    antibiotics in infancy, microbiome change, reduced fibre — are the standard
+    list offered for every allergic disease, and a hypothesis that accommodates
+    all of them cannot be used to prefer any of them. **Nothing on that list has
+    an intervention trial in EoE.**
+  ongoing: >
+    `high`, and the components are unusual. Lifelong daily treatment, as with
+    any suppressive therapy. But on top of that: **the monitoring is an
+    operation.** Remission is defined histologically, so confirming it requires
+    endoscopy and biopsy, in children under general anaesthesia — and every
+    attempt to reintroduce a food after an elimination diet needs another one.
+    A patient managing EoE by diet is managing a procedure schedule.
+    Then the eating itself: the behavioural adaptations the trial names —
+    extended chewing, cutting food small, drinking with each mouthful, avoiding
+    meat and bread, being the last to finish — are permanent, invisible, and the
+    reason the disease hides for six years.
+
+holes:
+  - >
+    **EVERY EFFICACY NUMBER IN THIS RECORD COUNTS EOSINOPHILS, AND THE PIVOTAL
+    TRIAL SHOWED THAT COUNTING THEM IS NOT ENOUGH.** Weekly and fortnightly
+    dupilumab achieved 59% and 60% histologic remission; only the weekly arm
+    improved dysphagia, the fortnightly arm scoring -0.51 (95% CI -5.42 to
+    4.41). **The surrogate was identical and the clinical result was opposite.**
+    `efficacy: 0.6` is therefore a histologic figure standing in for a clinical
+    one, and the register has no way to mark a scalar as a surrogate. This is
+    the sharpest instance in the corpus of gaps.md's recurring problem that one
+    number is asked to mean two things.
+  - >
+    **NO YLD FIGURE, FOR A DISEASE THAT IS ALMOST ENTIRELY DISABILITY.** Deaths
+    are zero and GBD does not report EoE separately, so the record carries no
+    burden weight at all. In any ranking that weights by mortality this disease
+    is invisible, and in any ranking that weights by YLD it is absent. Four
+    records in the register have a YLD figure; this is the clearest case yet
+    that the number is needed (gaps.md's standing complaint about `low-back-pain`
+    applies here in miniature).
+  - >
+    **THE PREVALENCE IS A MAP OF ENDOSCOPY.** The pooled figure comes from 15
+    countries, is higher in high-income countries and in North America, and
+    describes a disease that cannot be diagnosed without an endoscope and a
+    pathologist. The global extrapolation in `burden` is therefore an upper
+    bound on what is *known* and probably an underestimate of what *exists* —
+    and the two errors run in opposite directions, so the sign of the bias is
+    genuinely unclear. This is `burden-unknown`'s shape and the record does not
+    cite that obstacle, because nothing has been tagged.
+  - >
+    **THE WINDOW EVIDENCE IS RETROSPECTIVE AND WILL STAY THAT WAY.** The
+    dose-response between diagnostic delay and stricture is consistent across
+    Swiss, Dutch and American series, and every one of them is retrospective
+    and uses time since symptom onset as a surrogate for duration of untreated
+    disease. One review notes that no prospective study exists for ethical
+    reasons — you cannot randomise people to a later diagnosis. So the single
+    most load-bearing claim in this record is **permanently un-upgradeable** by
+    the usual evidential route, and the 9%-per-year figure may be
+    confounded by severity: a more aggressive disease may both scar faster and
+    present later because it was hiding behind adaptation.
+  - >
+    **NO STRATA, AND THE REFUSAL IS ARGUABLE.** The inflammatory and
+    fibrostenotic phenotypes differ enormously in what can be done for them,
+    which is what `strata` is for — but they are a **stage** rather than a
+    population, and `window` already carries the transition between them with
+    numbers. Splitting them as strata would double-count the record's central
+    claim. The paediatric/adult split is a second candidate and was also
+    declined: the two differ in how they present and in how good the trial
+    evidence is, not in what medicine can achieve.
+  - >
+    **THE PAEDIATRIC EVIDENCE IS WEAKER THAN THE ADULT EVIDENCE AND THE RECORD
+    IS RATED ON THE ADULT TRIAL.** In children aged 1-11, dupilumab reached 68%
+    histologic remission against 3% on placebo — a larger separation than in
+    adults — but the trial *"was not powered to detect significant differences
+    in the main symptom measure"*, and its own post-hoc analysis concludes that
+    improvements *"were not consistent within certain PROs"*. Since children are
+    where elimination diets are hardest and where every monitoring endoscopy
+    costs an anaesthetic, rating the record on adult data understates the toll
+    and overstates the certainty.
+  - >
+    **THE PROMPT FOR THIS RECORD IS NOT EVIDENCE IN IT, AND THE DISTINCTION
+    MATTERS.** The record was written because a 2026 hypothesis paper found a
+    mitochondrial clearance deficit in 13 of 13 EoE cohorts (HIF1A -1.94, BNIP3
+    -1.98), the strongest result in a study whose wider claim about allergy its
+    own abstract declined to support. Three reasons it changes nothing here:
+    it is bulk transcriptomics of diseased tissue, where cell-composition shifts
+    produce exactly this signal; EoE mucosa is by definition full of
+    eosinophils; and the authors state that *"prospective and experimental
+    studies must establish temporal and causal relationships."*
+    **What would make it matter:** the same deficit found in uninvolved
+    oesophageal epithelium, or before disease onset, in a design that is not
+    bulk tissue. If that arrived, `mechanism` would have a candidate answer to
+    *why the oesophagus* — which is the half of this record's mechanism that is
+    missing — and the axis would move for the first time since the entity was
+    named.
+
+blockers:
+  - kind: diagnosis
+    blocks: finding the disease before it has scarred the oesophagus
+    obstacles: []
+    what: >
+      **THE CENTRAL BLOCKER, AND IT IS A LATENCY RATHER THAN AN ABSENCE.** The
+      test exists, is objective, and is available in every endoscopy suite in
+      the rich world. The median patient still waits about six years, and
+      stricture prevalence rises from 17.2% to 70.8% across the delay
+      distribution. Of nearly a hundred candidate risk factors examined for
+      stricture at diagnosis, only the length of the delay was significant.
+      Two compounding causes. **The symptoms hide**: patients adapt — chewing
+      longer, avoiding bread and meat, drinking with each mouthful — and report
+      little until something lodges. And **the oesophagus looks normal**, so the
+      diagnosis requires biopsying a normal-looking organ, which is a decision
+      rather than a procedure.
+      **What would answer it:** either a non-invasive test, or the habit of
+      biopsying any young adult with difficulty swallowing. The second needs no
+      discovery at all, which makes this the cheapest high-value lever in the
+      record and probably in several records like it.
+    who_could: [health-system, academic, patient-org]
+    scale: 2.0e7
+    standing: documented
+    src: recall
+  - kind: evidence-incomplete
+    blocks: choosing between four treatments that all work
+    obstacles: []
+    what: >
+      **ELEVEN RANDOMISED TRIALS, 829 PARTICIPANTS, AND NOT ONE HEAD-TO-HEAD
+      ANSWER.** Everything active beats placebo and nothing has been shown to
+      beat anything else: *"No comparison between 2 active treatments reached
+      statistical significance in any histologic network."* The networks were
+      *"sparse and star-shaped, with zero or near-zero placebo event rates"*,
+      the safety comparisons were underpowered, and the authors call their own
+      results *"hypothesis-generating only"*.
+      So a clinician chooses between a cheap swallowed steroid, an expensive
+      antibody, a proton pump inhibitor and an elimination diet with no evidence
+      that distinguishes them — in a disease where the choice is lifelong. The
+      blocker is not a missing drug. **It is that every trial was run against
+      placebo because that is what registration requires**, and nobody is paid
+      to run the comparison a patient needs.
+    who_could: [academic, sponsor, payer, government]
+    scale: 5.0e7
+    standing: documented
+    src:
+      id: 10.1097/MD.0000000000051186
+      retrieved: 2026-11-21
+      quote: >
+        Owing to sparse data, heterogeneous histologic thresholds and reliance
+        on indirect comparisons, these findings are hypothesis-generating only,
+        and adequately powered head-to-head trials are needed.
+  - kind: knowledge
+    blocks: knowing why this organ, in this person, now
+    obstacles: [who-progresses]
+    what: >
+      Three questions that are one question. Why the oesophagus, when the
+      trigger foods pass through the whole gut and *CAPN14* only restates the
+      organ specificity as a locus. Why the ninefold rise since the 1970s, which
+      expanded criteria and more endoscopy partly but cannot wholly explain. And
+      why this person — atopy is present in well over half of patients, which
+      makes it a strong association and not a mechanism.
+      Tagged `who-progresses` because that obstacle is *"why this person and not
+      that one"*, which is precisely the third question and the one the
+      measurement block pays for. **It is a pre-existing obstacle and not one
+      written alongside this record**, but tagging is a rating decision and the
+      tag should be reviewed rather than inherited.
+    who_could: [academic, philanthropy]
+    scale: null
+    standing: documented
+    src: reasoning
+  - kind: cost
+    blocks: the only approved drug, for most of the people who have the disease
+    obstacles: []
+    what: >
+      Dupilumab is a biologic given weekly and indefinitely, at biologic prices,
+      for a non-fatal disease — which is the hardest case a payer faces, and the
+      place where the surrogate problem becomes a funding problem. The
+      reimbursement question is whether a reduction in eosinophil counts is
+      worth the money, and the pivotal trial's own fortnightly arm demonstrates
+      that eosinophil counts can fall without the patient feeling better.
+      Against it sits a swallowed steroid costing a small fraction as much, with
+      no trial showing the antibody is better.
+    who_could: [payer, manufacturer, health-system]
+    scale: null
+    standing: documented
+    src: reasoning
+  - kind: logistics
+    blocks: the treatment that needs no drug at all
+    obstacles: []
+    what: >
+      Dietary elimination is the most mechanistically direct therapy available
+      and it requires a dietitian, a reintroduction schedule, and an endoscopy
+      after each reintroduction to see whether the food was the culprit. Most
+      clinics have none of that. The result is that the cheapest treatment is
+      the least deliverable, and patients are moved onto drugs because the diet
+      cannot be supported — which is a logistics failure wearing a clinical
+      decision's clothes.
+    who_could: [health-system, patient-org, payer]
+    scale: null
+    standing: documented
+    src: reasoning
+
+assertion:
+  id: FND-A-0172
+  rated: 2026-11-21
+  by: [claude, jeremy]

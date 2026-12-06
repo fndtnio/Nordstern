@@ -1,0 +1,603 @@
+slug: kleine-levin-syndrome
+id: FND-D-0184
+name: Kleine-Levin syndrome
+also: [KLS, recurrent hypersomnia, periodic hypersomnia, sleeping beauty syndrome]
+mondo: unresolved
+kind: disease
+residual: false
+contested: false
+
+# **THE FIRST EPISODIC DISEASE IN THIS REGISTER, AND THE SCHEMA HAS NO WORD FOR
+# IT.**
+#
+# A teenager sleeps sixteen to twenty hours a day for a week or two. Woken, they
+# are confused, apathetic, derealised — the world is behind glass. Half eat
+# compulsively; boys are often hypersexual, girls more often depressed; three in
+# ten become anxious, delusional or hallucinate. Then it stops, and they are
+# **completely normal again** — normal sleep, normal cognition, normal mood,
+# normal appetite — until the next episode, every one to twelve months, **for a
+# median of fourteen years.** Then that stops too.
+#
+# `check.py` has one field for how a disease behaves in time: `survival.course`,
+# with the values `acute` and `chronic`. **This disease is neither, and the
+# field lives inside the mortality block of a condition that does not kill
+# anybody** — so a register that added `course` precisely to stop itself saying
+# a false sentence about tempo still cannot say the true one here.
+#
+# READ THE THREE RECORDS AS A LADDER, BECAUSE THEY ARE ONE SYMPTOM AND THREE
+# STATES OF KNOWLEDGE.
+#   `narcolepsy-type-1`      mechanism **established** — seventy thousand
+#                            neurons counted missing, the signal put back in 2026
+#   `kleine-levin-syndrome`  mechanism **correlates** — thalamic hypoactivity on
+#                            imaging during episodes, an inflammatory signature
+#                            in cerebrospinal fluid, an infection before the
+#                            first attack. Real, reproducible, and causal of
+#                            nothing anyone can name
+#   `idiopathic-hypersomnia` mechanism **none** — hypocretin normal, no
+#                            biomarker, a defining test that agrees with itself
+#                            one time in four
+# **Three records, one complaint, and the whole span of the axis.** That is
+# worth more than any of them says alone and no relation in this register can
+# express it.
+#
+# AND IT ENDS BY ITSELF, WHICH ALMOST NOTHING HERE DOES. The episodes get
+# further apart and milder and then stop. **A person reaches their thirties with
+# a normal brain and fourteen missing years**, and this register has no field
+# for a disease whose natural history is to leave.
+
+burden:
+  prevalence:
+    value: 2.0e-6
+    units: >
+      fraction-of-population — **recalled, order of magnitude only.** Usually
+      quoted at one to five cases per million, which for a disease diagnosed
+      from a pattern over years is a statement about recognition as much as
+      about occurrence. Male predominance; onset typically in adolescence
+    src: recall
+  incidence:
+    value: 1.0e-7
+    units: >
+      new cases per person-year — **reasoned from the prevalence and a
+      fourteen-year median duration, not measured.** No population-based
+      incidence study exists; the literature is case series from a handful of
+      specialist centres
+    src: reasoning
+  note: >
+    **THE BURDEN BLOCK IS WEAK AND THE RECORD SHOULD NOT PRETEND OTHERWISE.**
+    Both numbers are mine rather than anyone's. There is no national registry,
+    no claims-based estimate of the kind `idiopathic-hypersomnia` at least has,
+    and the published case series come from a small number of centres that
+    specialise in it — which is the classic shape of a rarity whose true
+    frequency is unknown because almost nobody is looking.
+    **No `deaths` field, and here the omission is straightforward.** Nothing
+    about this disease is thought to kill. The risks during an episode are the
+    risks of being profoundly impaired for a fortnight — accidents, aspiration,
+    dehydration in the severely affected — and nobody has counted them.
+    **AND THE DIAGNOSIS IS MADE BACKWARDS IN TIME**, which no denominator can
+    accommodate: the episodic pattern *is* the diagnostic criterion, so a person
+    is not diagnosable until they have had at least two episodes, which may be
+    two years. **Every prevalence figure for this disease therefore excludes
+    everyone in their first year of it.**
+
+axes:
+  mechanism: correlates
+  intervention: symptomatic
+  prevention: none
+  ongoing: low
+  efficacy:
+    value: 0.25
+    units: >
+      fraction-of-patients getting meaningful benefit from anything available.
+      The best review of the disease puts the whole of therapeutics in one
+      sentence — *"stimulants and mood stabilisers can be beneficial in the
+      treatment of severe cases"* — and that is the evidence base: stimulants
+      blunt the sleepiness within an episode without touching the cognitive and
+      behavioural disturbance, and lithium is used between episodes on
+      observational grounds
+    src: reasoning
+  access:
+    value: 0.35
+    units: >
+      fraction-of-patients reaching a correct diagnosis and a clinician willing
+      to try prophylaxis. **The limiting step is recognition, not money** — the
+      drugs are old and cheap, and the obstacle is that a teenager who sleeps
+      for a fortnight and is strange when woken is seen first by psychiatry, as
+      the literature repeatedly notes
+    src: reasoning
+
+measurement:
+  diagnostic: clinical
+  prognostic: partial
+  predictive: none
+  witness: >
+    **`clinical`, AND IT IS THE PATTERN RATHER THAN THE PATIENT THAT IS
+    DIAGNOSTIC — WHICH IS A SHAPE THIS REGISTER HAS NOT HELD BEFORE.**
+    There is no test. *"Imaging and laboratory findings are unremarkable."*
+    Electroencephalography during an episode may show diffuse or local slow
+    activity, which is non-specific. **What makes the diagnosis is the
+    episodicity itself**: recurrent, self-limited bouts of hypersomnia with
+    cognitive and behavioural disturbance, and a return to normal in between.
+    **So the diagnostic instrument is time**, and the consequence is structural:
+    **a first episode is not diagnosable.** It looks like encephalitis, a
+    psychiatric break, or drugs — and is investigated as all three. The
+    diagnosis becomes available only on the second or third occurrence, which
+    may be two years later.
+    **PROGNOSTIC IS `partial` FOR A REASON WORTH NAMING, AND IT IS
+    `osteosarcoma`'S PROBLEM AGAIN.** There is a real, reproducible predictor:
+    **age at onset predicts duration** — *"disease duration can be much longer
+    with childhood or adult onset than in patients with adolescent onset"* —
+    and relapses run every one to twelve months for a median of fourteen years.
+    That is genuine prognostic information and **nothing is done with it**,
+    because there is no intervention whose use it would change. A measurement
+    that predicts well and alters no decision is exactly what `partial` has come
+    to mean in this register, in a third disease now.
+    **PREDICTIVE IS `none`.** Nothing says which patient responds to lithium, to
+    a stimulant, or to the clarithromycin that individual reports describe —
+    and the therapeutic literature says so directly: *"reactions to pharmacologic
+    treatment in individual KLS cases remain highly variable."*
+
+# NO `survival` BLOCK — nothing here is thought to be fatal, and `narcolepsy-type-1`
+# and `idiopathic-hypersomnia` set the precedent of omitting it.
+#
+# **AND THAT OMISSION COSTS THE RECORD THE ONLY FIELD THAT COULD DESCRIBE IT.**
+# `survival.course` is the register's one place to say how a disease moves
+# through time, its values are `acute` and `chronic`, and it is nested inside
+# the mortality block. This disease is relapsing-remitting with complete
+# recovery between attacks and spontaneous remission after about fourteen years.
+# **It is neither value, and a record with no mortality cannot reach the field
+# in any case.** See the holes.
+
+# NO `window` BLOCK EITHER, AND THE REASON IS THE INTERESTING PART.
+#
+# A window in this register means capability changes with timing, and it assumes
+# a process that runs one way: catch it before it gets worse. **Here there is
+# nothing to catch.** During an episode almost nothing helps and the patient
+# cannot meaningfully participate in their own care; between episodes they are
+# well and there is nothing to treat. Prophylaxis, if it works, is given to a
+# person with no symptoms against an event with no date.
+# **The register's window concept assumes monotonicity and this disease is
+# periodic**, which is the same gap as the missing `course` seen from a second
+# side.
+
+strata:
+  - name: classic adolescent onset
+    fraction:
+      value: 0.70
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: symptomatic
+    efficacy:
+      value: 0.25
+      units: fraction-of-stratum with useful benefit from stimulants or lithium
+      src: reasoning
+    toll: minor
+    what: >
+      Onset in the teenage years, more often in boys, the first episode
+      frequently triggered by an infection. Relapses every one to twelve months,
+      **median fourteen years**, then remission. Between episodes, normal.
+      **This is the stratum whose entire burden is in `residue`**, because the
+      disease takes fortnights out of the years in which a person is educated
+      and formed, and then goes away leaving them intact and behind.
+  - name: childhood or adult onset
+    fraction:
+      value: 0.20
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: symptomatic
+    efficacy:
+      value: 0.25
+      units: fraction-of-stratum, on the same reasoning
+      src: reasoning
+    toll: minor
+    what: >
+      The same disease outside the usual window of onset, and **the one place
+      the prognostic axis earns its rating**: duration is considerably longer
+      than in adolescent onset. A child who starts at eight or an adult who
+      starts at thirty is looking at a longer run of it, and knowing that
+      changes nothing anyone can offer.
+  - name: secondary — after an identifiable insult, or with a genetic syndrome
+    fraction:
+      value: 0.10
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: symptomatic
+    efficacy:
+      value: 0.20
+      units: fraction-of-stratum
+      src: reasoning
+    toll: minor
+    what: >
+      Recurrent hypersomnia following head injury, encephalitis or a vascular
+      event, or occurring in a recognised genetic syndrome. **Whether this is
+      the same disease or a mimic with the same shape is unsettled**, and it is
+      a stratum here rather than a separate record because the register has no
+      way to say *this may not belong*.
+
+toll:
+  severity: minor
+  permanent: false
+  what: >
+    **THE TREATMENT'S TOLL IS SMALL BECAUSE THE TREATMENT IS SMALL.**
+    Stimulants during an episode: the usual cardiovascular and appetite effects,
+    and in a disease with prominent behavioural disturbance, the possibility of
+    making agitation worse. **Lithium between episodes is the heavier commitment
+    and the better-known drug** — blood levels, thyroid and renal monitoring,
+    toxicity in dehydration, and the particular awkwardness of asking a teenager
+    to take a mood stabiliser indefinitely against attacks that come once a year.
+    **None of it is permanent and none of it is the reason this disease is
+    hard.** What it costs a person is in `residue`, and the treatment did not
+    cause any of that.
+  incidence:
+    value: 0.20
+    units: >
+      fraction-of-treated with a treatment-attributable problem worth recording
+      — reasoned, and dominated by lithium monitoring rather than by harm
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **THE DISEASE REMITS AND THE YEARS DO NOT COME BACK. THAT IS THE RECORD.**
+    Episodes every one to twelve months for a median of fourteen years, starting
+    in adolescence. Each one is days to weeks of total absence — from school,
+    from exams, from friendships, from the ordinary accumulation of a life — and
+    then a complete return to normal, which is precisely what makes the loss
+    invisible. **A person arrives in their thirties with an intact brain and
+    fourteen years of holes in their record**, and nothing in this register can
+    hold that: the toll is not the treatment's, the disease is gone, and there
+    is no permanent damage to point at.
+    **AND THE COMPLETE-RECOVERY CLAIM IS NOW CONTESTED, WHICH MAKES IT WORSE
+    RATHER THAN BETTER.** The classic description is normality between attacks.
+    A 2021 review states that *"although it was previously thought that complete
+    normalization occurred between episodes, recent evidence suggests that around
+    one third of patients have mild cognitive impairment and there are
+    alterations in brain blood flow during the asy[mptomatic period]"*, and a
+    2022 systematic review of neuroimaging finds changes *"during the
+    symptomatic and asymptomatic periods as well as in between episodes."*
+    **If that holds, the defining feature of the disease is not quite true**,
+    and a third of patients are carrying something between the episodes that
+    nobody was looking for.
+    Add the years before diagnosis. A teenager sleeping for a fortnight and
+    strange when woken is investigated for encephalitis and then referred to
+    psychiatry; the diagnosis requires a pattern, and the pattern requires time.
+  incidence:
+    value: 0.60
+    units: >
+      fraction with lasting consequences of the episodic years or of persistent
+      inter-episode impairment — reasoned, and resting on the contested
+      one-third figure plus the educational arithmetic of fourteen years of
+      interruptions
+    src: reasoning
+
+moved:
+  - date: 2012
+    axis: prognostic
+    from: none
+    to: partial
+    why: >
+      **THE NATURAL HISTORY WAS WRITTEN DOWN, AND THAT IS WHAT CHANGED.** A
+      Lancet Neurology review assembled the clinical picture into the shape the
+      field still uses: relapsing-remitting severe hypersomnia with cognitive
+      impairment, apathy and derealisation; boys more than girls; **just over
+      half with hyperphagia or hypersexuality or depressed mood, and three in
+      ten anxious, delusional or hallucinating**; a first episode often
+      triggered by infection; relapses every one to twelve months **for a median
+      of fourteen years**; normality in between; and longer duration in
+      childhood or adult onset.
+      **Knowing the course is worth something and it is not worth a treatment.**
+      A family can be told what the next decade looks like and that it probably
+      ends — which matters enormously to them and changes nothing a clinician
+      can do. That is why the axis moves to `partial` and not beyond it.
+    src:
+      id: 10.1016/s1474-4422(12)70187-4
+      retrieved: 2026-11-30
+      quote: >
+        The first episode of hypersomnia is often triggered by an infection,
+        with relapses occurring every 1-12 months for a median of 14 years;
+        disease duration can be much longer with childhood or adult onset than
+        in patients with adolescent onset. Between episodes, patients generally
+        have normal sleep patterns, cognition, mood, and eating habits.
+  - date: 2022
+    axis: mechanism
+    from: none
+    to: correlates
+    why: >
+      **THE FIRST BIOMARKER WORK, AND IT POINTS AT INFLAMMATION.** SomaScan
+      profiling of 1133 cerebrospinal-fluid proteins in 30 patients against 134
+      controls, and 1109 serum proteins in 26 against 65, found **28
+      differentially expressed proteins in cerebrospinal fluid and 141 in
+      serum** at a false-discovery rate under 0.1%. The raised
+      cerebrospinal-fluid proteins include **IL-34, IL-27, TGF-β, IGF-1 and
+      osteonectin** — an immune and growth-factor signature rather than a sleep
+      one.
+      Put beside the functional imaging — hypoactivity in thalamic and
+      hypothalamic regions and in the frontal and temporal lobes during episodes
+      — and beside the infection that so often precedes the first attack, there
+      is now **a reproducible biological state associated with the disease.**
+      **THE AXIS MOVES TO `correlates` AND NOT A STEP FURTHER, AND THE
+      DISTINCTION IS THE WHOLE POINT.** None of these is shown to cause
+      anything. Thirty patients is thirty patients. An inflammatory signature in
+      a relapsing disorder of adolescence invites the autoimmune reading that
+      `narcolepsy-type-1` eventually earned — and narcolepsy earned it by
+      counting dead neurons, not by finding raised cytokines.
+    src:
+      id: 10.1093/sleep/zsac097
+      retrieved: 2026-11-30
+      quote: >
+        Univariate analyses found 28 and 141 proteins differentially expressed in
+        CSF and serum, respectively (false discovery rate <0.1%). Upregulated CSF
+        proteins included IL-34, IL-27, TGF-b, IGF-1, and osteonectin
+  - date: 2022
+    axis: measurement
+    from: partial
+    to: partial
+    why: >
+      **A NULL MOVE, AND WHAT IT PUTS IN DOUBT IS THE DEFINITION.** The disease
+      is characterised by complete return to normal between episodes — that is
+      the sentence that separates it from everything else in this register. A
+      systematic review of functional neuroimaging now reports changes *"during
+      the symptomatic and asymptomatic periods as well as in between episodes"*,
+      and a review the year before reports that around a third of patients have
+      mild cognitive impairment between attacks.
+      **The axis does not move because nothing about the diagnostic process
+      changed**: the diagnosis is still the pattern, still clinical, still made
+      backwards in time. What changed is the confidence that the patient is
+      truly well in between — and therefore what the disease is.
+      Recorded as a null for the reason `cellulitis` records three: **the
+      register should be able to show where evidence arrived and the rating did
+      not move.** Ten studies in the systematic review, imaging modalities
+      pooled across twenty years.
+    src:
+      id: 10.3390/clockssleep4020025
+      retrieved: 2026-11-30
+      quote: >
+        We found that there are changes in functional imaging studies during the
+        symptomatic and asymptomatic periods as well as in between episodes in
+        patients with K.L.S.
+
+witness:
+  mechanism: >
+    `correlates`, which is one step above `idiopathic-hypersomnia` and two below
+    `narcolepsy-type-1`, and the step is earned rather than generous.
+    **WHAT IS REPRODUCIBLY ASSOCIATED.** Functional imaging shows hypoactivity
+    in **thalamic and hypothalamic regions and in the frontal and temporal
+    lobes** during episodes — a state-dependent finding, which is the most
+    informative kind. Cerebrospinal fluid carries an **inflammatory and
+    growth-factor protein signature** against controls. The **first episode
+    frequently follows an infection.** Onset clusters in adolescence; males
+    predominate.
+    **WHAT NONE OF IT ESTABLISHES.** Why the attacks start, why they stop, why
+    they last a fortnight rather than a day or a year, what sets the interval,
+    and why the whole thing remits after about fourteen years. **A disease that
+    switches on and off is a gift to mechanism** — the same brain, weeks apart,
+    in two states, with the patient as their own control — and the finding that
+    exploits it has not been made.
+    **THE AUTOIMMUNE READING IS THE OBVIOUS ONE AND IT IS NOT ESTABLISHED.**
+    Post-infectious onset, adolescent predominance, relapsing-remitting course
+    and an inflammatory signature are the shape of an immune disease, and
+    `narcolepsy-type-1` sits next door as the one in this family that turned out
+    to be exactly that. **But narcolepsy earned `established` by counting
+    seventy thousand missing neurons**, and nothing here has been counted.
+    Immunotherapy and steroids have been tried without establishing anything.
+  intervention: >
+    `symptomatic`, and the whole of the therapeutics fits in the review's own
+    sentence: *"stimulants and mood stabilisers can be beneficial in the
+    treatment of severe cases."*
+    **Within an episode**, stimulants reduce the sleepiness and do not touch the
+    apathy, the derealisation or the cognitive impairment — which are what makes
+    an episode frightening rather than merely long. **Between episodes**,
+    lithium is the drug with the most support for reducing relapse, and the
+    support is observational. Steroids, antivirals, antiepileptics,
+    immunoglobulin and clarithromycin all appear in reports.
+    **THE CEILING IS THAT NOTHING ADDRESSES THE EPISODICITY**, which is the
+    disease. An agent that shortened an attack, or lengthened the interval, or
+    stopped the sequence, would be the first disease-modifying treatment here;
+    lithium is the only candidate and the evidence for it has never been a
+    trial. **With a median interval of one to twelve months and a rarity of a
+    few per million, the trial that would settle it is close to unrunnable**,
+    which is the real obstacle and is recorded as a blocker rather than as a
+    regret.
+    *An aside worth keeping:* **clarithromycin appears in the treatment
+    literature of both this disease and `idiopathic-hypersomnia`**, in both cases
+    on an unsettled GABAergic rationale and in both cases as individual reports.
+    Two rare hypersomnias reaching for the same antibiotic on the same thin
+    reasoning is either a clue or a fashion, and nobody has established which.
+  prevention: >
+    `none`. There is no identified cause to avoid and no population to screen —
+    a few cases per million, onset in adolescence, no familial pattern strong
+    enough to act on.
+    **The infection that precedes the first episode is the only thread**, and it
+    is the same thread `narcolepsy-type-1` has: an immune event after a common
+    exposure, in a susceptible person nobody can identify in advance. Preventing
+    it would mean knowing who is susceptible, which is `who-progresses`
+    (FND-O-0001) in a disease too rare to study it in.
+  ongoing: >
+    `low`, **and the rating is an average over two states that have nothing in
+    common** — which is the clearest small instance of this record's whole
+    problem.
+    Between episodes, for eleven months of the year, there is nothing: no
+    treatment, no monitoring, no restriction, unless the patient is on lithium,
+    which adds blood levels and thyroid and renal checks. **During an episode
+    the burden is total** — the person cannot work, study, drive or be left
+    alone, and the family provides continuous supervision for a fortnight.
+    `low` is the right answer for most of the time and absurd for the rest, and
+    the axis has no way to say so. A field that could hold *episodic* would also
+    fix this.
+
+holes:
+  - >
+    **THE REGISTER CANNOT SAY WHAT THIS DISEASE IS, AND THE FIELD THAT WOULD IS
+    IN THE WRONG BLOCK.** `survival.course` is the only place the schema records
+    how a disease moves through time. Its values are `acute` and `chronic`; this
+    one is relapsing-remitting with full recovery between attacks and
+    spontaneous remission after about fourteen years. **And `course` is nested
+    inside `survival`, which this record does not have, because nobody dies** —
+    so even the wrong vocabulary is out of reach.
+    The field was added because six acute infections were being described as
+    *"alive and still dying of it"*, which was false. **This is the same defect
+    one disease further on**, and a third value — `episodic` — plus a home
+    outside the mortality block is the minimal fix. gaps.md #216's *"Tempo is
+    still nowhere in the schema"* is the general statement; this is its sharpest
+    instance.
+  - >
+    **`ongoing: low` AVERAGES TWO STATES THAT SHARE NOTHING.** Eleven months of
+    no treatment at all and a fortnight of total incapacity are one number here.
+    Every axis in this record has the same problem to a lesser degree —
+    `efficacy` means something different inside and outside an episode — and the
+    schema has one value per axis per disease.
+  - >
+    **EVERY NUMBER IN THE BURDEN BLOCK IS MINE.** Prevalence is a recalled order
+    of magnitude; incidence is derived from it and the duration; there is no
+    registry and no population study. **And the diagnosis requires at least two
+    episodes, so every prevalence figure excludes everyone in their first year
+    of the disease** — a denominator defined by having already had the disease
+    long enough to be recognised.
+  - >
+    **THE DEFINING FEATURE IS UNDER REVISION AND THE RECORD STILL LEANS ON IT.**
+    Complete normality between episodes is what separates this from
+    `idiopathic-hypersomnia`, and a third of patients may have persistent mild
+    cognitive impairment with altered inter-episode blood flow. The record keeps
+    the classic description, flags the contest in `residue` and in a null
+    `moved` entry, and **does not resolve it, because a systematic review of ten
+    imaging studies is a signal and not a settlement.**
+  - >
+    **STRATA FRACTIONS ARE REASONED AND THE THIRD STRATUM MAY NOT BELONG.**
+    0.70 / 0.20 / 0.10 is a judgement from the case-series literature, not a
+    measurement. And *secondary* Kleine-Levin — after head injury, encephalitis
+    or in a genetic syndrome — may be a different disease that shares a shape.
+    **It is a stratum because the register has no way to say *this may not be
+    the same thing*.**
+  - >
+    **`intervention: symptomatic` TURNS ON LITHIUM AND LITHIUM HAS NEVER HAD A
+    TRIAL.** If lithium genuinely reduces relapse frequency it is
+    disease-modifying by this register's own ladder, and the rating is one step
+    too low. The evidence is observational and the disease is rare enough that
+    it may stay that way. **Jeremy's call**, and it is the single rating in this
+    record most likely to be wrong.
+  - >
+    **THE THREE-RECORD LADDER IS THE MOST USEFUL THING HERE AND NOTHING CAN
+    STATE IT.** `narcolepsy-type-1` `established` · this record `correlates` ·
+    `idiopathic-hypersomnia` `none`, for one presenting complaint. No relation
+    exists for *these records are three answers to the same question* — the
+    fifth arrival of gaps.md #258's missing `same_question_as`, and the second
+    this week.
+  - >
+    **THE CHECKER FOUND THIS RECORD'S PROBLEM BY ITSELF, AND THE ANSWER TO ITS
+    QUESTION IS "NEITHER".** Writing the file produced a warning that is better
+    than the prose it was warning about: *"residue on a record with no
+    capability — check that the episode ENDS (self-limiting, like
+    dracunculiasis) rather than the disease still causing the damage
+    (progressive, like Huntington's)."*
+    **Both halves of that question are the wrong question here.** The episode
+    ends, like dracunculiasis. The disease also ends, after about fourteen
+    years, which dracunculiasis does not. And the damage is neither the
+    episode's nor progressive: **it is the cumulative absence of a person from
+    their own adolescence**, which no episode caused and no tissue records.
+    The warning is kept rather than silenced. **A checker written to tell
+    self-limiting from progressive has run into a third thing and said so**,
+    which is the fourth face of the missing `episodic` concept in this file —
+    after `survival.course`, after `ongoing`, and after the absent `window`.
+  - >
+    **NO MONDO ID.** 40 of 184 records now. This one certainly has an
+    identifier.
+
+blockers:
+  - kind: knowledge
+    obstacles: []
+    blocks: why the attacks start, why they stop, and why the disease eventually leaves
+    what: >
+      **A DISEASE THAT SWITCHES ON AND OFF SHOULD BE THE EASIEST KIND TO
+      EXPLAIN, AND IT HAS NOT BEEN.** The same patient, weeks apart, in two
+      states, serving as their own control — no other record in this register
+      offers that. The experiment is handed to the field by the disease itself.
+      What exists is state-dependent: thalamic and hypothalamic hypoactivity on
+      functional imaging during episodes, and an inflammatory
+      cerebrospinal-fluid signature. **What is missing is anything causal** —
+      nothing explains the trigger, the fortnight-long duration, the interval,
+      or the remission after fourteen years.
+      **THE REMISSION IS THE MOST INFORMATIVE AND LEAST STUDIED FACT.** Whatever
+      is happening stops happening, in most patients, permanently. **A mechanism
+      that cannot explain why a disease ends has not explained the disease**, and
+      an account of the ending would plausibly be an account of the whole thing.
+      `scale: null` — the cohorts are tiny and scattered; what is missing is a
+      hypothesis worth the sampling, not money.
+    who_could: [academic, philanthropy, patient-org]
+    scale: null
+    standing: documented
+    src:
+      id: 10.1093/sleep/zsac097
+      retrieved: 2026-11-30
+      quote: >
+        Kleine-Levin syndrome (KLS) is characterized by relapsing-remitting
+        episodes of hypersomnia, cognitive impairment, and behavioral
+        disturbances. We quantified cerebrospinal fluid (CSF) and serum proteins
+        in KLS cases and controls.
+  - kind: evidence-incomplete
+    obstacles: []
+    blocks: knowing whether the one prophylactic drug works
+    what: >
+      **LITHIUM IS THE ONLY CANDIDATE FOR CHANGING THE COURSE AND IT HAS NEVER
+      BEEN TRIALLED.** It is used between episodes to reduce relapse frequency on
+      observational evidence; the field's best review commits only to
+      *"stimulants and mood stabilisers can be beneficial in the treatment of
+      severe cases."*
+      **AND THE TRIAL IS CLOSE TO UNRUNNABLE FOR STRUCTURAL REASONS, WHICH IS
+      WHY THIS IS A BLOCKER AND NOT A COMPLAINT.** The outcome is relapse
+      frequency, the interval is one to twelve months, so the trial must run for
+      years per patient. The prevalence is a few per million, so recruitment is
+      international. The natural history is spontaneous improvement and eventual
+      remission, **so an uncontrolled study is guaranteed to look like a
+      success** — every cohort gets better whether treated or not, and only a
+      randomised design can tell the drug from the disease leaving.
+      This is the register's clearest case of a rarity whose arithmetic
+      forbids the study that would settle it. **If lithium does modify the
+      course, this record's `intervention: symptomatic` is wrong and has been for
+      decades.**
+      `scale` is a reasoned estimate for a multinational randomised prophylaxis
+      trial with a multi-year follow-up in a disease of a few per million.
+    who_could: [academic, sponsor, philanthropy, patient-org, government]
+    scale: 6.0e7
+    standing: documented
+    src:
+      id: 10.1016/s1474-4422(12)70187-4
+      retrieved: 2026-11-30
+      quote: >
+        Stimulants and mood stabilisers can be beneficial in the treatment of
+        severe cases.
+  - kind: diagnosis
+    obstacles: []
+    blocks: the first episode, and the years before the pattern is visible
+    what: >
+      **THE DIAGNOSTIC INSTRUMENT IS TIME, SO A FIRST EPISODE CANNOT BE
+      DIAGNOSED.** The criterion is recurrence. A teenager who sleeps for a
+      fortnight, wakes confused and derealised, eats compulsively and behaves out
+      of character is investigated for encephalitis, screened for drugs, and
+      then referred to psychiatry — and every one of those is a reasonable thing
+      to do, because on a single episode they are the likelier answers.
+      **The cost is borne twice.** Once in the investigation, which is invasive
+      and frightening and lands on an adolescent and a family who are told
+      nothing is wrong when the episode ends. And again in the delay: a diagnosis
+      arrives after the second or third attack, which may be two years, and
+      meanwhile the episodes are attributed to the patient's character.
+      What would close it: anything measurable *during* a first episode that
+      distinguishes this from an encephalitis or a psychiatric break. The
+      state-dependent imaging and the cerebrospinal-fluid signature are the
+      candidates, and neither is validated for that use. **The biomarker work
+      exists; the diagnostic study has not been done.**
+      `scale: null` — a validation question on existing assays rather than a
+      discovery.
+    who_could: [academic, health-system, patient-org]
+    scale: null
+    standing: documented
+    src:
+      id: 10.1016/s1474-4422(12)70187-4
+      retrieved: 2026-11-30
+      quote: >
+        Although some symptoms are similar to those in patients with
+        encephalopathy, imaging and laboratory findings are unremarkable.
+
+assertion:
+  id: FND-A-0185
+  rated: 2026-11-30
+  by: [claude]

@@ -1,0 +1,537 @@
+slug: anxiety-disorders
+id: FND-D-0174
+name: Anxiety disorders
+also: [generalised anxiety disorder, GAD, panic disorder, social anxiety disorder, specific phobia, agoraphobia, anxiety neurosis]
+common: fear and worry that will not switch off, at a level that stops a life
+mondo: unresolved
+kind: disease
+residual: false
+contested: false
+
+# **THE SIXTH LARGEST CAUSE OF DISABILITY ON EARTH AND THE FASTEST-RISING ENTRY
+# IN THE TOP TWENTY-FIVE.** GBD 2021 ranks anxiety disorders sixth among Level 3
+# causes of global YLDs, and among those twenty-five the largest increase in
+# age-standardised DALY rate between 2010 and 2021 was anxiety disorders, at
+# **+16.7%**. The register held `depression`, `bipolar` and `schizophrenia` — the
+# three severe mental illnesses — and not the common one.
+#
+# **THE NUMBER THAT SHOULD BE READ FIRST IS NOT THE PREVALENCE, IT IS 9.8%.**
+# Across 21 countries and 51,547 interviews, among people with a twelve-month
+# anxiety disorder, **27.6% received any treatment and 9.8% received possibly
+# adequate treatment.** That figure is why this record's `access` is one of the
+# very few in the register that is cited rather than judged, and it says that
+# nine in ten people with the sixth largest cause of disability in the world get
+# nothing that would help.
+#
+# AND IT SITS ONE RUNG ABOVE `depression` ON THE LADDER, WHICH IS THE
+# COUNTERINTUITIVE PART AND IS ARGUED IN `witness.intervention`.
+
+burden:
+  prevalence:
+    value: 3.75e8
+    units: >
+      people. **Derived by one multiplication** from the quoted 2020 prevalence
+      rate of 4802.4 per 100,000 against a world population of roughly 7.8
+      billion — the quote carries the rate and this record carries the
+      arithmetic, which is flagged in the holes
+    src:
+      id: 10.1016/s0140-6736(21)02143-7
+      retrieved: 2026-11-24
+      quote: >
+        We also estimated an additional 76·2 million (64·3 to 90·6) cases of
+        anxiety disorders globally (an increase of 25·6% [23·2 to 28·0]), such
+        that the total prevalence was 4802·4 cases (4108·2 to 5588·6) per 100 000
+        population.
+  dalys:
+    value: 4.45e7
+    units: DALY/year, 2020 — **all of it YLD; this disease has no YLL row**
+    src:
+      id: 10.1016/s0140-6736(21)02143-7
+      retrieved: 2026-11-24
+      quote: >
+        Altogether, major depressive disorder caused 49·4 million (33·6 to 68·7)
+        DALYs and anxiety disorders caused 44·5 million (30·2 to 62·5) DALYs
+        globally in 2020.
+  deaths:
+    value: 0.0
+    units: >
+      deaths/year directly attributed. **Suicide is coded to self-harm**, and
+      anxiety disorders raise suicide risk, so the true mortality contribution is
+      real, unquantified here, and sitting in a row the register does not hold
+    src: reasoning
+  note: >
+    **THE PANDEMIC ADDED SEVENTY-SIX MILLION CASES IN ONE YEAR AND THAT IS THE
+    MOST INFORMATIVE FACT IN THE BURDEN BLOCK.** A 25.6% increase, concentrated
+    in women and in younger age groups, tracking two measured exposures — reduced
+    human mobility and daily SARS-CoV-2 infection rate. **Population anxiety
+    prevalence moved by a quarter in twelve months in response to environmental
+    conditions.** Almost nothing else in this register is that responsive to
+    anything.
+    **AND THE AGE PROFILE IS THE OPPOSITE OF THE REGISTER'S USUAL SHAPE.**
+    Regional GBD analysis finds burden peaking at **ages 10-14** and consistently
+    higher in females, with incidence among 10-24-year-olds rising 52% since 1990
+    and sharply after 2019. Most of this register's large burdens accumulate with
+    age; this one lands on adolescents and is then carried for decades.
+    The figures here are 2020 because that is the year with a verbatim global
+    source to hand. GBD 2021 and 2023 updates exist and are higher.
+
+axes:
+  mechanism: correlates
+  intervention: suppressive
+  prevention: risk-reduction
+  ongoing: moderate
+  efficacy:
+    value: 0.55
+    units: >
+      fraction-of-patients reaching meaningful symptom control on adequate
+      treatment. **A composite over several disorders with different response
+      rates** — specific phobia responds to a handful of exposure sessions,
+      generalised anxiety disorder much less cleanly
+    src: reasoning
+  access:
+    value: 0.10
+    units: >
+      fraction-of-patients receiving possibly adequate treatment. **One of the
+      few `access` figures in this register that is measured rather than
+      judged**, taken directly from the quoted World Mental Health surveys
+    src:
+      id: 10.1002/da.22711
+      retrieved: 2026-11-24
+      quote: >
+        Of 51,547 respondents (response = 71.3%), 9.8% had a 12-month DSM-IV
+        anxiety disorder, 27.6% of whom received any treatment, and only 9.8%
+        received possibly adequate treatment.
+
+measurement:
+  diagnostic: clinical
+  prognostic: none
+  predictive: none
+  witness: >
+    **`clinical`, THE SAME AS `depression`, `bipolar` AND `schizophrenia`, AND
+    THE FOUR OF THEM TOGETHER NOW MAKE A POINT NO ONE OF THEM MADE ALONE: THIS
+    REGISTER HOLDS FOUR PSYCHIATRIC RECORDS AND NOT ONE OBJECTIVE TEST BETWEEN
+    THEM.** The diagnosis is a structured interview against criteria — DSM or
+    ICD, operationalised by instruments like the CIDI for research and the GAD-7
+    for screening. There is no imaging finding, no assay, no measurement
+    independent of what the patient reports and the clinician judges.
+    **The criteria are a threshold drawn across a continuous trait, and the
+    threshold is where the disagreement lives.** Anxiety is a normal and useful
+    capability; the disorder is defined by persistence, intensity and functional
+    impairment, each of which is graded. That is not a defect peculiar to
+    psychiatry — `low-back-pain` has the same structure — but it means the
+    prevalence figure above is partly a statement about where the line was drawn.
+    **`prognostic: none` AND IT IS THE SAME VALUE `depression` AND `bipolar`
+    CARRY.** Nothing says which patient's anxiety disorder will remit in a year
+    and which will run for forty. Early onset and comorbidity are associated with
+    chronicity and do not identify an individual.
+    **`predictive: none`, WITH MORE TREATMENTS TO CHOOSE BETWEEN THAN ALMOST ANY
+    RECORD HERE.** SSRIs, SNRIs, buspirone, pregabalin, benzodiazepines, CBT,
+    exposure therapy, acceptance-based therapies, and digital versions of
+    several. **Nothing predicts which one a given patient will respond to**, so
+    the sequence is trial and error at six to twelve weeks a step, and the first
+    step is chosen by what the prescriber was trained on and what the system will
+    pay for.
+
+toll:
+  severity: minor
+  permanent: false
+  what: >
+    **TWO IATROGENIC HARMS AT POPULATION SCALE, AND THE REGISTER SHOULD NAME BOTH
+    PLAINLY.**
+    **Benzodiazepine dependence.** The drugs work immediately, which is why they
+    are prescribed and why they are hard to stop. Tolerance, dependence and a
+    protracted withdrawal syndrome are established, guidelines restrict them to
+    short courses, and long-term prescribing persists at scale. For the people
+    affected this is not a minor toll — it is a second condition acquired from
+    the treatment of the first.
+    **SSRI adverse effects, of which sexual dysfunction is the one patients
+    report most and clinicians discuss least**, plus a discontinuation syndrome
+    on stopping that was underestimated for years. Post-SSRI sexual dysfunction
+    persisting after cessation is reported, contested in magnitude, and
+    acknowledged by regulators.
+    **Rated `minor` and `permanent: false` for the central case and the rating is
+    a judgement that averages over a bimodal reality.** Most people treated for
+    an anxiety disorder experience side effects that stop when the drug stops.
+    A minority acquire dependence or lasting dysfunction. **The register has one
+    severity field per record and this is a record that needs two.**
+  incidence:
+    value: 0.40
+    units: >
+      fraction-of-treated-patients with a troublesome adverse effect from
+      pharmacotherapy. Psychological treatment carries very little of this,
+      so the figure is also a statement about which treatment people get
+    src: reasoning
+
+residue:
+  # `minor` AND `permanent: false`, WHICH MAKES THIS RECORD DERIVE `restored` —
+  # THE FIRST PSYCHIATRIC RECORD IN THE REGISTER TO DO SO. That is a real claim
+  # and it should be checked rather than inherited. The claim is that a person
+  # whose panic disorder or specific phobia remits and stays remitted is back
+  # where they were, and for that person it is true: there is no fibrosis, no
+  # lost tissue, no scarred organ. What the claim ignores is in the prose below,
+  # and it is the reason this is flagged as the derivation to argue about.
+  severity: minor
+  permanent: false
+  what: >
+    **NOTHING IS STRUCTURALLY LOST, AND THAT IS WHY THIS RECORD DERIVES
+    `restored` WHERE EVERY OTHER RECORD WRITTEN THIS WEEK DERIVED
+    `disease-residue`.** Anxiety disorders do not scar an organ. A person in
+    sustained remission has the nervous system they always had, and the register
+    is right to say so: three quarters of patients completing CBT do not relapse,
+    and remission in anxiety disorders can be complete in a way remission in
+    `periodontitis` or `dental-caries` cannot.
+    **WHAT THE RATING DOES NOT CAPTURE IS THE PART OF A LIFE THAT WAS SPENT
+    ILL.** Burden peaks at ages 10-14. A disorder that begins in adolescence and
+    is treated at thirty has already selected a school record, a social range and
+    an occupation, and avoidance sustained for fifteen years does not reverse
+    because the fear did. **That is a permanent residue of a non-structural
+    disease, it is almost certainly large, and nothing measures it.**
+    Recorded as `minor` because the alternative — rating the educational and
+    occupational trajectory as a `major` permanent residue — would be a
+    judgement with no evidence behind it, and the register's rule is that a gap
+    stays visible rather than being filled with a plausible number.
+  incidence:
+    value: 0.30
+    units: >
+      fraction-of-treated-patients with persisting symptoms or avoidance after
+      successful treatment, approximated from the relapse literature. **Not the
+      trajectory effect above, which is unmeasured**
+    src: reasoning
+
+moved:
+  - date: 1980
+    axis: measurement
+    from: none
+    to: clinical
+    why: >
+      **DSM-III BROKE "ANXIETY NEUROSIS" INTO DISORDERS AND CREATED EVERYTHING
+      THIS RECORD COUNTS.** Panic disorder, generalised anxiety disorder, social
+      phobia and the rest became separate operationalised diagnoses with explicit
+      criteria, replacing a psychoanalytic category defined by its presumed
+      cause rather than its presentation.
+      **A real move and a cautionary one.** It made epidemiology, trials and this
+      record possible — nothing before 1980 can be compared with anything after
+      it. It also fixed the boundaries of five diseases by committee, and the
+      prevalence of each is partly a consequence of where those lines fell.
+      The register's `entity` obstacle class exists for the state this move ended.
+    src: recall
+  - date: 1990
+    axis: intervention
+    from: symptomatic
+    to: suppressive
+    why: >
+      **TWO THINGS ARRIVED AT ROUGHLY THE SAME TIME AND THE LADDER MOVED
+      BECAUSE OF THE SECOND ONE.** SSRIs were licensed across the anxiety
+      disorders through the 1990s and displaced benzodiazepines as first-line
+      treatment — a genuine improvement, largely because of what it stopped
+      rather than what it added.
+      **The move to `suppressive` rests on manualised exposure-based CBT**, which
+      in the same period became a protocolised, trialled, teachable treatment
+      with durable effects after it stops. That is the thing `depression` cannot
+      claim and is the whole argument in `witness.intervention`.
+    src: recall
+  - date: 2021
+    axis: prevention
+    from: risk-reduction
+    to: risk-reduction
+    why: >
+      **A NULL MOVE RECORDING THE LARGEST NATURAL EXPERIMENT IN THE HISTORY OF
+      THIS DISEASE.** The pandemic added an estimated 76.2 million cases
+      globally in 2020, a 25.6% increase, and the increase tracked two measured
+      exposures: reduced human mobility and daily infection rate. Women and
+      younger people were affected more.
+      **So the population prevalence of the sixth largest cause of disability in
+      the world is demonstrably responsive to environmental conditions, by a
+      quarter, within a year.** That is a prevention finding of the first order
+      and the rating does not move, because **nothing was built on it.** The
+      determinants were identified in a disaster and no programme addresses them;
+      the paper's own closing line is that *"taking no action … should not be an
+      option."*
+    src:
+      id: 10.1016/s0140-6736(21)02143-7
+      retrieved: 2026-11-24
+      quote: >
+        We estimated that the locations hit hardest by the pandemic in 2020, as
+        measured with decreased human mobility and daily SARS-CoV-2 infection
+        rate, had the greatest increases in prevalence of major depressive
+        disorder and anxiety disorders.
+
+witness:
+  mechanism: >
+    **`correlates`, THE SAME AS `depression` AND `bipolar`, AND FOR THE SAME
+    REASON: THERE ARE FINDINGS AND THERE IS NO CHAIN.** Amygdala and prefrontal
+    circuitry are reliably implicated in fear processing; threat-conditioning and
+    extinction are among the best-understood behavioural paradigms in
+    neuroscience; heritability is substantial and no variant explains much; the
+    HPA axis is involved. **None of it assembles into an account of why this
+    person has a disorder and that person does not.**
+    **THE PHARMACOLOGY IS BACKWARDS, EXACTLY AS IN `depression`.** SSRIs work and
+    the serotonin story was reverse-engineered from them. Benzodiazepines work
+    immediately through GABA-A and the drugs' effect does not demonstrate that
+    the disease is a GABA deficit. **A treatment that works is not a mechanism**,
+    and this register rates the two separately precisely so that cannot be
+    fudged.
+    **WHAT IS GENUINELY DIFFERENT HERE FROM `depression` IS THAT THE BEHAVIOURAL
+    MECHANISM IS BETTER SPECIFIED THAN THE BIOLOGICAL ONE.** Avoidance maintains
+    fear by preventing extinction; that is a mechanistic claim, it predicts that
+    exposure will work, and exposure does. **It is the only place in this
+    register where a successful treatment follows from a mechanism that is
+    psychological rather than molecular**, and the register has no vocabulary to
+    rate it, so it does not count toward `mechanism` at all.
+  intervention: >
+    **`suppressive`, WHICH IS ONE RUNG ABOVE `depression`'s `symptomatic`, AND
+    THE DIFFERENCE RESTS ON ONE PIECE OF EVIDENCE.** A meta-analysis of relapse
+    after completed CBT for anxiety disorders finds **23.8%** relapse, with the
+    risk concentrated in the first three months and then flattening. Three
+    quarters of people who complete the treatment and respond do not relapse
+    after it stops. `depression`'s record rates `symptomatic` on the grounds that
+    *"nothing here is known to alter an underlying process"* — and the claim here
+    is not about an underlying process either. It is about outcome: **near-normal
+    function, indefinitely, which is the register's definition of `suppressive`,
+    and in a meaningful fraction without continuing treatment at all.**
+    **THE COUNTERWEIGHT IS SUBSTANTIAL AND BELONGS IN THE SAME PARAGRAPH.**
+    Across eight controlled CBT studies, **48% of patients were still symptomatic
+    at two to fourteen years** of follow-up — because many never fully remitted,
+    not because they relapsed. Longer follow-up shows higher relapse: 0 to 7.1%
+    at six months against 19 to 30% beyond two years. And follow-up studies
+    comparing CBT with drug therapy directly **do not show clearly longer-lasting
+    effects for CBT**, which removes the cleanest version of the argument above.
+    **SO THE RATING IS DEFENSIBLE AND IT IS THE SINGLE MOST ARGUABLE CALL IN THIS
+    FILE.** It is also where the subtypes diverge most: a specific phobia treated
+    with exposure is close to curable in a handful of sessions, while generalised
+    anxiety disorder responds partially and relapses. **One ladder rung is being
+    asked to cover both**, and the record refuses strata only because defensible
+    fractions for the subtypes are not to hand.
+  prevention: >
+    **`risk-reduction`, AT THE WEAK END, AND THE RECORD SHOULD SAY SO BECAUSE THE
+    SAME ENUM VALUE CARRIES `dental-caries`'s FLUORIDE.** School-based and
+    indicated preventive psychological programmes show small effects that decay;
+    there is nothing resembling a prophylaxis.
+    **AND YET THE 2021 ENTRY ABOVE SHOWS THE DETERMINANTS ARE MODIFIABLE AT
+    POPULATION SCALE**, which is the uncomfortable combination: a disease whose
+    prevalence moved 25% in a year with measured environmental drivers, and whose
+    prevention axis rates weakly because nothing is aimed at those drivers.
+    **The gap is not that the levers are unknown. It is that they are social and
+    economic rather than clinical** — mobility, isolation, income shock,
+    bereavement, adolescent social environment — and nothing in the health system
+    owns them. That is the same structure `dental-caries` records about sugar, and
+    the register now holds two instances.
+  ongoing: >
+    `moderate`. A large clinical research literature, a very large trials
+    literature, and strikingly little mechanistic traction — the field has been
+    testing treatments for forty years against a mechanism rated `correlates`
+    throughout. **The most active current area is delivery rather than biology**:
+    digital and guided self-help CBT, task-shifted delivery by non-specialists,
+    and stepped care, all aimed at the 9.8% figure rather than at the disease.
+    **That is the right place to be putting effort given this record's axes**, and
+    it is worth noting that the register's own arithmetic says so: with
+    `efficacy` at 0.55 and `access` at 0.10, the recoverable burden is almost
+    entirely on the access side.
+
+holes:
+  - >
+    **THE PREVALENCE FIGURE IS MY ARITHMETIC, NOT THE PAPER'S.** The quote gives
+    a rate of 4802.4 per 100,000; the 3.75e8 is that rate times a world
+    population of roughly 7.8 billion. The source does not print a global count,
+    so the value is one multiplication away from the evidence and is labelled
+    that way in `units`. GBD 2021 and 2023 figures exist, are higher, and were
+    not obtained with a verbatim global quote.
+  - >
+    **`intervention: suppressive` IS THE CALL TO ARGUE ABOUT, AND IT PUTS THIS
+    RECORD ABOVE `depression`.** The justification is 23.8% relapse after
+    completed CBT; the counter-evidence is 48% still symptomatic at two to
+    fourteen years and no demonstrated durability advantage over drugs. **If the
+    rating is wrong, this record should read `symptomatic` and the register's
+    four psychiatric entries would then be identical on the ladder except
+    `bipolar` and `schizophrenia`** — which is itself a finding worth having
+    either way.
+  - >
+    **THE RECORD DERIVES `restored` AND IT IS THE FIRST PSYCHIATRIC RECORD TO DO
+    SO.** That follows from rating both `toll` and `residue` as `minor`, which
+    `TERMS` maps to `clean`. It is defensible — nothing is structurally lost —
+    and it conceals the thing named in `residue.what`: burden peaks at ages
+    10-14, and fifteen years of adolescent and early-adult avoidance shapes a
+    life permanently even when the fear remits. **The alternative rating would
+    have been a `major` permanent residue with no evidence behind it.** This is
+    the derivation to check first.
+  - >
+    **NO STRATA, AND THE DISORDERS INSIDE THIS RECORD ARE FURTHER APART THAN THE
+    STRATA OF ANY RECORD WRITTEN THIS WEEK.** Specific phobia is close to
+    curable with brief exposure; generalised anxiety disorder is chronic,
+    partially responsive and relapsing; panic disorder sits between them; social
+    anxiety disorder has the earliest onset and the longest untreated duration.
+    **One `efficacy` figure and one ladder rung cover all of them.** Nothing to
+    hand gives defensible fractions of the total by subtype, so the block is
+    absent rather than invented.
+  - >
+    **NO `window`, DELIBERATELY, AND IT MAY BE WRONG.** Onset is early, burden
+    peaks in early adolescence, and relapse after CBT is lower in youth — which
+    together suggest capability genuinely changes with timing. **The record has
+    no `window` block because `caught_in_time` would have been a pure guess**,
+    and the schema says a window should be *"genuinely absent where it is not"*
+    rather than present with an invented number. If early-intervention evidence
+    firms up, this is the first thing to add.
+  - >
+    **`deaths: 0.0` IS WRONG IN A WAY THE SCHEMA FORCES.** Anxiety disorders
+    raise suicide risk; suicide is coded to self-harm, which the register does
+    not hold. So the figure is correct as attribution and false as
+    contribution. **Fifth record in a week limited by burden accounting** — after
+    the gene-editing pass, `eosinophilic-oesophagitis`, `periodontitis` and
+    `dental-caries`. The gaps.md entry is overdue.
+  - >
+    **THE ONE REAL MECHANISM IN THIS RECORD IS PSYCHOLOGICAL AND THE SCHEMA
+    CANNOT SCORE IT.** Avoidance maintains fear by preventing extinction; that
+    claim predicted exposure therapy and exposure therapy works. **It is the
+    only place in the register where a successful treatment was derived from a
+    mechanism rather than found empirically and explained afterwards** — and
+    because `mechanism` is implicitly molecular, it contributes nothing to the
+    rating, which stays `correlates`. Either the axis means molecular mechanism
+    and should say so, or this record is underrated.
+  - >
+    **NO OBSTACLE TAGS, CONSISTENT WITH THE LAST TWO RECORDS AND NOT BECAUSE
+    NONE FIT.** `who-progresses` (FND-O-0001) fits the chronicity question
+    exactly. `unexplained-illness` (FND-O-0004) does not, because this is a named
+    entity with criteria. Tagging is a rating decision and three records in a row
+    have now been left untagged for that reason, which is starting to look like a
+    backlog rather than restraint.
+  - >
+    **NO MONDO IDENTIFIER.** Left `unresolved`. The choice is consequential here:
+    there are separate terms for each disorder and for the family, and DSM-5
+    moved PTSD and OCD *out* of the anxiety disorders while the cited treatment-gap
+    survey used DSM-IV, **which included PTSD**. The access figure therefore
+    covers a slightly wider set than the record does.
+
+blockers:
+  - kind: knowledge
+    obstacles: []
+    blocks: a mechanism, a biomarker, and any way to pick a treatment
+    what: >
+      **FORTY YEARS OF EFFECTIVE TREATMENTS AND NO SPECIFIED DISEASE PROCESS.**
+      There is no biomarker, no imaging finding with diagnostic utility, no assay
+      and no animal model that captures the disorder rather than the fear
+      response. Threat conditioning and extinction are well understood as
+      processes and do not explain who develops a disorder.
+      **The practical cost is `predictive: none` against a larger menu of
+      treatments than most records here have.** SSRIs, SNRIs, pregabalin,
+      buspirone, benzodiazepines, CBT, exposure, acceptance-based therapy — all
+      with real average effects, none with a selector. **Six to twelve weeks per
+      trial, sequentially, on an adolescent whose education is happening in the
+      meantime.**
+      **And the mechanistic question has an unusual shape in this disease.** The
+      behavioural account is better specified than the molecular one, which means
+      the field may be looking for a biological mechanism to explain something
+      already explained at a level the schema does not score. `scale: null`:
+      there is no costed programme, and the research money follows trials.
+    who_could: [academic, philanthropy, sponsor, nonprofit]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: diagnosis
+    obstacles: []
+    blocks: people not knowing they have a treatable condition
+    what: >
+      **THE MOST UNUSUAL DIAGNOSTIC BLOCKER IN THE REGISTER: FEWER THAN HALF OF
+      PEOPLE WITH THIS DISEASE THINK THEY NEED CARE.** The World Mental Health
+      surveys report that *"of those with 12-month anxiety only 41.3% perceived a
+      need for care."* Not that they sought it and failed — that they did not
+      consider the question.
+      **Every other diagnosis blocker here is about a test or a clinician. This
+      one is about the patient's model of their own experience**, and it follows
+      from anxiety being a universal normal capability: the disorder is a
+      quantity of something everybody has, so having a great deal of it reads as
+      a personality rather than an illness. Stigma compounds it and is not the
+      whole of it.
+      **The second half is recognition in primary care.** Anxiety disorders
+      present with palpitations, chest pain, breathlessness, dizziness and
+      gastrointestinal symptoms, which generate cardiac and gastroenterological
+      investigation before anybody asks the question. **A disease diagnosed by
+      asking, in a system that investigates by testing.**
+    who_could: [health-system, government, patient-org, academic, software]
+    scale: 5.0e9
+    standing: documented
+    src: recall
+
+  - kind: logistics
+    obstacles: []
+    blocks: a treatment that requires a trained human for twelve hours per patient
+    what: >
+      **CBT WORKS AND IT IS DELIVERED BY A SCARCE PERSON, ONE PATIENT AT A TIME,
+      FOR EIGHT TO SIXTEEN SESSIONS.** Multiply by 375 million people. There is no
+      country on earth with the therapist workforce to deliver the register's own
+      `efficacy` figure to the people in its `prevalence` figure, and training one
+      takes years.
+      **This is why the active research frontier in this disease is delivery
+      rather than biology**, and the attempts are specific: guided self-help,
+      internet-delivered CBT, task-shifting to non-specialist lay providers with
+      supervision, and stepped care that reserves the scarce clinician for
+      non-responders. Several have randomised evidence.
+      **The register's arithmetic endorses that priority.** `efficacy` 0.55 times
+      `access` 0.10 means the recoverable burden is almost entirely on the access
+      side, and **a worse treatment delivered to ten times as many people beats a
+      better one nobody receives.** That is an uncomfortable sentence and this
+      record's numbers say it.
+    who_could: [health-system, government, academic, software, nonprofit]
+    scale: 5.0e10
+    standing: documented
+    src: recall
+
+  - kind: policy
+    obstacles: []
+    blocks: the determinants being outside anything the health system owns
+    what: >
+      **THE 2021 ENTRY ESTABLISHED THAT THIS DISEASE'S PREVALENCE RESPONDS TO
+      ENVIRONMENTAL CONDITIONS BY A QUARTER IN A YEAR, AND NOTHING IS AIMED AT
+      THEM.** The identified drivers were mobility restriction and infection rate;
+      the generalisable versions are isolation, income shock, insecurity,
+      bereavement and the adolescent social environment. **None of them is a
+      clinical variable and none of them has an owner in a health ministry.**
+      **The mental health financing half is the ordinary complaint and is real.**
+      Mental health receives a small fraction of health budgets nearly
+      everywhere, far below its share of disability burden, and the gradient in
+      the surveys is stark: **13.7% treated in lower-middle-income countries,
+      22.0% in upper-middle, 36.8% in high-income.**
+      **Recorded as `policy` rather than `cost` because the cheap interventions
+      are unfunded too** — a trained lay provider, a supervised digital
+      programme, a school-based course — and because the determinants side is
+      legislative rather than purchasable. **This is `dental-caries`'s sugar
+      blocker in a second domain: a necessary driver that is social, measurable,
+      and nobody's job.**
+    who_could: [government, payer, legislator, health-system, patient-org]
+    scale: 1.0e11
+    standing: documented
+    src: recall
+
+  - kind: cost
+    obstacles: []
+    blocks: psychotherapy being priced as a luxury
+    what: >
+      **THE EFFECTIVE TREATMENT IS TWELVE HOURS OF A TRAINED PERSON'S TIME AND IT
+      IS PRICED ACCORDINGLY.** Where it is not publicly funded it is bought
+      privately, which sorts access by income directly — and the surveys show the
+      sorting, with specialty mental health treatment rising with education.
+      **The cheap alternative is a drug, and the register should be explicit
+      about what that substitution does.** An SSRI costs cents, requires a
+      prescription rather than a course of appointments, and carries this
+      record's `toll` — including the benzodiazepine route when the SSRI is slow
+      and the patient is distressed. **So the cost blocker does not produce
+      untreated patients so much as differently treated ones**, with the
+      iatrogenic burden concentrated in the people who could not afford the
+      therapy.
+      That is a specific, testable and largely unmeasured claim about equity, and
+      it is the part of this blocker the register would most like a number for.
+      **`documented` FOR THE PRICING, NOT FOR THE SUBSTITUTION.** That the
+      effective psychological treatment is priced by scarce clinician time, and
+      that access to it sorts by income and education, are both measured in the
+      cited surveys. **That the cost barrier redirects people into
+      pharmacotherapy and concentrates the iatrogenic burden there is the
+      inferred half**, and it is named above as the number this blocker wants.
+    who_could: [payer, government, health-system, nonprofit]
+    scale: 2.0e10
+    standing: documented
+    src: reasoning
+
+assertion:
+  id: FND-A-0175
+  rated: 2026-11-24
+  by: [claude, jeremy]

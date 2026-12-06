@@ -1,0 +1,744 @@
+slug: peripheral-nerve-injury
+id: FND-D-0170
+name: Peripheral nerve injury
+also: [PNI, traumatic nerve injury, nerve transection, axonotmesis, neurotmesis, brachial plexus injury, iatrogenic nerve injury]
+common: a nerve cut or crushed, and the function it carried
+mondo: unresolved
+kind: disease
+residual: true
+contested: false
+
+# THE RECORD WHERE THE MECHANISM IS FINISHED AND THE LIMIT IS A SPEED.
+#
+# Nothing in this register is better understood and worse treated. Wallerian
+# degeneration was described in 1850; the microsurgical repair was described by
+# Sunderland in 1945 and is still the operation; and the reason it fails is not
+# a mystery at any level. The reason it fails is **arithmetic**.
+#
+# A regenerating axon advances about a millimetre a day. The muscle it is trying
+# to reach has roughly twelve to eighteen months before reinnervating it stops
+# restoring function. Those two numbers and the distance between the injury and
+# the target decide the case, and **for a proximal injury they decide it at the
+# moment of injury** — before the patient reaches a hospital, before any
+# decision is made, before anything a surgeon could do differently. A wrist-level
+# median nerve needs about 100 mm and 100 days and is inside the window. A
+# brachial plexus injury needs up to a metre and two to three years, and the
+# hand at the end of that arm will not come back whatever anybody does.
+#
+# THE WINDOW IS A THIRD KIND, AND THE SCHEMA HAS NO WORD FOR IT. In most
+# records the window closes on a STAGE — the disease progresses past the point
+# treatment helps. In `patau-syndrome` and `strongyloidiasis` it closes on a
+# DECISION. Here it closes on a DISTANCE DIVIDED BY A RATE, fixed by anatomy
+# before medicine is involved. See `holes`.
+#
+# AND THIS RECORD IS THE BILL THREE OTHER RECORDS WERE PAYING. Nerve injury is
+# already in the register three times, not as a disease but as the **price of a
+# successful operation**: the facial nerve running through the parotid gland in
+# `pleomorphic-adenoma`, the recurrent laryngeal nerve in `thyroid-cancer` at one
+# to two percent permanently, and the cavernous nerves in `prostate-cancer`,
+# where the record says nerve-sparing technique *"improves both and does not
+# abolish either"*. Those are the register's cures, with this as their toll —
+# and the reason the toll is permanent is this file.
+#
+# NOT TRAUMA'S RECORD. `kind` has three values — disease, syndrome, complaint —
+# and this is none of them. It is the register's first traumatic injury and it is
+# filed as a `disease` because that is the least wrong of the three. See `holes`.
+
+burden:
+  prevalence:
+    value: 2.0e7
+    units: >
+      people **in the United States** living with a traumatic peripheral nerve
+      injury — the figure the field cites about itself, and it is scoped to one
+      country because no global estimate was found. **There is deliberately no
+      global number here**: multiplying a US prevalence by a population ratio
+      would be inventing a figure about a burden whose cause (road traffic,
+      industrial and penetrating trauma, obstetric injury, surgery) is
+      distributed nothing like population
+    src:
+      id: 10.1155/2014/698256
+      retrieved: 2026-11-20
+      quote: >
+        Twenty million Americans suffer from peripheral nerve injury caused by
+        trauma
+  deaths:
+    value: 0.0
+    units: >
+      a transected nerve does not kill anybody. The mortality in this population
+      belongs to the trauma that caused the injury and is counted there
+    src: reasoning
+  note: >
+    **THE EPIDEMIOLOGY IS THE WEAKEST PART OF THIS RECORD AND THE GAP IS NOT
+    MINE.** There is no `incidence` block because a search of the literature
+    returned no defensible population rate: a 2024 systematic review of US
+    epidemiology reports the data are sparse and mostly from outside the US; the
+    one population figure located is 36.9 per million person-years, which is
+    emergency-department *sports and recreation* injuries only; and the
+    per-100,000 rates in circulation (11 to 23) trace to commercial
+    market-research reports rather than to peer review. **A number was available
+    and it was not written down**, because an unsourceable incidence in a record
+    about a condition whose whole argument is arithmetic would be the worst place
+    in the register to guess.
+
+axes:
+  mechanism: established
+  intervention: disease-modifying
+  prevention: risk-reduction
+  ongoing: moderate
+  efficacy:
+    value: 0.45
+    units: >
+      fraction-of-treated (good to excellent motor or sensory function after
+      nerve repair) — **a rare sourced scalar in this register, and it is the
+      field's own summary of itself.** It describes patients who reached a
+      surgeon and had a repair; it says nothing about the proximal injuries for
+      which no repair is attempted because the arithmetic has already decided
+    src:
+      id: 10.1155/2014/698256
+      retrieved: 2026-11-20
+      quote: >
+        Less than half of patients who undergo nerve repair after injury regain
+        good to excellent motor or sensory function
+  access:
+    value: 0.30
+    units: >
+      fraction-of-injured (reaching a microsurgeon competent in nerve repair
+      within the weeks when repair still helps, with nerve-transfer expertise
+      available where it is indicated) — judged. Two different scarcities
+      compound: the operation needs a microscope and a trained hand, and the
+      *decision* needs someone who knows that waiting to see whether it recovers
+      spends the window. Nerve transfer, the one real advance, is concentrated in
+      a small number of centres
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: none
+  witness: >
+    **THE TEST THAT WOULD TELL YOU WHETHER TO OPERATE TAKES LONGER TO BECOME
+    INFORMATIVE THAN THE WINDOW CAN AFFORD.** That sentence is the whole
+    measurement problem and it is unusual in this register: the measurement gap
+    here does not merely leave a patient unclassified, **it consumes the
+    treatment window while the classification is pending.**
+    *Diagnostic* is `objective` and genuinely so. Clinical examination localises
+    the lesion, electromyography and nerve conduction studies establish that
+    axons are not conducting, and ultrasound and MR neurography can show a
+    discontinuity. That a nerve is injured is not in doubt.
+    *Prognostic* is `partial`, and the specific failure is the one that matters:
+    distinguishing an **axonotmesis that will recover on its own** from a
+    **neurotmesis that will not recover without surgery** cannot be done
+    reliably at presentation. Both look the same on day one — no conduction, no
+    function. The standard answer is to wait and repeat the electrophysiology at
+    about three months to look for reinnervation. **That is a quarter of the
+    budget spent deciding**, and it is spent before the axon has started
+    travelling, which is why `moved` records the diagnostic tooling as having
+    changed nothing about outcome.
+    *Predictive* is `none`, and it is the honest rating rather than a harsh one.
+    Nothing measurable before or during an operation predicts whether a given
+    repair will restore useful function in a given patient. Age, delay, level
+    and gap length shift the odds — Sunderland listed exactly those in 1990 —
+    and none of them is a test, none is specific to the patient in front of you,
+    and the surgeon finds out at a year.
+
+toll:
+  severity: minor
+  permanent: true
+  what: >
+    **THE REPAIR OF A DEAD NERVE IS PAID FOR WITH A LIVE ONE, AND THAT IS NOT A
+    METAPHOR.** Where the two ends cannot be brought together without tension,
+    the gap is bridged with a graft, and the graft is harvested from the patient:
+    classically the sural nerve, which leaves a permanent patch of numbness on
+    the outer foot and ankle, and sometimes a painful neuroma at the harvest
+    site. A nerve transfer goes further and **deliberately cuts a working
+    nerve** — a fascicle of a healthy donor is rerouted to a more useful target,
+    and the function the donor was doing is traded away.
+    Beyond the donor cost: a microsurgical operation under general anaesthesia,
+    immobilisation, and months to years of therapy during which the limb must be
+    kept supple and the joints from contracting while nothing is yet working.
+    **Rated `minor` deliberately.** A numb patch of foot against a hand that
+    works is not a hard trade, and the register should not inflate it. The
+    severe thing in this record is the residue, not the toll.
+  incidence:
+    value: 0.25
+    units: >
+      fraction-of-treated paying a permanent donor-site cost — the subset whose
+      repair needed a graft or a transfer rather than a direct tension-free
+      coaptation. Judged from the mix of injuries that reach repair; direct
+      end-to-end repair remains the commonest operation and costs nothing from
+      elsewhere
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **THIS IS THE RECORD'S CENTRE OF GRAVITY, AND IT IS WHY THE CAPABILITY
+    RATING IS NOT A PESSIMISTIC READING BUT AN ARITHMETIC ONE.** More than half
+    of the people who get the best available operation keep a permanent deficit,
+    and in proximal injuries the deficit is near-total and was certain from the
+    first day.
+    What it consists of: weakness or paralysis of the muscles the nerve served,
+    which then fibrose and shorten; clawing and contracture as the surviving
+    antagonists win; anaesthesia or worse, because sensory recovery is partial
+    and badly mapped, so touch arrives in the wrong place; cold intolerance,
+    which patients report as one of the most disabling and least discussed
+    consequences; and **neuropathic pain, which is not a failure of regeneration
+    but a product of it** — misrouted axons and neuromas are the pain generator,
+    so a nerve that tried to grow back can hurt more than one that did not.
+    **AND SYNKINESIS, WHICH IS THE PURE FORM OF THE PROBLEM.** Where a nerve
+    carried many separable functions, regenerating axons re-enter the wrong
+    tubes, and the patient recovers *movement* without recovering *control*. In
+    the facial nerve this is why the eye closes when the mouth smiles. The axons
+    arrived. The map did not. The review's phrase for the limit is exact: repair
+    is possible *"at the fascicular level but not at the level of individual
+    axons."*
+  incidence:
+    value: 0.55
+    units: >
+      fraction-of-treated left with a permanent functional deficit — the
+      complement of the cited efficacy figure, and therefore not an independent
+      number. Stated as a residue because that is what the other half of "less
+      than half regain good to excellent function" IS
+    src: reasoning
+
+window:
+  what: >
+    **THE ONLY WINDOW IN THIS REGISTER THAT CAN BE COMPUTED WITH A RULER.**
+    Three clocks run from the moment of injury and the slowest useful thing in
+    the system is the axon:
+    **1. The axon advances about a millimetre a day.** The field's figure is 1 to
+    2 mm/day and it has never been moved: *"No therapeutic methods have been
+    devised to speed this rate of regeneration."*
+    **2. The muscle has about twelve to eighteen months.** Beyond that,
+    reinnervating it does not restore function.
+    **3. The distal nerve itself deteriorates.** The Schwann cell columns — the
+    bands of Büngner — that guide and support the regrowing axon become
+    progressively less supportive the longer they wait empty, so a late-arriving
+    axon finds a worse road as well as a worse destination.
+    Divide and the case is decided: **anything more than roughly 400 to 550
+    millimetres from its target cannot be reinnervated in time.** At the wrist,
+    *"median and ulnar nerve injuries involve distances of approximately 100 mm
+    … At the average regeneration rate of 1 mm/day in humans, recovery requires
+    at least 100 days"* — comfortably inside. At the shoulder, *"a brachial
+    plexus injury, involve distances of up to a metre and require periods of more
+    than 2-3 years for regenerating axons to reach and reinnervate the hand
+    muscles. In such cases, it is well recognized clinically that there may be
+    little or no restoration of function."*
+    **Nothing in that paragraph is about prognosis. It is about geometry.** The
+    hand of a person whose plexus was avulsed at the shoulder was lost at the
+    instant of the accident, and every subsequent decision — how fast the
+    ambulance came, how good the surgeon was, how diligent the physiotherapy —
+    operates on the part of the limb near enough to the injury to be reached in
+    time.
+  closes_on: >
+    the target, at roughly 12–18 months from denervation — but for a proximal
+    injury the window was already shut when the injury happened, because the
+    distance exceeds what a millimetre a day can cover in that time
+  caught_in_time:
+    value: 0.60
+    units: >
+      fraction-of-cases whose target is near enough, and whose repair early
+      enough, for reinnervation to arrive while it still restores function.
+      Judged, and judged optimistically on purpose: most peripheral nerve
+      injuries are distal upper-limb lacerations and compressions where the
+      distance is short, so the majority of cases are inside the window and the
+      minority that are not are the catastrophic ones. **A fraction-of-cases
+      figure therefore understates the problem badly** — weighting by function
+      lost rather than by case would invert it
+    src: reasoning
+
+strata:
+  # THE RECORD'S WHOLE ARGUMENT IS THAT TWO POPULATIONS HAVE OPPOSITE FATES
+  # DECIDED BY A RULER, so rating it on one set of axes was averaging them. The
+  # checker said so — `residual bucket with no strata` — and it was right.
+  # These strata span the capability rating: the first is a curable injury and
+  # the second is an unsolved one, in the same nerve, differing only in where
+  # along it the damage happened.
+  - name: distal (wrist, forearm, hand — target within ~200 mm)
+    fraction:
+      value: 0.70
+      units: >
+        fraction-of-cases. Judged. Upper-extremity nerve injuries outnumber
+        lower, and within them lacerations and compressions at or below the
+        forearm are the common presentation — a knife, glass, a saw, a fracture
+        at the wrist
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.60
+      units: >
+        fraction-of-stratum regaining good to excellent function. The journey is
+        100–200 mm, which is 100–200 days, comfortably inside any version of the
+        deadline — so this stratum is rate-limited by surgical precision rather
+        than by arithmetic
+      src: reasoning
+    toll: minor
+    what: >
+      The case the 1964 operation was designed for and still handles. Clean
+      transection, early tension-free coaptation, axons arrive while the muscle
+      is still muscle. What is lost here is lost to misrouting and to the
+      fascicular limit, not to the clock. **This is a curable injury.**
+  - name: proximal (plexus, upper arm — hand target 500–1000 mm away)
+    fraction:
+      value: 0.22
+      units: >
+        fraction-of-cases. Judged. Traction injuries of the brachial plexus from
+        motorcycle and industrial trauma, root avulsions, obstetric plexus palsy,
+        and high humeral lesions
+      src: reasoning
+    intervention: disease-modifying
+    efficacy:
+      value: 0.10
+      units: >
+        fraction-of-stratum regaining good to excellent function **in the hand**.
+        Shoulder and elbow function can often be rebuilt by transfer because the
+        donor can be placed near those muscles; the hand is a metre from the
+        lesion and the source's own words are that *"there may be little or no
+        restoration of function"*
+      src: reasoning
+    toll: major
+    what: >
+      **THE STRATUM THIS RECORD EXISTS FOR, AND THE ONE WHERE THE OUTCOME WAS
+      FIXED BEFORE ANY TREATMENT DECISION.** 2–3 years of travel against a
+      12–18 month deadline. Every operation offered here is a salvage that
+      refuses the distance rather than covering it: nerve transfer, tendon
+      transfer, free functioning muscle transfer, arthrodesis — and each is paid
+      for by cutting something that works. **This is an unsolved injury, and
+      nothing in sixty years has changed that.**
+  - name: facial and other short multi-function nerves
+    fraction:
+      value: 0.08
+      units: >
+        fraction-of-cases. Judged, and the smallest and least certain of the
+        three: predominantly iatrogenic — parotid and skull-base surgery, which
+        `pleomorphic-adenoma` already prices — plus facial trauma. Bell's palsy
+        and other non-traumatic facial palsies are **not** in this record
+      src: reasoning
+    intervention: disease-modifying
+    efficacy:
+      value: 0.35
+      units: >
+        fraction-of-stratum regaining acceptable function. Rated low despite a
+        favourable distance because the failure mode is different in kind, and
+        the schema has no field for it: axons arrive and arrive wrongly
+      src: reasoning
+    toll: minor
+    what: >
+      **THE COUNTER-EXAMPLE TO THIS RECORD'S OWN THESIS, AND THE REASON IT IS A
+      SEPARATE STRATUM RATHER THAN A HOLE.** The facial nerve is short — the
+      arithmetic is comfortable — and the results are still poor, because the
+      nerve carries many finely separable functions and repair works *"at the
+      fascicular level but not at the level of individual axons."* The
+      characteristic outcome is **synkinesis**: the eye closes when the mouth
+      smiles. Movement returns and control does not.
+      So the two strata above fail for want of time and this one fails for want
+      of a map. Averaging them would have hidden both.
+  # ARITHMETIC CHECK, stated because these fractions are judged and the record
+  # should show its working: 0.70×0.60 + 0.22×0.10 + 0.08×0.35 = 0.47, against
+  # the sourced all-repairs figure of 0.45. The decomposition reconciles. That
+  # is a consistency check and NOT evidence — the fractions were chosen by
+  # someone who knew the total, so agreement was always available. See `holes`.
+
+moved:
+  - date: 1964
+    axis: intervention
+    from: symptomatic
+    to: disease-modifying
+    why: >
+      **THE OPERATING MICROSCOPE, WHICH IS THE LAST TIME THIS AXIS MOVED.**
+      Sunderland set out the principles of microsurgical nerve repair in 1945;
+      Kurze and Smith applied them independently in 1964 once there was a
+      microscope to do it under. Before this, a transected nerve was a permanent
+      deficit with a splint. After it, the ends could be aligned and sewn and
+      some function came back.
+      **Sixty-two years later this is still the operation.** The review's own
+      sentence: *"Only minor refinements in surgical technique have been made in
+      the past 50 years and epineural repair remains the gold standard surgical
+      reconstruction."*
+    src:
+      id: 10.1155/2014/698256
+      retrieved: 2026-11-20
+      quote: >
+        In 1945 Sunderland described the principles of microsurgical nerve repair
+        and Kurze and Smith applied this independently in 1964 after the
+        development of the operating microscope
+  - date: 1990
+    axis: intervention
+    from: disease-modifying
+    to: disease-modifying
+    why: >
+      **A NULL MOVE, AND THE MOST QUOTABLE ONE IN THE REGISTER, BECAUSE THE
+      FIELD WROTE IT DOWN ITSELF.** Sunderland summarised forty years of clinical
+      experience in five rules: early repairs beat late, coaptation beats grafts,
+      young beat old, distal beats proximal, short grafts beat long. The review
+      reports in 2014 that *"These principles remain equally as relevant today."*
+      **Read the five rules as a list of what they are each about.** Early beats
+      late: the clock. Distal beats proximal: the distance. Short grafts beat
+      long: the distance. Young beats old: the regeneration rate. Coaptation
+      beats grafts: the number of joins the axon must cross. **All five are the
+      same fact stated five ways, and the fact is that the axon is too slow for
+      the road.** Thirty-six years of surgery since, and nothing has been added
+      to the list or taken off it.
+    src:
+      id: 10.1155/2014/698256
+      retrieved: 2026-11-20
+      quote: >
+        In 1990 Sunderland summarized 40 years of clinical experience in nerve
+        repair: early repairs are better than late; nerve coaptation is better
+        than nerve grafts; young do better than old; distal repair is better than
+        proximal repair; short grafts do better than long. These principles
+        remain equally as relevant today.
+  - date: 2014
+    axis: intervention
+    from: disease-modifying
+    to: disease-modifying
+    why: >
+      **NERVE TRANSFER: A SECOND NULL MOVE, AND THE ONLY GENUINE ADVANCE IN THE
+      RECORD, WHICH IS WHY IT IS WORTH ONE.** A healthy donor fascicle is cut and
+      rerouted to a target near the muscle that needs it — bypassing the injured
+      segment entirely. For proximal injuries and root avulsions, where there is
+      no proximal stump to sew to, it is the difference between an operation and
+      none, and pooled data favour it over grafting for complete upper-plexus
+      injuries.
+      **It does not move this axis because it does not solve the problem — it
+      refuses it.** Transfer works by moving the START LINE closer to the
+      finish, converting a metre into a few centimetres. The axon still travels
+      at a millimetre a day. Nothing was made faster; the race was made shorter,
+      and the price was a working nerve somewhere else.
+      **Kept as a null move rather than a step up because the axis asks what
+      medicine can achieve, and what it achieves is still a partial, traded
+      recovery in a minority — but the register should record that the one thing
+      that worked in sixty years worked by changing the geometry.**
+    src:
+      id: 10.1155/2014/698256
+      retrieved: 2026-11-20
+      quote: >
+        Recent surgical options including nerve transfers demonstrate promise in
+        improving outcomes for proximal nerve injuries and experimental molecular
+        and bioengineering strategies are being developed to overcome biological
+        roadblocks limiting patient recovery.
+
+witness:
+  mechanism: >
+    **ESTABLISHED, AND THE WORD IS DOING MORE WORK HERE THAN ALMOST ANYWHERE
+    ELSE IN THE REGISTER.** The chain is complete from the injury to the deficit,
+    at every level, with no missing step.
+    Cut an axon and the segment distal to the cut dies: **Wallerian
+    degeneration**, described in 1850, beginning 24 to 48 hours after injury, in
+    which both the distal axon and its myelin break down. The proximal stump
+    retracts to the nearest node of Ranvier. Schwann cells phagocytose the
+    debris with recruited macrophages until *"empty endoneurial tubes remain"*,
+    then proliferate and fill those tubes in longitudinal columns — the **bands
+    of Büngner** — which are the scaffold the new axon will follow. From the
+    last surviving node, 50 to 100 sprouts emerge, one matures into a growth
+    cone, and it elongates along the tube toward neurotrophic signals released by
+    the denervated target. Cajal established in 1892 that the target guides it.
+    **And then it walks.** At one to two millimetres a day, for however far it
+    has to go, while the muscle at the other end atrophies on its own schedule:
+    *"Muscle fibrosis and atrophy begins immediately after denervation and
+    plateaus after four months when 60–80% of muscle volume has been lost."*
+    **THE ONE PLACE THE TEXTBOOK IS WRONG, AND THE REVIEW SAYS SO.** The
+    standard account blames the deadline on the motor end plate degenerating.
+    *"Motor endplates actually increase within muscle but functional
+    reinnervation is unlikely beyond 12 months due to the progressive
+    fibrosis."* The end plates are not the thing that runs out. The muscle turns
+    to scar around them. And the review notes the wider attribution is shifting
+    too — failure *"has historically been attributed predominantly to irreversible
+    atrophy of muscle targets"*, where animal work now implicates the neurons and
+    Schwann cells themselves.
+    **So `established` is correct and is not a compliment.** This is the register's
+    cleanest case of the thing the corpus keeps finding: *"Our increasing
+    knowledge about nerve physiology and regeneration far outweighs our surgical
+    abilities to reconstruct damaged nerves and successfully regenerate motor and
+    sensory function."* The field said it about itself, in the abstract.
+  intervention: >
+    **`disease-modifying`, and the rung is a judgement call worth arguing with —
+    see `holes`.** It is not `curative`: less than half of repaired patients
+    regain good function, and for proximal injuries the operation is a salvage.
+    It is not `symptomatic` either: the surgery acts on the lesion, aligns the
+    conduits, and genuinely changes what the limb will do.
+    **What exists.** A clean transection seen early is repaired end to end,
+    tension-free, under a microscope — epineural coaptation, the 1964 operation.
+    Where the gap is too long, an autograft (usually sural) bridges it, at the
+    cost of the donor. Where there is no usable proximal stump, a nerve transfer
+    reroutes a healthy donor fascicle. Where nothing will reach, the remaining
+    moves are not nerve surgery at all: tendon transfer, free functioning muscle
+    transfer, arthrodesis, and — increasingly — a prosthesis controlled by
+    whatever signal survives.
+    **What does not exist is anything pharmacological.** There is no drug that
+    speeds regeneration in a person. Growth factors, conduits, electrical
+    stimulation of the proximal stump, laser, nerve glue and axon fusion are all
+    in the review's experimental section, and were there in 2014.
+    **THE RESEARCH TAXONOMY IS THE TELL.** The review sorts every strategy being
+    worked on into four: enhance sprouting from the stump, make the coaptation
+    easier to cross, delay Wallerian degeneration, and shorten the muscle's
+    denervation time by stimulating it. **There is no fifth category for making
+    the axon travel faster.** Three of the four buy time at one end or the other
+    and one improves the start. The millimetre a day is not on the list, and that
+    absence is this record's hand-off to `Engpass`.
+  prevention: >
+    **`risk-reduction`, and the prevention that works is mostly not medicine.**
+    The causes are road traffic, industrial and agricultural machinery,
+    penetrating trauma, falls, glass, and sport; the interventions are seatbelts,
+    machine guards, gloves and speed limits, and they work. None of it is in a
+    clinic and none of it is in this register's usual sense of prevention.
+    **The part that IS medicine is iatrogenic**, and it is the part this record
+    shares with three others. Nerve injury during surgery is prevented by
+    technique, by knowing where the nerve is, and by intraoperative nerve
+    monitoring — and the register already prices the residual: `thyroid-cancer`
+    records recurrent laryngeal nerve injury at one to two percent *permanently*,
+    after decades of a monitored, standardised operation. `pleomorphic-adenoma`
+    carries a blocker whose own words are *"early nerve-sparing excision
+    (curative)"*, and notes that revision surgery is where facial nerves are
+    lost. `prostate-cancer` says nerve-sparing *"improves both and does not
+    abolish either"*.
+    **Three records, three nerves, and the same residual few percent that
+    technique cannot reach.** Those percentages are permanent *because* of this
+    record. If a cut nerve could be made whole, they would be a bad week.
+  ongoing: >
+    `moderate`. Not the daily medical burden of a chronic disease — there is no
+    drug to take and no level to monitor — but the burden of being under repair
+    is long and unusually demanding of the patient. Months of splinting and
+    positioning to stop the joints contracting while nothing works. Therapy
+    through a recovery measured in a year or more, with the first sign of
+    progress arriving long after the operation. Sensory re-education, because
+    touch comes back misrouted and has to be relearned. Neuropathic pain
+    management, which is its own chronic treatment and frequently fails.
+    And a specific psychological cost worth naming because the arithmetic creates
+    it: **the patient is asked to work hard for a year at something whose outcome
+    was largely determined before they started**, and nobody can tell them which
+    case they are.
+
+holes:
+  - >
+    **THE REGISTER HAS NO CATEGORY FOR AN INJURY, AND THIS IS THE FIRST ONE.**
+    `kind` admits `disease`, `syndrome` and `complaint`. A nerve cut by a pane of
+    glass is none of the three. It is filed as `disease` because that is the
+    least wrong, and the consequence is visible in the file: `prevention` is
+    rated on seatbelts and machine guards, `burden` has no incidence because
+    trauma registries are not disease registries, and `mechanism: established`
+    describes a healing response rather than a pathogenesis.
+    **Whether the register wants a fourth `kind` is Jeremy's call and it should
+    not be taken on one record** — the usher-syndrome precedent is that one
+    example is a curiosity and two are a shape. The second example, if it comes,
+    is probably spinal cord injury or burns.
+  - >
+    **THE 12–18 MONTH DEADLINE IS THE MOST LOAD-BEARING NUMBER IN THIS RECORD
+    AND THE SOURCE SAYS IT IS NOT EVIDENCED.** Quoted in full because the hedge
+    matters as much as the figure: *"There is an accepted window period of 12–18
+    months for muscle reinnervation to occur in order to achieve functional
+    recovery before irreversible motor end plate degeneration occurs. Although
+    there is no definite evidence to support this and the senior author has
+    personally seen regeneration as late as 26 months after injury and
+    reconstruction."*
+    So the window everybody plans around is a convention with a counter-example
+    from the author stating it. And the mechanism it names — end plate
+    degeneration — is contradicted two paragraphs later in the same review. **The
+    arithmetic in `window` is therefore exactly as good as a number nobody has
+    established**, and if the real deadline is 26 months the distance threshold
+    moves from roughly 500 mm to roughly 800 mm, which is most of the difference
+    between a lost hand and a recovered one.
+  - >
+    **"FASTER" MAY BE THE WRONG QUESTION, AND THE RECORD SHOULD SAY SO BEFORE
+    `Engpass` ASKS IT.** There are three numbers in the inequality — the
+    distance, the rate, and the deadline — and only one of them has been
+    attacked seriously. Nerve transfer shortens the **distance** and is the only
+    thing that has worked in sixty years. Electrical stimulation of the muscle
+    and the 2024 result in which NANOG expression restored denervated muscle in
+    mice attack the **deadline**. Nobody has moved the **rate**. It is possible
+    that the rate is the one of the three that is physically fixed — growth cone
+    advance is limited by the axonal transport of cytoskeletal protein from a
+    cell body that may be a metre away — in which case this record's framing is
+    right and the obstacle is real. It is also possible that the rate is simply
+    the one nobody has had a tool for, which is the same ambiguity
+    `function-restoration` names about its own asymmetry.
+  - >
+    **NO INCIDENCE, AND THE REGISTER SHOULD FEEL THAT.** A record whose entire
+    argument is a calculation cannot say how many people the calculation applies
+    to. The prevalence figure is US-only and is the kind of round number that
+    circulates in review introductions without a traceable denominator. If this
+    record is ever used to rank anything, the ranking will be wrong, and
+    `know-gap` and `deliv-gap` are both null here for the same reason.
+  - >
+    **THE EFFICACY FIGURE IS A SURVIVORSHIP FIGURE AND THE RECORD IS RATED ON
+    IT.** *"Less than half of patients who undergo nerve repair"* counts people
+    who got an operation. The proximal injuries this record is most concerned
+    with frequently get no nerve repair at all, because the arithmetic has
+    already decided — so they are not in the denominator, and 0.45 therefore
+    **overstates** what medicine achieves across all nerve injuries. The
+    direction of the bias is known and its size is not.
+  - >
+    **SENSORY AND MOTOR ARE AVERAGED TOGETHER AND SHOULD NOT BE.** The cited
+    figure is *"motor or sensory function"*. They have different deadlines — the
+    review says the sensory timeframe is *"longer but not infinite"* — different
+    targets, and different consequences: a numb fingertip and a paralysed hand
+    are not commensurable, and one axis cannot hold both. The usher-syndrome
+    record hit the same wall with two organs and gaps.md #34 is the open
+    question; this is a second instance of it in a different coordinate.
+  - >
+    **CHRONIC NEUROPATHY IS NOT HERE AND THAT IS A SCOPE DECISION, NOT AN
+    OVERSIGHT.** Diabetic, chemotherapy-induced, compressive and inflammatory
+    neuropathies are different diseases with a different mechanism, a different
+    window and a different prevention — `type-2-diabetes` and `varicella-zoster`
+    already carry some of that. This record is about a nerve that was cut or
+    crushed at a moment in time. A reader arriving at "nerve damage" wanting
+    diabetic neuropathy will not find it, and the register has no entry for it.
+  - >
+    **SYNKINESIS IS RATED NOWHERE.** Recovering movement without control is the
+    characteristic bad outcome of facial nerve repair and the schema has no field
+    for it: it is not weakness, not pain, and not a failure to reinnervate — the
+    axons arrived at the wrong addresses. It is recorded in `residue.what` as
+    prose and contributes nothing to any number, which means the register
+    currently rates a face that moves wrongly the same as a face that moves.
+  - >
+    **THE STRATUM FRACTIONS RECONCILE WITH THE SOURCED NUMBER AND THAT IS NOT
+    EVIDENCE.** 0.70×0.60 + 0.22×0.10 + 0.08×0.35 = 0.47 against a cited 0.45,
+    which reads as a decomposition confirmed by its total. It is not: the
+    fractions and the per-stratum efficacies were all judged by someone who
+    already knew the total, so agreement was available by construction and
+    arriving at it means only that no arithmetic blunder was made. **Three
+    judged numbers were fitted to one sourced one.** The split is the record's
+    central claim and the only part of it with a citation is the sum.
+  - >
+    **THE MOTIVATING EXAMPLE IS NOT IN THE FILE, DELIBERATELY.** This record was
+    prompted by an account of a named living photographer who broke an arm as a
+    child and never regained full use of the hand. It is a textbook-perfect
+    illustration of the window and it is **not written into a public register**:
+    the medical history of an identifiable living person, taken from
+    conversation rather than from a source, is not something this corpus should
+    publish. The arithmetic stands without him.
+
+blockers:
+  - kind: knowledge
+    blocks: reaching a target further away than a millimetre a day can cover in a year
+    obstacles: []
+    what: >
+      **THE RATE HAS NOT MOVED SINCE IT WAS MEASURED, AND THE FIELD STATES THIS
+      PLAINLY:** *"the rate of axonal regeneration is slow at 1-2 mm/day. No
+      therapeutic methods have been devised to speed this rate of regeneration."*
+      Everything else in this record follows from that sentence. The surgery is
+      good enough to align fascicles and cannot align axons; the muscle's
+      deadline is survivable for a distal injury and not for a proximal one; and
+      the only advance in six decades worked by shortening the journey rather
+      than quickening the traveller.
+      **What would have to be answered: can a regenerating axon be made to travel
+      materially faster than a millimetre a day in a human limb?** If yes, every
+      proximal nerve injury becomes a repairable injury, root avulsions included,
+      and three other records in this register stop paying a permanent toll for a
+      successful operation. If the answer is that the rate is fixed by axonal
+      transport and cannot be moved, then the whole field is correctly spending
+      its effort on the other two numbers — the distance and the deadline — and
+      that is worth knowing too.
+      **`obstacles: []` is deliberate.** A candidate obstacle was written in the
+      same session as this record, and tagging it here would be the record
+      furnishing that file with its own citation. Whether this blocker points at
+      it is Jeremy's decision.
+    who_could: [academic, philanthropy, sponsor]
+    # NO PRICE, and the checker asked. A priced blocker says "we know what to
+    # buy". Nobody knows what to buy here: the research taxonomy in this field
+    # has four categories and none of them is "make the axon faster", so there
+    # is no programme to cost. Pricing it would be inventing a plan.
+    scale: null
+    standing: documented
+    src:
+      id: 10.1155/2014/698256
+      retrieved: 2026-11-20
+      quote: >
+        However, despite optimal nerve repair, the rate of axonal regeneration is
+        slow at 1-2 mm/day. No therapeutic methods have been devised to speed
+        this rate of regeneration.
+  - kind: knowledge
+    blocks: sending the right axon down the right tube
+    obstacles: []
+    what: >
+      **EVEN WHEN THE AXONS ARRIVE, THEY ARRIVE AT THE WRONG ADDRESSES.** The
+      limit is stated exactly in the review's abstract: *"It is technically
+      possible to reconstruct nerves at the fascicular level but not at the level
+      of individual axons."* A surgeon sews bundles to bundles. Inside the
+      bundle, sprouts enter whichever empty Schwann cell tube they meet. The
+      result is movement without control — the facial nerve's synkinesis, the
+      hand that grips when it meant to extend — and sensation mapped to the
+      wrong skin.
+      This is a **separate** blocker from the rate and it would not be solved by
+      answering it. A faster axon that still goes to the wrong place gets a
+      wrongly-wired limb sooner. **Answering this one is what separates
+      "reinnervated" from "recovered"**, and the register currently has no way to
+      tell those apart.
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src:
+      id: 10.1155/2014/698256
+      retrieved: 2026-11-20
+      quote: >
+        It is technically possible to reconstruct nerves at the fascicular level
+        but not at the level of individual axons.
+  - kind: diagnosis
+    blocks: deciding to operate while operating still helps
+    obstacles: []
+    what: >
+      **THE DECISION COSTS A QUARTER OF THE WINDOW.** An axonotmesis that will
+      recover spontaneously and a neurotmesis that never will are
+      indistinguishable at presentation, and the conventional resolution is to
+      wait roughly three months and repeat the electrophysiology to look for
+      signs of reinnervation. For a distal injury that is affordable. For a
+      proximal one it is three months of a budget that was already too small,
+      spent before the axon starts moving — and `moved` records that better
+      imaging and better electrophysiology have not changed the axis, because
+      knowing sooner has not been made possible.
+      **What would answer it:** a test at presentation that distinguishes a nerve
+      in continuity from a nerve divided, in a closed injury. High-resolution
+      MR neurography and ultrasound are the candidates and neither is reliable
+      enough to send a patient to theatre on, or to keep one out of it.
+    who_could: [academic, manufacturer, health-system]
+    scale: 5.0e7
+    standing: documented
+    src: reasoning
+  - kind: logistics
+    blocks: getting the operation done early, and by someone who does it often
+    obstacles: []
+    what: >
+      Nerve repair is time-critical, microsurgical, and concentrated. The
+      operation rewards volume — Sunderland's *"early repairs are better than
+      late"* is a logistics statement as much as a biological one — and nerve
+      transfer, the one genuine advance, lives in a small number of specialist
+      centres. A patient whose injury is recognised late, or who is referred
+      through two hospitals first, loses window to the referral pathway rather
+      than to the biology.
+      **This is the cheapest lever in the record and the only one that needs no
+      discovery**, which is the usual shape of a logistics blocker: it is also
+      the one that will not be pulled, because it requires reorganising who sees
+      a hand injury first.
+    who_could: [health-system, government, patient-org]
+    scale: null
+    standing: documented
+    src: reasoning
+  - kind: candidate-untested
+    blocks: keeping the target alive until the axon gets there
+    obstacles: []
+    what: >
+      **THE OTHER END OF THE INEQUALITY, AND IT HAS CANDIDATES.** If the rate
+      cannot be raised, the deadline can perhaps be extended. Electrical
+      stimulation of denervated muscle to delay fibrosis is old, cheap, and has
+      never been settled by a trial that would change practice. The 2024 result
+      in which reprogramming skeletal muscle (NANOG expression) recovered muscle
+      size in denervated mice is a direct attack on the premise that the
+      atrophy is irreversible — and the review already noted the attribution was
+      shifting away from muscle atrophy toward the neurons and Schwann cells, so
+      it is not even clear which target to keep alive.
+      `candidate-untested` rather than `knowledge`: there are things to try and
+      they have not been tried properly in people.
+    who_could: [academic, sponsor, philanthropy]
+    scale: 2.0e8
+    # `documented` rather than `alleged`: that untested candidates EXIST is not
+    # in dispute, and the checker is right that a standing-less `alleged` is a
+    # rating left unfinished. What is uncertain is whether any of them works,
+    # and that uncertainty belongs to `candidate-untested` as a kind.
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0171
+  rated: 2026-11-20
+  by: [claude, jeremy]

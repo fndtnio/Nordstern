@@ -1,0 +1,490 @@
+slug: lupus
+id: FND-D-0155
+name: systemic lupus erythematosus
+also: [SLE, lupus, systemic lupus erythematosus, disseminated lupus erythematosus, lupus erythematosus disseminatus, lupus erythematosus, systemic, SLE - lupus erythematosus, systemic]
+kind: disease
+common: lupus
+mondo: MONDO:0007915
+residual: false
+contested: false
+
+# THE SEVENTH RECORD IN THE AUTOIMMUNE CLUSTER AND THE ONE THAT STRESSES IT.
+# The other six — type-1-diabetes, multiple-sclerosis, rheumatoid-arthritis,
+# crohns, mcas, pots — are all `suppressive` / `managed` with reach between 0.20
+# and 0.30, one of the tightest clusters in the register. Every one of them is
+# essentially one system. SLE is not: it is the same autoimmunity arriving in
+# kidney, skin, joint, serosa, blood and brain in proportions that differ per
+# patient, and the register's instruments were built for diseases that pick one.
+#
+# `contested: false` deliberately, and it is not a close call: unlike `me-cfs`,
+# `pots` and `mcas`, nobody disputes that this entity exists. What is disputed is
+# its boundary, which is a different problem and lives in `measurement`.
+#
+# Written 2026-11-09, after a check found lupus was not a record, not named in
+# any record, not in the queue, and not in gaps.md — absent from both registers
+# entirely.
+
+burden:
+  prevalence:
+    value: 3.4e6
+    units: >
+      people worldwide, order of magnitude and genuinely soft. Published
+      prevalence spans **13 to 7,713 per 100,000** across studies, which is a
+      six-hundred-fold range and mostly reflects case definition and
+      ascertainment rather than biology
+    src: recall
+  deaths:
+    value: 3.0e4
+    units: >
+      deaths/year worldwide, order of magnitude. Age-standardised mortality was
+      reported at 2.7 per million in 2014 — 4.5 per million for women against
+      0.8 for men
+    src: recall
+  note: >
+    **THE SINGLE MOST IMPORTANT NUMBER IN THIS RECORD IS NOT A TOTAL, IT IS A
+    RATIO, AND THE SCHEMA HAS NOWHERE TO PUT IT.** A widely cited review gives
+    roughly **1 in 3,500 women in the UK, 1 in 1,000 women in China, and 1 in 250
+    African-American women in the United States.** That is a fourteen-fold spread
+    in who gets this disease, before anything about who gets treated for it.
+    Severity moves the same way: lupus nephritis, end-stage kidney disease and
+    death are all more common in the same populations, and the excess survives
+    adjustment for access in most of the studies that look.
+    Nine to one female overall, concentrated in the childbearing years, which is
+    why `toll` below is about fertility as much as about bone.
+
+survival:
+  horizon: 10 years from diagnosis
+  untreated:
+    value: 0.25
+    units: >
+      fraction alive. **Reconstructed and marked.** Pre-corticosteroid series
+      put four-to-five-year survival around 50%, and ten-year survival was not
+      something anyone measured because few reached it. There is no modern
+      untreated comparator and there will not be one
+    src: reasoning
+  treated:
+    value: 0.90
+    units: >
+      fraction alive. European multicentre cohorts report around 92% at ten
+      years from diagnosis; a forty-year UK cohort found 18.3% had died over the
+      whole follow-up. **The figure is a high-income one** and is substantially
+      worse where access is worse
+    src: recall
+  witness: >
+    **This is a large `gain` and it is almost entirely one drug class arriving in
+    1950.** Corticosteroids converted a disease that killed young women within a
+    few years into one most of them survive, and nothing since has moved survival
+    anywhere near as far.
+    **The number conceals the disease's real modern shape.** People with lupus
+    now mostly do not die of lupus; they die of cardiovascular disease and of
+    infection, both of which the treatment contributes to. A survival row cannot
+    say that, and `toll` and `residue` below are where it goes.
+    It also conceals the stratum. Lupus nephritis reaching end-stage kidney
+    disease carries a standardised mortality ratio reported around 6, **with no
+    improvement in that gap across four decades** — so the headline survival
+    figure is improving while its worst stratum is not.
+
+axes:
+  mechanism: partial
+  intervention: suppressive
+  prevention: none
+  ongoing: high
+  efficacy:
+    value: 0.60
+    units: >
+      fraction-of-patients reaching low disease activity or remission on
+      treatment and holding it. **Not a survival figure and not comparable to
+      one** — this is disease control, which is what the treatment is aimed at;
+      survival is in its own block above
+    src: reasoning
+  access:
+    value: 0.40
+    units: >
+      fraction-of-patients. Two-tiered: hydroxychloroquine and prednisone are
+      cheap, off-patent and nearly everywhere, while the biologics that define
+      current best practice are priced out of most of the world and the cell
+      therapies are available in a handful of centres. Diagnostic delay is the
+      other half
+    src: reasoning
+
+measurement:
+  diagnostic: clinical
+  prognostic: partial
+  predictive: none
+  witness: >
+    **THERE IS NO DIAGNOSTIC TEST FOR LUPUS AND THE FIELD USES CLASSIFICATION
+    CRITERIA AS THOUGH THERE WERE.** The EULAR/ACR 2019 criteria, like SLICC 2012
+    and ACR 1997 before them, were built to decide **who enters a trial** — they
+    are tuned for specificity against a comparator population, not for finding
+    the patient in front of you. They are used for diagnosis anyway, because
+    nothing else exists. **This is gaps.md #172's shape with a twist**: not an
+    entity defined by a surrogate its treatments bypass, but an entity defined by
+    an instrument built for a different question.
+    The serology says why it is hard. ANA is positive in nearly everyone with
+    lupus and in a large minority of healthy people, so it rules out and cannot
+    rule in. Anti-dsDNA and anti-Sm are nearly the reverse — specific, and
+    present in well under half.
+    `prognostic: partial` is earned: anti-dsDNA titre, complement consumption and
+    above all the **renal biopsy class** carry real prognostic information, and
+    the biopsy is one of the better prognostic instruments in the register.
+    `predictive: none` is the finding. **Nothing says which patient will respond
+    to which agent.** Treatment is sequential trial and error against a disease
+    that damages organs while the trials run, and the damage does not come back.
+    With a `major` toll this derives **futile treatment risk**, and the flag is
+    correct.
+
+strata:
+  - name: non-renal SLE (skin, joint, serosal)
+    fraction:
+      value: 0.60
+      units: fraction-of-patients
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.70
+      units: fraction-of-stratum (low disease activity or remission on treatment)
+      src: reasoning
+    toll: minor
+    what: >
+      Rash, photosensitivity, arthritis, pleuritis, fatigue, mouth ulcers.
+      Controlled for most people on hydroxychloroquine with intermittent
+      steroids, and compatible with a normal lifespan. **The fatigue is the part
+      patients rate as worst and the part no treatment addresses**, which the
+      disease-activity indices barely score.
+
+  - name: lupus nephritis
+    fraction:
+      value: 0.33
+      units: fraction-of-patients
+      src: recall
+    intervention: suppressive
+    efficacy:
+      value: 0.50
+      units: fraction-of-stratum (complete renal response at one to two years)
+      src: reasoning
+    toll: major
+    what: >
+      **A different disease wearing the same name.** Roughly a third of SLE
+      patients develop it, more often men, and it arrives early. Cumulative
+      end-stage kidney disease has been reported at 3-11% by five years, 6-19%
+      by ten and 19-25% by fifteen. Treatment is mycophenolate or
+      cyclophosphamide with steroids, now with voclosporin or belimumab added,
+      and **complete renal response in about half**.
+      This stratum is where the mortality, the toll and the disparity all
+      concentrate, and it is the reason the record-level ratings read better than
+      the disease does.
+
+  - name: neuropsychiatric and severe multi-organ disease
+    fraction:
+      value: 0.07
+      units: fraction-of-patients
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.35
+      units: fraction-of-stratum
+      src: reasoning
+    toll: major
+    what: >
+      Seizures, psychosis, myelitis, severe cytopenias, catastrophic
+      antiphospholipid syndrome. **The stratum where the register's instruments
+      are weakest**: attribution is the problem before treatment is — deciding
+      whether a psychosis is lupus, is steroids, or is neither, and there is no
+      test that settles it.
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **THE TREATMENT IS A LARGE PART OF WHAT THIS DISEASE DOES TO PEOPLE, AND THE
+    FIELD'S OWN INSTRUMENT CANNOT SEPARATE THE TWO.** The SLICC/ACR Damage Index
+    scores irreversible organ damage and makes no distinction between damage done
+    by the disease and damage done by what was given for it — and a substantial
+    share of it is the latter.
+    The steroid list is the long one and it is permanent: avascular necrosis of
+    the femoral head in young adults, osteoporotic fracture, cataract, diabetes,
+    and the infections that are a leading cause of death in this population.
+    Cyclophosphamide causes premature ovarian failure, which in a disease that is
+    nine-to-one female and peaks in the childbearing years is not a footnote.
+    **And the newest therapy has its own.** In August 2026 Novartis paused eight
+    trials of its CAR T-cell product across autoimmune and neurological
+    indications after **three participant deaths following a severe immune
+    reaction** — recorded here because this record's `blockers` otherwise reads
+    as though the only thing standing between lupus and remission is money.
+  incidence:
+    value: 0.35
+    units: fraction-of-treated (permanent organ damage attributable to therapy rather than to disease)
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **What the disease has already taken while being controlled.** End-stage
+    kidney disease from nephritis is the largest piece, and dialysis or
+    transplant in SLE carries worse ten-year survival than ESKD from other
+    causes. Accelerated atherosclerosis is the other: cardiovascular events
+    arrive decades early in young women with lupus, driven by chronic
+    inflammation and by corticosteroids together, and are now a leading cause of
+    death in people whose lupus is controlled.
+    `SCHEMA.md` is explicit that a `suppressive` record asks this differently —
+    not *back to the state before*, but *back to baseline while treated*. For
+    lupus the honest answer is that each flare takes a little and gives none of
+    it back, which is why a disease measured in activity scores is lived as an
+    accumulation.
+  incidence:
+    value: 0.30
+    units: fraction-of-patients (permanent organ damage attributable to the disease, by ten years)
+    src: reasoning
+
+moved:
+  - date: 1951
+    axis: intervention
+    from: none
+    to: suppressive
+    why: >
+      **CORTISONE, AND IT IS STILL THE LARGEST THING THAT HAS HAPPENED TO THIS
+      DISEASE.** Before corticosteroids, SLE killed most of the young women who
+      got it within a few years; four-to-five-year survival in the pre-treatment
+      series ran around half. Steroids converted it into a survivable chronic
+      illness almost immediately, and `survival.untreated` above is the only
+      place the register records what that was worth.
+      **The same entry is the origin of this record's `toll`.** Nothing else in
+      the corpus moves an entity two rungs and installs its permanent harm in the
+      same act, and seventy-five years later the field is still trying to taper
+      off the drug that did it.
+    src: recall
+
+  - date: 1991
+    axis: efficacy
+    from: 0.50
+    to: 0.55
+    why: >
+      **A WITHDRAWAL TRIAL ESTABLISHED THE BACKBONE.** The Canadian
+      Hydroxychloroquine Study Group randomised stable patients to continue or
+      stop hydroxychloroquine and found flares substantially more common in those
+      who stopped. An antimalarial in use for decades became the drug nobody with
+      lupus comes off, and it is associated with better survival, fewer flares
+      and less organ damage.
+      **No new molecule.** The tool existed; what changed was knowing it had to
+      be continued — and it is the cheapest intervention in the record by a wide
+      margin.
+    src: recall
+
+  - date: 2011
+    axis: efficacy
+    from: 0.55
+    to: 0.55
+    why: >
+      **A NULL MOVE, AND IT IS THE MOST-QUOTED FACT ABOUT THIS DISEASE.**
+      Belimumab was the **first drug approved for lupus in fifty-six years**, and
+      the axis did not move. The effect is real, modest, and additive on top of
+      standard therapy in patients who are already on it; it does not change what
+      fraction of patients reach low disease activity by enough to register here.
+      Recorded as a null move deliberately. *First new drug in half a century* is
+      a statement about a field's productivity, not about a patient's prospects,
+      and the register should be able to tell those apart. **Compare gaps.md
+      #252**: a validated target, a drug that hits it, and an axis that does not
+      move.
+    src: recall
+
+  - date: 2021
+    axis: efficacy
+    from: 0.55
+    to: 0.60
+    why: >
+      **THE FIRST DRUG BUILT ON THE MECHANISM RATHER THAN ON THE PHENOTYPE.**
+      Anifrolumab blocks the type I interferon receptor, and the type I
+      interferon signature had been the most reproducible molecular finding in
+      lupus for twenty years before anything was aimed at it. Voclosporin was
+      approved for lupus nephritis in the same year.
+      Two approvals in one year, after fifty-six years of one — and the move is
+      0.05, which is the honest size of it.
+    src: recall
+
+  - date: 2022
+    axis: intervention
+    from: suppressive
+    to: suppressive
+    why: >
+      **THE NULL MOVE THAT MIGHT NOT STAY NULL, AND IT IS THE MOST IMPORTANT
+      ENTRY IN THIS RECORD.** Five patients with refractory SLE received
+      anti-CD19 CAR T cells on compassionate use (Schett's group, *Nature
+      Medicine* 2022). All five reached DORIS remission by three months and held
+      **drug-free remission** — including after B cells returned at around day
+      110. By mid-2023 the cohort was eight, all in remission, SLEDAI zero, off
+      everything including glucocorticoids.
+      It has not stopped. The CASTLE basket trial reported 14 of 16 meeting its
+      efficacy endpoint in phase 2a; an obe-cel programme has treated a small
+      series with most reaching remission; a further product reported 52
+      evaluable participants at EULAR 2026.
+      **The axis does not move and here is exactly why.** Every patient is
+      refractory and selected; the series are small, uncontrolled and short; most
+      trials in the field are still phase 1; nothing is approved for lupus; and
+      in August 2026 three participants died of a severe immune reaction in one
+      programme, which was paused. `suppressive → curative` is the rating this
+      evidence is reaching for, and it is **not** the best-demonstrated value for
+      the entity yet. **FLAGGED AS THE JUDGEMENT CALL OF THIS RECORD.**
+    src: recall
+
+witness:
+  mechanism: >
+    `partial`, and the hole is at the front. **The effector half is well
+    described**: loss of tolerance to nuclear antigens, autoantibodies against
+    dsDNA, Sm, Ro and phospholipids, immune complexes deposited in kidney, skin
+    and serosa, complement consumed, and a reproducible **type I interferon
+    signature** in most patients' blood. Impaired clearance of apoptotic debris
+    and of neutrophil extracellular traps gives a plausible route by which
+    nuclear material becomes visible to the immune system at all. Hereditary
+    complement C1q deficiency causes near-penetrant lupus, which is as close to a
+    clean causal arrow as this disease offers.
+    **What is not known is everything about onset and distribution.** No
+    initiating event. No explanation of why a disease of nuclear antigens — which
+    every cell has — attacks the kidney in one patient, the skin in another and
+    the brain in a third. No account of the fourteen-fold difference in who gets
+    it. No explanation of flare timing. `partial` rather than `established` on
+    exactly the test `SCHEMA.md` sets: the chain has named holes, and they are
+    load-bearing.
+  intervention: >
+    **A backbone, a crutch, and a ladder.** Hydroxychloroquine for essentially
+    everyone, indefinitely. Corticosteroids for flares, which work immediately
+    and are the source of most of the permanent damage, so the whole of modern
+    practice is organised around getting the dose down. Then mycophenolate,
+    azathioprine, methotrexate, cyclophosphamide; and belimumab, anifrolumab or
+    voclosporin where available and affordable.
+    **Treat-to-target is the current frame** — aim for remission or low disease
+    activity, because patients who reach it accrue less damage — and roughly half
+    to two-thirds of patients get there and stay there.
+    **What is genuinely new is in `moved` 2022 and the register declines to rate
+    it yet.** Drug-free remission after a single cell-therapy infusion is not a
+    better suppressive; it would be a different rung. It is also, so far,
+    dozens of selected patients, and a programme paused after three deaths.
+
+holes:
+  - >
+    **THE DISPARITY IS THE LARGEST FACT ABOUT THIS DISEASE AND THE SCHEMA CANNOT
+    HOLD IT.** One in 250 African-American women against one in 3,500 women in
+    the UK, with more nephritis, more end-stage kidney disease and higher
+    mortality in the same populations. `strata` exist for sub-populations with
+    different **capability** — stage I versus stage IV breast cancer — and this is
+    not that: it is the same disease occurring, and progressing, at different
+    rates in different people.
+    This is **gaps.md #136** (*the pathway performs differently depending on who
+    presents*) and it extends it: #136's instances are about the clinical
+    encounter — who gets referred, examined, believed. **Here the difference is
+    upstream of any encounter.** The `disparity:` note #136 proposes would record
+    it and nothing would derive from it.
+  - >
+    **Classification criteria are being used as diagnostic criteria**, and the
+    record rates `diagnostic: clinical` for that reason. Nothing in the schema
+    marks an entity whose definition was built for a different purpose; #172
+    marks the adjacent case where the defining criterion is a surrogate.
+  - >
+    **The damage index cannot separate disease damage from treatment damage**, so
+    `toll.incidence` and `residue.incidence` are partitioned by reasoning rather
+    than measured. They are the two softest numbers in the record and they are
+    the two the record most wants to be right.
+  - >
+    `untreated` survival is reconstructed from pre-1950 series and is marked in
+    the field.
+  - >
+    **Whether the CAR-T evidence should move `intervention` is the open question**
+    and it is a rating decision, not a fact. See `moved` 2022.
+
+blockers:
+  - kind: knowledge
+    blocks: anything aimed at onset, organ distribution, or flare
+    what: >
+      **No initiating event, no explanation of which organ, no predictor of
+      flare.** A disease whose effector mechanism is well characterised and whose
+      trigger is entirely unknown, which is why `mechanism` is `partial` after
+      seventy years of serology. The clinically expensive half is organ
+      distribution: treatment is chosen against a disease whose next target
+      cannot be named.
+    who_could: [academic, nonprofit]
+    scale: null
+    standing: documented
+    src: reasoning
+    obstacles: [who-progresses]
+
+  - kind: knowledge
+    blocks: choosing between agents for a given patient
+    what: >
+      **`predictive: none`, and it costs organs.** Nothing predicts which patient
+      responds to mycophenolate, to belimumab, to anifrolumab. The interferon
+      signature is the obvious candidate biomarker and is not used to select
+      therapy in practice. Sequential trial and error is the method, and each
+      failed trial is months during which irreversible damage accrues —
+      the register's **futile treatment risk** flag, operating on a disease that
+      damages kidneys while you look.
+    who_could: [academic, sponsor, nonprofit]
+    scale: null
+    standing: documented
+    src: reasoning
+
+  - kind: evidence-incomplete
+    blocks: CD19 CAR T-cell therapy (potentially curative)
+    what: >
+      **The most promising result in this record is also the least decisive.**
+      Drug-free remission has been reported in small, uncontrolled, selected
+      refractory cohorts with short follow-up; a basket trial reports 14 of 16
+      meeting its endpoint in phase 2a; most trials in the field remain phase 1;
+      nothing is approved for lupus. **And in August 2026 one programme was
+      paused after three deaths from a severe immune reaction.**
+      What is missing is a randomised comparison in a non-refractory population,
+      long enough to say whether remission holds, against a toll that is not yet
+      bounded.
+    who_could: [sponsor, academic, regulator]
+    scale: 1e9
+    standing: documented
+    src: recall
+
+  - kind: cost
+    blocks: anifrolumab, belimumab, voclosporin, cell therapy (suppressive)
+    what: >
+      The drugs that define current best practice are biologics at biologic
+      prices, and the cell therapies are an order of magnitude beyond that
+      before accounting for the apheresis, the conditioning and the centre.
+      Hydroxychloroquine and prednisone — which is what most people in the world
+      with lupus receive — cost almost nothing, so this record's `access` figure
+      is really two numbers held together.
+    who_could: [payer, manufacturer, philanthropy]
+    scale: 1e9
+    standing: documented
+    src: recall
+
+  - kind: diagnosis
+    blocks: all treatment (suppressive)
+    what: >
+      **Diagnostic delay is long and is widely reported in years rather than
+      months**, because early lupus is fatigue, aches and a rash, and the
+      criteria that would name it were built to exclude. Damage accrues before
+      the diagnosis is made, and the stratum where that matters most —
+      nephritis — is frequently silent until proteinuria is found.
+      `alleged`: the delay is consistently reported and the register has not
+      checked a primary source for a figure.
+    who_could: [health-system, academic, software]
+    scale: 1e8
+    standing: alleged
+    src: recall
+
+  - kind: logistics
+    blocks: specialist care (suppressive)
+    what: >
+      **The populations with the highest incidence and the worst outcomes have
+      the least rheumatology.** The disease concentrates in young women, and in
+      the United States disproportionately in Black and Hispanic women; good
+      lupus care is frequent specialist review, serial labs and a biopsy at the
+      right moment, which is a high-contact model.
+      `alleged` rather than `documented` because the register has not separated
+      the access gap from the biological difference, and the literature does not
+      fully agree on how much of the outcome disparity survives adjustment.
+    who_could: [health-system, government, patient-org]
+    scale: 1e8
+    standing: alleged
+    src: reasoning
+
+assertion:
+  id: FND-A-0156
+  rated: 2026-11-09
+  by: [claude, jeremy]

@@ -1,0 +1,425 @@
+slug: botulism
+id: FND-D-0154
+name: botulism
+also: [Clostridium botulinum intoxication, infant botulism, foodborne botulism, wound botulism, floppy baby syndrome, botulism poisoning]
+kind: disease
+mondo: MONDO:0005498
+residual: false
+contested: false
+
+# THE REGISTER'S PUREST TOXIN RECORD, AND IT BREAKS THE INFECTION FRAME.
+# In the commonest adult form NOTHING IS GROWING IN THE PATIENT. The toxin was
+# made in the food before it was eaten; the organism may be entirely absent from
+# the person. Antibiotics are not merely unnecessary, they are contraindicated in
+# the infant form, because lysing the organism releases more toxin.
+#
+# Written 2026-11-09 out of the foodborne audit, third of three. Chosen for
+# structural value rather than burden: it is the register's clearest instance of
+# a WINDOW that closes irreversibly inside the patient, of a treatment that HALTS
+# but cannot REVERSE, and of an outcome transformed by a machine rather than a
+# drug.
+
+burden:
+  cases:
+    value: 1.0e3
+    units: >
+      cases/year worldwide, order of magnitude, and genuinely uncertain — the
+      United States reports a few hundred a year of which most are infant
+      botulism, and global surveillance barely exists. **This is among the
+      smallest burdens in the register**
+    src: recall
+  deaths:
+    value: 3.0e1
+    units: >
+      deaths/year worldwide, order of magnitude. Derived from a small case count
+      and a low modern case fatality, and it should be read as a shape rather
+      than a number
+    src: reasoning
+  note: >
+    **THE BURDEN IS NOT WHY THIS RECORD EXISTS** and the register should say so
+    rather than imply otherwise by including it. It is here for three structural
+    reasons, each stated in its own field: a preformed toxin that makes the
+    infection frame wrong; a window that closes inside the nerve terminal; and a
+    case fatality that fell from roughly 60% to a few percent **without any drug
+    being responsible.**
+    One number is reasonably firm. A 2007-2021 analysis of United States infant
+    botulism counted 1,947 cases, averaging about 130 a year and rising to a
+    five-year average of 159, with **two deaths across the whole period.**
+
+survival:
+  horizon: 1 year from onset of symptoms
+  untreated:
+    value: 0.40
+    units: >
+      fraction alive. The historical foodborne case fatality, before mechanical
+      ventilation — death is from respiratory muscle paralysis, and the natural
+      history is that you suffocate while conscious
+    src: recall
+  treated:
+    value: 0.95
+    units: >
+      fraction alive. Modern foodborne case fatality runs around 5-10%; infant
+      botulism in the United States is **under 1%**, and the 2007-2021 series
+      recorded a case fatality of 1.0 per 1,000 cases
+    src:
+      id: https://publications.aap.org/pediatrics/article/155/4/e2024068791/201313/Global-Occurrence-of-Infant-Botulism-2007-2021
+      retrieved: 2026-11-09
+      quote: >
+        two infants died from complications of IB, with the most recent in 2018,
+        a case fatality rate of 1.0 per 1000 cases
+  witness: >
+    **THE SIZE OF THIS `gain` IS NOT THE POINT; ITS CAUSE IS.** At 0.55 it is
+    mid-table — 32nd of the 103 records that carry one, well below type 1
+    diabetes and sleeping sickness. What is unusual is that **no drug produced
+    any of it.** The difference between these two numbers is positive-pressure
+    mechanical ventilation and the intensive care unit — a machine and a ward,
+    arriving in the mid-twentieth century, applied to a disease whose entire
+    lethality is the failure of one muscle group. The antitoxin contributes at
+    the margin by shortening the course; it does not account for the gap.
+    The register's instinct is to read a large `gain` as evidence that a
+    therapeutic worked. Here it is evidence that **supportive care is a
+    technology**, and it is the cleanest case the corpus has for saying so.
+
+axes:
+  mechanism: established
+  intervention: curative
+  prevention: risk-reduction
+  ongoing: none
+  efficacy:
+    value: 0.95
+    units: >
+      fraction-of-patients (survival, with ventilatory support and antitoxin).
+      **Survivors recover essentially completely**, which is why this rates
+      `curative` despite the treatment doing nothing to the paralysis that is
+      already established — recovery is the patient regrowing nerve terminals,
+      and medicine's contribution is keeping them alive for the months it takes
+    src: reasoning
+  access:
+    value: 0.55
+    units: >
+      fraction-of-patients. **The constraint is not the antitoxin, it is the
+      ventilator**: weeks to months of mechanical ventilation and intensive
+      nursing, which a large part of the world cannot provide for one patient
+      let alone an outbreak. Where that exists, access is near-total
+    src: reasoning
+
+measurement:
+  diagnostic: clinical
+  prognostic: partial
+  predictive: n/a
+  witness: >
+    **`diagnostic: clinical` on a disease with a definitive laboratory test, and
+    the reason is timing.** Confirmation is detection of toxin in serum, stool or
+    the implicated food, historically by mouse bioassay, and it takes days. The
+    decision to give antitoxin cannot wait days, because the window below closes
+    in hours. **So the diagnosis that matters is made at the bedside** — a
+    descending, symmetric, flaccid paralysis beginning with the cranial nerves,
+    in an alert patient with no sensory loss and no fever — and the laboratory
+    confirms or refutes it afterwards.
+    The classic misdiagnoses are Guillain-Barré (which ascends rather than
+    descends), myasthenia gravis and stroke. In infants, constipation and poor
+    feeding precede the floppiness and are not specific to anything.
+    `predictive: n/a` is used in its legitimate sense here: there is no selection
+    question. Antitoxin is given to everyone who might have it, before
+    confirmation, and there is no subgroup in whom it is expected not to work.
+
+strata:
+  - name: infant botulism
+    fraction:
+      value: 0.75
+      units: fraction-of-cases (United States; the global mix is unknown)
+      src: recall
+    intervention: curative
+    efficacy:
+      value: 0.99
+      units: fraction-of-stratum (survival)
+      src: recall
+    toll: none
+    what: >
+      **The one form that is a true infection.** Spores — classically from
+      honey, more often from dust and soil — germinate and colonise the gut of
+      an infant under one year whose microbiome has not yet closed the niche,
+      and produce toxin in situ. It is the commonest form in the United States
+      and the one with the best outcome: with BabyBIG and supportive care,
+      case fatality is around one per thousand.
+      **It is also the register's clearest instance of the microbiome as a
+      defence.** The reason this disease has an upper age limit of about twelve
+      months is that an established adult gut flora excludes the organism. A
+      claim on `microbiome-control` (FND-O-0018) from the protective side.
+
+  - name: foodborne botulism
+    fraction:
+      value: 0.12
+      units: fraction-of-cases (United States)
+      src: recall
+    intervention: curative
+    efficacy:
+      value: 0.92
+      units: fraction-of-stratum (survival)
+      src: recall
+    toll: none
+    what: >
+      **Nothing is growing in the patient.** The toxin was produced in anaerobic
+      food — home-canned vegetables, fermented fish, and in the largest modern
+      outbreaks improperly handled commercial product — and is swallowed
+      preformed. The person is intoxicated, not infected, and antibiotics are
+      irrelevant.
+      Outbreaks rather than cases: one jar, several people, and the index
+      patient's diagnosis is what saves the rest. Case fatality around 5-10%,
+      higher where ventilation is delayed.
+
+  - name: wound botulism
+    fraction:
+      value: 0.13
+      units: fraction-of-cases (United States)
+      src: recall
+    intervention: curative
+    efficacy:
+      value: 0.90
+      units: fraction-of-stratum (survival)
+      src: reasoning
+    toll: minor
+    what: >
+      The organism grows in a devitalised wound and secretes toxin into the
+      bloodstream. **Almost entirely a disease of injecting drug use**, and
+      specifically of subcutaneous injection of contaminated black tar heroin;
+      it was essentially unknown before that practice and has tracked it since.
+      Needs debridement and antibiotics in addition to antitoxin, which is why
+      its toll is not `none`. It is the one stratum whose incidence is set by a
+      social exposure rather than by food, and it belongs with
+      `opioid-use-disorder` when that record is written.
+
+toll:
+  severity: none
+  permanent: true
+  what: >
+    **The treatment takes nothing permanent, and recording that honestly is what
+    makes the `residue` below legible.** Equine-derived heptavalent antitoxin
+    carries a real risk of hypersensitivity and serum sickness, both of which
+    resolve. Weeks of mechanical ventilation carry the ordinary risks of
+    intensive care. Neither is a permanent price of the cure.
+  incidence:
+    value: 0.0
+    units: fraction-of-treated (permanent harm attributable to therapy)
+    src: reasoning
+
+residue:
+  severity: minor
+  permanent: false
+  what: >
+    **The disease takes months and gives almost all of it back.** Recovery
+    requires the regeneration of motor nerve terminals, and fatigue, exertional
+    dyspnoea, dry mouth and reduced exercise tolerance persist for a year or more
+    in a substantial share of survivors. Reported as `minor` and explicitly
+    **not permanent**, which is unusual in this field and is the honest answer:
+    the deficit is real, prolonged, and resolves.
+  incidence:
+    value: 0.4
+    units: fraction-of-cured (fatigue or breathlessness persisting beyond a year)
+    src: recall
+
+window:
+  what: >
+    **THE SHARPEST WINDOW IN THE REGISTER, AND IT CLOSES INSIDE THE NERVE
+    TERMINAL.** Botulinum toxin binds the presynaptic membrane, is internalised,
+    and its light chain cleaves a SNARE protein — SNAP-25, VAMP or syntaxin
+    depending on serotype — ending acetylcholine release from that terminal.
+    **Antitoxin neutralises only the toxin still circulating in the blood.** It
+    cannot reach what has already been taken up, and it cannot undo a cleaved
+    SNARE. So the drug stops the paralysis getting worse and does nothing
+    whatever to the paralysis already present, and every hour of delay is
+    converted directly into weeks of ventilation.
+    The recovery of what was lost is not pharmacological at all: the terminal
+    sprouts and reinnervates over weeks to months, and that is the only repair
+    mechanism there is.
+  closes_on: internalisation of toxin into the presynaptic terminal and cleavage of its SNARE target
+  caught_in_time:
+    value: 0.5
+    units: >
+      fraction-of-patients receiving antitoxin early enough to shorten the
+      course materially. A soft estimate: the first case in an outbreak is
+      almost always late, and the rest are early
+    src: reasoning
+
+moved:
+  - date: 1897
+    axis: mechanism
+    from: none
+    to: partial
+    why: >
+      **THE ORGANISM, AND THE IDEA OF A TOXIN.** Emile van Ermengem isolated an
+      anaerobic spore-forming bacillus from raw salted ham implicated in an
+      outbreak at Ellezelles, and showed that a cell-free filtrate reproduced
+      the disease. That second half is the significant one: **the agent of the
+      disease was not the organism but something it made**, which was a new kind
+      of claim and the beginning of the toxin concept in bacteriology.
+      `partial` and not `established` because the target was unknown for most of
+      the following century.
+    src: recall
+
+  - date: 1960
+    axis: efficacy
+    from: 0.4
+    to: 0.9
+    why: >
+      **THE INTERVENTION WAS A MACHINE.** Case fatality in foodborne botulism
+      fell from roughly 60% to under 10% across the middle of the twentieth
+      century, and the cause was the arrival of positive-pressure mechanical
+      ventilation and organised intensive care — the same technology, and in
+      part the same polio epidemics, that produced the ICU as an institution.
+      The date is nominal and marks a transition rather than an event.
+      **Recorded deliberately as an `efficacy` move with no therapeutic behind
+      it.** The register's derived quantities read `efficacy` as the performance
+      of a treatment; here the treatment is a ward. `gaps.md` has no entry for
+      *supportive care is a technology and the axes cannot name it*, and this
+      record is the argument that it should.
+    src: recall
+
+  - date: 1992
+    axis: mechanism
+    from: partial
+    to: established
+    why: >
+      **THE TARGET, AT THE LEVEL OF A BOND.** Botulinum neurotoxin was shown to
+      be a zinc-dependent endopeptidase that cleaves SNARE proteins — the
+      machinery of synaptic vesicle fusion — with each serotype cutting a
+      specific protein at a specific site. The chain from exposure to flaccid
+      paralysis closed completely: ingestion, absorption, binding to the
+      presynaptic terminal, internalisation, proteolysis of SNAP-25 or VAMP,
+      failure of acetylcholine release, muscle silence.
+      **The same work explains why antitoxin cannot reverse anything**, which is
+      the `window` above, and why the therapeutic uses of the toxin last for
+      months rather than hours.
+    src: recall
+
+witness:
+  mechanism: >
+    Complete, and known to the level of which peptide bond is cut. Botulinum
+    neurotoxin is a di-chain protein: a heavy chain that binds a specific
+    ganglioside and protein receptor on the presynaptic membrane of a
+    cholinergic nerve terminal and delivers the light chain across the
+    endosomal membrane, and a light chain that is a zinc endopeptidase cleaving
+    a SNARE protein. No acetylcholine release, no muscle contraction. Sensation
+    and consciousness are untouched, because the toxin reaches only peripheral
+    cholinergic terminals — **which is why the patient is awake throughout.**
+    It is the most potent toxin known by mass. The spores are ubiquitous in soil
+    and survive boiling; the toxin itself does not, and is destroyed by a few
+    minutes at 85°C, which is why the disease is a disease of preserved food
+    rather than of cooked food.
+    **The same molecule, in nanogram doses, is one of the most widely used drugs
+    in the world.** Therapeutic and cosmetic botulinum toxin is this mechanism
+    applied on purpose, and its duration of action — months — is the same
+    terminal-sprouting recovery the patient above is waiting for. The register
+    holds few cleaner examples of a mechanism being understood well enough to be
+    run forwards.
+  intervention: >
+    **Three things, and the order matters.** First, airway and ventilatory
+    support, which is what determines survival and may be needed for two to
+    eight weeks. Second, antitoxin — equine heptavalent BAT for adults and
+    children, human-derived BabyBIG for infants — given on clinical suspicion
+    before confirmation, which **halts progression and shortens the course and
+    reverses nothing.** Third, for wound botulism only, debridement and
+    antibiotics.
+    **Antibiotics are contraindicated in infant botulism**, because lysis of
+    organisms in the gut releases a further bolus of toxin. Aminoglycosides are
+    avoided generally, since they worsen neuromuscular blockade.
+    There is no vaccine in use. An investigational pentavalent toxoid was
+    available for laboratory workers for decades and was discontinued; immunity
+    would in any case prevent the therapeutic use of the toxin in the recipient.
+
+holes:
+  - >
+    **The global burden is a guess and the record says so in the units.** Case
+    counts outside the United States, Europe, Japan and a few other systems are
+    not collected, and the forms that dominate elsewhere — fermented aquatic
+    foods in the far north, home preservation in central Asia and the Caucasus —
+    are reported sporadically. The order of magnitude could be wrong by one.
+  - >
+    **Nothing reverses established paralysis and nobody is seriously trying.**
+    The light chain persists inside the terminal for weeks to months and
+    continues to cleave its target; small-molecule inhibitors of the
+    metalloprotease have been pursued largely as biodefence countermeasures and
+    none has reached clinical use. **A drug that cleared or inhibited
+    internalised light chain would convert months of intensive care into days**,
+    and it is the single highest-value unmet need in this record.
+  - >
+    `course` is not stated. Botulism is acute and self-limiting, but the
+    recovery is measured in months, and the register's `acute | chronic`
+    distinction has no value for an illness that is over in one sense and not in
+    another for a year.
+  - >
+    **The `efficacy` move of 1960 has no therapeutic behind it**, and the
+    register has no way to attribute an improvement to supportive care,
+    infrastructure or a machine. Noted in that entry and not resolved here.
+
+blockers:
+  - kind: logistics
+    blocks: heptavalent antitoxin (curative)
+    what: >
+      **The drug exists, works, and is deliberately not in the hospital.**
+      Heptavalent botulinum antitoxin in the United States is held in the
+      Strategic National Stockpile and released only through the CDC, with the
+      infant product distributed by a single California programme; comparable
+      arrangements exist elsewhere. The design is rational — the product is
+      expensive, rarely needed, and has a shelf life — and its cost is hours,
+      which is the one currency the `window` above is denominated in.
+      Every hour between clinical suspicion and the first dose is converted
+      into ventilator days that cannot be taken back.
+    who_could: [government, health-system, regulator]
+    scale: 1e8
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    blocks: reversing established paralysis
+    what: >
+      **Nothing addresses the toxin that is already inside the nerve terminal.**
+      Antitoxin neutralises circulating toxin only; once the light chain is in
+      the cytosol it is beyond antibody, and it is unusually long-lived there.
+      Inhibitors of the light-chain metalloprotease and strategies for its
+      targeted degradation have been described, overwhelmingly within biodefence
+      programmes rather than clinical development, and none is available.
+      The prize is well defined and the market is a few hundred patients a year,
+      which is why `no-sponsor` is nearly as accurate a label as `knowledge`.
+    who_could: [academic, government, nonprofit]
+    scale: null
+    standing: documented
+    src: recall
+    obstacles: [tissue-repair]
+
+  - kind: logistics
+    blocks: ventilatory support (curative)
+    what: >
+      **The actual treatment for botulism is a ventilator and a nurse for several
+      weeks**, and that is the binding constraint on this record's `access`
+      figure rather than any drug. In a setting without intensive care the
+      historical case fatality still applies, and an outbreak of a dozen cases
+      would exceed the capacity of most hospitals in the world.
+      It is the clearest instance in the register of a disease whose outcome is
+      set by generic infrastructure rather than by anything disease-specific.
+    who_could: [health-system, government]
+    scale: 1e9
+    standing: documented
+    src: reasoning
+
+  - kind: policy
+    blocks: prevention (risk-reduction)
+    what: >
+      Prevention is home-canning practice, commercial process control, and the
+      advice not to give honey to infants under one year. It works — foodborne
+      botulism in industrialised countries is now overwhelmingly a disease of
+      home preservation and of traditional foods — and like the other two
+      records written in this pass, it rates `risk-reduction`, which
+      `SCHEMA.md` excludes from capability.
+      **Third instance in three records.** See `listeriosis` and
+      `non-typhoidal-salmonellosis`; the pattern is now a gaps entry waiting to
+      be written rather than a coincidence.
+    who_could: [government, regulator, health-system]
+    scale: 1e7
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0155
+  rated: 2026-11-09
+  by: [claude, jeremy]

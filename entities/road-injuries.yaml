@@ -1,0 +1,587 @@
+slug: road-injuries
+id: FND-D-0175
+name: Road traffic injuries
+also: [road traffic injury, road traffic crashes, road accidents, motor vehicle collision, RTI, RTA]
+common: being hurt or killed by a vehicle
+mondo: unresolved
+# `kind: disease` IS WRONG AND IT IS THE ONLY OPTION. `KINDS` is
+# {disease, syndrome, complaint} and this is none of them. The same thing
+# happened to `peripheral-nerve-injury` on 2026-11-20, which flagged it as a
+# gaps.md candidate; **this is the second record forced into the wrong kind for
+# the same reason, and two is a schema problem rather than an edge case.**
+kind: disease
+residual: false
+contested: false
+
+# **THE LEADING CAUSE OF DEATH FOR EVERYONE AGED 5 TO 29, AND THE REGISTER HELD
+# NOTHING ABOUT IT.** 1.16 million deaths a year, 20 to 50 million non-fatal
+# injuries, 92% of the deaths in low- and middle-income countries, 3% of GDP.
+# Nordstern had `burns`, `snakebite` and `peripheral-nerve-injury` — the unusual
+# injuries — and not the one that kills more young people than anything else.
+#
+# **AND IT IS THE PUREST RECORD IN THE REGISTER, BECAUSE NOTHING HERE IS
+# UNKNOWN.** The mechanism is kinetic energy exceeding tissue tolerance. The
+# treatment is trauma surgery and it cures most people who reach it in time. The
+# prevention is engineering and legislation, and the numbers are the largest in
+# the corpus: **a correctly worn helmet reduces the risk of death by more than
+# six times.** 1.16 million people die anyway.
+#
+# `mechanism: established` + `intervention: curative` + 1.16 million deaths is a
+# combination no other record in this register produces. **Every other record
+# that kills at this scale is waiting on biology. This one is waiting on
+# nothing.**
+
+burden:
+  deaths:
+    value: 1.16e6
+    units: deaths/year worldwide from road traffic crashes
+    src:
+      id: https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries
+      retrieved: 2026-11-24
+      quote: >
+        Approximately 1.16 million people die each year as a result of road
+        traffic crashes.
+  incidence:
+    value: 3.5e7
+    units: >
+      non-fatal injuries/year, the midpoint of a quoted range of 20 to 50
+      million — **a range so wide it is really a statement that nobody counts
+      them.** Many leave a permanent disability
+    src:
+      id: https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries
+      retrieved: 2026-11-24
+      quote: >
+        Between 20 and 50 million more people suffer non-fatal injuries, with
+        many incurring a disability.
+  note: >
+    **THE DISTRIBUTION IS THE WHOLE STORY AND IT IS NOT EXPLAINED BY EXPOSURE.**
+    *"92% of the world's fatalities on the roads occur in low- and middle-income
+    countries"*, which hold a minority of the world's vehicles. The gradient runs
+    the opposite way to vehicle ownership, and it is produced by road design,
+    vehicle standards, speed enforcement, helmet and seat-belt law, and whether
+    an ambulance exists.
+    **AND MORE THAN HALF OF THE DEAD WERE NOT IN A CAR.** *"More than half of all
+    road traffic deaths are among vulnerable road users"* — pedestrians,
+    cyclists, motorcyclists. The burden falls on the people not protected by the
+    vehicle that hit them, which is why this record's prevention axis is about
+    the built environment rather than about driver behaviour.
+    **THE ECONOMIC FIGURE IS UNUSUAL FOR THIS REGISTER AND BELONGS HERE:** *"road
+    traffic crashes cost most countries 3% of their gross domestic product."*
+    Nordstern normally has to construct cost arguments from blocker `scale`
+    fields. Here the headline number is published, large, and has not moved the
+    policy that would reduce it.
+    **The non-fatal count is the register's least satisfactory burden figure.**
+    A 20-to-50 million range on the thing that generates all of the disability
+    means the YLD half of this disease is essentially unmeasured, while the
+    deaths are counted to three significant figures.
+
+survival:
+  horizon: 30 days from injury, among the seriously injured (ISS 9 or more)
+  untreated:
+    value: 0.37
+    units: >
+      fraction alive where organised trauma care does not exist. **Not a
+      randomised contrast** — this is Kumasi in the Mock three-city comparison,
+      where 63% of seriously injured people died
+    src: recall
+  treated:
+    value: 0.65
+    units: >
+      fraction alive with a mature trauma system. Seattle in the same study, 35%
+      mortality. **The gap is not a treatment effect in the trial sense; it is the
+      difference between two health systems treating comparable injuries**
+    src: recall
+  witness: >
+    **A 28-POINT SURVIVAL GAP BETWEEN TWO CITIES, ON THE SAME INJURIES, WITH THE
+    SAME MEDICINE AVAILABLE IN TEXTBOOKS.** Mock's comparison found case fatality
+    among the seriously injured of 63% in Kumasi, 55% in Monterrey and 35% in
+    Seattle — and that *the decline was primarily due to decreases in prehospital
+    deaths.* Not better surgery. **Getting there.**
+    **THE NUMBERS ARE FROM 1998 AND THAT IS A REAL WEAKNESS**, stated here rather
+    than in the holes because this axis is built on them. The cities were chosen
+    as representatives rather than sampled, two of the three countries have since
+    changed income tier, and nothing more recent with the same design was found.
+    Separately, organised trauma systems are credited with reducing mortality
+    among all treated trauma patients by 15-20% and medically preventable deaths
+    by about half.
+    **WHAT THIS AXIS SAYS THAT `efficacy` CANNOT.** The register's `efficacy`
+    figure measures whether treatment works in the people who get it. This pair
+    measures what happens to the same injury in two places, and it is the
+    cleanest statement in the corpus that **a survival figure can be a property of
+    a country rather than of a disease.**
+
+axes:
+  mechanism: established
+  intervention: curative
+  prevention: risk-reduction
+  ongoing: moderate
+  efficacy:
+    value: 0.80
+    units: >
+      fraction-of-patients in whom definitive trauma care, reached in time,
+      restores function — most survivable injuries heal completely. **The figure
+      excludes those who die before care, which is where the deaths are**
+    src: reasoning
+  access:
+    value: 0.25
+    units: >
+      fraction-of-injured reaching organised trauma care within the window.
+      **The single number this record turns on**, and it is low for the reason the
+      burden note gives: 92% of deaths occur where prehospital systems are thin
+      or absent
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: none
+  witness: >
+    **`objective` WITHOUT ARGUMENT, AND IT IS WORTH SAYING WHY THAT MATTERS
+    HERE.** The injury is visible, palpable and imageable. CT, FAST ultrasound
+    and plain radiography establish what is damaged; the Injury Severity Score
+    quantifies it from anatomy. There is no diagnostic uncertainty of the kind
+    `anxiety-disorders` or `me-cfs` carry. **Nothing in this record is hard
+    because of measurement.**
+    **`prognostic: partial`, AT THE STRONG END OF THAT VALUE.** Trauma scoring —
+    ISS, Revised Trauma Score, TRISS combining them with age — predicts survival
+    better than most prognostic instruments anywhere in this register, and is
+    used operationally for triage and for benchmarking hospitals against expected
+    mortality. **It is rated `partial` rather than `good` because it predicts a
+    population rate well and an individual poorly**, which is the same limitation
+    `who-progresses` describes in a different tissue.
+    **`predictive: none` AND THE DECISIONS ARE ENORMOUS.** Operate now or scan
+    first; damage-control laparotomy or definitive repair; attempt limb salvage
+    or amputate; transfuse by protocol or by response. **These are irreversible
+    choices made in minutes, and no test says which patient needs which.** Scores
+    exist for limb salvage and perform poorly enough that guidelines decline to
+    mandate them. The register's `predictive` axis was built for oncology and it
+    describes a trauma bay exactly.
+
+toll:
+  severity: minor
+  permanent: true
+  what: >
+    **THE TREATMENT'S PRICE IS PAID IN TISSUE REMOVED TO SAVE A LIFE, AND IN A
+    MINORITY IT IS VERY HIGH.** Amputation for an unsalvageable limb is a
+    treatment decision, not an injury: the surgeon chooses it because the
+    alternative is sepsis or death. Damage-control laparotomy leaves an open
+    abdomen and later a hernia. Splenectomy removes a working organ and leaves
+    lifelong vaccination requirements. Massive transfusion, prolonged ventilation
+    and ICU delirium all carry their own sequelae, and opioid exposure in trauma
+    is a documented route into dependence.
+    **Rated `minor` because of the shape of the population, not the severity of
+    the worst case.** Most road injuries are fractures, lacerations and
+    concussions treated conservatively, and most patients lose nothing to the
+    treatment. **The toll is bimodal and the register has one field** — the same
+    problem `anxiety-disorders` records about benzodiazepine dependence, now in a
+    second record, which suggests the field needs a distribution rather than a
+    grade.
+  incidence:
+    value: 0.15
+    units: >
+      fraction-of-treated-patients bearing a permanent cost of the treatment
+      itself, as distinct from the injury. Dominated by the seriously injured
+      minority who reach an operating theatre
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **20 TO 50 MILLION INJURIES A YEAR, *"WITH MANY INCURRING A DISABILITY"*, AND
+    THAT CLAUSE IS THE ENTIRE NON-FATAL BURDEN OF THE LEADING KILLER OF YOUNG
+    PEOPLE.** The residue has four main forms and the register holds a record for
+    none of them: **traumatic brain injury**, where cognitive and personality
+    change is permanent because the brain does not regenerate; **spinal cord
+    injury**, where the deficit is fixed at the moment of injury; **amputation
+    and complex limb injury**; and **chronic pain with post-traumatic stress**,
+    which are the commonest and the least counted.
+    **THE AGE PROFILE IS WHAT MAKES THIS THE WORST RESIDUE IN THE CORPUS.** This
+    disease's peak incidence is 5 to 29. A permanent deficit acquired at twenty
+    is carried for sixty years, through education, employment and family
+    formation, and the person who acquires it was healthy the moment before.
+    **No other record in the register combines a major permanent residue with a
+    median age that young.**
+    And `peripheral-nerve-injury` is the one piece of this the register does
+    hold, from the other end: that record's proximal stratum is this record's
+    residue seen close up, condemned by an axon that travels a millimetre a day.
+  incidence:
+    value: 0.30
+    units: >
+      fraction-of-survivors of a serious injury left with a permanent deficit.
+      **A judgement over a population whose denominator is a 20-to-50 million
+      range**, which is as weak as any incidence figure in the register
+    src: reasoning
+
+window:
+  what: >
+    **THE SHARPEST WINDOW IN THE REGISTER AND THE ONLY ONE MEASURED IN MINUTES.**
+    WHO states it directly: *"delays in detecting and providing care for those
+    involved in a road traffic crash increase the severity of injuries"*, and
+    delays of minutes can decide whether somebody lives. Haemorrhage, airway
+    obstruction and tension pneumothorax kill on a timescale of minutes to an
+    hour, and each is trivially treatable by somebody who is present.
+    **AND THE EVIDENCE THAT THE WINDOW IS THE BINDING CONSTRAINT IS IN THE
+    SURVIVAL BLOCK.** The 28-point gap between Kumasi and Seattle was *"primarily
+    due to decreases in prehospital deaths"* — not to better operating. **The
+    difference between the best and worst outcomes in this disease is largely
+    settled before anybody reaches a hospital.**
+    **WHICH MAKES THE INTERVENTION UNUSUAL FOR THIS REGISTER: IT IS A SYSTEM,
+    NOT A TREATMENT.** Somebody noticing, somebody calling, a number that works,
+    a vehicle dispatched, a road passable, a person on board trained to stop a
+    bleed, and a receiving hospital with a theatre and blood. **Every link is
+    logistics and none of it is science**, and the chain either exists in a
+    country or does not.
+    **The register has one other window of this kind — `stroke`'s — and the
+    contrast is instructive.** There the window was extended by imaging that
+    measures which tissue is dying now. Here no measurement would help: the
+    window is set by physiology and the answer is to arrive.
+  closes_on: >
+    the first minutes to the first hour after injury, during which airway
+    obstruction, external and internal haemorrhage and tension pneumothorax kill
+    people whose injuries are survivable — and after which the same injuries are
+    unsurvivable
+  caught_in_time:
+    value: 0.25
+    units: >
+      fraction-of-seriously-injured reaching capable care inside the window.
+      **A judgement anchored on the Mock comparison and the 92% figure**, and the
+      register has no measurement of prehospital times outside high-income
+      systems
+    src: reasoning
+
+moved:
+  - date: 1970
+    axis: mechanism
+    from: none
+    to: established
+    why: >
+      **THE HADDON MATRIX STOPPED THESE BEING ACCIDENTS.** William Haddon
+      reframed injury as the transfer of energy to a host beyond the host's
+      tolerance — a physical process with identifiable countermeasures, laid out
+      across three phases (pre-crash, crash, post-crash) and three factors
+      (human, vehicle, environment).
+      **This is one of the cleanest conceptual moves in the whole register, and
+      it is the reason `mechanism` reads `established`.** Before it, road deaths
+      were misfortune attributable to bad drivers, and the policy response was
+      exhortation. After it, they were a public health problem with a matrix of
+      engineering interventions, most of which do not require the person at risk
+      to do anything differently.
+      **The register should note what kind of move this was: nothing was
+      discovered.** No experiment, no measurement, no new biology. A problem was
+      described in the right terms and the interventions became obvious — which
+      is a thing `Engpass` has no vocabulary for and arguably should.
+    src: recall
+  - date: 2004
+    axis: prevention
+    from: none
+    to: risk-reduction
+    why: >
+      **THE WORLD REPORT ON ROAD TRAFFIC INJURY PREVENTION MADE IT A HEALTH
+      PROBLEM WITH A GLOBAL OWNER.** WHO and the World Bank published jointly,
+      road safety acquired a World Health Day, and the Haddon logic became
+      policy guidance with numbers attached — speed management, seat-belts,
+      helmets, drink-driving limits, infrastructure design and post-crash care as
+      five named pillars.
+      **The numbers it carried are still the largest preventive effects in this
+      register:** every 1% increase in mean speed produces about a 4% increase in
+      fatal crash risk; a seat-belt cuts an occupant's risk of death by up to
+      half; **correct helmet use reduces the risk of death by more than six
+      times.** Nothing pharmacological in this corpus comes close to a six-fold
+      mortality reduction.
+    src:
+      id: https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries
+      retrieved: 2026-11-24
+      quote: >
+        Correct helmet use can reduce the risk of death in a crash by more than
+        6 times
+  - date: 2023
+    axis: prevention
+    from: risk-reduction
+    to: risk-reduction
+    why: >
+      **A NULL MOVE ON THE RATING OVER REAL AND UNEVENLY DISTRIBUTED PROGRESS.**
+      Global deaths have fallen — the figure is now about 1.16 million a year —
+      while population, vehicle fleet and distance travelled all rose, which
+      means the rate fell substantially. High-income countries have cut death
+      rates by most of an order of magnitude since the 1970s through exactly the
+      interventions the 2004 report named.
+      **And it is a null move because the gains did not go where the deaths
+      are.** 92% of fatalities remain in low- and middle-income countries, and
+      road traffic injury remains the leading cause of death for ages 5-29. **The
+      rating cannot improve while the countermeasures are concentrated in the
+      places that already applied them** — which is this register's standard
+      finding about access, arriving for once on an intervention that is a law
+      rather than a molecule.
+    src: recall
+
+witness:
+  mechanism: >
+    **`established`, AND IT IS PHYSICS.** A body in motion carries kinetic energy
+    proportional to the square of its velocity; a crash dissipates that energy
+    into tissue; injury occurs where the energy delivered exceeds what the tissue
+    tolerates. Everything downstream — haemorrhage, diffuse axonal injury,
+    tension pneumothorax, solid organ laceration — is well-characterised
+    pathophysiology with established management.
+    **THE v² TERM IS THE WHOLE OF THE PREVENTION CASE AND IT IS WHY SPEED IS NOT
+    ONE RISK FACTOR AMONG MANY.** Energy scales with the square of speed, which
+    is the mechanistic reason a 1% rise in mean speed produces roughly a 4% rise
+    in fatal crash risk. **The register has no other record where a preventive
+    intervention follows this directly from first principles** — not
+    epidemiologically, not statistically, but from an equation.
+    **AND THE POST-CRASH PHASE IS EQUALLY WELL UNDERSTOOD.** The people who die
+    in the first hour die of airway obstruction, haemorrhage and tension
+    pneumothorax, each reversible by a trained person with simple equipment.
+    **There is no unknown mechanism anywhere in this record** — the only
+    biological wall is in the knowledge blocker below, and it is about repairing
+    the brain afterwards rather than about the injury.
+  intervention: >
+    **`curative`, AND THE REGISTER SHOULD SIT WITH HOW STRANGE THAT LOOKS NEXT TO
+    1.16 MILLION DEATHS A YEAR.** A person who reaches a trauma centre with a
+    survivable injury is operated on, their bleeding is stopped, their fractures
+    are fixed, and they go home and live a normal life. Not managed. Not
+    modified. **Cured** — which is the right rating and derives `curable`.
+    **So this is the register's purest demonstration of its own thesis.** The
+    capability exists, is a century old in its essentials, requires no discovery,
+    and 1.16 million people die anyway. Every other record killing at this scale
+    — `ischaemic-heart-disease`, `stroke`, `tuberculosis` — is partly waiting on
+    biology. **This one is waiting on an ambulance.**
+    **THE CAVEAT IS THAT `curative` DESCRIBES WHAT HAPPENS TO SURVIVORS AND SAYS
+    NOTHING ABOUT WHO BECOMES ONE.** The deaths are concentrated before care, in
+    the window, which is why this record carries both a `survival` block and a
+    `window` block and why neither is optional. `efficacy: 0.80` is the figure
+    for people who arrive; `access: 0.25` is the figure that matters.
+  prevention: >
+    **THE STRONGEST PREVENTION CASE IN THE REGISTER, RATED `risk-reduction`
+    BECAUSE THE ENUM HAS NOTHING BETTER, AND THAT IS NOW A DEMONSTRATED
+    PROBLEM.** This record, `dental-caries` and `anxiety-disorders` all rate
+    `risk-reduction` — fluoride's 24% prevented fraction, a school programme with
+    decaying effects, and **a helmet that cuts the risk of death by more than six
+    times.** One value is covering an order of magnitude and the register should
+    stop pretending otherwise.
+    **THE COUNTERMEASURES AND THEIR NUMBERS:** speed management (1% mean speed →
+    ~4% fatal crash risk); seat-belts (up to 50% reduction in occupant death);
+    helmets (>6-fold); drink-driving limits, with risk rising from low blood
+    alcohol concentrations; vehicle crashworthiness standards; and separating
+    vulnerable road users from traffic by design, which is the one that addresses
+    the **more than half** of deaths that are not vehicle occupants.
+    **WHAT MAKES IT UNIQUE HERE IS THAT NONE OF IT IS MEDICINE AND MOST OF IT IS
+    NOT EVEN BEHAVIOUR.** A divided carriageway, a 30 km/h urban limit, a
+    frontal-impact standard and a lower kerb all work on people who are not
+    trying. **The lever is a legislature and a roads authority**, and the register
+    now holds three records whose principal lever sits outside the health system
+    — this, caries' sugar environment, and anxiety's social determinants.
+  ongoing: >
+    `moderate`, and almost none of it is biomedical. The active research is in
+    traffic engineering, vehicle safety, automated enforcement, driver assistance
+    and autonomous systems, prehospital system design and trauma care
+    organisation. **A register of what medicine can do will systematically
+    undercount the effort going into this disease**, because most of it is
+    happening in transport ministries, standards bodies and car companies.
+    The biomedical frontier that would matter most is the knowledge blocker
+    below: nothing repairs a damaged brain or a severed cord, and that is where
+    the permanent residue of every survivor lives.
+
+holes:
+  - >
+    **`kind: disease` IS WRONG AND IT IS THE SECOND TIME.** `KINDS` is
+    {disease, syndrome, complaint}. A road traffic injury is an event with an
+    external cause, and so is `peripheral-nerve-injury`, which hit this four days
+    ago and flagged it. **Two records now carry a kind the schema does not have,
+    and the register holds `burns` and `snakebite` under the same fiction.** The
+    fix is a fourth value — `injury`, or `exposure` to also cover the risk-factor
+    records that strain `kind` from the other direction — and it should be
+    decided before a fifth record inherits the problem.
+  - >
+    **`intervention: curative` WITH 1.16 MILLION DEATHS A YEAR IS THE RATING TO
+    CHALLENGE.** It is defensible — a survivable injury treated in time is
+    genuinely cured — and it will read as absurd in any view that sorts by
+    capability, placing this record alongside `cataract` and `typhoid`. **That is
+    arguably the register working as designed**, since the whole point of
+    separating capability from reach is to show where the gap is. It is recorded
+    as a hole because a reader will think it is an error.
+  - >
+    **THE SURVIVAL AXIS RESTS ON A 1998 THREE-CITY COMPARISON AND NOTHING
+    BETTER WAS FOUND.** Kumasi 63%, Monterrey 55%, Seattle 35% case fatality at
+    ISS 9 or more. The cities were representatives rather than samples, the
+    income tiers have since shifted, and **it is a between-system comparison
+    standing in for a treated-versus-untreated contrast that nobody will ever
+    run.** A modern multi-country equivalent is the single most valuable thing
+    anybody could measure against this record.
+  - >
+    **THE NON-FATAL BURDEN IS A RANGE OF 20 TO 50 MILLION, WHICH IS NOT A
+    MEASUREMENT.** Every disability figure in this record — `residue.incidence`,
+    the whole YLD half of the disease — is built on a denominator with a
+    factor-of-2.5 uncertainty, while the deaths are quoted to three significant
+    figures. **The register's usual complaint is inverted here: the dying are
+    counted and the surviving are not.**
+  - >
+    **NO STRATA, AND THIS RECORD NEEDS THEM MORE THAN MOST.** More than half of
+    deaths are vulnerable road users, and a pedestrian, a motorcyclist and a
+    belted car occupant have different injuries, different preventive levers and
+    different outcomes. *"More than half"* is not a partition and no sourced
+    fractions were found, so the block is absent rather than invented — but the
+    record is averaging over populations whose interventions barely overlap.
+  - >
+    **`prevention: risk-reduction` IS NOW DEMONSTRABLY TOO COARSE AND THIS RECORD
+    IS THE PROOF.** A helmet reducing death risk more than six-fold and a
+    school-based anxiety programme with decaying small effects carry the same
+    value. Three records written this week sit at opposite ends of it. **The enum
+    needs an intermediate value or `prevention` needs a magnitude field**, and
+    until then any ranking by prevention axis is uninformative.
+  - >
+    **THE 1970 MOVE RECORDS A KIND OF PROGRESS NEITHER REGISTER CAN EXPRESS.**
+    The Haddon matrix discovered nothing. It described an existing problem in
+    terms that made the countermeasures obvious, and it is plausibly responsible
+    for more lives saved than any drug in this corpus. **Nordstern's `moved`
+    axes and Engpass's `kinds` both assume progress comes from finding something
+    out**, and this is the clearest case of progress by reframing.
+  - >
+    **NO OBSTACLE TAGS, THE FOURTH RECORD IN A ROW.** `tissue-repair`
+    (FND-O-0002) fits the brain and spinal cord blocker squarely. The untagged
+    run — `dental-caries`, `anxiety-disorders` and this, plus `periodontitis`
+    with one tag — is now a backlog rather than restraint, and it would be worth
+    one pass over the five records written this week to settle the tags together
+    rather than deferring each in turn.
+  - >
+    **NO MONDO IDENTIFIER, AND THIS ONE MAY NOT HAVE A GOOD ANSWER.** Mondo is a
+    disease ontology and this is an external cause of injury, which lives in
+    ICD's V-chapter rather than in a disease ontology at all. **The record may be
+    permanently unresolvable by `resolve_mondo.py`**, which is a reason to list
+    it in `mondo.md` alongside the other principled failures rather than leaving
+    it in the backlog.
+
+blockers:
+  - kind: logistics
+    obstacles: []
+    blocks: nobody arriving within the hour that decides it
+    what: >
+      **THE REGISTER'S LARGEST LOGISTICS BLOCKER BY DEATHS, AND IT IS A CHAIN
+      WITH NO SCIENCE IN IT.** Somebody has to notice, reach a working emergency
+      number, have a vehicle dispatched over a passable road, be attended by
+      someone trained to open an airway and compress a bleed, and be delivered to
+      a hospital with a theatre, an anaesthetist and blood. **Every link exists in
+      high-income countries and most links are missing across much of the
+      world.**
+      **The evidence that this is the binding constraint is unusually direct.**
+      The 28-point survival gap in the three-city comparison was *"primarily due
+      to decreases in prehospital deaths"* — the difference was made before the
+      hospital. Organised trauma systems are credited with cutting mortality
+      among treated patients 15-20% and halving medically preventable deaths.
+      **And the interventions are cheap and demonstrated.** Lay first-responder
+      training for commercial drivers, a functioning single emergency number,
+      trauma registries, and designated receiving hospitals with mandatory
+      capability — all of which have been implemented in specific countries and
+      none of which requires a discovery. **This is the clearest case in
+      Nordstern where the money-not-insight triage applies**, which is why
+      `scale` is a figure rather than null.
+    who_could: [government, health-system, nonprofit, legislator, academic]
+    scale: 5.0e10
+    standing: documented
+    src: recall
+
+  - kind: policy
+    obstacles: []
+    blocks: countermeasures that work being unlegislated or unenforced
+    what: >
+      **EVERY MAJOR COUNTERMEASURE IS A LAW, AND THE LAWS ARE ABSENT OR
+      UNENFORCED WHERE 92% OF THE DEATHS ARE.** Urban speed limits at survivable
+      speeds, mandatory helmets, mandatory seat-belts and child restraints, blood
+      alcohol limits with random testing, graduated licensing. Most countries
+      have some; few have all of them at best-practice level with enforcement
+      that changes behaviour.
+      **The mechanism is quantified and ignored, which is what makes this
+      `policy` rather than `knowledge`.** A 1% increase in mean speed buys
+      roughly a 4% increase in fatal crash risk — so a speed limit is a dial with
+      a known transfer function onto a body count. **No other record in this
+      register has a preventive intervention whose dose-response is this well
+      characterised and whose setting is this political.**
+      **And the hardest part is not legislation, it is the built environment.**
+      More than half of deaths are vulnerable road users, which is a statement
+      about roads designed for vehicle throughput through places where people
+      walk. Fixing it means rebuilding streets, which is capital expenditure by
+      a ministry that is not measured on mortality.
+    who_could: [government, legislator, health-system, regulator, academic]
+    scale: 2.0e11
+    standing: documented
+    src: recall
+
+  - kind: regulatory
+    obstacles: []
+    blocks: vehicles sold into the countries with the most deaths being the least safe
+    what: >
+      **THE SAME MANUFACTURERS BUILD TO DIFFERENT STANDARDS FOR DIFFERENT
+      MARKETS, AND THE WEAKER STANDARD GOES WHERE THE DEATHS ARE.** UN vehicle
+      safety regulations cover frontal and side impact, electronic stability
+      control, pedestrian protection and restraint systems. A minority of
+      countries apply the full set, and new vehicles are sold in many
+      markets without features that are mandatory elsewhere.
+      **Recorded as `regulatory` rather than `policy` because the instrument is a
+      technical standard applied at import or type approval**, not a behaviour
+      law, and because the actor includes the manufacturer. It is the nearest
+      thing in this register to `cold-chain`'s shape: a product that works, a
+      specification that is known, and a distribution system that delivers a
+      degraded version to the people with the most need.
+      **The strongest argument for it is that it requires nothing of the person
+      at risk.** Crashworthiness and stability control protect occupants who are
+      doing nothing differently, which is the Haddon insight applied at the
+      vehicle rather than the driver — and it is the lever most available to the
+      smallest number of decision-makers.
+    who_could: [regulator, government, manufacturer, legislator]
+    scale: 5.0e10
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    obstacles: []
+    blocks: putting back a brain or a cord, which is the only biological wall here
+    what: >
+      **THIS IS THE ONLY KNOWLEDGE BLOCKER IN THE RECORD AND NAMING IT THAT WAY
+      IS THE POINT.** Nothing about the injury, its mechanism, its prevention or
+      its acute management is waiting on a discovery. **What is waiting on a
+      discovery is everything that happens to the survivors.**
+      Traumatic brain injury and spinal cord injury produce deficits fixed at the
+      moment of impact. There is no repair for diffuse axonal injury, no
+      restoration of a transected cord, and the acute neuroprotection literature
+      is one of the longest runs of failed translation in medicine — dozens of
+      agents effective in rodents, none in humans. `peripheral-nerve-injury`
+      holds the one place where regrowth happens at all, and that record's
+      complaint is that it takes a millimetre a day.
+      **So the residue of the leading killer of young people is a tissue-repair
+      problem**, carried for sixty years by people who were healthy a second
+      earlier. `scale: null`: the register cannot cost a programme to repair a
+      brain, and treating this as a funding question would misdescribe it.
+    who_could: [academic, philanthropy, sponsor, nonprofit]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: cost
+    obstacles: []
+    blocks: trauma capability being capital-intensive where the injuries are
+    what: >
+      **A TRAUMA SYSTEM IS INFRASTRUCTURE, AND INFRASTRUCTURE IS THE ONE THING
+      THAT CANNOT BE DONATED AS A PRODUCT.** Theatres, imaging, blood banking,
+      intensive care, surgeons, anaesthetists, ambulances and the roads to drive
+      them on. Unlike a vaccine or a drug, none of it can be manufactured
+      centrally and shipped, and unlike `snakebite`'s antivenom there is no
+      single scarce item to subsidise.
+      **The economic case is published and has not moved the spending.** Road
+      crashes *"cost most countries 3% of their gross domestic product"* — a
+      figure larger than many national health budgets, which makes this one of
+      the few records where the intervention plausibly pays for itself in the
+      same fiscal accounts that would fund it. **It has been known for twenty
+      years.**
+      **What this blocker is really recording is that the cost falls on a health
+      ministry and the saving falls on an economy**, which is the same
+      cross-budget failure `dental-caries` records about coverage and
+      `periodontitis` about maintenance. Three records, three budgets, one shape.
+    who_could: [government, payer, health-system, nonprofit, philanthropy]
+    scale: 5.0e11
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0176
+  rated: 2026-11-24
+  by: [claude, jeremy]

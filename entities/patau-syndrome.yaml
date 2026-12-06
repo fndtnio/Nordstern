@@ -1,0 +1,632 @@
+slug: patau-syndrome
+id: FND-D-0169
+name: Patau syndrome
+also: [trisomy 13, T13, trisomy 13 syndrome, complete trisomy 13]
+common: trisomy 13
+mondo: MONDO:0018068
+kind: syndrome
+residual: false
+contested: false
+
+# THE REGISTER'S FIRST ANEUPLOIDY, AND THE FIRST RECORD WHOSE PROGNOSIS IS
+# PARTLY A POLICY.
+#
+# For fifty years trisomy 13 was described as incompatible with life. Treatment
+# was therefore withheld, and the children died, which confirmed the description.
+# The loop closed and nobody could see into it, because the only way to find out
+# what intervention buys is to intervene, and the reason nobody intervened was
+# that everybody already knew what it would buy.
+#
+# IT IS COMING APART NOW, UNEVENLY AND WITHOUT A TRIAL. Japanese national data
+# show median survival roughly doubling over twenty-six years alongside surgery
+# rates rising from 16% to 28%. A meta-analysis of 1,627 patients puts cardiac
+# surgery at an odds ratio of **19.77** for survival at twelve months. And a
+# Canadian cohort of 174 children over twenty-one years found that **survival did
+# not change at all**. All three are in `moved`, and they do not agree.
+#
+# `contested: false`, AND THE FLAG IS DOING SOMETHING STRANGE BY BEING FALSE.
+# Nobody disputes what trisomy 13 is — a karyotype settles it in a day. What is
+# disputed is everything that follows: whether to resuscitate, whether to operate,
+# whether survival is a benefit, and who decides. **This may be the most contested
+# record in the corpus and the flag cannot fire**, because the flag asks about the
+# entity and the dispute is about the response. See `holes`.
+
+burden:
+  prevalence:
+    value: 1.5e4
+    units: >
+      people alive worldwide with trisomy 13 — **and this is the weakest number
+      in the record by a wide margin.** It is arithmetic over a live-birth
+      prevalence of 0.55 per 10,000, roughly 132 million births a year, and
+      ten-year survival near 13% of live births, compounded over an unknown
+      lifespan distribution. **Nobody counts the living population of a condition
+      most of whose members die in infancy**, and the registries that count births
+      do not follow survivors. Treat the order of magnitude and not the figure
+    src: reasoning
+  deaths:
+    value: 6.0e3
+    units: >
+      deaths/year in the first year of life, worldwide, order of magnitude —
+      derived from roughly 7,000 live births a year at 0.55 per 10,000 and a
+      first-year mortality of 87%. **It excludes stillbirths and terminations**,
+      which are the larger number and which the register has no field for
+    src: reasoning
+  note: >
+    **TWO-THIRDS OF THE PEOPLE THIS RECORD IS ABOUT ARE NEVER BORN, AND THE
+    DIFFERENCE BETWEEN TWO SOURCED NUMBERS IS WHERE THEY WENT.**
+    A twenty-four-register, eighteen-country analysis gives a **total** birth
+    prevalence for trisomy 13 — live births, stillbirths and terminations
+    together — of **1.68 per 10,000**, against a **live-birth** prevalence of
+    **0.55 per 10,000**. The gap is elective termination after prenatal diagnosis
+    and intrauterine death, and it varies enormously by country, because it is a
+    function of screening policy and of law. The paper says so directly:
+    *"Prevalence and outcomes varied by country and termination policies."*
+    **The entity itself is a whole extra chromosome 13 in every cell**, in about
+    four cases in five from maternal meiotic non-disjunction, with the remainder
+    Robertsonian translocation or mosaicism. What follows is the most consistent
+    multi-system phenotype in clinical genetics: **holoprosencephaly** and other
+    midline brain malformations, cleft lip and palate, microphthalmia or
+    anophthalmia, postaxial polydactyly, aplasia cutis of the scalp, and
+    **congenital heart disease in roughly two-thirds to seven in ten**.
+    Profound intellectual disability is universal in complete trisomy and is not
+    modified by anything in this record.
+    **It is the register's first aneuploidy of any kind.** There is no Down
+    syndrome record, no Edwards, no Turner. Starting with the lethal one is a
+    selection effect and is recorded in `holes` as such.
+
+survival:
+  horizon: 1 year from birth, live births only
+  untreated:
+    value: 0.13
+    units: >
+      fraction alive at one year under predominantly comfort-directed care —
+      which is what the international registry data mostly describe, because for
+      most of the period they cover that is what was offered. Half of the deaths
+      in the first week occur on the first day
+    src:
+      id: 10.1002/ajmg.a.61365
+      retrieved: 2026-11-18
+      quote: >
+        Across 16 registers with complete 1-year follow-up, mortality in first
+        year of life was 87% for T13 and 88% for T18.
+  treated:
+    value: 0.50
+    units: >
+      fraction alive at one year with full intervention — cardiac surgery where
+      indicated, tracheostomy, gastrostomy. **A reasoned estimate, and it is the
+      least trustworthy figure in the record.** It is read down from a reported
+      odds ratio of 19.77 and from a 70.7% one-year survival after first surgery,
+      both of which are **retrospective and savagely confounded**: a child has to
+      survive to a median of 92 days to be operated on at all, so the operated
+      group is pre-selected for surviving. The true number is somewhere between
+      the untreated figure and this one and nobody has run the study that would
+      say where
+    src: reasoning
+  witness: >
+    **A GAIN OF 0.37 WOULD BE AMONG THE LARGEST IN THE REGISTER, AND IT IS BUILT
+    ON EVIDENCE THE SOURCE ITSELF CALLS LOW QUALITY.** The record prints it
+    anyway, with the warning attached, because refusing to print it would state
+    the opposite claim — that intervention buys nothing — with no more evidence
+    and considerably more consequence.
+    The three best datasets disagree and the disagreement is the finding. **Japan,
+    1,164 patients, 1995–2021:** median survival roughly doubled and almost one in
+    three now survives a year, alongside surgery rising from 16% to 28%.
+    **Ontario, 174 children, 1991–2012:** median survival 12.5 days, one-year
+    survival 19.8%, ten-year 12.9%, and *survival did not change over the study
+    period.* **Meta-analysis, 1,627 patients:** cardiac surgery associated with an
+    odds ratio of 19.77 for twelve-month survival.
+    Two readings fit all three. Either intervention works and Ontario's cohort
+    predates the change in practice; or the operated children were always the ones
+    who were going to live, and the association is selection. **The register
+    cannot choose, and it should not pretend to.**
+
+axes:
+  mechanism: partial
+  intervention: symptomatic
+  prevention: risk-reduction
+  ongoing: high
+  efficacy:
+    value: 0.35
+    units: >
+      fraction-of-treated in whom intervention produces survival beyond infancy
+      with the anomalies that can be corrected corrected — a reasoned estimate
+      carrying all of `survival.treated`'s confounding. **It counts survival and
+      nothing else**, because the other thing intervention might buy — time at
+      home with a family — has no field here and is the outcome most of the
+      literature now reports
+    src: reasoning
+  access:
+    value: 0.25
+    units: >
+      fraction-of-affected receiving intervention — roughly a quarter in the two
+      largest cohorts, 23.6% in Ontario and 28% in recent Japanese data.
+      **AND THIS FIELD IS ANSWERING A DIFFERENT QUESTION FROM THE ONE IT ASKS.**
+      `access` means *can they get it*. Here most of the shortfall is that it was
+      not offered, or was offered and declined: at one centre with a dedicated
+      perinatal palliative programme, 69.9% of families chose comfort care, and
+      that is an informed decision rather than a delivery failure. The register
+      has no way to tell the two apart. See `holes`
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: none
+  witness: >
+    **DIAGNOSTIC IS `objective` AND THE RECORD STILL HAS A DIAGNOSIS BLOCKER,
+    BECAUSE THE TEST THAT FINDS IT AND THE TEST THAT CONFIRMS IT ARE NOT THE SAME
+    TEST.**
+    A karyotype or microarray settles trisomy 13 completely, before or after
+    birth. What now finds it first is **cell-free DNA screening**, which is a
+    screen and not a diagnosis, and which performs much worse here than its
+    headline sensitivity suggests — **for the reason this register already wrote
+    down about sleeping sickness.** A test with excellent specificity produces
+    mostly false positives when the condition is rare, and trisomy 13 is the
+    rarest of the three trisomies cfDNA screens for. The size of the problem can
+    be read off a 2026 meta-analysis: adding a detailed ultrasound to a high-risk
+    cfDNA result raised the absolute positive predictive value **by up to 12% for
+    trisomy 21, 40% for trisomy 18, and 71% for trisomy 13.** A 71-point
+    improvement is a statement about how bad the starting point was.
+    **PROGNOSTIC IS `partial` AND THE AXIS IS BEING ASKED SOMETHING IT CANNOT
+    ANSWER HERE.** The register's `prognostic` axis asks what the disease will do
+    if left alone. For trisomy 13, *left alone* is not a natural history — it is
+    one of the two management options, and the one that produces the outcome
+    everybody then cites as the natural history. **The prognosis and the treatment
+    decision are the same variable measured twice.** `partial` because the
+    phenotype itself is predictable in detail — the anomalies, the disability, the
+    absence of development — and the survival half is circular.
+    **PREDICTIVE IS `none`, AND IT IS THE MOST CONSEQUENTIAL EMPTY CELL IN THE
+    RECORD.** There is a real selection question and no answer to it: *which
+    infant benefits from cardiac surgery?* Nothing predicts it — not the cardiac
+    lesion, not birth weight, not the presence of holoprosencephaly. So families
+    are asked to consent to a sternotomy in a 1.6 kg neonate on the basis of a
+    population odds ratio from retrospective cohorts, which is the definition of
+    deciding without a predictive marker.
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **THE TOLL HERE IS THE PRICE OF SURVIVING, AND IT IS PAID IN PERMANENT
+    APPARATUS RATHER THAN IN LOST FUNCTION.**
+    A child treated fully receives, in some combination: cardiac surgery —
+    frequently off-pump palliation at a median weight near 1.6 kg, with phrenic
+    nerve palsy, chylothorax and arrhythmia among the reported complications — a
+    **tracheostomy**, a **gastrostomy**, and in a proportion, long-term invasive
+    home mechanical ventilation. In one series only a quarter of children with
+    trisomy 13 or 18 were ever liberated from home ventilation, and every one who
+    was had also had cardiac surgery and a gastrostomy.
+    None of this is reversible for most of the children who receive it, and none
+    of it touches the brain malformation or the intellectual disability. **The
+    register's usual question — what does the cure take — has no purchase,
+    because there is no cure. What this field records is the price of the
+    alternative to dying.**
+    Rated `major` rather than `catastrophic` deliberately: the apparatus is
+    burdensome and permanent and it is not, in itself, life-shortening or
+    disabling beyond what the syndrome already is.
+  incidence:
+    value: 0.80
+    units: >
+      fraction-of-treated left with permanent surgical consequence or indwelling
+      apparatus — a reasoned estimate over the intervened minority, not over all
+      live births
+    src: reasoning
+
+window:
+  what: >
+    **THE WINDOW CLOSES ON THE FIRST DAY OF LIFE AND WHAT CLOSES IT IS A
+    DECISION, NOT A STAGE.**
+    That is `strongyloidiasis`'s shape arriving in a completely different disease.
+    There the window shuts when somebody writes a corticosteroid prescription;
+    here it shuts when somebody declines to resuscitate. In both cases the
+    schema's `closes_on` is being asked to name a clinical act rather than a
+    biological transition, and in both cases that is the honest answer.
+    The timing is brutal. Roughly half of first-week deaths occur **on the first
+    day**. A family is asked, within hours of a birth and often within hours of
+    the diagnosis, to choose between comfort care and an escalation that commits
+    them to months of intensive care — on evidence nobody can state a number for,
+    about a child they have just met. **Choosing comfort care is a legitimate and
+    common choice and this record does not treat it as a failure.**
+    **Prenatal diagnosis is the one thing that genuinely moves the window**, and
+    it moves it by weeks to months rather than hours. A family that knows at
+    sixteen weeks can decide with time, with counselling, and with a birth plan;
+    a family that finds out in a delivery room cannot. That is the strongest
+    argument in this record for the screening programme whose positive predictive
+    value the `diagnosis` blocker complains about — and the two points are in
+    tension on purpose.
+  closes_on: >
+    the decision taken in the first hours of life about resuscitation and
+    escalation — a clinical act, not a disease stage — and then, for the
+    cardiac lesion, the months before irreversible pulmonary vascular disease
+  caught_in_time:
+    value: 0.40
+    units: >
+      fraction-of-cases diagnosed before birth, with time for the decision to be
+      made deliberately rather than in a delivery room — a reasoned estimate,
+      high where cfDNA screening and anomaly ultrasound are routine and near zero
+      elsewhere. **It deliberately does not count the decision itself**, because
+      a family choosing comfort care in good time has not missed the window
+    src: reasoning
+
+moved:
+  - date: 2011
+    axis: prevention
+    from: risk-reduction
+    to: risk-reduction
+    why: >
+      **A NULL MOVE: THE SCREENING TECHNOLOGY CHANGED COMPLETELY AND NO AXIS
+      MOVED.** Cell-free DNA screening entered clinical practice from around 2011
+      and is now recommended as routinely available to all obstetric patients. It
+      detects trisomy 13 earlier, more sensitively and without an invasive
+      procedure than anything before it.
+      **Nothing about the condition changed.** What changed is how many affected
+      pregnancies are identified and when — and therefore the ratio between a
+      total birth prevalence of 1.68 per 10,000 and a live-birth prevalence of
+      0.55. The register records that under `prevention: risk-reduction`, the same
+      field it uses for a bed net, and `holes` says why that is inadequate here
+      more than anywhere else in the corpus.
+    src: recall
+
+  - date: 2016
+    axis: intervention
+    from: none
+    to: none
+    why: >
+      **A SECOND NULL MOVE, AND IT IS THE RECORD'S CONTROL.** A twenty-one-year
+      Ontario cohort of 174 children with trisomy 13 found a median survival of
+      12.5 days, one-year survival of 19.8%, ten-year survival of 12.9% — and no
+      change across the whole period, during which the rhetoric about these
+      conditions changed a great deal.
+      Just under a quarter had surgery, at a median age of 92 days, with one-year
+      survival after first surgery of 70.7%. **That last pair of numbers is the
+      whole problem in miniature**: you had to live three months to be operated
+      on, and the operated children then did well.
+    src:
+      id: 10.1001/jama.2016.9819
+      retrieved: 2026-11-18
+      quote: >
+        Median (interquartile range [IQR]) survival times were 12.5 (2-195) days
+        for trisomy 13 and 9 (2-92) days for trisomy 18. Mean 1-year survival for
+        trisomy 13 was 19.8% (95% CI, 14.2%-26.1%) and 12.6% (95% CI, 8.9%-17.1%)
+        for trisomy 18. Ten-year survival for trisomy 13 was 12.9% (95% CI,
+        8.4%-18.5%) and 9.8% (95% CI, 6.4%-14.0%) for trisomy 18. Survival did not
+        change over the study period.
+
+  - date: 2025
+    axis: intervention
+    from: none
+    to: symptomatic
+    why: >
+      **THE RATING MOVES OFF THE BOTTOM RUNG, AND IT MOVES ON EVIDENCE THE PAPER
+      ITSELF DESCRIBES AS LOW QUALITY.**
+      A meta-analysis of five retrospective cohorts and 1,627 patients found
+      cardiac surgery associated with an odds ratio of 0.12 for in-hospital
+      mortality and 19.77 for survival at twelve months. Japanese national data
+      over the same period show median survival roughly doubling as the surgical
+      rate rose from 16% to 28%.
+      **`none` is no longer defensible** — something is being done and children
+      who would once have died in a week are going home. `symptomatic` rather than
+      anything higher because the course of the syndrome is untouched: the brain
+      malformation, the disability and the absence of development are exactly
+      where they were, and what has changed is that a correctable cardiac lesion
+      is sometimes corrected. **The ladder has no rung for buying a specific death
+      that does not happen**, which is gaps.md #35's complaint arriving in a second
+      record. See `holes`.
+    src:
+      id: 10.1007/s00431-025-06274-7
+      retrieved: 2026-11-18
+      quote: >
+        The meta-analysis showed that cardiac surgery significantly reduced the
+        odds of in-hospital mortality (OR 0.12, CI 95% 0.03-0.42, p < 0.01),
+        increased survival at 12 months (OR 19.77, CI 95% 5.12-76.36, p < 0.01),
+        and improved discharge rates (OR 12.53, CI 95% 3.63-43.22, p < 0.01).
+
+witness:
+  mechanism: >
+    `partial`, and the shape of the gap is unusual enough to be the record's
+    quietest finding.
+    **THE FIRST LINK IN THE CHAIN IS THE MOST CERTAIN FACT IN THIS ENTIRE
+    REGISTER.** There is a third copy of chromosome 13 in every cell, it can be
+    seen down a microscope, and it causes the syndrome. No record here has a more
+    secure cause. Non-disjunction in maternal meiosis accounts for most of it, and
+    the risk rises with maternal age.
+    **And essentially nothing after that link is worked out.** Why a third copy of
+    *this* chromosome produces holoprosencephaly, polydactyly, aplasia cutis and a
+    heart defect — rather than some other collection, or none — is not explained
+    by any named chain. *ZIC2* sits on 13q32 and is a known holoprosencephaly
+    gene, which is suggestive and is not a mechanism; dosage of a few hundred
+    genes is the general answer and it predicts nothing specific. **The reason
+    chromosomes 13, 18 and 21 are the only autosomal trisomies compatible with
+    live birth is itself not settled**, beyond the observation that they carry
+    relatively few genes.
+    So the axis is being asked to rate a chain whose beginning is certain and
+    whose middle is absent, and it answers `partial` — which is gaps.md #257's
+    complaint (*`mechanism` rates a chain and never says where the chain is
+    allowed to start*) in a fourth record, and the clearest instance of it yet,
+    because here the two ends are maximally far apart.
+  intervention: >
+    `symptomatic`, and the rating is uncomfortable in both directions.
+    **WHAT EXISTS IS AN ANOMALY-BY-ANOMALY RESPONSE.** Cardiac surgery, usually
+    palliative and frequently off-pump in a neonate under two kilograms;
+    tracheostomy for the airway; gastrostomy for feeding; home ventilation;
+    anticonvulsants; cleft repair. Each one addresses a specific defect, and
+    several of them plainly extend life.
+    **AND NONE OF THEM TOUCHES THE SYNDROME.** The extra chromosome is in every
+    cell and nothing proposed by anyone removes it. The brain malformation is
+    established before birth. Profound intellectual disability is universal and
+    unmodified. A child who reaches ten — about one in eight of live births — has
+    the same condition they had on day one, with the lethal complications fixed.
+    **That is why the rating is `symptomatic` and not `disease-modifying`.** The
+    ladder's `disease-modifying` rung means the course is slowed. The course here
+    is not slowed; one of its exits is closed. `thoracic-aortic-aneurysm` and
+    `msmds` have the same shape and the register recorded the problem at #35:
+    prophylactic surgery *"buys a specific death that does not happen"*, which the
+    axes cannot express. It is Jeremy's call and it is `holes` #1.
+    **What the rating definitely is not is `none`.** That was defensible in 2016
+    and is not now.
+  prevention: >
+    `risk-reduction`, and **this record is where that rating finally stops being
+    survivable.**
+    Nothing prevents trisomy 13 in a conceptus that has it. What the field
+    offers is prenatal detection — cfDNA screening, ultrasound, then a diagnostic
+    karyotype — followed by a choice. The arithmetic in `burden.note` says what
+    that choice mostly is: a total birth prevalence of 1.68 per 10,000 against a
+    live-birth prevalence of 0.55, with the difference being termination and
+    intrauterine death, varying by country and by law.
+    `cystic-fibrosis` already states the objection — *"that is prevention of a
+    birth rather than prevention of a disease"* — and declines to treat it as
+    equivalent to a vaccine. **Here it is not a caveat on the rating; it is
+    essentially the whole of it.** There is no newborn screening that prevents
+    damage, no carrier state to test for, no diet, no prophylaxis. The field
+    contains one thing and it is a decision that belongs entirely to the parents.
+    **The register records it in the same slot it uses for a bed net, and this
+    file states the rating and refuses to treat the two as the same kind of
+    object.**
+  ongoing: >
+    `high`, and it is the register's starkest case of a burden that falls almost
+    entirely on people who are not the patient.
+    A surviving child needs, indefinitely: tube feeding, airway management and
+    often suctioning around the clock, seizure control, repeated hospital
+    admission, equipment, and a level of supervision that in practice means a
+    parent leaves paid work. The 2026 Texas inpatient series describes exactly
+    that — *persistent health-care utilization and operative needs throughout
+    childhood*, with airway, vascular and feeding access the commonest procedures
+    after infancy.
+    **The register's `ongoing` axis measures the cost of being treated and has no
+    concept of who pays it.** For an adult on dialysis the two are the same
+    person. Here they are not, and nothing in the schema notices.
+
+holes:
+  - >
+    **`intervention: symptomatic` VERSUS `disease-modifying` IS THE RECORD'S FIRST
+    AND LARGEST CALL, AND IT IS JEREMY'S.** `symptomatic` is drafted on the
+    grounds that the syndrome's course is untouched and only a correctable exit is
+    closed, consistent with `tay-sachs` and with the #35 reading. `disease-
+    modifying` is defensible on the grounds that going from a median of 12.5 days
+    to years is not a symptom being masked. **The consequence is not cosmetic:
+    `symptomatic` derives `capability: unsolved` and the engineering-problem
+    quadrant; `disease-modifying` derives `partial`.**
+  - >
+    **`access: 0.25` IS NOT MEASURING ACCESS, AND THIS IS THE RECORD'S SHARPEST
+    SCHEMA FINDING.** The field means *the fraction who can get it*. Here most of
+    the shortfall is that intervention was never offered, or was offered and
+    declined — 69.9% of families at one centre with a dedicated palliative
+    programme chose comfort care, after counselling, deliberately. **The register
+    codes an informed refusal and an unavailable operating theatre as the same
+    number**, and then multiplies it into `reach` as though both were failures of
+    delivery. No other record in the corpus has this problem at this scale, and
+    `adherence` is not the answer because nobody here is failing to comply with
+    anything.
+  - >
+    **THE `gain` OF 0.37 IS ONE OF THE LARGEST IN THE REGISTER AND IT MAY BE
+    MOSTLY SELECTION.** A child must survive to a median of 92 days to be operated
+    on, so the operated cohort is pre-selected for surviving. Every figure in
+    `survival.treated`, `axes.efficacy` and the 2025 `moved` entry inherits that.
+    The study that would settle it is a randomised trial of cardiac surgery in
+    trisomy 13, which will not be run.
+  - >
+    **gaps.md #34 HAS A THIRD RECORD.** The heart is operable and the brain is
+    not, in the same child, and capability therefore differs by organ within one
+    patient. `msmds` forced the gap, `usher-syndrome` made it a shape, and this is
+    the third — which is enough that *"resist adding an `organs:` block until a
+    second record forces it"* is now a settled question rather than an open one.
+  - >
+    **`contested: false` IS CORRECT AND MISLEADING.** The flag asks whether the
+    entity's existence or definition is disputed, and trisomy 13's is not. What is
+    disputed — bitterly, in the literature and in clinics and between families and
+    doctors — is the response: whether to resuscitate, whether to operate, whether
+    survival with profound disability is a benefit, and whose judgement counts.
+    `hearing-loss` needed the flag to mean *a population disputes that this is a
+    pathology*. This record needs it to mean *everyone agrees what it is and
+    nobody agrees what to do*, and one boolean cannot hold both.
+  - >
+    **NO `strata`, AND MOSAIC TRISOMY 13 IS THE REASON TO WANT THEM.** Mosaic and
+    partial trisomy have a markedly milder and more variable phenotype with much
+    longer survival, which is a genuine difference in capability and would make
+    this record span the ladder. It is omitted because the population fraction is
+    not something this pass could source, and inventing one to make ⧉ fire would
+    be exactly the move this register exists to refuse.
+  - >
+    **THE PREVALENCE FIGURE IS A GUESS ON A GUESS.** Nobody counts the living
+    population of a condition most of whose members die in infancy. Birth
+    registries count births; nothing follows survivors. Every derived quantity
+    that multiplies by burden inherits that.
+  - >
+    **NO `residue`, DELIBERATELY**, on `rheumatic-heart-disease`'s precedent: the
+    disability *is* the entity, not something it left behind in somebody who was
+    treated. A residue has to be what remains after the thing the record is about
+    has been dealt with, and nothing here deals with it.
+  - >
+    **THE KNOWLEDGE BLOCKER BELOW IS UNTAGGED AND PROBABLY NAMES A MISSING
+    OBSTACLE.** *Can a whole extra chromosome be removed from, or silenced in,
+    every cell of a person?* is a capability question with at least one other
+    candidate record behind it — there is no Down syndrome entry yet — and no
+    Engpass obstacle covers it. `function-restoration` is about a function that is
+    gone; this is the opposite.
+  - >
+    **THIS IS THE REGISTER'S FIRST ANEUPLOIDY AND IT IS THE LETHAL ONE.** There is
+    no Down syndrome record, which affects far more people, is not lethal, and
+    would rate completely differently on every axis. Writing the fatal trisomy
+    first is a selection effect in the corpus, not a judgement about importance,
+    and it should be corrected before anything is concluded about how the register
+    handles chromosomal disorders.
+
+blockers:
+  - kind: knowledge
+    blocks: anything at all that acts on the cause
+    obstacles: []
+    what: >
+      **THE CAUSE IS VISIBLE DOWN A MICROSCOPE AND COMPLETELY OUT OF REACH.**
+      There is a third copy of chromosome 13 in every nucleated cell from the
+      first division onward. No proposed therapy removes a chromosome from a
+      person, silences one, or corrects the dosage of several hundred genes at
+      once. The nearest thing in the literature is experimental *XIST*-mediated
+      silencing of a supernumerary chromosome 21 in cultured cells, which is a
+      long way from an organism and further still from an organism whose brain
+      formed abnormally before anybody knew.
+      **And the second half is that the damage is prenatal and structural.**
+      Holoprosencephaly is a failure of forebrain division in the fifth and sixth
+      week of gestation. Even granting a perfect chromosome-level intervention
+      delivered to every cell, applied at birth it would arrive after the event
+      that defines the phenotype. **This is one of the few records where the
+      window for a hypothetical cure closed before the pregnancy was confirmed.**
+      `scale: null`, because this is a question rather than a purchase.
+    who_could: [academic, sponsor, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: evidence-incomplete
+    blocks: knowing whether the operation helps, which is the only question anybody asks
+    obstacles: [validation-throughput]
+    what: >
+      **EVERY NUMBER THAT MATTERS IN THIS RECORD COMES FROM A RETROSPECTIVE COHORT
+      WITH THE SAME BIAS IN IT.**
+      Children are operated on at a median age of 92 days. To be operated on you
+      must survive to 92 days. The operated group therefore has a three-month
+      head start on the comparison group before a scalpel is lifted, and the
+      reported odds ratio of 19.77 for twelve-month survival contains that head
+      start. The meta-analysis is explicit that the evidence is low quality and
+      calls for randomised trials.
+      **The randomised trial will not happen**, and the reasons are not
+      administrative. The population is small and geographically scattered; the
+      allocation is between an operation and comfort care, which is not an
+      allocation many ethics committees or families will accept; the families who
+      would consent are self-selected toward intervention; and the outcome that
+      matters most to parents — time at home, not survival — is not the one the
+      cohorts measure.
+      **So the field is left with a question that is answerable in principle and
+      unanswerable in practice**, which is `cystic-fibrosis`'s 2080 problem
+      without the option of waiting. What could be built instead is the thing
+      `validation-throughput` points at: a prospective international registry with
+      consistent definitions, capturing the decision as well as the outcome, so
+      that the comparison is at least made on recorded intent rather than
+      reconstructed afterwards.
+    who_could: [academic, health-system, patient-org, government]
+    scale: 5.0e7
+    standing: documented
+    src: recall
+
+  - kind: policy
+    blocks: the operation, and before that the resuscitation
+    obstacles: []
+    what: >
+      **WHETHER A CHILD WITH TRISOMY 13 IS TREATED DEPENDS ON WHERE THEY ARE BORN
+      AND WHO IS ON SHIFT, AND THAT VARIATION IS LARGER THAN ANY CLINICAL VARIABLE
+      IN THIS RECORD.**
+      Surgical rates differ several-fold between countries with equivalent
+      health systems. Japanese national data show intervention rising from 16% to
+      28% over twenty-six years; Ontario sat at 23.6% with no trend; a single US
+      centre with a dedicated perinatal palliative programme reported **no trend
+      toward more intervention over seventeen years** and 69.9% of counselled
+      families choosing comfort care. The same diagnosis produces different care
+      in different buildings.
+      **Two things are tangled here and the register should say so rather than
+      pick one.** Some of the variation is a legitimate difference in values,
+      exercised by families who were properly counselled, and a register that
+      treated that as under-treatment would be making a judgement it has no
+      standing to make. **And some of it is a prognosis presented as a fact when
+      it is a policy** — the phrase *incompatible with life* is still in use, it
+      is self-confirming when it governs what is offered, and parents report being
+      told it before any discussion of options.
+      `standing: documented` for the variation itself, which is measured in every
+      cohort above. **The causal claim — that withholding treatment produced the
+      statistics that justified withholding treatment — is the thing this record
+      cannot establish**, and it is recorded here as what it is.
+    who_could: [health-system, government, patient-org, academic]
+    scale: 1.0e8
+    standing: disputed
+    src:
+      id: 10.1038/s41372-026-02821-8
+      retrieved: 2026-11-18
+      quote: >
+        Of those who met with the Neonatal Comfort Care Program(NCCP) prior to
+        delivery, 69.9% opted for comfort care. There was no trend toward more
+        intervention over a span of 17 years.
+
+  - kind: diagnosis
+    blocks: a decision taken with time rather than in a delivery room
+    obstacles: []
+    what: >
+      **THE TEST THAT FINDS TRISOMY 13 IS RIGHT ABOUT IT A MINORITY OF THE TIME,
+      AND THE REASON IS ARITHMETIC THIS REGISTER HAS ALREADY WRITTEN DOWN.**
+      Cell-free DNA screening is recommended as routinely available to all
+      obstetric patients and reports sensitivity for trisomy 13 in the high
+      nineties. Its **positive predictive value** is another matter, because
+      trisomy 13 is the rarest of the three trisomies it screens for and a test
+      with excellent specificity produces mostly false positives when the
+      condition is rare. That is `hat`'s wall and `schistosomiasis`'s, arriving in
+      a routine high-income screening programme instead of an elimination
+      endgame.
+      The size of it is readable from a 2026 meta-analysis: adding detailed
+      ultrasound to a high-risk cfDNA result improved the absolute positive
+      predictive value by up to 12% for trisomy 21, 40% for trisomy 18, and
+      **71% for trisomy 13**. A seventy-one-point improvement describes where it
+      started.
+      **The cost is paid in two directions.** Families are told their pregnancy is
+      at high risk for a lethal condition and most of them are not, which is weeks
+      of distress and an invasive confirmatory procedure. And the ones who are
+      affected often learn late, because a screen that cries wolf gets managed
+      cautiously — which spends the one thing the `window` field says actually
+      matters here, which is time to decide.
+    who_could: [health-system, academic, manufacturer, software]
+    scale: 2.0e8
+    standing: documented
+    src:
+      id: 10.1016/j.ejogrb.2026.115258
+      retrieved: 2026-11-18
+      quote: >
+        Combining US with cfDNA significantly improved the absolute positive
+        predictive value by up to 12% for T21, 40% for T18, and 71% for T13
+        compared with cfDNA alone.
+
+  - kind: logistics
+    blocks: everything above, everywhere that is not a wealthy country
+    obstacles: []
+    what: >
+      **THE ENTIRE CONTENT OF THIS RECORD ASSUMES A NEONATAL INTENSIVE CARE UNIT,
+      A PAEDIATRIC CARDIAC SURGICAL PROGRAMME, AND A FAMILY WHO CAN BE SUPPORTED
+      AT HOME WITH A VENTILATOR.**
+      Every cohort cited here is from Canada, Japan, the United States, Europe or
+      Korea. A 2026 case report describes recognition of Patau syndrome on
+      clinical features alone in a resource-limited setting — bilateral cleft lip
+      and palate, aplasia cutis, polydactyly — with no cytogenetic confirmation
+      and death on day five. **That is the global modal case and it is in none of
+      the survival statistics.**
+      What is missing, in order: prenatal screening at all; a karyotype; a
+      neonatal unit that will admit the child; cardiac surgery; home ventilation
+      and the community nursing that makes it possible; and paediatric palliative
+      care, which is the alternative and is also largely absent.
+      **Note that the two ends of this record fail together.** Where there is no
+      screening there is also no intensive care, so neither the decision to
+      intervene nor the decision not to is available as a decision. The condition
+      simply happens.
+    who_could: [health-system, government, nonprofit, philanthropy]
+    scale: 3.0e9
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0170
+  rated: 2026-11-18
+  by: [claude, jeremy]

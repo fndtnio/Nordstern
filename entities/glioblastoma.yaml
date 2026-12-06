@@ -280,6 +280,36 @@ moved:
         temozolomide chemotherapy significantly prolonged progression-free and
         overall survival.
 
+  - date: 2019
+    axis: mechanism
+    from: partial
+    to: partial
+    why: >
+      **A NULL MOVE ON THE RATING OVER THE LARGEST CONCEPTUAL ADDITION THIS
+      DISEASE HAS HAD, AND THE NULL IS THE POINT.** Two groups reported in the
+      same issue of *Nature* that neurons form bona fide AMPA-mediated synapses
+      onto glioma cells, on tumour microtubes, producing postsynaptic currents and
+      synchronised calcium transients across the tumour network; optogenetic
+      depolarisation promotes proliferation and blocking the signalling extends
+      survival in xenografts.
+      **`mechanism` stays `partial` because the axis it added is not the axis that
+      makes this disease incurable.** The record's own witness says what that is —
+      diffuse infiltration into brain that cannot be removed — and a synapse does
+      not change it. What the finding does is explain *why* the infiltrating
+      population behaves as it does, and hand the field a licensed drug class to
+      aim at it.
+      **Recorded as a move and rated as none**, which is the shape
+      `periodontitis` records for Löe 1986 and `road-injuries` for the Haddon
+      matrix: real understanding arriving without the ladder moving. The register
+      keeps acquiring these and has no way to count them.
+    src:
+      id: 10.1038/s41586-019-1564-x
+      retrieved: 2026-11-24
+      quote: >
+        Here we report a direct communication channel between neurons and glioma
+        cells in different disease models and human tumours: functional bona fide
+        chemical synapses between presynaptic neurons and postsynaptic glioma
+        cells.
   - date: 2021
     axis: measurement
     from: glioblastoma defined by histology
@@ -335,6 +365,28 @@ witness:
     ineffective against it despite the tumour being antigenic, and whether the
     infiltrating cells that cause recurrence are biologically the same as the ones
     in the mass that gets removed.
+    **AND THERE IS NOW A FOURTH AXIS OF MECHANISM THAT IS NOT MOLECULAR AND NOT
+    ANATOMICAL, AND IT LANDS ON THAT LAST QUESTION.** Neurons form **functional
+    chemical synapses onto glioma cells** — AMPA-receptor-mediated, with typical
+    synaptic ultrastructure, reported independently by two groups in 2019. The
+    tumour is not merely sitting in the brain; it is **wired into the circuit it
+    is destroying**, and depolarising it by optogenetics in vivo promotes
+    proliferation. Neuronal activity also drives growth paracrinely through
+    secreted neuroligin-3, which acts via PI3K-mTOR and whose expression in human
+    high-grade glioma **negatively correlates with overall survival**.
+    **The synapses sit on tumour microtubes, and that is why this is a mechanism
+    paragraph rather than a curiosity.** Astrocytoma cells extend ultra-long
+    membrane protrusions, interconnect through them into a gap-junction-coupled
+    network, use them as the route for invasion — and the cells that are
+    *connected* to that network survive radiotherapy while the unconnected ones
+    do not. **So the register's own open question has a candidate answer: the
+    infiltrating cells may differ from the resected mass precisely by being
+    networked**, which would make the diffuse population radioresistant by
+    construction rather than by selection.
+    **And the loop closes on the patient.** Glioma raises the excitability of the
+    brain it infiltrates — demonstrated by intraoperative electrocorticography in
+    humans — and that excitability feeds the activity-driven growth. The seizures
+    this disease causes may be part of what makes it grow.
   contested: >
     **TWO DISPUTES, AND ONE OF THEM IS ABOUT WHETHER A TREATMENT IN ROUTINE USE
     WORKS.**
@@ -439,6 +491,33 @@ holes:
     every scalar is `recall` or `reasoning`. Both burden values and both survival
     values are `sourceable`.
 
+  - >
+    **UNTIL TODAY THIS REGISTER HELD NERVES IN CANCER ONLY AS DAMAGE DONE BY
+    TREATMENT.** `prostate-cancer` prices the cavernous nerves, `head-neck-cancer`
+    the facial nerve, `breast-cancer` taxane neuropathy, and `dipg` lists cranial
+    nerve palsies as symptoms. **The word `perineural` appears in no record at
+    all** — including `pancreatic-cancer`, where perineural invasion is close to
+    universal. This record is the first to hold a nerve as part of the disease
+    rather than as collateral, and the asymmetry across the other seven is a
+    coverage gap of the same kind dentistry was.
+  - >
+    **THE NEURAL AXIS MAY NOT GENERALISE AND GLIOMA MAY BE THE EASY CASE.** The
+    synapse result was settled by optogenetics in a genetically tractable model
+    of an electrically active organ with a measurable readout. **No equivalent
+    exists for pancreas or stomach**, where the evidence is denervation in mice
+    and confounded human observation. If the neural dependence of cancer turns
+    out to be a property of tumours arising in the brain — made of cells whose
+    normal job is to listen to neurons — then this record is special rather than
+    first, and `FND-O-0025` should be read with that in front of it.
+  - >
+    **AND IT COMPLICATES `regeneration-rate` (FND-O-0023) IN A DIRECTION THAT
+    OBSTACLE DID NOT ANTICIPATE.** That record prices nerve injury as the
+    irreducible toll of cancer operations that worked, and argues that repairable
+    nerves would make those operations better. **If nerves feed tumours, a spared
+    nerve may be a spared input**, and the surgical calculus acquires a second
+    term with the opposite sign. Speculative, raised here rather than there
+    because this is the record with the mechanism, and flagged because the
+    obstacle was written four days ago without it.
 blockers:
   - kind: knowledge
     obstacles: [cell-targeting]
@@ -468,6 +547,36 @@ blockers:
       `scale: null`.
     who_could: [academic, sponsor, philanthropy, manufacturer]
     scale: null
+    standing: documented
+    src: recall
+
+  - kind: candidate-untested
+    obstacles: []
+    blocks: a licensed drug aimed at a demonstrated mechanism, and almost no evidence it helps
+    what: >
+      **THE NEURAL AXIS HANDED THIS DISEASE SOMETHING IT HAS NEVER HAD: AN
+      APPROVED DRUG THAT HITS A MECHANISM DEMONSTRATED IN VIVO.** Perampanel is a
+      licensed AMPA-receptor antagonist, taken daily by people with epilepsy for
+      years, and it slowed glioma growth in both of the 2019 models. A disease
+      whose pharmacology is dominated by one alkylating agent from 1999 was
+      offered a second mechanism off the shelf.
+      **AND THE HUMAN EVIDENCE IS THIN AND THE FIRST MECHANISTIC READOUT WAS
+      NEGATIVE.** `SENIPERA` is a phase 0/1 window-of-opportunity trial in newly
+      diagnosed glioblastoma, 27 to 36 patients, running to 2028. `PerSurge`
+      (NOA-30) is a phase II perioperative trial in progressive disease whose own
+      protocol states that *"it is not yet known if perampanel shows comparable
+      effects through inhibition of the neuron-glioma synapses in the human
+      disease."* And a pilot trial against standard levetiracetam **found no
+      clinically meaningful effect on peritumoral hyperexcitability** — the one
+      human measurement of the proposed mechanism, and it did not move.
+      **Recorded as `candidate-untested` rather than `knowledge` deliberately.**
+      The gap is not understanding; it is that the trials are small, early,
+      mostly seizure-focused, and funded as antiepileptic studies rather than as
+      oncology. **This is the register's usual complaint with the usual cause
+      removed** — there is no patent to win, which is why it is cheap to try and
+      why nobody large is trying it.
+    who_could: [academic, sponsor, philanthropy, nonprofit, regulator]
+    scale: 2.0e8
     standing: documented
     src: recall
 

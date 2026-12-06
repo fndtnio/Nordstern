@@ -1,0 +1,562 @@
+slug: anti-nmda-receptor-encephalitis
+id: FND-D-0159
+name: anti-NMDA receptor encephalitis
+also: [anti-NMDAR encephalitis, NMDA receptor antibody encephalitis, autoimmune encephalitis, Dalmau syndrome]
+common: the psychosis with a blood test
+mondo: MONDO:0021081
+kind: disease
+residual: false
+contested: false
+
+# THE FIRST OF THREE RECORDS OPENING A MENTAL-HEALTH BUCKET ON A DELIBERATE
+# RULE: start where a mechanical cause is proven. This record exists because
+# that rule has a sharpest case, and it is this one.
+#
+# A person in their early twenties becomes psychotic. Delusions, agitation,
+# disordered speech, catatonia. Then seizures, a movement disorder of the face
+# and limbs, autonomic instability, and months on a ventilator. **Before 2007
+# this was acute schizophrenia, or encephalitis lethargica, or nothing with a
+# name**, and the patient was institutionalised or died.
+#
+# In 2007 Dalmau and colleagues found the cause: antibodies against the NMDA
+# receptor, in eleven of twelve cases arising from an ovarian teratoma. Three
+# years later the antibodies were shown to work by stripping the receptor off
+# the synapse, reversibly, in proportion to their titre. Remove the tumour,
+# remove the antibodies, and the person comes back.
+#
+# WHAT THAT MAKES IT, IN THIS REGISTER'S TERMS:
+#   • the only record presenting as psychosis with `diagnostic: objective` —
+#     every other one (schizophrenia, bipolar, depression) is `clinical`
+#   • `mechanism: established`, which none of the others reach
+#   • `intervention: curative`, which none of the others reach
+#
+# AND THE UNCOMFORTABLE COROLLARY, which belongs in the record and not in a
+# footnote. The psychiatric wards of 1990 contained people with this disease.
+# They are in nobody's denominator. `syphilis` carries the older version of the
+# same fact — general paresis of the insane filled a third of asylum beds until
+# penicillin emptied them — and this is that event happening again, in living
+# memory, with a pathogenesis instead of a pathogen. **"Mental illness" is
+# partly a statement about what has not been found yet**, and a register that
+# rates mechanism is the right instrument to say so.
+
+burden:
+  prevalence:
+    value: 5.0e4
+    units: >
+      people alive who have had it, a rough order of magnitude and the weakest
+      figure in this record. Incidence is on the order of one to two per
+      million per year where anyone is testing, and **the denominator is a
+      function of who sends the assay**, which is the record's own blocker
+    src: reasoning
+  deaths:
+    value: 8.0e2
+    units: >
+      deaths/year, reasoning from a case fatality of roughly one in twenty
+      among recognised and treated cases. **It does not count the unrecognised,
+      who are the majority and who are not certified as this**
+    src: reasoning
+  note: >
+    **THE BURDEN IS SMALL AND THE RECORD IS NOT HERE FOR THE BURDEN.** A few
+    thousand recognised cases a year against hundreds of millions with
+    depression. What it carries instead is a demonstration: that a disease can
+    move from `psychiatric` to `curable` in five years, and that the thing
+    which moved it was finding the mechanism.
+    It is also not as rare as the figures suggest. In the California
+    Encephalitis Project, among patients aged thirty or under, **anti-NMDAR
+    encephalitis was identified more than four times as often as HSV-1, West
+    Nile virus or VZV**, and was the leading entity found — in a cohort
+    assembled to look for viruses. Two thirds of those cases were in people
+    eighteen or younger. The register tags `burden-unknown` here for a reason
+    that is the opposite of the usual one: not a neglected disease nobody
+    counts, but a disease whose count is bounded by clinical suspicion in
+    wealthy systems.
+
+axes:
+  mechanism: established
+  intervention: curative
+  prevention: none
+  ongoing: low
+  efficacy:
+    value: 0.79
+    units: >
+      fraction-of-patients reaching a good outcome (modified Rankin 0-2) within
+      24 months of first-line or second-line immunotherapy and tumour removal.
+      **Read `holes` before reading this number** — mRS 0-2 is a scale about
+      walking, applied to a disease that takes cognition
+    src:
+      id: 10.1016/s1474-4422(12)70310-1
+      retrieved: 2026-11-11
+      quote: >
+        We enrolled 577 patients (median age 21 years, range 8 months to 85
+        years), 211 of whom were children (<18 years). Treatment effects and
+        outcome were assessable in 501 (median follow-up 24 months, range
+        4-186): 472 (94%) underwent first-line immunotherapy or tumour removal,
+        resulting in improvement within 4 weeks in 251 (53%). [...] During the
+        first 24 months, 394 of 501 patients achieved a good outcome
+  access:
+    value: 0.20
+    units: >
+      fraction-of-patients. The floor is high and has four separate parts: a
+      clinician who thinks of it, a CSF anti-GluN1 assay, months of intensive
+      care with ventilation, and immunotherapy up to rituximab. **Missing any
+      one of them is the same as missing all of them**
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: partial
+  witness: >
+    **`diagnostic: objective`, and this record is in the register largely
+    because of that word.** An IgG antibody against the GluN1 subunit of the
+    NMDA receptor, in cerebrospinal fluid, settles it. CSF outperforms serum
+    and a serum-only test misses cases, which matters because the lumbar
+    puncture is the step most often skipped in a patient whose presenting
+    problem looks psychiatric.
+    **Set that beside the rest of the bucket.** `schizophrenia`, `bipolar` and
+    `depression` are all `clinical` — a syndrome recognised by a trained person
+    against a committee's checklist, with no test that confirms or excludes.
+    That is not a criticism of psychiatry; it is a statement about which
+    diseases have had their mechanism found. This record is what the column
+    looks like on the other side of that event.
+    **`prognostic: partial`.** Delay to immunotherapy, need for intensive care,
+    and failure to improve in the first four weeks all carry real information
+    about outcome, and none of them tells an individual family what the next
+    two years hold. Recovery characteristically unwinds in reverse order —
+    autonomic function, then movement, then seizures, then, slowest and least
+    completely, cognition and behaviour.
+    **`predictive: partial`, and the half that works is worth stating.** When
+    first-line treatment fails, second-line immunotherapy helps: the cohort
+    found an odds ratio of **2.69 (95% CI 1.24-5.80, p=0.012)** for a good
+    outcome in those who received it against those who did not. What nothing
+    predicts is who will fail first-line in the first place, so the selection
+    is made by waiting — which spends the very thing the `window` says is
+    scarce.
+
+strata:
+  - name: tumour-associated (teratoma found and removed)
+    fraction:
+      value: 0.40
+      units: fraction-of-patients
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.85
+      units: fraction-of-stratum (good outcome at 24 months)
+      src: reasoning
+    toll: major
+    what: >
+      **The cleanest causal story in the register: the antigen has an address,
+      and you can cut it out.** An ovarian teratoma containing nervous tissue
+      that expresses NMDA receptors; the immune response raised against the
+      tumour's neurons attacks the patient's own. Removing it removes the
+      source, and outcomes are better for it — which is itself evidence the
+      mechanism is right.
+      The fraction varies sharply with age and sex: highest in women between
+      eighteen and forty-five, low in children and in men, where a tumour is
+      usually not found at all.
+
+  - name: non-tumour
+    fraction:
+      value: 0.60
+      units: fraction-of-patients
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.75
+      units: fraction-of-stratum (good outcome at 24 months)
+      src: reasoning
+    toll: minor
+    what: >
+      The majority, and **the stratum where the mechanism runs out.** The
+      antibody is the same, the disease is the same, and what provoked the
+      antibody is unknown. Herpes simplex encephalitis is a documented trigger
+      in a minority — a viral encephalitis followed weeks later by an
+      autoimmune one, which is a remarkable fact in its own right — and the
+      rest has no account.
+      No tumour means no source to remove, so treatment is immunotherapy alone
+      and relapse is commoner.
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **The treatment is not where most of the toll is; the illness's own
+    intensive care is.** A typical course is weeks to months of ventilation for
+    central hypoventilation, status epilepticus, autonomic instability with
+    asystolic pauses, and a movement disorder that does not stop. What that
+    leaves — critical illness neuropathy and myopathy, profound deconditioning,
+    the cognitive cost of prolonged sedation — is permanent in a share of
+    survivors and is attributable to the disease by way of its treatment.
+    From the treatment proper: **salpingo-oophorectomy in the tumour-associated
+    stratum**, in a patient whose median age is twenty-one, with the fertility
+    question that follows. Rituximab and cyclophosphamide carry infection risk;
+    cyclophosphamide carries gonadotoxicity and a long-run malignancy risk, in
+    the same young population.
+  incidence:
+    value: 0.35
+    units: >
+      fraction-of-treated left with something permanent from the course or the
+      therapy — deconditioning and neuropathy, an ovary, or an immunosuppressive
+      complication
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **"GOOD OUTCOME" IN THIS DISEASE MEANS mRS 0-2, AND mRS 2 IS "UNABLE TO
+    CARRY OUT ALL PREVIOUS ACTIVITIES".** The headline figure of four in five
+    is real and it is measured on a scale built for stroke, which asks whether
+    you can walk and dress yourself. This disease does not take walking. It
+    takes executive function, working memory, attention, and — in a way
+    families describe far more often than papers do — the person's character.
+    What persists: impaired memory and executive function, fatigue,
+    disinhibition and impulsivity, sleep disturbance, and epilepsy in a
+    minority. Recovery runs for one to two years and frequently stops short.
+    Relapse occurs in roughly one in eight.
+    **And the residue is a function of delay**, which makes this record's
+    `window` and `residue` the same fact seen twice. A person treated in week
+    two and a person treated in month five have the same disease, the same
+    antibody and the same drugs, and do not get the same life back.
+  incidence:
+    value: 0.45
+    units: >
+      fraction-of-cured with a persisting cognitive or behavioural deficit.
+      **Soft, and almost certainly an underestimate**, because the measured
+      endpoint does not ask the question
+    src: reasoning
+
+window:
+  what: >
+    **THE WINDOW IS CLOSED BY A DIAGNOSIS, NOT BY BIOLOGY.** The receptor loss
+    is reversible — that is the single most important experimental fact about
+    this disease — and what makes it irreversible in a patient is months of it.
+    Time to immunotherapy is the strongest modifiable predictor of outcome
+    there is here.
+    What spends the time is where the patient is standing. The presentation is
+    psychiatric first: psychosis, agitation, catatonia, in a young person with
+    no history. The default pathway admits them to a psychiatric ward, where
+    the test is not available and the diagnosis is not on the list, and the
+    neurological features that would prompt it — the dyskinesias, the seizures,
+    the hypoventilation — arrive after the admission.
+    **So the window for this record is not a treatment window. It is the time
+    it takes for somebody to think of a lumbar puncture.**
+  closes_on: weeks to months of untreated antibody exposure; the move to a psychiatric rather than a neurological pathway
+  caught_in_time:
+    value: 0.35
+    units: >
+      fraction-of-patients reaching immunotherapy early enough to matter.
+      Reasoning, and it describes only the recognised; the unrecognised are not
+      late, they are absent
+    src: reasoning
+
+moved:
+  - date: 2005
+    axis: mechanism
+    from: none
+    to: correlates
+    why: >
+      **THE SYNDROME WAS DESCRIBED BEFORE THE ANTIGEN WAS FOUND, AND THE FIRST
+      ANSWER WAS WRONG.** Four young women with acute psychiatric symptoms,
+      seizures, memory loss, reduced consciousness and central hypoventilation,
+      all with ovarian teratoma; three recovered on tumour removal or
+      immunosuppression and one died. Their antibodies labelled the surface of
+      live hippocampal neurons — the key observation, because an antigen a live
+      cell exposes is an antigen an antibody can act on.
+      The protein they isolated was **EFA6A**, and that identification did not
+      survive. Two years later the same group named the real target. The
+      register records the wrong answer because a mechanism that was corrected
+      by its own authors is stronger evidence than one that never was.
+    src:
+      id: 10.1002/ana.20614
+      retrieved: 2026-11-11
+      quote: >
+        We report four young women who developed acute psychiatric symptoms,
+        seizures, memory deficits, decreased level of consciousness, and
+        central hypoventilation associated with ovarian teratoma (OT) and
+        cerebrospinal fluid (CSF) inflammatory abnormalities. [...] Recognition
+        of this disorder is important because despite the severity of the
+        symptoms, patients usually recover.
+
+  - date: 2007
+    axis: mechanism
+    from: correlates
+    to: partial
+    why: >
+      **THE TARGET IS THE NMDA RECEPTOR.** Twelve women aged 14 to 44 with
+      psychiatric symptoms, amnesia, seizures, dyskinesias, autonomic
+      dysfunction and depressed consciousness, most needing ventilation. All
+      had antibodies reacting with NMDA receptor subunits; eleven had an
+      ovarian teratoma and one a mediastinal one; **every tumour examined
+      contained nervous tissue expressing the receptor and reacting with the
+      patient's own antibodies**, which is the causal loop closing in a single
+      paper. Eight of nine improved or fully recovered on tumour resection and
+      immunotherapy.
+      A detail this register should keep: the paper names **NR2B and NR2A** as
+      the subunits. The field subsequently established that the pathogenic
+      antibody is against **GluN1 (NR1)**. The original identification was
+      partly wrong and was corrected, which is what `established` is supposed
+      to mean two entries later.
+    src:
+      id: 10.1002/ana.21050
+      retrieved: 2026-11-11
+      quote: >
+        Twelve women (14-44 years) developed prominent psychiatric symptoms,
+        amnesia, seizures, frequent dyskinesias, autonomic dysfunction, and
+        decreased level of consciousness often requiring ventilatory support.
+        All had serum/cerebrospinal fluid antibodies that predominantly
+        immunolabeled the neuropil of hippocampus/forebrain [...] Eleven
+        patients had teratoma of the ovary (six mature) and one a mature
+        teratoma in the mediastinum
+
+  - date: 2010
+    axis: mechanism
+    from: partial
+    to: established
+    why: >
+      **THE RATING TURNS HERE, AND IT TURNS ON A MECHANISM RATHER THAN AN
+      ASSOCIATION.** Patients' antibodies cause a *selective and reversible*
+      fall in NMDA receptor surface density that **correlates with the
+      patient's antibody titre**. The mechanism is capping and internalisation:
+      Fab fragments alone do nothing, and cross-linking them restores the
+      effect — so the antibody works by bringing two receptors together, which
+      is a specific claim that could have failed and did not. Synaptic
+      NMDA-mediated currents fall; AMPA currents, other glutamate receptors,
+      synapse number, spines and cell survival are untouched. Rats infused with
+      patient antibody show the same hippocampal receptor loss as autopsied
+      patients.
+      **Reversible, dose-dependent, specific, reproduced in vitro and in vivo,
+      and matching what the autopsy shows** — that is a chain from cause to
+      phenotype that survived a refutation attempt, which is this register's
+      bar and not a lower one. It also explains why the illness resembles
+      ketamine and phencyclidine so closely: those block the same receptor
+      pharmacologically.
+    src:
+      id: 10.1523/jneurosci.0167-10.2010
+      retrieved: 2026-11-11
+      quote: >
+        we demonstrate that patients' NMDAR antibodies cause a selective and
+        reversible decrease in NMDAR surface density and synaptic localization
+        that correlates with patients' antibody titers. The mechanism of this
+        decrease is selective antibody-mediated capping and internalization of
+        surface NMDARs, as Fab fragments prepared from patients' antibodies did
+        not decrease surface receptor density, but subsequent cross-linking
+        with anti-Fab antibodies recapitulated the decrease
+
+  - date: 2013
+    axis: efficacy
+    from: 0.70
+    to: 0.79
+    why: >
+      **577 patients, and the finding that changed practice was about
+      sequence, not about a new drug.** First-line immunotherapy or tumour
+      removal was given to 94% and produced improvement within four weeks in
+      only 53%. Of the 221 who did not improve, the 125 who went on to
+      second-line immunotherapy — rituximab, cyclophosphamide — did better than
+      those who did not, odds ratio 2.69 (1.24-5.80, p=0.012). 394 of 501
+      reached a good outcome within 24 months.
+      Filed `iteration`: nothing was invented. Existing agents were escalated
+      earlier, in an order a cohort study worked out.
+    src:
+      id: 10.1016/s1474-4422(12)70310-1
+      retrieved: 2026-11-11
+      quote: >
+        Of 221 patients who did not improve with first-line treatment, 125
+        (57%) received second-line immunotherapy that resulted in a better
+        outcome (mRS 0-2) than those who did not (odds ratio [OR] 2·69, CI
+        1·24-5·80; p=0·012).
+
+witness:
+  mechanism: >
+    **`established`, and it is the only record in the psychiatric neighbourhood
+    that reaches it.** The chain, with what holds each link:
+    An antibody is raised — in 40% against an ovarian teratoma containing
+    NMDA-receptor-expressing nervous tissue, in a minority after herpes simplex
+    encephalitis, in the rest for reasons unknown. The antibody is IgG against
+    the **GluN1 subunit** of the NMDA receptor. It binds the receptor on the
+    surface of a living neuron, cross-links it, and the neuron internalises it:
+    surface density falls in proportion to titre, synaptic NMDA currents fall,
+    and nothing else about the synapse changes. NMDA receptor hypofunction
+    produces psychosis, cognitive disorganisation, movement disorder and
+    autonomic instability — which is not an inference, because **ketamine and
+    phencyclidine do the same thing pharmacologically in healthy people and
+    produce a recognisable version of the same picture.** Remove the antibody
+    and the receptors come back.
+    **The deliberate test this register applies is whether the chain would
+    survive a refutation attempt**, and the 2010 experiments are refutation
+    attempts that failed: Fab fragments should do nothing if cross-linking is
+    the mechanism, and they did nothing; AMPA currents should be untouched if
+    the antibody is specific, and they were untouched; infused rats should show
+    what autopsied patients show, and they did.
+    **WHAT IS NOT ESTABLISHED, stated plainly because it is 60% of patients.**
+    In the non-tumour stratum nobody knows what starts it. And nothing explains
+    the *time course* — receptors return within days once antibody is removed
+    in a dish, and patients take a year or more and often do not fully return.
+    Something other than receptor density is being lost, and the mechanism does
+    not name it.
+  intervention: >
+    **`curative`, and earned on the schema's own terms: a finite intervention
+    ends the disease.** Remove the tumour where there is one; give steroids,
+    intravenous immunoglobulin and plasma exchange; escalate to rituximab or
+    cyclophosphamide if four weeks pass without improvement. The antibody
+    falls, the receptors return, the person comes back. There is no maintenance
+    drug for most patients and no lifelong therapy, which is why `ongoing` is
+    `low` rather than `high` — what continues is relapse surveillance and, in
+    the tumour-negative, imaging for an occult teratoma.
+    **The word "curative" is doing honest work and is not doing all the work
+    a reader will hear in it.** It means the disease ends. It does not mean the
+    patient is restored — see `residue`, and read it against the `window`,
+    because the difference between those two sentences is measured in weeks of
+    delay.
+  contested: >
+    Not contested, and the absence is the point. Nobody argues about whether
+    this entity exists, where its boundary falls, or whether the people who
+    have it are ill — because there is an antibody test. `schizophrenia` and
+    `sarcopenia` are both `contested: true` in this register and both disputes
+    are, at root, about a boundary drawn by a committee on a continuum. **A
+    mechanism is what ends that kind of argument**, and this record is the
+    control case showing it.
+
+holes:
+  - >
+    **THE RECORD HAS NO `survival` BLOCK AND THAT IS A DELIBERATE REFUSAL.**
+    Mortality here is roughly one in twenty and is not the question; what this
+    disease takes is cognition and character. The register's one comparable
+    axis measures whether you are alive at a horizon, so it is silent about the
+    outcome that matters, and a `survival` block would have made the record
+    look better than it is. This is #216's neighbourhood from a new direction:
+    not *cure versus delay*, but **alive, cured, and not who they were.**
+  - >
+    **THE PRIMARY ENDPOINT IS A WALKING SCALE.** `efficacy: 0.79` is mRS 0-2 at
+    24 months, and the modified Rankin Scale was built for stroke: it grades
+    physical dependence. mRS 2 is "unable to carry out all previous activities,
+    able to look after own affairs without assistance" — which is compatible
+    with having lost the executive function, the memory and the personality
+    that the illness actually attacked. **The number is honestly transcribed
+    and it is measuring the wrong thing**, and the register has no way to say
+    that about a sourced value. See the `tooling` blocker.
+  - >
+    **The burden figures are the weakest in the record and the direction of
+    error is known.** The count is bounded by who sends a CSF assay, which is
+    bounded by who has heard of it. The California Encephalitis Project found
+    it more than four times commoner than HSV-1 in people under thirty *while
+    looking for viruses*. `burden-unknown` is tagged for a case that inverts
+    its usual one: a disease under-counted inside wealthy health systems rather
+    than outside them.
+  - >
+    **The people who had this before 2007 are in no denominator anywhere.**
+    They were diagnosed with schizophrenia, catatonia, encephalitis lethargica
+    or drug-induced psychosis, and the ones who survived are in long-stay care
+    with a psychiatric label. Nothing in this register can hold *"the
+    historical misattribution of a now-mechanistic disease to a syndromic
+    one"*, and it is the fact this record most wants to state. gaps.md #256.
+  - >
+    **Why recovery is slow is unexplained, and it is the most clinically
+    valuable open question here.** Receptor internalisation reverses in days
+    once antibody is withdrawn in culture. Patients take one to two years and
+    frequently plateau short of baseline. Either something else is being
+    damaged, or the antibody persists in a compartment the serum does not
+    report, or the synapse does not rebuild the way the receptor does. Nobody
+    knows, and the answer would change how long immunotherapy is continued.
+
+blockers:
+  - kind: diagnosis
+    blocks: everything — immunotherapy is curative and arrives late or not at all
+    what: >
+      **THE TEST EXISTS, COSTS LITTLE, AND IS NOT SENT, BECAUSE THE PATIENT IS
+      IN THE WRONG BUILDING.** The presentation is psychiatric for days to
+      weeks before it is neurological, and a young person with new psychosis is
+      admitted to a psychiatric unit, where CSF is not routinely obtained and
+      this is not on the differential. The neurological features that would
+      trigger the test — orofacial dyskinesias, seizures, hypoventilation —
+      arrive after that decision has been made.
+      **This is the register's clearest case of a `diagnosis` blocker being a
+      problem of which SPECIALTY sees the patient first**, rather than of a test
+      being unavailable or expensive. `documented` on the frequency: in the
+      California Encephalitis Project it was identified more than four times as
+      often as HSV-1, WNV or VZV in those aged thirty or under, and was the
+      leading entity in the cohort.
+    who_could: [health-system, academic, patient-org]
+    scale: 1e8
+    standing: documented
+    src:
+      id: 10.1093/cid/cir1038
+      retrieved: 2026-11-11
+      quote: >
+        Anti-NMDAR encephalitis was identified >4 times as frequently as HSV-1,
+        WNV, or VZV and was the leading entity identified in our cohort. We
+        found that 65% of anti-NMDAR encephalitis occurred in patients aged ≤18
+        years.
+    obstacles: [burden-unknown]
+
+  - kind: knowledge
+    blocks: prevention, and treatment of the 60% with no tumour
+    what: >
+      **Nothing explains what starts it in most patients.** A teratoma accounts
+      for about 40%, herpes simplex encephalitis for a documented minority, and
+      the remainder has no trigger. Without a trigger there is nothing to
+      remove, no population to watch, and no prospect of prevention — which is
+      why `prevention` reads `none` on a disease that is, in 40% of cases,
+      caused by a removable lump.
+      Underneath sits the question this register names `who-progresses`:
+      teratomas are common, NMDA-receptor-expressing nervous tissue in them is
+      common, and this encephalitis is rare.
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src: reasoning
+    obstacles: [who-progresses]
+
+  - kind: knowledge
+    blocks: shortening recovery, and knowing when to stop immunotherapy
+    what: >
+      **Receptors return in days in a dish and patients return over years.**
+      The gap between those two facts is unexplained and it is where the
+      residue lives. It also governs a decision made weekly without evidence:
+      how long to continue immunosuppression in someone who has stopped
+      improving but has not recovered.
+    who_could: [academic]
+    scale: null
+    standing: documented
+    src: reasoning
+
+  - kind: logistics
+    blocks: the whole treatment package outside well-resourced systems
+    what: >
+      Months of intensive care with mechanical ventilation, a CSF cell-based
+      assay, intravenous immunoglobulin or plasma exchange, and rituximab. **A
+      disease whose median patient is twenty-one and who needs an ICU bed for
+      eight weeks is, in most of the world, a death.** The `access` figure is a
+      statement about intensive care capacity more than about drugs.
+      `alleged` because the register has not counted assay availability or ICU
+      capacity against incidence by country.
+    who_could: [health-system, government, nonprofit, manufacturer]
+    scale: 1e9
+    standing: alleged
+    src: reasoning
+
+  - kind: tooling
+    blocks: knowing whether treatment worked
+    what: >
+      **The field's primary outcome measure cannot see the disease's main
+      harm.** The modified Rankin Scale grades physical dependence after
+      stroke; this illness takes executive function, memory, attention and
+      personality, and a patient who walks out of hospital unable to hold a
+      job or recognise their former self scores mRS 2 and is counted as a good
+      outcome.
+      Cognitive and behavioural instruments exist and are not the registry
+      endpoint, so the published recovery figures — including this record's
+      `efficacy` — are systematically optimistic by an amount nobody has
+      measured.
+      `alleged`, because the register has not surveyed which endpoints current
+      trials use.
+    who_could: [academic, patient-org, sponsor]
+    scale: 1e7
+    standing: alleged
+    src: reasoning
+
+assertion:
+  id: FND-A-0160
+  rated: 2026-11-11
+  by: [claude, jeremy]

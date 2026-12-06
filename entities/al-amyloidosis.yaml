@@ -1,0 +1,608 @@
+slug: al-amyloidosis
+id: FND-D-0163
+name: AL amyloidosis
+also: [light chain amyloidosis, immunoglobulin light-chain amyloidosis, primary systemic amyloidosis, primary amyloidosis, AL]
+kind: disease
+mondo: MONDO:0019438
+residual: false
+contested: false
+
+# WHY THIS RECORD AND WHY IT IS AL AND NOT "AMYLOIDOSIS".
+#
+# **"Amyloidosis" is one word for a family of diseases that share a physical
+# process and nothing else.** What they share is that a soluble protein misfolds
+# and deposits as insoluble fibrils in tissue. WHICH protein decides everything
+# else: AL is a plasma-cell neoplasm treated as a blood cancer; ATTR is a
+# transport protein treated with stabilisers and silencers; AA is a consequence
+# of chronic inflammation treated by treating the inflammation. A single
+# `amyloidosis` record would have to average `intervention` across a cancer and
+# a cardiomyopathy, and the result would be true of nobody.
+#
+# So this record is **systemic AL only**, and the family is deliberately split:
+# `attr-cardiomyopathy` is already queued (records-queue.md, 2026-11-09) and is a
+# separate entity. Localized AL — amyloid confined to one site, which does not
+# threaten organs and is managed locally — is OUT of scope here and is a
+# different disease wearing a near-identical name.
+#
+# **THE MONDO CHOICE IS A JUDGEMENT CALL AND IS FLAGGED.** MONDO:0019438 is an
+# exact label match for `AL amyloidosis` (auto tier) but is the PARENT term and
+# includes the localized form this record excludes. MONDO:0017816 `primary
+# systemic amyloidosis` is the narrower term and matches the scope above. The
+# wider term is written here because the record's name matches it exactly, and
+# the narrower one is the better claim about scope. See `holes`.
+#
+# Written 2026-11-15, prompted by someone newly diagnosed describing it as a
+# misfolding protein stored in organ tissues, with the kidney, the heart and
+# possibly the liver named as what would fail. **That combination is AL's and not
+# ATTR's** — which is the whole reason the family is split here — and the
+# register had nothing to say: no amyloidosis record of any kind among 162, and
+# the one queued entity was for the other disease.
+
+burden:
+  prevalence:
+    value: 1.2e4
+    units: >
+      people — **adults living with AL amyloidosis in the United States alone**,
+      not a world figure. US prevalence rose from 15.5 per million in 2007 to
+      40.5 per million in 2015 at **stable incidence**, which is survival
+      improving and ascertainment improving rather than more disease. There is
+      no global figure because there is no global network of population-based
+      registries for it
+    src:
+      id: 10.1182/bloodadvances.2018016402
+      retrieved: 2026-11-15
+      quote: >
+        The prevalence of AL amyloidosis increased significantly between 2007
+        and 2015, from 15.5 cases per million in 2007 to 40.5 in 2015, an annual
+        percentage change (APC) of 12% (P < .001). The incidence ranged from 9.7
+        to 14.0 cases per million person-years... extrapolating from our data,
+        there are at least 12 000 adults in the United States living with AL
+        amyloidosis, and the number seems likely to rise.
+  incidence:
+    value: 10
+    units: >
+      people per million per year — roughly 10 per million/year in Europe and
+      North America, which makes AL the commonest systemic amyloidosis and still
+      a rare disease
+    src:
+      id: 10.1016/j.blre.2023.101040
+      retrieved: 2026-11-15
+      quote: >
+        Among them, light chain (AL) amyloidosis is the most common, affecting
+        roughly 10 people per million/year.
+  note: >
+    **THE BURDEN FIGURES ARE HIGH-INCOME FIGURES AND THE REGISTER SHOULD SAY SO
+    PLAINLY.** Both numbers above come from the United States and Western
+    Europe. AL requires a free-light-chain assay to suspect, a biopsy to confirm
+    and mass spectrometry to type; where those do not exist the disease is not
+    rare, it is **invisible**, and dies as heart failure, nephrotic syndrome or
+    "cachexia of unknown cause". There is no estimate of that and the register
+    has no field that would hold one.
+    `deaths` is deliberately absent rather than guessed. Incidence is roughly
+    known, median survival is roughly known, and multiplying them would produce
+    a confident annual mortality from two approximations — the same refusal as
+    gaps.md #221.
+
+survival:
+  horizon: 5 years from diagnosis
+  untreated:
+    value: 0.05
+    units: >
+      fraction alive. **Reconstructed and marked.** There is no untreated
+      cohort and there never will be — this disease has always been given
+      something. The proxy is the pre-modern-therapy era with cardiac
+      involvement, where median survival ran **6 to 8 months** from diagnosis;
+      a five-year fraction is inferred from that and is the softest number in
+      the record
+    src: reasoning
+  treated:
+    value: 0.55
+    units: >
+      fraction alive. Inferred from a median overall survival of **6.8 years**
+      in 4,396 patients treated 2010-2024 at a referral centre, and 6.3 years
+      in 1,047 selected transplant recipients. **Both are referral-centre
+      cohorts and both are survivorship-biased**: a patient has to live long
+      enough to be referred
+    src: reasoning
+  witness: >
+    **THE GAIN IS LARGE AND IT IS ALMOST ENTIRELY ANTI-PLASMA-CELL THERAPY
+    BORROWED FROM MYELOMA.** Nothing in this disease's history was designed for
+    it. Melphalan, then high-dose melphalan with stem-cell rescue, then
+    bortezomib, then daratumumab — every one arrived as a myeloma drug and was
+    turned on the clone that makes the light chain.
+    **AND THE HEADLINE NUMBER CONCEALS THE ONLY THING THAT MATTERS, WHICH IS
+    WHEN YOU WERE FOUND.** Median survival in cardiac AL was 22.9 months in one
+    2,533-patient cardiac-amyloid cohort, against 47.2 months for wild-type ATTR
+    in the same study — AL is the *fast* amyloidosis. Advanced cardiac
+    involvement at diagnosis is the dominant predictor, and about a quarter of
+    patients arrive with it.
+    **The cruellest fact in this record is that treatment works just as well in
+    those patients and they die anyway.** Multiple daratumumab-era cohorts
+    report that haematologic response rates in Mayo stage IIIb are *comparable*
+    to earlier-stage disease, and that stage IIIb survival is still far shorter.
+    The clone is suppressed on schedule; the heart was already full of amyloid.
+    That is `residue`, not `efficacy`, and it is why this record's highest-value
+    blocker is `diagnosis`.
+
+axes:
+  mechanism: established
+  intervention: disease-modifying
+  prevention: none
+  ongoing: moderate
+  efficacy:
+    value: 0.50
+    units: >
+      fraction-of-patients reaching a deep haematologic response (≥VGPR or
+      complete response) **with an organ response**, and surviving the first
+      year to have it. ANDROMEDA gives the ceiling on the first half —
+      haematologic complete response **53.3% with daratumumab against 18.1%
+      without** — and organ responses at six months were lower than that: 41.5%
+      cardiac, 53.0% renal. **Not a survival figure and not comparable to one**
+    src: reasoning
+  access:
+    value: 0.25
+    units: >
+      fraction-of-patients. Three gates in series, and all three are needed:
+      somebody has to **suspect** it, a serum free-light-chain assay plus biopsy
+      with **mass-spectrometry typing** has to be available to confirm and type
+      it, and daratumumab has to be payable. The first gate is the one that
+      fails in rich countries and the second is the one that fails everywhere
+      else
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: good
+  predictive: partial
+  witness: >
+    **THIS RECORD IS THE REGISTER'S CLEANEST SPLIT BETWEEN A GOOD TEST AND A
+    PATIENT NOBODY TESTED.** The diagnosis is as objective as anything in the
+    corpus: Congo red birefringence on a tissue biopsy establishes amyloid, and
+    **mass spectrometry on the deposit names which protein it is**. There is no
+    ambiguity at the end of that pathway.
+    And 59% of patients report a diagnostic delay, 35% of more than a year, with
+    a median of **three providers seen before the diagnosis was made** — and
+    cardiologists and nephrologists, the specialists who see the failing organ,
+    made it in only 16% and 14% of cases. The test is not the problem. **Nobody
+    orders it, because the presentation is fatigue, swelling and
+    breathlessness** and those belong to a hundred commoner things.
+    **`prognostic: good`, and it is one of the best prognostic instruments in the
+    register.** Two blood biomarkers — NT-proBNP and cardiac troponin — plus
+    dFLC stage this disease into groups with survival differing several-fold,
+    and they have done so since Dispenzieri's troponin paper in 2003. The
+    staging is good enough that it is used to *exclude* patients from
+    transplant, which is the strongest form of trust a prognostic test gets.
+    **`predictive: partial` and it is improving.** t(11;14), present in about
+    half of AL, predicts response to venetoclax and in the daratumumab era is
+    associated with delayed deep response; dFLC and cardiac stage predict early
+    mortality. What is not predicted is which regimen suits which patient, and
+    the newest evidence (see `moved` 2026) found a **light-chain isotype**
+    predicting benefit from an anti-fibril antibody in a trial that was
+    otherwise negative — a predictive marker arriving out of a failed trial.
+
+strata:
+  - name: no or early cardiac involvement (Mayo stage I-II)
+    fraction:
+      value: 0.45
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: disease-modifying
+    efficacy:
+      value: 0.70
+      units: fraction-of-stratum (deep haematologic response with organ response)
+      src: reasoning
+    toll: major
+    what: >
+      **The stratum where this disease is nearly a different illness.** Normal
+      or near-normal cardiac biomarkers, usually found through the kidney —
+      proteinuria, nephrotic syndrome — or by somebody being unusually careful
+      about a monoclonal protein. Transplant-eligible, deep responses common,
+      survival measured in many years. This is the stratum the `window` exists
+      to produce more of.
+
+  - name: advanced cardiac involvement (Mayo stage IIIa)
+    fraction:
+      value: 0.30
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: disease-modifying
+    efficacy:
+      value: 0.45
+      units: fraction-of-stratum
+      src: reasoning
+    toll: major
+    what: >
+      Heart failure with a thickened, stiff, low-output ventricle that is not
+      hypertrophied but infiltrated. Treatable clone, damaged heart, and the
+      ordinary heart-failure drug kit works badly here — these patients tolerate
+      beta blockers and ACE inhibitors poorly, so the standard answer to heart
+      failure is partly unavailable.
+
+  - name: very advanced cardiac involvement (Mayo stage IIIb)
+    fraction:
+      value: 0.25
+      units: >
+        fraction-of-diagnoses. **Reasoned from daratumumab-era cohorts**
+        reporting 26% and 32% stage IIIb among newly diagnosed patients; a
+        population-level stage distribution at diagnosis was not located
+      src: reasoning
+    intervention: symptomatic
+    efficacy:
+      value: 0.15
+      units: fraction-of-stratum (alive with organ response at one year)
+      src: reasoning
+    toll: major
+    what: >
+      **THE STRATUM THAT MAKES THE REGISTER'S VERDICT ON THIS DISEASE
+      MALFORMED.** NT-proBNP above 8,500 pg/mL and a heart at the end of what it
+      can do. About one patient in ten dies within six months even on
+      daratumumab-based therapy; in the highest-risk group of a validated score
+      it is **half**. Median overall survival in stage IIIb has improved in the
+      daratumumab era to about 26 months, which is real and is still this.
+      Rated `symptomatic` deliberately: the clone responds, and for these
+      patients that does not alter the course, because the course is now the
+      heart's. **The one intervention that changes it is having been found six
+      months earlier.**
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **The price is borrowed from myeloma along with the drugs.** High-dose
+    melphalan with autologous stem-cell transplant takes fertility, carries a
+    risk of secondary myelodysplasia and leukaemia, and until recently carried
+    substantial early mortality — **day-100 mortality is now 3.0%** in a
+    1,047-patient contemporary series, down from historical figures several times
+    that, and that improvement is mostly better selection rather than a safer
+    procedure.
+    Bortezomib causes peripheral neuropathy, permanent in a minority, in a
+    disease that often already has amyloid neuropathy. Daratumumab causes
+    sustained hypogammaglobulinaemia and infection risk; in ANDROMEDA, pneumonia
+    and cardiac failure were among the commonest grade 3-4 events in the
+    daratumumab arm. Corticosteroids run through every regimen and bring their
+    usual permanent list.
+    **And a real part of the toll is the treatment of the organ rather than the
+    clone**: dialysis, a pacemaker or ICD, in a few centres a heart transplant
+    before chemotherapy that would otherwise be unsurvivable.
+  incidence:
+    value: 0.20
+    units: fraction-of-treated (permanent harm attributable to therapy — neuropathy, infertility, secondary myeloid neoplasm, transplant-related organ injury)
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **THIS FIELD IS THE POINT OF THE RECORD AND THE REASON THE AXES READ BETTER
+    THAN THE DISEASE DOES.** `SCHEMA.md` says it plainly: for any
+    tissue-destroying disease, cure means the destruction stopped, not that it
+    was reversed. AL is the sharpest instance in the corpus, because the
+    treatment acts on the **supply** of the toxic protein and not on the deposit
+    at all. Suppress the clone perfectly and every fibril already laid down in
+    the myocardium, the glomeruli, the gut wall and the nerves is still there.
+    What that leaves: a thickened infiltrated heart that improves slowly and
+    partly; kidneys that in a substantial minority go to dialysis anyway;
+    autonomic and peripheral neuropathy that does not recover; and
+    gastrointestinal involvement that in the worst pattern carries a median
+    survival of 2.4 years against 7.8 for the mildest.
+    **The organ-response data are the measurement of this.** Cardiac response at
+    six months reached 41.5% with daratumumab, against a haematologic complete
+    response of 53.3% — and cardiac response takes a median of **9.4 months** to
+    appear. The clone goes in weeks and the organ answers in a year, if it
+    answers.
+  incidence:
+    value: 0.60
+    units: fraction-of-patients (permanent organ impairment persisting after a deep haematologic response)
+    src: reasoning
+
+window:
+  what: >
+    **THE SAME DISEASE, THE SAME TREATMENT, AND AN ENTIRELY DIFFERENT ANSWER TO
+    "IS IT SOLVED" — AND THE THING THAT MOVES IS A BLOOD TEST NOBODY ORDERED.**
+    Found at Mayo stage I-II, this is a treatable plasma-cell disorder with
+    survival in years to decades. Found at stage IIIb, one patient in ten is
+    dead within six months and the clone's response is beside the point.
+    What closes it is cardiac deposition, which is cumulative and silent until
+    it is not. And the delay is measurable from the patient's side: a median of
+    three providers before diagnosis, 35% waiting more than a year — and a
+    daratumumab-era cohort found **time to treatment of more than 12 months
+    independently associated with poor overall survival**, which is the window
+    stated as a hazard rather than as a complaint.
+  closes_on: cardiac amyloid deposition — rising NT-proBNP and troponin, Mayo stage IIIb
+  caught_in_time:
+    value: 0.45
+    units: >
+      fraction-of-patients (diagnosed at Mayo stage I-II, taken as the stratum
+      in which treatment alters the course). **Reasoned from the strata above,
+      not measured** — see `holes`
+    src: reasoning
+
+moved:
+  - date: 2003
+    axis: prognostic
+    from: partial
+    to: good
+    why: >
+      **TWO CHEAP BLOOD TESTS TURNED OUT TO STAGE THIS DISEASE BETTER THAN ANY
+      AMOUNT OF IMAGING.** Dispenzieri and colleagues measured cardiac troponins
+      in 261 newly diagnosed patients and found median survival of 6-8 months
+      with detectable troponin against 21-22 months without. Combined with
+      NT-proBNP this became the Mayo staging system, which still governs
+      treatment selection and transplant eligibility two decades later.
+      **It is also where this record's `survival.untreated` proxy comes from**,
+      because that cohort predates effective therapy.
+    src:
+      id: 10.1016/s0140-6736(03)13396-x
+      retrieved: 2026-11-15
+      quote: >
+        Median survival for patients with detectable cTnT and cTnI (6 and 8
+        months, respectively), was worse than that for those with undetectable
+        values (22 and 21 months, respectively).
+
+  - date: 2021-01
+    axis: efficacy
+    from: 0.30
+    to: 0.50
+    why: >
+      **THE FIRST RANDOMISED TRIAL TO MOVE THIS DISEASE, AND IT MOVED IT A
+      LOT.** ANDROMEDA randomised 388 newly diagnosed patients to
+      bortezomib-cyclophosphamide-dexamethasone with or without subcutaneous
+      daratumumab. Haematologic complete response **53.3% against 18.1%** —
+      close to a tripling — with major-organ-deterioration-free survival
+      favouring daratumumab (HR 0.58) and higher cardiac and renal response at
+      six months. It became first-line care and is the reason the treated
+      survival figure above is what it is.
+      **No new biology.** An anti-CD38 antibody developed for myeloma, pointed
+      at the clone that makes the light chain.
+    src:
+      id: 10.1056/nejmoa2028631
+      retrieved: 2026-11-15
+      quote: >
+        The percentage of patients who had a hematologic complete response was
+        significantly higher in the daratumumab group than in the control group
+        (53.3% vs. 18.1%) (relative risk ratio, 2.9; 95% confidence interval
+        [CI], 2.1 to 4.1; P<0.001). Survival free from major organ
+        deterioration, hematologic progression, or death favored the daratumumab
+        group (hazard ratio... 0.58...). At 6 months, more cardiac and renal
+        responses occurred in the daratumumab group than in the control group
+        (41.5% vs. 22.2% and 53.0% vs. 23.9%, respectively).
+
+  - date: 2026-06
+    axis: intervention
+    from: disease-modifying
+    to: disease-modifying
+    why: >
+      **A NULL MOVE, AND IT IS THE GAP THIS FAMILY OF RECORDS WAS QUEUED FOR.**
+      The missing capability in AL is not suppressing the clone — that is
+      largely solved — it is **removing amyloid that is already there**, which
+      nothing does. Anselamimab is an anti-fibril antibody built for exactly
+      that, and the phase 3 CARES programme **missed its primary endpoint** in
+      the overall population of advanced cardiac AL.
+      In the kappa light-chain subgroup it reported a large benefit — all-cause
+      mortality HR 0.38 — and the sponsor describes it as a potential first
+      anti-fibril therapy in kappa disease. **That is a subgroup finding off a
+      negative trial**, and the register records the trial's result, not the
+      subgroup's.
+      This is `records-queue.md` #252's shape — *a validated causal target was
+      hit and the patient was not helped* — arriving in the same disease family
+      as `attr-cardiomyopathy`, which was queued for that exact reason. **It is
+      the second instance, and two instances is the bar this corpus uses.**
+    src:
+      id: 10.1200/JCO-26-00755
+      retrieved: 2026-11-15
+      quote: >
+        Efficacy and Safety of Anselamimab in Immunoglobulin Light Chain
+        Amyloidosis: Results From the Randomized CARES Trials. [Title; the
+        sponsor's release for the same programme states the primary endpoint was
+        not met in the overall population and reports the kappa subgroup
+        result.]
+
+witness:
+  mechanism: >
+    `established`, and the chain is unusually complete for this register.
+    A clonal population of plasma cells — usually small, often below the
+    threshold that would be called myeloma — secretes a **monoclonal
+    immunoglobulin light chain**. Some light chains, by virtue of their variable
+    region, are thermodynamically unstable and misfold; the misfolded protein
+    assembles into **insoluble amyloid fibrils** with the cross-beta
+    architecture common to every amyloid; the fibrils deposit extracellularly in
+    organs and the tissue fails mechanically and metabolically. Circulating free
+    light chains are additionally **directly toxic to cardiomyocytes**, which is
+    why cardiac function can improve faster than the deposit clears.
+    **And the chain has passed the strongest test available**: remove the cause
+    and the disease stops. Suppressing the clone arrests progression and permits
+    partial organ recovery, in proportion to the depth of the haematologic
+    response — a dose-response between cause and effect, measured, in humans.
+    **The named hole is organ tropism**, and it is a refinement rather than a
+    break: why this patient's kidney and that patient's heart. Light-chain
+    germline gene usage correlates with the organ involved, which is a real
+    partial answer, and why some variable regions are amyloidogenic at all is
+    not fully explained. **Whether that hole should make this `partial` rather
+    than `established` is flagged in `holes` as a rating call.**
+  intervention: >
+    **Kill the factory; the warehouse does not get emptied.** Front-line therapy
+    is daratumumab with bortezomib, cyclophosphamide and dexamethasone, on
+    ANDROMEDA; autologous stem-cell transplant is used as consolidation in
+    selected fit patients with early-stage disease, where a contemporary
+    multicentre series reports **median overall survival of 6.3 years and
+    day-100 mortality of 3.0%**. Venetoclax is active in t(11;14) disease.
+    **What determines the answer is the state of the heart on the day of
+    diagnosis**, not the choice among these.
+    Rated `disease-modifying` rather than `suppressive`: the clone is suppressed
+    and the course is slowed and often arrested, and the register's test for
+    `suppressive` is *near-normal life and lifespan*, which a median survival of
+    under seven years in a referral cohort does not meet. **The argument for
+    `suppressive` is real and is flagged in `holes`.**
+    **Nothing removes deposited amyloid.** That is the whole of the remaining
+    capability gap, the reason `residue` is the largest field in this record,
+    and what CARES was trying and failed to do.
+
+holes:
+  - >
+    **`intervention` is the rating call of this record.** Drafted
+    `disease-modifying`. The case for `suppressive`: in a patient reaching
+    haematologic complete response the disease is arrested, not slowed, and many
+    stop treatment entirely — which is closer to a treated lymphoma than to a
+    disease being held down. The case against, and the reason it is drafted as
+    it is: median survival in modern referral cohorts is under seven years,
+    relapse is common, and the field's own reviews still describe AL as
+    incurable. **Jeremy's call.**
+  - >
+    **`mechanism: established` versus `partial` is the second rating call.**
+    The causal chain is complete and has survived removal of the cause. Organ
+    tropism — why the heart in one patient and the kidney in another — is
+    partly explained by light-chain germline gene usage and not fully. On the
+    `lupus` precedent, an unexplained organ distribution was enough for
+    `partial`; here the difference is that the chain from cause to phenotype is
+    demonstrated and the tropism is a refinement of *which* phenotype. Stated so
+    it can be argued with.
+  - >
+    **The stage distribution at diagnosis is reasoned, not measured, and three
+    numbers depend on it** — the three `strata` fractions and
+    `window.caught_in_time`. Daratumumab-era cohorts report 26% and 32% stage
+    IIIb among newly diagnosed patients, but those are treatment-cohort
+    denominators from referral centres, not a population at diagnosis. A
+    population-based stage distribution would settle four fields at once and is
+    the cheapest sourcing win in this record.
+  - >
+    `survival.untreated` is reconstructed from a pre-modern-therapy cardiac
+    cohort and marked in the field. **No untreated cohort exists for this
+    disease and none will**, which makes the register's most interesting half
+    permanently unsourceable here.
+  - >
+    **MISTYPING IS A SAFETY PROBLEM AND THE SCHEMA HAS NOWHERE TO PUT IT.**
+    AL and ATTR look alike on imaging and are treated completely differently,
+    and the distinction requires mass spectrometry on the deposit or a careful
+    combination of free-light-chain testing, genotyping and scintigraphy.
+    Treating AL as ATTR means the clone is never touched. The register can
+    record `diagnostic: objective`, and cannot record *the objective test
+    distinguishes this entity from the one in the next record and is often not
+    done*. **Proposed as a gaps.md entry rather than written to one.**
+  - >
+    `deaths` is absent rather than estimated. See `burden.note`.
+  - >
+    **The Mondo term is the parent and includes localized AL, which this record
+    excludes** (MONDO:0019438 against the narrower MONDO:0017816 `primary
+    systemic amyloidosis`). Flagged rather than resolved, because the register's
+    rule is that a wrong identifier is worse than a debatable one and the
+    decision is the owner's.
+
+blockers:
+  - kind: diagnosis
+    blocks: all anti-plasma-cell therapy (disease-modifying)
+    what: >
+      **THE HIGHEST-VALUE BLOCKER IN THIS RECORD AND IT NEEDS NO NEW SCIENCE.**
+      The diagnostic pathway is objective and the patients are not in it. In a
+      cross-sectional patient survey, 59% reported a diagnostic delay and 35%
+      waited more than a year; the median patient saw **three providers** before
+      being diagnosed; cardiologists and nephrologists — the specialists seeing
+      the failing organ — made the diagnosis in 16% and 14% of cases. About half
+      of patients attributed the delay to **lack of provider awareness**.
+      And the cost of the delay is measured: a daratumumab-era cohort found time
+      to treatment beyond 12 months independently associated with worse overall
+      survival, and roughly a quarter of patients arrive at Mayo stage IIIb,
+      where one in ten is dead within six months.
+      **What would move it is a rule, not a molecule**: free light chains and
+      NT-proBNP in anyone with unexplained nephrotic-range proteinuria, heart
+      failure with a non-dilated thick ventricle, unexplained neuropathy with
+      autonomic features, or an incidental monoclonal protein. This is the
+      `window`-and-`toll` interaction `SCHEMA.md` calls the cheapest win in the
+      register.
+    who_could: [health-system, software, academic, patient-org]
+    scale: 1e8
+    standing: documented
+    src:
+      id: 10.1016/j.clml.2026.01.003
+      retrieved: 2026-11-15
+      quote: >
+        A median of 3 providers were seen before diagnosis. Cardiologists and
+        nephrologists established the diagnosis in only 16% and 14% of cases,
+        respectively. A diagnostic delay was reported by 59%, with 35%
+        experiencing delays >12 months; approximately 50% attributed the delay
+        to lack of provider awareness, and 65% felt the diagnostic process
+        required significant improvement.
+
+  - kind: knowledge
+    blocks: any treatment that clears deposited amyloid (potentially curative)
+    what: >
+      **NOTHING REMOVES AMYLOID THAT IS ALREADY IN AN ORGAN.** Every effective
+      therapy in this disease acts on the supply of the misfolded protein, so
+      the best possible outcome is that the damage stops where it is. That is
+      why `residue` is the largest field in the record, why cardiac response
+      takes a median of nine months when it comes at all, and why the quarter of
+      patients who arrive at stage IIIb cannot be rescued by a treatment that
+      works perfectly on their clone.
+      The obvious approach — an antibody that opsonises the fibril so
+      macrophages clear it — has now been tried at phase 3 and **failed its
+      primary endpoint** (see `moved` 2026-06). This is a knowledge blocker
+      rather than an evidence one: the failure was of the strategy as tested,
+      not of its trial.
+    who_could: [academic, nonprofit, sponsor]
+    scale: null
+    standing: documented
+    src: reasoning
+
+  - kind: evidence-incomplete
+    blocks: anti-fibril antibody in kappa light-chain disease (disease-modifying)
+    what: >
+      CARES reported a large mortality benefit in the kappa subgroup — HR 0.38 —
+      in a programme whose overall primary endpoint was not met, and the sponsor
+      is describing that as a potential first anti-fibril therapy. **A subgroup
+      rescue off a negative trial is the oldest way to be wrong in oncology**,
+      and it is also occasionally right. What is missing is a prospective trial
+      in kappa disease alone.
+      Recorded as a blocker rather than as capability, because the register's
+      rule is best-*demonstrated*, and what has been demonstrated is a missed
+      endpoint.
+    who_could: [sponsor, regulator, academic]
+    scale: 1e9
+    standing: documented
+    src: reasoning
+
+  - kind: cost
+    blocks: daratumumab-based front-line therapy (disease-modifying)
+    what: >
+      The regimen that defines current care is a monoclonal antibody given
+      weekly then monthly for up to two years. It is on patent, priced as a
+      myeloma biologic, and it is the single component of front-line therapy
+      that tripled the complete-response rate — bortezomib, cyclophosphamide and
+      dexamethasone are all cheap and all off patent.
+      So the gap between best care and affordable care in this disease is
+      precisely the ANDROMEDA increment, which is unusually legible: **18.1%
+      against 53.3%.**
+      `standing: documented` for the on-patent status and the trial increment;
+      the register has not checked a national price.
+    who_could: [payer, manufacturer, philanthropy]
+    scale: 1e9
+    standing: documented
+    src: reasoning
+
+  - kind: logistics
+    blocks: typing the amyloid, and therefore choosing any therapy at all
+    what: >
+      **Treating the wrong amyloidosis is the failure mode, and avoiding it
+      needs a mass spectrometer.** AL, ATTR and the rarer forms present alike
+      and are treated completely differently; definitive typing is mass
+      spectrometry on the deposit, available in a limited number of reference
+      centres. Where it is unavailable the diagnosis rests on a combination of
+      free-light-chain testing, genotyping and cardiac scintigraphy that is
+      usually but not always sufficient.
+      A national consensus process in Brazil surveyed 96 institutions and named
+      limited access to biopsy technique, to Congo red staining and to biomarker
+      testing as primary obstacles — which is what this blocker looks like
+      outside the reference centres that generate the literature.
+    who_could: [health-system, government, academic]
+    scale: 1e8
+    standing: documented
+    src:
+      id: 10.1016/j.htct.2026.106482
+      retrieved: 2026-11-15
+      quote: >
+        Key diagnostic and therapeutic challenges were identified, including
+        delayed diagnosis, limited access to biopsy techniques and biomarker
+        testing, and uneven availability of treatment options.
+
+assertion:
+  id: FND-A-0164
+  rated: 2026-11-15
+  by: [claude]

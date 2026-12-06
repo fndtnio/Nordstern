@@ -1,0 +1,706 @@
+slug: ewing-sarcoma
+id: FND-D-0177
+name: Ewing sarcoma
+also: [Ewing's sarcoma, Ewing sarcoma family of tumours, EWSR1-FLI1 fusion sarcoma, Ewing-like sarcoma]
+kind: disease
+residual: false
+contested: false
+
+# **THE CAUSE IS KNOWN EXACTLY. IT HAS BEEN KNOWN FOR THIRTY YEARS. NOTHING CAN
+# TOUCH IT, AND EVERY SURVIVAL GAIN HAS COME FROM SOMEWHERE ELSE.**
+#
+# Ewing sarcoma is driven by a single chromosomal translocation — most often
+# t(11;22), fusing *EWSR1* to *FLI1* — which produces an aberrant transcription
+# factor present in the great majority of tumours and absent from every normal
+# cell. This register holds records where the cause is unknown (`hypertension`,
+# `parkinsons`), records where it is known and fixable
+# (`familial-hypercholesterolaemia`), and records where it is known and the
+# target is a protein nobody can drug. **This is the purest instance of the
+# third kind: a fusion transcription factor with no enzymatic pocket, no
+# receptor, and no ligand to block.**
+#
+# SO READ THE `moved` LIST AS A SINGLE ARGUMENT. Survival improved — 5-year
+# overall survival in the Netherlands registry went from 56% to 70% across three
+# decades — and **none of it came from the driver.** It came from compressing
+# the interval between the same old cytotoxics from three weeks to two, from
+# getting local therapy to 94% of patients, from supportive care, and from
+# centralising treatment. Meanwhile the randomised attempts to add a targeted
+# agent or a fourth drug to the backbone returned null after null.
+#
+# AND THE SUSCEPTIBILITY AND THE MECHANISM TURN OUT TO BE THE SAME PIECE OF DNA.
+# The disease is several times commoner in people of European ancestry than
+# African or East Asian, independent of socioeconomic status — and the risk loci
+# are enriched for **GGAA microsatellites, which are the sequences the fusion
+# protein binds to turn genes on.** The germline feature that makes a person
+# susceptible is the feature the oncogene exploits. See the first hole: the
+# register has no way to record that.
+
+burden:
+  incidence:
+    value: 5.2e-6
+    units: >
+      cases per person-year in children aged 0-17 (age-standardised, the
+      Netherlands, 2010-2018; 3.7 per million in 1990-1999, rising 2.1% a year).
+      **One country, one age band**: Ewing also occurs in adults into the
+      thirties, no global figure was found, and part of the rise is probably
+      reclassification of Ewing-like tumours rather than more disease
+    src:
+      id: 10.1002/cam4.72429
+      retrieved: 2026-11-25
+      quote: >
+        The age-standardized incidence rate increased by 2.1% annually, rising
+        from 3.7 per million person-years in 1990-1999 to 5.2 in 2010-2018.
+  deaths:
+    value: 1.0e3
+    units: >
+      deaths/year worldwide — **ORDER OF MAGNITUDE ONLY AND MINE, NOT A
+      MEASUREMENT.** Built from the cited paediatric rate, a world child and
+      young-adult population, and a mortality fraction that is known only for
+      high-income registries; the true figure is probably larger because
+      survival outside specialist centres is worse and because the disease is
+      under-ascertained where there is no registry. The third hole states the
+      chain
+    src: reasoning
+  note: >
+    **A RARE DISEASE WITH A STRONG REGISTRY IN A FEW COUNTRIES AND ALMOST
+    NOTHING ANYWHERE ELSE.** The Netherlands figures above exist because a
+    national cancer registry followed 464 children for up to 34 years. A 2026
+    comment in *Lancet Regional Health – Americas* is titled, in full, *"Ewing
+    sarcoma and paediatric cancer burden: we need more robust registries"*, which
+    is the state of the evidence stated as a headline.
+    The register should not read the rising incidence as a worsening disease.
+    Diagnosis now requires demonstrating an *EWSR1* rearrangement, molecular
+    testing has spread, and the Ewing-like tumours — *CIC*-rearranged,
+    *BCOR*-rearranged — were historically counted here or nowhere. **An
+    incidence rate that rises while diagnostic criteria are being rewritten is
+    partly a measurement artefact and nobody has separated the two.**
+
+axes:
+  mechanism: established
+  intervention: curative
+  prevention: none
+  ongoing: moderate
+  efficacy:
+    value: 0.70
+    units: >
+      fraction-of-patients (alive at 5 years, all stages, Netherlands 2010-2018)
+      — the honest all-comers figure. It splits violently by stage: about 78%
+      event-free survival at 5 years for localised disease against about 38% at
+      3 years for metastatic disease at diagnosis
+    src:
+      id: 10.1002/cam4.72429
+      retrieved: 2026-11-25
+      quote: >
+        Five-year OS improved from 56% (1990-1999) to 70% (2010-2018), and the
+        10-year OS increased from 51% to 65% in these periods.
+  access:
+    value: 0.40
+    units: >
+      fraction-of-patients (receiving the full protocol — nine to twelve months
+      of five-drug chemotherapy with growth-factor support and transfusions,
+      plus surgery and/or radiotherapy to the primary site, delivered by a
+      sarcoma service). **Near-universal in high-income countries and largely
+      unavailable elsewhere**: the regimen needs a children's cancer centre, an
+      orthopaedic oncology surgeon, a radiotherapy unit and a blood bank, all for
+      one patient at a time
+    src: reasoning
+
+survival:
+  horizon: 5 years from diagnosis, children aged 0-17, all stages
+  untreated:
+    value: 0.0
+    units: >
+      fraction alive. **Not an observed contrast and not a trial** — untreated
+      Ewing sarcoma is uniformly fatal, and the pre-chemotherapy era is the only
+      evidence: before multi-agent cytotoxics, local therapy alone cured almost
+      nobody because the disease is systemic at presentation even when it looks
+      localised. That single fact is why every patient receives chemotherapy
+      whether or not a scan shows metastases
+    src: recall
+  treated:
+    value: 0.70
+    units: >
+      fraction alive at 5 years with modern multi-agent therapy and local
+      control, Netherlands 2010-2018, all stages. Localised disease is about 87%
+      overall survival at 5 years; metastatic disease at diagnosis is about 57%
+      to 60% at 3 years and falls further; relapse after first-line therapy is
+      close to uniformly fatal
+    src:
+      id: 10.1002/cam4.72429
+      retrieved: 2026-11-25
+      quote: >
+        Five-year OS improved from 56% (1990-1999) to 70% (2010-2018), and the
+        10-year OS increased from 51% to 65% in these periods.
+  witness: >
+    **THE UNTREATED FIGURE IS THE MOST IMPORTANT NUMBER IN THIS BLOCK AND IT IS
+    THE ONE NOBODY MEASURES ANY MORE.** Ewing sarcoma was essentially a uniformly
+    fatal disease before combination chemotherapy, and amputation of the affected
+    limb did not change that, because the disease is systemically disseminated at
+    diagnosis in most patients whose scans are clean. **The whole architecture of
+    treatment follows from that one historical observation**: everybody gets
+    systemic therapy first, local control happens in the middle, and the surgery
+    that looks like the definitive act is not.
+    The contrast is therefore not a treatment effect in the trial sense — there
+    has never been a randomised comparison against no chemotherapy and there
+    never will be. It is the difference between an era and an era, and the
+    register should read it as such: **from near zero to 70% in fifty years, and
+    from 56% to 70% in the last thirty, with no drug that targets the cause.**
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: none
+  witness: >
+    **DIAGNOSTIC is `objective` and the molecular test is the diagnosis.** A
+    small round blue cell tumour on biopsy, CD99 membranous staining, and then
+    demonstration of an *EWSR1* rearrangement by FISH or RT-PCR or sequencing.
+    This is one of the cleaner diagnoses in oncology once a biopsy exists, and it
+    is what separates Ewing from the *CIC*- and *BCOR*-rearranged tumours that
+    look identical down a microscope and behave worse.
+    **WHAT IS NOT OBJECTIVE IS GETTING TO THE BIOPSY**, and that is the window
+    block below. A teenager with a painful knee or a limp is a sports injury, a
+    growing pain, or a bone infection until somebody images it. Delays of
+    months are routinely described and the tumour metastasises during them.
+    **PROGNOSTIC is `partial`, and it is stage plus three things.** Metastatic
+    at diagnosis is the dominant variable and it is close to binary; after that,
+    tumour volume (the interval-compression benefit was larger above 200 mL),
+    primary site (5-year event-free survival 75% pelvic, 78% non-pelvic bone,
+    85% extraosseous), and age — being 18 or over carried a hazard ratio of 1.84
+    for death at 5 years in the modern COG trial, in the same disease with the
+    same treatment.
+    **PREDICTIVE is `none` AND THAT IS THE RECORD IN ONE WORD.** Everybody gets
+    the same five drugs. The fusion is detected, reported, used to name the
+    disease — and then plays no part in choosing treatment, because there is
+    nothing to choose. **A molecular diagnosis that is purely diagnostic and not
+    at all predictive is unusual in modern oncology and it is the shape of the
+    whole problem here.**
+
+window:
+  what: >
+    **THE WINDOW IS BEFORE METASTASIS AND IT IS MISSED ROUTINELY.** Localised
+    disease is cured in roughly four patients in five; metastatic disease at
+    diagnosis is fatal in most. About a quarter of patients are metastatic when
+    they present, and some of that is biology, but some is delay: the symptom is
+    bone pain in an adolescent, which is the commonest benign complaint in that
+    age group, and the differential includes sport, growth and osteomyelitis.
+    Series describe intervals of months between first symptom and diagnosis,
+    frequently with reassurance and physiotherapy in between.
+    **So capability changes with timing in the strongest sense this register
+    records** — the same disease is `curable` on one side of the window and
+    `unsolved` on the other — and the lever is not a drug. It is imaging a
+    teenager's painful bone earlier. There is no screening test and no plausible
+    one for a tumour this rare; the realistic intervention is a referral rule.
+  closes_on: >
+    haematogenous spread to lung, bone and bone marrow. The transition is not an
+    event anyone observes: it has usually already happened or not by the time
+    the first scan is done, which is why this window is measured in months of
+    unexplained bone pain rather than in anything clinical
+  caught_in_time:
+    value: 0.72
+    units: >
+      fraction-of-cases (localised at diagnosis, and therefore inside the
+      window) — approximately the complement of the metastatic fraction in
+      high-income series; lower where imaging access is worse
+    src: reasoning
+
+strata:
+  - name: localised at diagnosis
+    fraction:
+      value: 0.72
+      units: fraction-of-cases
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.78
+      units: >
+        fraction-of-stratum (event-free at 5 years) — from the 642-patient COG
+        trial that failed to improve on it
+      src:
+        id: 10.1200/jco.21.00358
+        retrieved: 2026-11-25
+        quote: >
+          The 5-year EFS and OS were 78% and 87%, respectively.
+    toll: major
+    what: >
+      Chemotherapy, then local control of the primary by surgery or radiotherapy
+      or both, then more chemotherapy — nine to twelve months in total. **Most
+      of these patients are cured, and this stratum is the whole basis of the
+      record's `curative` rating.** It is also where the toll is paid: the
+      people who live are the people who carry the anthracycline, the alkylating
+      agents, the radiation field and the operation for the rest of their lives.
+  - name: metastatic at diagnosis
+    fraction:
+      value: 0.25
+      units: fraction-of-cases
+      src: reasoning
+    intervention: disease-modifying
+    efficacy:
+      value: 0.38
+      units: >
+        fraction-of-stratum (event-free at 3 years) — the standard arm of the
+        trial that tried to beat it with a targeted antibody and did not
+      src:
+        id: 10.1200/jco.22.01815
+        retrieved: 2026-11-25
+        quote: >
+          The 3-year EFS estimates were 37.4% (95% CI, 29.3 to 45.5) for the
+          standard arm and 39.1% (95% CI, 31.3 to 46.7) for the experimental arm
+          (stratified EFS-event hazard ratio for experimental arm 1.00; 95% CI,
+          0.76 to 1.33; 1-sided, P = .50).
+    toll: major
+    what: >
+      Lung-only metastases do better than bone or bone-marrow metastases, and
+      whole-lung irradiation is used. The treatment is the same backbone, given
+      with the same intensity, for a much worse result. **This stratum has had no
+      new standard of care in two decades and the register should say so
+      plainly**: the two large randomised attempts of the last five years — adding
+      a fourth cytotoxic in localised disease, adding an IGF-1R antibody here —
+      both returned hazard ratios of essentially 1.0.
+  - name: relapsed or refractory
+    fraction:
+      value: 0.03
+      units: >
+        fraction-of-cases at diagnosis — **this stratum is mostly produced by
+        the other two rather than presenting**, and the fraction is a reasoned
+        placeholder for primary refractory disease. Roughly a third of localised
+        patients and most metastatic patients will enter it later
+      src: reasoning
+    intervention: symptomatic
+    efficacy:
+      value: 0.15
+      units: >
+        fraction-of-stratum (alive at 5 years after relapse) — recalled from the
+        relapse literature and the weakest number in this record
+      src: reasoning
+    toll: major
+    what: >
+      **THE PART OF THIS DISEASE THAT HAS NOT MOVED AT ALL.** Early relapse
+      after first-line therapy is close to uniformly fatal. There is no standard
+      regimen; practice is a sequence of salvage combinations, re-irradiation and
+      trials, and the evidence base is phase 2 single arms. Every targeted agent
+      in this disease has been tested here first, in patients whose tumours have
+      already survived the most intensive chemotherapy given to children.
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **THE CURE IS ONE OF THE HEAVIEST IN THIS REGISTER AND IT IS PAID BY
+    TEENAGERS FOR SIXTY YEARS.** Fourteen cycles of vincristine, doxorubicin,
+    cyclophosphamide, ifosfamide and etoposide, given every two weeks.
+    Doxorubicin is cardiotoxic and the dose used here approaches the ceiling
+    where late cardiomyopathy becomes common. Cyclophosphamide and ifosfamide
+    cause infertility in a substantial fraction and the diagnosis rarely leaves
+    time to preserve fertility. Ifosfamide damages renal tubules. The
+    combination of alkylating agents and topoisomerase inhibitors causes
+    secondary acute myeloid leukaemia and myelodysplasia.
+    Then local therapy. Surgery means resecting part of a bone — endoprosthesis,
+    allograft, rotationplasty, occasionally amputation — with limb-length
+    discrepancy in a growing child and a lifetime of revision operations.
+    Radiotherapy to a growing skeleton stunts the field and causes
+    radiation-induced sarcoma years later.
+    **AND WHEN THE PRIMARY IS IN THE FACE, THE PERMANENT CONSEQUENCE IS THE
+    FACE.** A minority of Ewing primaries arise in the skull, maxilla, mandible
+    or orbit. Local control there is the same two tools applied to a structure
+    that cannot be reconstructed the way a femur can: resection of the maxilla
+    or mandible, sometimes enucleation of the eye, and radiotherapy delivered
+    across the mid-face of a child who has not finished growing. The results are
+    permanent facial asymmetry and mid-face hypoplasia that worsens as the rest
+    of the face grows and the irradiated part does not, dental agenesis and
+    damaged tooth roots, trismus, dry mouth, impaired hearing or vision, and
+    **decades of reconstructive surgery that never fully restores the face.**
+    Cases of late radiation-induced bone necrosis in the maxillofacial region
+    are described more than a decade after treatment.
+    **This is the heaviest version of the toll in this record and the register
+    nearly missed it**, because `toll.severity` is one enum value for a whole
+    disease and the prose was written around the commonest primary site, which
+    is a leg. See the last hole.
+    **AND THE ONE INTERVENTION THAT IMPROVED SURVIVAL DID NOT MAKE THIS WORSE**,
+    which is worth recording: compressing the interval raised 10-year
+    event-free survival from 61% to 70% with no increase in second malignant
+    neoplasms at 10 years. More intensity in time, not more drug.
+  incidence:
+    value: 0.80
+    units: >
+      fraction-of-survivors carrying at least one permanent treatment
+      consequence — infertility, cardiac dysfunction, skeletal deformity or
+      limb loss, renal impairment, or a second cancer. A reasoned estimate and a
+      high one on purpose: the published survivorship literature for this
+      regimen describes few survivors with nothing
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    Scoped narrowly, because almost everything permanent in a survivor of this
+    disease was done by the treatment and belongs in `toll`. **What the disease
+    itself leaves is destroyed bone**: a tumour that has eaten through the
+    diaphysis of a femur or the wing of an ilium leaves a structural defect that
+    exists whether or not the surgeon was ever involved, and it is the reason
+    local control is an operation rather than a course of tablets.
+    Pathological fracture at presentation, chronic pain in the reconstructed
+    limb, and altered gait and mechanics persist in people who are otherwise
+    cured and will live a normal lifespan.
+  incidence:
+    value: 0.30
+    units: >
+      fraction-of-patients (permanent structural or functional deficit at the
+      primary site attributable to the tumour rather than to its treatment) — a
+      reasoned estimate, and the hardest attribution in this record
+    src: reasoning
+
+moved:
+  - date: 2012
+    axis: efficacy
+    from: 0.61
+    to: 0.70
+    why: >
+      **THE ONLY THING THAT HAS IMPROVED SURVIVAL IN THIS DISEASE IN A
+      GENERATION WAS GIVING THE SAME DRUGS MORE OFTEN.** A randomised trial gave
+      the standard five-drug regimen every two weeks instead of every three, in
+      localised disease. Event-free survival improved and the improvement held:
+      the 2023 long-term report put 10-year event-free survival at 70% against
+      61%, with no increase in second malignant neoplasms.
+      **No new agent. No new target. A scheduling change** — made possible by
+      growth-factor support, which is itself a supportive-care advance rather
+      than an anticancer one. The register's axes assume progress comes from
+      finding something out; this is progress from doing the known thing faster,
+      which is the third instance of that shape after `road-injuries`' Haddon
+      entry and `dental-caries`' fluoridation entry.
+    src:
+      id: 10.1200/jco.23.00053
+      retrieved: 2026-11-25
+      quote: >
+        The 10-year event-free survival (EFS) was 70% with ICC compared with 61%
+        with STC
+  - date: 2021
+    axis: efficacy
+    from: 0.78
+    to: 0.78
+    why: >
+      **A NULL IN LOCALISED DISEASE, AND A LARGE ONE.** 642 patients were
+      randomised to the standard interval-compressed backbone or to that
+      backbone plus vincristine-topotecan-cyclophosphamide. Five-year
+      event-free survival was 78% against 79%. The addition did nothing.
+      The same paper contains a finding the register should keep for a different
+      reason: **age 18 or over carried a hazard ratio of 1.84 for death at five
+      years**, in the same disease on the same protocol. Nobody can say why
+      adults do worse with identical treatment, and this is a `who-progresses`
+      question with an unusually clean design behind it.
+    src:
+      id: 10.1200/jco.21.00358
+      retrieved: 2026-11-25
+      quote: >
+        There was no difference in survival outcomes between randomized groups
+        (5-year EFS regimen A v regimen B, 78% v 79%; P = .192; 5-year OS 86% v
+        88%; P = .159).
+  - date: 2023
+    axis: efficacy
+    from: 0.38
+    to: 0.38
+    why: >
+      **THE TARGETED ERA'S CLEANEST NULL IN THIS DISEASE.** Ganitumab, an
+      IGF-1R antibody, was added to interval-compressed chemotherapy in newly
+      diagnosed metastatic Ewing sarcoma — the setting with the greatest need
+      and the strongest preclinical rationale, since IGF-1R signalling had been
+      implicated in Ewing biology for twenty years. The hazard ratio was 1.00.
+      Overall survival was nominally worse in the experimental arm, and there
+      was more pneumonitis after thoracic radiation.
+      It belongs in this record as the counterweight to every statement that the
+      fusion's downstream biology is understood well enough to exploit.
+      **Understanding a pathway and being able to interrupt it usefully are
+      different achievements, and this disease has repeatedly produced the
+      first without the second.**
+    src:
+      id: 10.1200/jco.22.01815
+      retrieved: 2026-11-25
+      quote: >
+        The 3-year overall survival estimates were 59.5% (95% CI, 50.8 to 67.3)
+        for the standard arm and 56.7% (95% CI, 48.3 to 64.2) for the
+        experimental arm.
+  - date: 2026
+    axis: mechanism
+    from: established
+    to: established
+    why: >
+      **THE SUSCEPTIBILITY AND THE DRIVER TURNED OUT TO BE THE SAME SEQUENCE
+      FEATURE.** A genome-wide association meta-analysis found the risk loci
+      enriched for enhancer-like GGAA microsatellites with evidence of
+      EWSR1::FLI1 binding at most of them. GGAA microsatellites are where the
+      fusion protein lands to switch genes on, their lengths vary between
+      ancestries, and Ewing sarcoma is several times commoner in people of
+      European ancestry — a difference that SEER analysis found to be
+      independent of census-tract socioeconomic status.
+      **So the germline feature that makes a person susceptible is the feature
+      the oncogene uses to act.** The axis does not move because the chain from
+      fusion to tumour was already `established`; what moved is the explanation
+      of *who gets it*, which this register has no axis for.
+    src:
+      id: 10.1016/j.xgen.2026.101422
+      retrieved: 2026-11-25
+      quote: >
+        Integrative analyses of the EwS loci revealed enrichment of
+        enhancer-like GGAA microsatellites, with evidence for binding of the
+        EWSR1::FLI1 fusion at most loci.
+
+witness:
+  mechanism: >
+    `established`, and the chain is unusually short for a cancer. **A balanced
+    translocation fuses the *EWSR1* gene on chromosome 22 to a gene of the ETS
+    family on another chromosome** — *FLI1* on chromosome 11 in the great
+    majority, *ERG* in most of the remainder. **The product is a chimeric
+    transcription factor**: a low-complexity transactivating domain from EWSR1
+    attached to the DNA-binding domain of an ETS factor. **It binds GGAA
+    microsatellites and converts them into active enhancers**, switching on
+    genes that the normal cell keeps off, and it simultaneously represses
+    others. One lesion, present in essentially every tumour cell, absent from
+    every normal cell, and sufficient in the right cellular context.
+    **THE GENOME AROUND IT IS QUIET.** Ewing has one of the lowest mutational
+    burdens of any human cancer; recurrent secondary events are few, with *STAG2*
+    and *TP53* loss the main ones and both markers of worse outcome. **That is
+    why this is a fusion-driven disease rather than a mutation-accumulation
+    disease — and why immunotherapy has failed in it**, because a quiet genome
+    presents almost no neoantigens for a T cell to see.
+    **WHAT IS NOT KNOWN IS WHERE IT STARTS AND WHY IN A TEENAGER.** The cell of
+    origin is unsettled — mesenchymal stem cell and neural crest derivative are
+    both argued, and the fusion kills most normal cells it is expressed in,
+    which means the permissive context is part of the mechanism and is
+    uncharacterised. Nor is there any environmental risk factor, any inherited
+    cancer syndrome that reliably includes it, or any explanation of the
+    adolescent growth-spurt timing beyond the observation that it coincides with
+    rapid bone growth.
+  intervention: >
+    `curative` on the strength of localised disease, and the word has to be read
+    against the toll. **Nine to twelve months of five-drug chemotherapy every
+    two weeks, with surgery and/or radiotherapy to the primary site**, cures
+    roughly four localised patients in five. Nothing in that regimen was
+    designed for this disease and nothing in it is newer than the 1980s except
+    the schedule and the supportive care that permits it.
+    **THE DRIVER IS UNDRUGGABLE AND THE ATTEMPTS ARE INSTRUCTIVE.** A fusion
+    transcription factor has no catalytic site to occupy. Approaches tried:
+    block a downstream receptor (IGF-1R — randomised, null, 2023); exploit a DNA
+    repair vulnerability (PARP inhibitors, exquisite in vitro sensitivity that
+    did not reproduce in patients); disrupt the fusion's protein interactions
+    (TK216, mithramycin analogues); attack its epigenetic collaborators (LSD1
+    inhibitors). **None is standard of care.** The pattern — spectacular
+    preclinical signal, flat clinical result — makes this disease a standing
+    exhibit for `animal-translation` and for the gap between a cell line and a
+    child.
+  prevention: >
+    `none`, and this is one of the few records where that value is not a
+    confession. There is no modifiable risk factor, no infectious cause, no
+    occupational exposure, no dietary association worth stating, and no
+    screening test that could find a tumour with an incidence of five per
+    million. The translocation is somatic and arises in a single cell for
+    reasons nobody can specify.
+    **What exists instead is a germline susceptibility that is not actionable**:
+    the GGAA microsatellite architecture described in the 2026 entry above is
+    inherited, explains part of the ancestry difference, and cannot be changed.
+    Knowing who is at higher risk would not help, because the absolute risk
+    remains a few per million and there is nothing to offer them.
+  ongoing: >
+    `moderate`. There is real and sustained activity — successive Children's
+    Oncology Group and European randomised trials, the direct fusion-targeting
+    programmes, epigenetic approaches, and a growing effort on the relapsed
+    population — and the field is unusually well organised for a rare disease,
+    with international collaboration that other sarcomas lack.
+    **But the trial record of the last decade is a list of well-designed nulls**,
+    and the two largest randomised efforts both tested additions to a backbone
+    rather than attacks on the cause. `moderate` rather than `high` because the
+    activity is real and the direction has not changed: **nobody has a credible
+    clinical candidate against EWSR1::FLI1 itself.**
+
+holes:
+  - >
+    **THE RECORD'S MOST INTERESTING FACT HAS NOWHERE TO LIVE.** The GGAA
+    microsatellites that make a person susceptible are the same sequences the
+    fusion protein binds to drive the tumour. That is a statement about the
+    relationship between a germline feature and a somatic mechanism, and the
+    schema has `mechanism` (a chain) and `prevention` (what can be done) and
+    nothing for *why this population and not that one*. The 2026 `moved` entry
+    is filed on `mechanism` with `from` equal to `to`, which is the register's
+    standard workaround for knowledge that does not fit an axis. **gaps.md #259
+    is the general version of this complaint.**
+  - >
+    **`efficacy: 0.70` AND `curative` ARE BOTH TRUE AND THEY FIGHT.** The record
+    resolves to `curable` because most patients are localised and most of those
+    are cured; a quarter of patients are metastatic at diagnosis with 3-year
+    event-free survival around 38%, and relapse is close to uniformly fatal. The
+    ⧉ flag will fire. This is the same malformation `cellulitis` produced
+    yesterday from the opposite direction, and two records in two days is
+    evidence that the single-capability resolution is the schema's weakest
+    point.
+  - >
+    **THE DEATHS FIGURE IS AN ORDER-OF-MAGNITUDE GUESS AND SHOULD BE TREATED AS
+    A PLACEHOLDER.** It is built from a paediatric incidence rate measured in
+    one high-income country, a world population, and a survival fraction that
+    does not apply outside specialist centres. No global mortality estimate for
+    this disease was found. The incidence figure is cited and solid for the
+    Netherlands and for children; **the adult cases are not in it at all**,
+    which matters because Ewing runs into the thirties and the COG data show
+    adults doing worse.
+  - >
+    **THE RELAPSE STRATUM'S NUMBERS ARE RECALLED, NOT SOURCED.** Its fraction is
+    a placeholder for primary refractory disease and its 15% five-year survival
+    is from memory of the relapse literature. It is the stratum where the
+    disease is least solved and the record is least evidenced, which is the
+    wrong way round and is the first thing a literature pass should fix.
+  - >
+    **`residue` VERSUS `toll` IS AN ATTRIBUTION I MADE AND COULD DEFEND EITHER
+    WAY.** In a cured survivor with an endoprosthesis, a short leg and no
+    fertility, almost every permanent consequence was inflicted by treatment, so
+    it sits in `toll` — leaving `residue` to hold only the bone the tumour itself
+    destroyed. A reviewer could reasonably say the whole thing is treatment toll
+    and that `residue` should be `none`. The 0.30 incidence there is the softest
+    number in the record.
+  - >
+    **ONE CITED PAPER CARRIES AN ERRATUM.** The 2021 COG trial
+    (`10.1200/jco.21.00358`) lists an erratum and two comments in its Europe PMC
+    record; the quoted survival figures are from the abstract as retrieved on
+    2026-11-25 and I did not check what the erratum changed. All five citations
+    were checked for retraction and expression of concern and were clean at that
+    date. The mutational-burden and cell-of-origin prose is `src: recall`.
+  - >
+    **THIS RECORD WAS WRITTEN WITHOUT MENTIONING THE FACE, AND THAT IS A
+    SELECTION EFFECT WORTH NAMING.** The commonest Ewing primaries are femur,
+    pelvis and chest wall, so the first draft of `toll` described limb salvage,
+    limb-length discrepancy and amputation — and said nothing about the
+    craniofacial minority, where the permanent consequence is a face that cannot
+    be reconstructed and that grows asymmetrically for the rest of a childhood.
+    The toll is carried by survivors, the register rates it with a single enum
+    value plus prose, **and prose written from the central tendency silently
+    drops the worst-affected tail.** Every record with a `toll` block and a
+    varying primary site has this failure mode available to it, and nothing in
+    the checker can see it.
+  - >
+    **THE REGISTER HAS NO OTHER SARCOMA.** Not osteosarcoma, not
+    rhabdomyosarcoma, not soft-tissue sarcoma, not the *CIC*- and
+    *BCOR*-rearranged tumours this record distinguishes itself from. So the
+    boundaries drawn in the mechanism witness point at nothing, and the
+    comparison that would make this record legible — osteosarcoma, the other
+    adolescent bone cancer, with no fusion and a chaotic genome — cannot be made.
+
+blockers:
+  - kind: knowledge
+    obstacles: []
+    blocks: drugging a fusion transcription factor
+    what: >
+      **THE TARGET IS KNOWN, SPECIFIC, PRESENT IN EVERY TUMOUR CELL, ABSENT FROM
+      EVERY NORMAL CELL, AND UNDRUGGABLE WITH EXISTING METHODS.** EWSR1::FLI1
+      has no catalytic pocket, no ligand-binding site and no receptor to
+      antagonise; it is a disordered transactivation domain fused to a
+      DNA-binding domain. Every approach so far has attacked something
+      adjacent — a downstream receptor, a repair pathway, a chromatin
+      collaborator — and the two randomised tests of that strategy returned
+      hazard ratios of essentially 1.0.
+      This is the most favourable target description in paediatric oncology and
+      it has produced nothing in thirty years, which is the clearest statement
+      available of what the real bottleneck in cancer therapy is: **not finding
+      the driver, but having a way to interfere with the class of molecule the
+      driver turns out to be.** Degraders, condensate-disrupting agents and
+      direct protein-protein inhibitors are the live ideas.
+      `scale: null` — money has been applied to this and the obstacle is
+      methodological.
+    who_could: [academic, sponsor, manufacturer, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    obstacles: [who-progresses]
+    blocks: knowing why the same treatment fails in adults and in the metastatic quarter
+    what: >
+      Two clean observations with no explanation. **Age 18 or over carried a
+      hazard ratio of 1.84 for death at five years** in a 642-patient randomised
+      trial, with the same disease, the same protocol and the same supportive
+      care; and about a quarter of patients are metastatic at presentation with
+      an outcome that two decades of trials have not moved.
+      Neither is explained by tumour biology that anyone can measure. Candidate
+      explanations for the age effect — dose intensity tolerated, differences in
+      tumour site and volume, time to diagnosis in adult services, biological
+      differences in the same fusion — have not been separated, and the trial
+      data to separate them largely exists.
+      `scale: null` — this is an analysis of cohorts that have already been
+      assembled.
+    who_could: [academic, sponsor, health-system]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: candidate-untested
+    obstacles: []
+    blocks: anything at all for relapsed disease
+    what: >
+      **EARLY RELAPSE IS CLOSE TO UNIFORMLY FATAL AND THERE IS NO STANDARD OF
+      CARE.** Practice is a sequence of salvage combinations, re-irradiation and
+      phase 1 trials, with an evidence base of single-arm studies. Every new
+      agent in this disease is tested here first — in tumours selected for
+      having already survived the most intensive chemotherapy given to
+      children — which is the hardest possible setting and the one most likely
+      to produce a false negative about a drug that might work earlier.
+      The candidates are real and the list is long: direct fusion disruptors,
+      LSD1 and other epigenetic inhibitors, PARP combinations, GD2- and
+      B7-H3-directed cell therapies. **What is missing is a way to test them in
+      a rare disease without burning each one in the worst available
+      population**, which is `validation-throughput`'s floor problem — the
+      minimum viable trial is larger than the eligible population.
+    who_could: [academic, sponsor, manufacturer, regulator, philanthropy]
+    scale: 2.0e8
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    obstacles: []
+    blocks: a cure that does not cost a teenager their heart, fertility or limb
+    what: >
+      **THE SURVIVORS ARE THE PROBLEM THIS RECORD IS MOST LIKELY TO SOLVE AND
+      LEAST LIKELY TO BE CREDITED FOR.** Four localised patients in five are
+      cured, at the price of cumulative anthracycline, alkylating agents, a
+      radiation field in a growing skeleton and the loss of part of a bone. The
+      survivorship literature for this regimen describes few people with
+      nothing.
+      De-escalation is the obvious move and it is blocked by the absence of a
+      marker for who could safely receive less. **There is no risk
+      stratification in this disease worth the name** — stage, volume, site and
+      age, all crude — and no validated measure of response that would license
+      reducing therapy. Circulating tumour DNA against the fusion is the
+      candidate, since the breakpoint is a perfect patient-specific marker, and
+      it is not validated for treatment decisions.
+      A trial that de-escalated on the wrong marker would kill children who
+      would otherwise have been cured, which is why nobody has run one.
+      **The price is real rather than nominal, which is unusual for a knowledge
+      blocker**: validating circulating tumour DNA against the fusion breakpoint
+      and then running a randomised de-escalation trial in a disease with five
+      cases per million is a fundable programme with a known design, and the
+      cost is dominated by the number of centres needed to enrol it.
+    who_could: [academic, sponsor, health-system, philanthropy]
+    scale: 1.0e8
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    obstacles: [burden-unknown]
+    blocks: knowing how many people have this outside a handful of registries
+    what: >
+      The incidence and survival figures in this record come from one national
+      registry of 464 children. A 2026 comment in a Lancet title says the rest:
+      *"Ewing sarcoma and paediatric cancer burden: we need more robust
+      registries."* There is no global estimate, the adult cases are poorly
+      captured anywhere, and the rising rate cannot be separated from the spread
+      of molecular diagnosis and the reclassification of Ewing-like tumours.
+      For a disease this rare the consequence is concrete: **a rare cancer with
+      no denominator cannot power a trial, cannot be ranked against anything,
+      and cannot show that a new agent helped.** This is the same blocker
+      `mesothelioma` carries for the opposite reason — there, the disease is
+      counted and the trials still cannot be powered.
+      `scale: null` — registries are a public good, not a purchase.
+    who_could: [academic, government, health-system, nonprofit]
+    scale: null
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0178
+  rated: 2026-11-25
+  by: [claude, jeremy]

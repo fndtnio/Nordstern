@@ -1,0 +1,754 @@
+slug: h-pylori-infection
+id: FND-D-0150
+name: Helicobacter pylori infection
+also: [H. pylori, Helicobacter pylori colonisation, Hp infection, helicobacter infection]
+kind: disease
+common: H. pylori
+mondo: MONDO:0006781
+residual: false
+contested: true
+
+# ROUGHLY THREE AND A HALF BILLION PEOPLE CARRY THE LARGEST INFECTIOUS CAUSE OF
+# CANCER IN THE WORLD, A FORTNIGHT OF GENERIC ANTIBIOTICS CURES IT, AND ALMOST
+# NOBODY IS TREATED.
+#
+# 1. **THE REGISTER'S FIRST RECORD IS THIS ORGANISM'S ULCER, AND THE AGENT HAD NO
+#    NODE.** `h-pylori-ulcer` is FND-D-0001, written to be the reference point for
+#    a clean cure, and it is scoped to peptic ulcer disease. Eight records name
+#    *H. pylori* — `gastric-cancer` is built on it, `non-hodgkin-lymphoma` holds
+#    gastric MALT lymphoma as a cancer antibiotics cure, `anaemia` names it as a
+#    cause of iron deficiency, `copd`, `multiple-sclerosis`, `hpv-infection` and
+#    `ebv-infection` each name it for comparison — and gaps.md #247's coverage
+#    table lists FND-D-0001 as the register's entire holding for the agent IARC
+#    credits with **about four percent of all cancer worldwide.** An ulcer record
+#    cannot carry that. This is `ebv-infection`'s problem one record later and with
+#    the opposite cause: there the agent had no record at all, here it had one
+#    pointed at the wrong entity.
+#
+# 2. IT IS THE ONLY CARCINOGENIC INFECTION IN THE WORLD THAT IS **ALREADY
+#    CURABLE, CHEAPLY, WITH NOTHING NEW REQUIRED.** HPV needed a vaccine.
+#    Hepatitis B needed a vaccine and then a nucleoside. Hepatitis C needed a drug
+#    class. EBV has nothing at all. **This needs a prescription that has existed
+#    since the 1990s and costs a few dollars** — and `access` below is 0.10,
+#    because the binding constraint is that the colonised are never looked for.
+#    That makes this record a `diagnosis` blocker wearing a cancer's burden, which
+#    is a shape the register has not held before at this scale.
+#
+# 3. **IT IS THE ONLY AGENT IN THE REGISTER WHOSE EFFECT MAY CHANGE SIGN.**
+#    Colonisation is inversely associated with oesophageal adenocarcinoma and
+#    Barrett's oesophagus, most strongly for the *more* virulent cagA-positive
+#    strains, and the route appears to run through the same corpus atrophy that
+#    drives gastric cancer — so the protection is a side effect of the damage. The
+#    actionable question was closed in 2024 by a 662,000-person cohort finding no
+#    excess oesophageal cancer after eradication. **Nothing here is re-rated on
+#    it**, and the register still has no field for a protective exposure
+#    (gaps.md #249).
+#
+# 4. AND THE ARITHMETIC IS THE WORST IN THE CORPUS. Eradicating at population
+#    scale means treating **nearly half of humanity** to prevent cancer in one or
+#    two percent of them, with macrolides, in an organism WHO's 2017 priority
+#    pathogens list named and the 2024 revision dropped. `ebv-infection` and
+#    `multiple-sclerosis` already state this shape for a near-universal agent;
+#    this is the version where the treatment exists, works, and is an antibiotic.
+
+burden:
+  prevalence:
+    value: 3.4e9
+    units: >
+      people colonised worldwide — **derived, not cited.** The measured
+      quantities are proportions: crude global prevalence in adults fell from
+      **52.6%** (95% CI 49.6-55.6) before 1990 to **43.9%** (42.3-45.5) in
+      2015-2022, while in children and adolescents it was **35.1%** (30.5-40.1)
+      and **has not fallen significantly in any WHO region** (Chen et al.,
+      *Gastroenterology* 2024;166:605-19, PMID 38176660). Applied to roughly 5.7
+      billion adults and 2.5 billion under-twenties that is about 2.5 billion plus
+      about 0.9 billion. **The figure of 4.4 billion that circulates widely is an
+      earlier estimate on an earlier prevalence**, and is not used here
+    src: reasoning
+  incidence:
+    value: 5.0e7
+    units: >
+      acquisitions/year — **a reasoned estimate and the softest number in this
+      record.** Acquisition is overwhelmingly in early childhood within
+      households, so the annual figure is some fraction of the birth cohort; the
+      35.1% paediatric prevalence above is the only hard anchor and it is a
+      prevalence, not an incidence
+    src: reasoning
+  deaths:
+    value: 0.0
+    units: >
+      deaths/year — **the subset zero again** (gaps.md #182, #211), and here it is
+      at its most absurd. The colonisation kills nobody. What it causes kills
+      several hundred thousand people a year and every one of those deaths is
+      certified to `gastric-cancer`, to the haemorrhage or perforation in
+      `h-pylori-ulcer`, or to `non-hodgkin-lymphoma`
+    src: reasoning
+  note: >
+    **THE NUMBER THIS RECORD EXISTS FOR IS IN `gastric-cancer`'S COLUMN.** The
+    IARC infection-attributable tally for 2024 attributes **about four percent of
+    all cancer worldwide to *H. pylori* — on the order of 760,000 cases a year**,
+    the largest or joint largest of the twelve carcinogenic agents it counts; HPV
+    is given the same four percent and some ten thousand fewer cases, which is a
+    one percent gap between two modelled estimates, **so no superlative is written
+    here** (gaps.md #244). The causal edge from this record to each of
+    `gastric-cancer`, `non-hodgkin-lymphoma` and `h-pylori-ulcer` exists only in
+    prose and carries no quantity (gaps.md #160, #247).
+    **And the time trend is the register's cleanest natural experiment.** Gastric
+    cancer incidence has fallen globally in step with prevalence, in the same
+    countries, over the same decades — which the prevalence paper's own authors
+    treat as a hypothesis needing confirmation in large-scale trials rather than
+    as a settled result, and this record follows them.
+    The IARC figures were read 2026-11-05 from the news release and press
+    coverage, **not from the paper** (Rumgay et al., *Lancet Oncol*, 28 September
+    2026, doi:10.1016/S1470-2045(26)00307-4).
+
+axes:
+  mechanism: established
+  intervention: curative
+  prevention: risk-reduction
+  ongoing: none
+  efficacy:
+    value: 0.90
+    units: >
+      fraction-of-patients (organism eradicated, across the lines of therapy
+      available to them) — **and it is two different numbers.** First-line triple
+      therapy has fallen materially below ninety percent wherever clarithromycin
+      resistance is common; bismuth quadruple therapy, and susceptibility-guided
+      or sequential regimens, recover most of the failures **where they are
+      available and where somebody retests to find out.** The figure assumes a
+      second line exists
+    src: reasoning
+  access:
+    value: 0.10
+    units: >
+      fraction-of-colonised (tested and treated) — **the denominator is the whole
+      point and it is not the one every other record uses.** `access` elsewhere
+      means *of the patients, how many get the treatment*. Here almost nobody
+      colonised is a patient: test-and-treat reaches people who present with
+      dyspepsia or an ulcer, and population screen-and-treat exists as a
+      programme in Japan, Korea, Taiwan and parts of China and essentially nowhere
+      else. **A cheap curative drug with near-zero uptake against its true
+      denominator** (gaps.md #109, #207)
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: partial
+  witness: >
+    **DIAGNOSTIC IS `objective` AND UNUSUALLY CHEAP, WHICH IS WHAT MAKES THE
+    `access` FIGURE INDEFENSIBLE RATHER THAN MERELY LOW.** The urea breath test
+    is non-invasive, needs no laboratory culture and is accurate; stool antigen
+    is cheaper again and works in children; serology is cheapest and cannot
+    distinguish current from past infection, which matters when the question is
+    whether to treat. Endoscopic biopsy with histology, rapid urease testing and
+    culture remain the reference. **There is no technical barrier anywhere in
+    this paragraph.**
+    **PROGNOSTIC IS `partial`, AND THE MISSING PART IS THE POLICY QUESTION.**
+    Histological staging of the stomach — OLGA and OLGIM — and serum pepsinogen
+    with antibody status in the ABC method stratify gastric cancer risk at group
+    level, and they work: extensive atrophy and intestinal metaplasia carry
+    substantially higher risk. **What none of them does is tell the individual
+    carrier whether they are in the one or two percent**, which is why the only
+    defensible population policy is to treat everybody or nobody, and why the
+    argument has run for thirty years.
+    **PREDICTIVE IS `partial` AND THE TEST IS AVAILABLE AND NOT ORDERED.**
+    Susceptibility testing — by culture, or increasingly by molecular detection of
+    23S rRNA mutations conferring clarithromycin resistance — predicts which
+    regimen will work. `h-pylori-ulcer` already records that regimens are chosen
+    empirically because it is rarely performed, so rising resistance silently
+    lowers cure rates. **This is the register's clearest case of a measurement gap
+    that is neither scientific nor technological but a matter of what gets
+    ordered**, and `mycoplasma-genitalium` records the same organism-level fix
+    working: resistance-guided therapy, adopted in guidelines, moved that record's
+    `efficacy`.
+
+strata:
+  - name: lifelong asymptomatic colonisation
+    fraction:
+      value: 0.80
+      units: fraction-of-colonised
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.90
+      units: >
+        fraction-of-stratum (organism cleared if treated) — **and clearance is
+        not the same as a benefit in this row**, which is the contested question
+        in `witness.contested` and the reason the number is defined this
+        narrowly rather than as "helped"
+      src: reasoning
+    toll: none
+    what: >
+      **FOUR IN FIVE CARRIERS GET CHRONIC GASTRITIS THEY NEVER NOTICE AND NOTHING
+      ELSE, EVER.** Colonisation is acquired in early childhood, persists for
+      life without treatment, and produces a histological gastritis in
+      essentially everybody and a clinical event in a minority. **This row is the
+      register's largest asymptomatic stratum and it is where the whole policy
+      argument lives**: eradicating here is either primary cancer prevention or
+      mass antibiotic exposure for no individual return, and nothing in
+      `measurement.prognostic` can tell you which it is for the person in front
+      of you.
+
+  - name: chronic gastritis and dyspepsia without ulcer
+    fraction:
+      value: 0.10
+      units: fraction-of-colonised
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.15
+      units: >
+        fraction-of-stratum (symptoms durably resolved by eradication) —
+        **deliberately not the eradication rate**, which is 0.90 here as
+        everywhere else
+      src: reasoning
+    toll: none
+    what: >
+      **THE ROW WHERE CURING THE INFECTION AND CURING THE PATIENT COME APART.**
+      Eradication reliably resolves the *gastritis* — the histology improves,
+      the organism is gone — and in functional dyspepsia the proportion of people
+      whose *symptoms* durably improve is small, with numbers needed to treat in
+      the low teens. It is real, it is reproducible, and it is nothing like the
+      ulcer row. **`intervention: curative` is honest about the infection and
+      misleading about the complaint**, which is `type-2-diabetes`'s
+      surrogate-versus-outcome problem arriving in an infectious disease.
+
+  - name: peptic ulcer disease
+    fraction:
+      value: 0.08
+      units: fraction-of-colonised
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.90
+      units: fraction-of-stratum (ulcer healed and recurrence ended)
+      src: reasoning
+    toll: none
+    what: >
+      **THE REGISTER'S REFERENCE CURE, AND IT HAS ITS OWN RECORD** —
+      `h-pylori-ulcer`, FND-D-0001. Eradication takes ulcer recurrence from the
+      majority of patients within a year to a few percent, with a finite course
+      and nothing to adhere to afterwards. The prior consensus, stress and acid,
+      **was not an incomplete mechanism but the wrong one.**
+
+  - name: gastric adenocarcinoma
+    fraction:
+      value: 0.015
+      units: fraction-of-colonised
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.30
+      units: >
+        fraction-of-stratum (cured) — carried from `gastric-cancer`, where it is
+        bimodal between screened and unscreened countries rather than a single
+        figure
+      src: reasoning
+    toll: major
+    what: >
+      **THE CASES THIS RECORD IS ABOUT AND CANNOT COUNT.** Non-cardia gastric
+      adenocarcinoma, arriving decades after acquisition through the atrophy and
+      intestinal metaplasia in `residue`. Eradication before that cascade is
+      established prevents most of it; afterwards it reduces risk substantially
+      without abolishing it — see `window`. Everything about treatment, survival
+      and the cardia boundary belongs to `gastric-cancer`.
+
+  - name: gastric MALT lymphoma
+    fraction:
+      value: 0.005
+      units: >
+        fraction-of-colonised — **this number is an overstatement forced by the
+        field's resolution and the record says so** (see `holes`). The true
+        fraction is at least an order of magnitude smaller
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.75
+      units: fraction-of-stratum (remission on eradication alone)
+      src: reasoning
+    toll: none
+    what: >
+      **A CANCER CURED BY ANTIBIOTICS, AND THERE IS NOTHING ELSE LIKE IT IN
+      ONCOLOGY.** Low-grade extranodal marginal zone lymphoma of the stomach
+      regresses completely in most patients on eradication therapy alone — no
+      chemotherapy, no radiotherapy, no surgery — because the lymphoma depends on
+      antigenic drive from the organism. It is held in
+      `non-hodgkin-lymphoma`. **It is also the cleanest proof available that this
+      agent's cancers are the agent's**, and the reason it gets a row despite
+      being rare enough that the row's fraction is dishonest.
+
+toll:
+  severity: none
+  permanent: false
+  what: >
+    **A FORTNIGHT OF ORAL ANTIBIOTICS, AND AT THE INDIVIDUAL LEVEL THAT IS THE
+    WHOLE OF IT.** Nausea, metallic taste, diarrhoea during the course;
+    *Clostridioides difficile* infection occasionally; nothing permanent is taken.
+    `h-pylori-ulcer` is where the register set this calibration and this record
+    keeps it.
+    **THE COST THAT IS NOT IN THIS FIELD IS THE ONE THAT DECIDES THE POLICY.**
+    Treating a patient costs the patient almost nothing. Treating three billion
+    people costs **everybody else** a share of macrolide and nitroimidazole
+    susceptibility, and `toll` records only what a treatment does to the person
+    receiving it. Clarithromycin-resistant *H. pylori* was a WHO high-priority
+    pathogen in the 2017 list and **was removed in the 2024 revision**, a decision
+    a published open letter disputes — see the `tooling` blocker.
+    **The one place it has been measured, it did not happen.** The Matsu Islands
+    programme eradicated at population scale across six rounds over fourteen years
+    and reported **no significant change in the antibiotic resistance rate of
+    *H. pylori***, and no increase in other digestive tract cancers (Chiang et
+    al., *Gut* 2021;70:243-50, PMID 32792335). One island population of about
+    7,600 is not the world, and it is the only direct evidence there is.
+  incidence:
+    value: 0.0
+    units: fraction-of-treated (permanent harm)
+    src: reasoning
+
+residue:
+  severity: minor
+  permanent: true
+  what: >
+    **THE ORGANISM GOES AND THE STOMACH DOES NOT COME BACK.** Where atrophic
+    gastritis and intestinal metaplasia have already developed, eradication does
+    not reverse them, and the gastric cancer risk they carry is reduced
+    substantially rather than abolished. The residue is real, permanent,
+    completely asymptomatic, and consequential for a minority — the calibration
+    `h-pylori-ulcer` established for what `minor` is supposed to mean.
+    **What is new here is that this residue IS the `window` closing.** In every
+    other record the residue is damage left behind after treatment. Here it is
+    also the clock: the same lesion that persists after cure is the thing that
+    decides whether the cure was worth having, and it forms silently over decades
+    in someone with no symptoms and no reason to be tested.
+  incidence:
+    value: 0.30
+    units: >
+      fraction-of-cured (persistent atrophic gastritis or intestinal metaplasia
+      after successful eradication)
+    src: reasoning
+
+window:
+  what: >
+    **THE WINDOW OPENS IN EARLY CHILDHOOD, STAYS OPEN FOR FORTY YEARS, CLOSES
+    WITHOUT A SYMPTOM, AND ALMOST NOBODY IS LOOKING.**
+    The Correa cascade is the clock: chronic gastritis, then atrophy, then
+    intestinal metaplasia, then dysplasia, then carcinoma, over decades.
+    Eradication **before** atrophy is established removes most of the excess
+    gastric cancer risk. Eradication **after** intestinal metaplasia reduces it
+    and does not abolish it. So this is not a window about being late for a
+    treatment — the treatment works at any point, and what degrades is the
+    benefit.
+    **It is the register's longest window and its quietest.** There is no event to
+    notice, no prodrome, no pain. The person who should have been treated at
+    twenty-five has nothing wrong with them at twenty-five, and the thing that
+    decided their outcome happened in a biopsy nobody took.
+    **Where somebody did look, the number is large.** Matsu screened and treated a
+    population aged thirty or over from 2004, reached 85.5% coverage, took
+    prevalence from 64.2% to 15.0% with reinfection under one percent per
+    person-year, saw atrophy and intestinal metaplasia decrease, and reported a
+    **53% reduction in gastric cancer incidence** (95% CI 30-69%, p<0.001) against
+    a historical control period. Mortality fell 25% and that did not reach
+    significance (95% CI -14 to 51, p=0.18) — which the authors attribute to
+    follow-up rather than to absence of effect, and which the register records as
+    stated rather than as resolved.
+  closes_on: >
+    the establishment of atrophic gastritis and intestinal metaplasia — not an
+    event, a histological stage reached silently over decades, after which
+    eradication still works and buys less
+  caught_in_time:
+    value: 0.08
+    units: >
+      fraction-of-colonised (eradicated before the atrophic cascade is
+      established) — **a reasoned estimate, and it is generous.** It is bounded
+      above by `access`, because you cannot be treated in time if you are never
+      tested
+    src: reasoning
+
+moved:
+  - date: 1984
+    axis: mechanism
+    from: none
+    to: established
+    why: >
+      **THE ORGANISM, AND THEN THE AUTHOR DRANK IT.** Marshall and Warren
+      identified a curved bacillus in gastric biopsies in 1983-84 and Marshall
+      demonstrated causation on himself, swallowing a culture and developing
+      gastritis. Nobel Prize 2005. The chain is complete and unusually short:
+      colonisation of gastric mucosa, urease-mediated survival in acid,
+      inflammation, mucosal defence failure, ulceration — and over decades, the
+      atrophic cascade.
+      **The prior consensus was not an incomplete mechanism but the wrong one.**
+      Stress and acid had been the explanation for most of a century and the
+      treatment followed from it. That is worth holding next to every
+      `correlates` rating in this register, and it is why the register's first
+      record was this one.
+    src: recall
+
+  - date: 2013
+    axis: access
+    from: 0.05
+    to: 0.10
+    why: >
+      **ONE COUNTRY DECIDED TO PAY FOR IT AND THE DENOMINATOR CHANGED.** Japan
+      extended national health insurance coverage of eradication therapy from
+      peptic ulcer disease to *H. pylori* gastritis, which in practice means
+      anyone found to be colonised at endoscopy. Treatment volumes rose by
+      millions of courses, and Japan — along with Korea, Taiwan and parts of
+      China — is why this record's `access` figure is 0.10 rather than nearly
+      zero.
+      **Record it as a reimbursement decision rather than a discovery**, because
+      that is what it was: no new drug, no new test, no new trial. A payer
+      changed one line in a schedule and the largest carcinogenic infection in
+      the world became a treatable condition for a hundred million people. It is
+      `cml`'s generic-imatinib entry in a different currency, and it is the only
+      instance in this record of anything moving forward.
+    src: recall
+
+  - date: 2015
+    axis: prevention
+    from: risk-reduction
+    to: risk-reduction
+    why: >
+      **A NON-MOVE, AND IT IS THE MOST IMPORTANT ENTRY IN THIS RECORD.** A
+      three-dose oral recombinant vaccine was tested in 4,464 *H. pylori*-naive
+      children aged 6-15 in Jiangsu, China, in a randomised, double-blind,
+      placebo-controlled **phase 3** trial. Fourteen infections in the vaccine arm
+      against fifty in placebo over the first year: **efficacy 71.8% (95% CI
+      48.2-85.6)**, with adverse reactions in seven percent of both arms and no
+      vaccine-related serious events (Zeng et al., *Lancet* 2015;386:1457-64,
+      PMID 26142048). Protection waned over the extended three-year follow-up.
+      **Eleven years later there is no licensed *H. pylori* vaccine anywhere, and
+      `prevention` is still `risk-reduction` — sanitation and crowding.** The
+      authors' own caveat was the right one: the trial measured prevention of
+      *infection*, not of disease, and confirming the latter needs decades.
+      Reports of a Chinese new-drug certificate exist and a 2026 review states
+      flatly that no vaccine has been licensed; **the record does not resolve
+      that disagreement and says so.** See the `no-sponsor` blocker — this is
+      gaps.md #87's allocation problem with a finished product at the end of it.
+    src: recall
+
+  - date: 2021
+    axis: efficacy
+    from: 0.95
+    to: 0.90
+    why: >
+      **A BACKWARDS ENTRY, AND THE CAUSE IS NOT IN ANY OF THE REGISTER'S USUAL
+      CATEGORIES: THE ORGANISM MOVED.** Clarithromycin resistance rose through the
+      2000s and 2010s to the point where first-line triple therapy fails
+      materially more often than it did, and guidelines across several regions
+      abandoned clarithromycin-containing triple therapy as empirical first line
+      in favour of bismuth quadruple or susceptibility-guided regimens. The rung
+      does not change — eradication is still `curative`, and second-line therapy
+      recovers most failures where it is available.
+      **Dated loosely to the period when the guidelines turned rather than to a
+      paper**, because there is no single study behind it, and the register should
+      say when a date is a decade rather than an event.
+      This is the `resistance` category gaps.md #248 had to invent: a rating that
+      fell because the world changed, not because anybody learned anything —
+      which `h-pylori-ulcer`'s own `holes` asked for before there was a word
+      for it.
+    src: recall
+
+witness:
+  mechanism: >
+    `established`, and it is one of the few in this register where the word is
+    not doing any work it has to apologise for. A Gram-negative, spiral,
+    flagellated bacterium colonises the gastric mucus layer; urease hydrolyses
+    urea to neutralise the local pH; adhesins bind gastric epithelium; **the
+    cag pathogenicity island encodes a type IV secretion system that injects
+    CagA into the host cell**, where it is phosphorylated and deranges
+    cytoskeletal and signalling control; VacA forms anion channels and induces
+    vacuolation and apoptosis. Chronic inflammation follows, and in a minority it
+    runs the full Correa cascade to carcinoma.
+    **Causation is as well established as anything in infectious disease**:
+    Koch's postulates satisfied including deliberate human challenge, IARC Group
+    1 classification in 1994, eradication trials reducing gastric cancer
+    incidence, and a population time trend in which incidence fell in step with
+    prevalence.
+    **What is not established is the thing the policy needs**, and it is the same
+    unknown `h-pylori-ulcer` records for ulcers: why one colonised person in
+    fifty gets a cancer and the other forty-nine do not. Strain virulence
+    (cagA, vacA s1m1), host inflammatory polymorphisms, salt intake, the
+    co-resident microbiota and the age of acquisition are all named and none is
+    assembled into a chain that predicts an individual.
+  contested: >
+    **TWO DISPUTES, BOTH LIVE, AND THE SECOND IS WHY THIS RECORD IS
+    `contested: true`.**
+    **IS THIS A PATHOGEN TO ELIMINATE OR AN ANCIENT COMMENSAL?** The eliminationist
+    position is that *H. pylori* is a Group 1 carcinogen with a curable
+    infection, that population screen-and-treat works where it has been tried,
+    and that the absence of a programme in most of the world is a delivery
+    failure. The opposing position, argued most prominently by Blaser and
+    co-workers, is that the organism has co-evolved with humans for tens of
+    thousands of years, that its disappearance from Western childhoods is itself
+    a change of unknown consequence, and that the inverse associations with
+    oesophageal adenocarcinoma, Barrett's oesophagus, asthma and childhood
+    allergy may be causal. **Neither side is fringe and the register takes no
+    position.**
+    **WHAT THE EVIDENCE DOES SETTLE, NARROWLY.** NordHePEP followed 661,987
+    adults given eradication therapy across five Nordic countries for 5,495,552
+    person-years and found **no increase** in oesophageal adenocarcinoma: SIR 0.89
+    (95% CI 0.82-0.97), falling to 0.73 (0.61-0.86) at 11-24 years, against SIR
+    0.99 for squamous carcinoma (Wiklund et al., *Gastroenterology*
+    2024;167:485-92, PMID 38513743). So the specific harm most often argued
+    against eradication **does not appear where it would have to appear.** That
+    settles the clinical decision and does not settle the ecological argument,
+    which is about childhoods rather than cohorts.
+    **SHOULD LOW-INCIDENCE COUNTRIES SCREEN?** The trials are in high-incidence
+    populations. Whether a 53% incidence reduction transfers to a country where
+    gastric cancer is uncommon, at what cost in antibiotic exposure, is unresolved
+    — and the prevalence paper's own authors call for large-scale trials rather
+    than claiming the question answered. `gastric-cancer` carries the same hole.
+  intervention: >
+    `curative`, and it is the plainest instance of that rung in the register.
+    A proton pump inhibitor with two or three antibiotics for ten to fourteen
+    days: bismuth quadruple therapy (PPI, bismuth, tetracycline, metronidazole)
+    where resistance is common, concomitant or sequential regimens, or
+    clarithromycin triple therapy where resistance is still low. Eradication is
+    confirmed by breath or stool test weeks later — **confirmation of cure is part
+    of the standard of care and is frequently not done**, which is a second
+    `diagnosis` failure sitting behind the first.
+    Reinfection after successful eradication is uncommon in adults: Matsu measured
+    under one percent per person-year. **So the cure holds**, which is what
+    separates this from `suppressive` and is why the rung is not a stretch.
+    **There is nothing experimental here and nothing expensive.** Every drug is
+    an old generic. That is the record's point.
+  prevention: >
+    `risk-reduction`, and the rung understates what is possible while describing
+    accurately what exists.
+    **What exists** is sanitation, clean water and reduced household crowding,
+    which is how prevalence fell across the high-income world without anybody
+    intending it — gaps.md #129's unintentional prevention, and the same
+    mechanism `gastric-cancer` credits to refrigeration. Transmission is
+    person-to-person within households, overwhelmingly to young children, so the
+    lever is housing and water rather than medicine.
+    **What does not exist is a vaccine, and a phase 3 trial reported 71.8%
+    efficacy in 2015.** See `moved`. The product is not licensed anywhere that the
+    register can confirm, there is no WHO prequalification, no Gavi line, no
+    pipeline anybody points to.
+    **And eradication is itself prevention, charged to a different record.**
+    Treating a colonised twenty-five-year-old prevents a gastric cancer in 2050.
+    The register files that under this record's `intervention` and under
+    `gastric-cancer`'s `prevention`, and nothing connects the two (gaps.md #160).
+    **Population eradication is the only intervention in this register that is
+    simultaneously a cure for one record and primary prevention for another**, and
+    the schema has to say it twice to say it at all.
+  ongoing: >
+    `none`, and it is the cleanest `none` in the corpus. Ten to fourteen days, then
+    a confirmatory test, then nothing: no maintenance, no monitoring, no
+    restriction, no adherence beyond a fortnight.
+    **The exception is the minority with established atrophy or intestinal
+    metaplasia**, for whom endoscopic surveillance is recommended in several
+    guidelines and is a real ongoing burden — but it belongs to the lesion rather
+    than to the infection, which is gone. The register has no way to say *the
+    infection is cured and the surveillance continues*, which is `residue` and
+    `ongoing` wanting to be linked.
+  efficacy: >
+    `0.90`, carried across the lines of therapy somebody can actually reach, and
+    the figure is **drifting downward for reasons that have nothing to do with
+    knowledge** — the sentence `h-pylori-ulcer` wrote and the reason gaps.md #248
+    needed a `resistance` value.
+    First-line clarithromycin triple therapy was above ninety percent historically
+    and is materially below it across high-resistance regions. Bismuth quadruple
+    therapy holds up. Susceptibility-guided therapy does better than either and is
+    rarely performed. **So the honest reading is that the available efficacy is
+    high and the delivered efficacy depends on whether the prescriber knows the
+    local resistance rate**, which is a `tooling` problem, not a pharmacological
+    one.
+  access: >
+    `0.10`, against a denominator of everybody colonised, and **this is the number
+    the record was written to state.**
+    Where somebody is symptomatic and in a health system that tests, access is
+    good: the drugs are generic, the test is cheap, the course is a fortnight.
+    Where the colonised are asymptomatic — which is four in five of them — nothing
+    happens, because nothing is looking. **Population screen-and-treat exists in
+    Japan, Korea, Taiwan and parts of China. Everywhere else, the largest
+    infectious cause of cancer in the world is an incidental finding.**
+    The contrast inside the register is the argument. `hpv-infection` needed a
+    vaccine invented, manufactured, priced and delivered to adolescents before
+    anything could happen, and the world largely did it. **Here the intervention
+    has existed for thirty years, costs a few dollars, and the delivery figure is
+    0.10** — which is gaps.md #162's gate without anything expensive behind it.
+
+holes:
+  - >
+    **THE `gastric MALT lymphoma` STRATUM'S FRACTION IS WRONG AND DELIBERATELY
+    SO.** 0.005 of colonised people do not develop gastric MALT lymphoma; the
+    true figure is at least an order of magnitude smaller. It is written at the
+    smallest value that keeps the strata summing to one while still giving the
+    row a place, because **the fact that a cancer regresses on antibiotics alone
+    is the strongest evidence in this record that the agent's cancers are the
+    agent's.** The register has no way to carry a stratum that matters and is
+    numerically negligible, which is gaps.md #5's neighbourhood from the opposite
+    direction.
+  - >
+    **`access: 0.10` IS NOT COMPARABLE WITH ANY OTHER `access` FIGURE IN THE
+    REGISTER.** Every other record's denominator is patients; this one's is
+    carriers, four in five of whom will never be ill. The derived `delivery_gap`
+    and the landing page's single number both treat the two as the same kind of
+    thing. **The figure is honest about this record and corrupting to any
+    aggregate that includes it**, and that is a schema problem rather than a
+    rating one.
+  - >
+    **THIS RECORD AND `h-pylori-ulcer` NOW OVERLAP, AND THE BOUNDARY IS A
+    CONVENTION RATHER THAN A FACT.** The agent lives here; peptic ulcer disease
+    stays in FND-D-0001, which is the register's reference `curative` and the
+    record nine others are calibrated against. The `peptic ulcer disease` stratum
+    above exists to point at it, not to duplicate it. **A reader querying for
+    *H. pylori* now gets two records and no statement of which is which**, and the
+    same will be true of every agent that acquires an infection record beside a
+    disease record — `hpv-infection` and `cervical-cancer` already have the shape.
+  - >
+    **THE EFFECT MAY CHANGE SIGN AND NO FIELD CAN SAY SO.** Colonisation is
+    inversely associated with oesophageal adenocarcinoma (pooled OR 0.52) and
+    Barrett's oesophagus (0.64), most strongly for cagA-positive strains, and
+    the association vanishes against reflux controls — so the route is the gastric
+    damage, not oesophageal protection. Oesophageal cancer is not a record here
+    and is queued. Figures, citations and the NordHePEP resolution are in
+    `h-pylori-ulcer`'s holes; the schema problem is gaps.md #249.
+  - >
+    **THE POPULATION-SCALE TOLL IS CHARGED TO NOBODY.** Mass eradication means
+    mass macrolide and nitroimidazole exposure, and `toll` records only what a
+    treatment does to the patient who receives it. Matsu is the single direct
+    measurement and found no local resistance increase in one population of about
+    7,600 over fourteen years. **An externality measured once, in one place, is
+    being asked to stand for a policy applied to three billion people.**
+  - >
+    Every scalar here is `reasoning` or `recall`. Four quantities are cited —
+    the prevalence proportions, the Matsu incidence reduction, the vaccine
+    efficacy and the NordHePEP standardised incidence ratio — and all four were
+    read on 2026-11-07 from PubMed abstracts, **not from the full texts.**
+    `prevalence` is derived arithmetic over two published proportions and is the
+    softest number in the record after `incidence`.
+
+blockers:
+  - kind: diagnosis
+    blocks: eradication therapy, for the four fifths of carriers who have no symptoms
+    obstacles: []
+    what: >
+      **THE CURE HAS EXISTED SINCE THE 1990s, COSTS A FEW DOLLARS, AND THE PEOPLE
+      WHO HAVE THE INFECTION ARE NOT LOOKED FOR.** This is the record's binding
+      constraint and it is not a close call. Testing is non-invasive, accurate and
+      cheap; treatment is a fortnight of generics; `efficacy` is 0.90; and
+      `access` against the colonised is 0.10.
+      **The reason is that the disease and the indication do not line up.** Health
+      systems test people who present with dyspepsia or bleeding — a test-and-treat
+      policy, which is correct for ulcers and nearly useless for cancer
+      prevention, because the cancer arises in people who present with nothing for
+      forty years. Turning that around requires **screening a healthy population
+      for a bacterium**, which is a public health programme rather than a clinical
+      service, and almost nowhere has built one.
+      **Four jurisdictions have.** Japan, Korea, Taiwan and parts of China screen,
+      and Matsu demonstrated 85.5% coverage and a 53% fall in gastric cancer
+      incidence. The capability is proven. **It is the only blocker in this record
+      that could be cleared with no new science, no new product and no new
+      regulation.**
+    who_could: [health-system, government, payer, nonprofit, academic]
+    scale: 1.0e10
+    standing: documented
+    src: recall
+
+  - kind: no-sponsor
+    blocks: a vaccine, eleven years after a positive phase 3 trial
+    obstacles: [protective-immunity]
+    what: >
+      **A THREE-DOSE ORAL VACCINE REPORTED 71.8% EFFICACY IN A PHASE 3 TRIAL OF
+      4,464 CHILDREN IN 2015 AND THERE IS NO LICENSED PRODUCT ANYWHERE THE
+      REGISTER CAN CONFIRM.** Not withdrawn for safety — adverse reactions were
+      seven percent in both arms. Not refuted — the result has not been
+      contradicted. It waned over three years and the trial measured prevention
+      of infection rather than of disease, both of which are reasons for a further
+      trial and neither of which is a reason for eleven years of nothing.
+      **The allocation problem is the whole explanation and it is gaps.md #87.**
+      A vaccine's benefit would land in `gastric-cancer` four decades later, in
+      `h-pylori-ulcer`, in `non-hodgkin-lymphoma` and in `anaemia`. **No disease
+      constituency owns it, no ministry's budget line contains it, and the payoff
+      arrives after every career involved has ended.** `ebv-infection` records the
+      identical structure for an agent with no candidate at all; here there is a
+      candidate that worked.
+      **Filed `no-sponsor` rather than `knowledge` deliberately.** What is missing
+      is a sponsor, a confirmatory trial and a regulatory route, not an idea. The
+      `protective-immunity` obstacle is tagged because durable mucosal immunity
+      to a lifelong gastric coloniser is the scientific half, and the waning is
+      the evidence for it.
+    who_could: [sponsor, philanthropy, government, manufacturer, nonprofit, regulator]
+    scale: 1.0e9
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    blocks: treating the carriers who need it instead of all of them
+    obstacles: [who-progresses]
+    what: >
+      **NOTHING IDENTIFIES THE ONE CARRIER IN FIFTY WHO WILL GET A CANCER, AND
+      THAT SINGLE IGNORANCE IS WHY THE POLICY ARGUMENT CANNOT BE WON ON EITHER
+      SIDE.** If it could be answered, screen-and-treat would become targeted
+      therapy for a few percent of the population and the antibiotic-exposure
+      objection would evaporate. Because it cannot, the only defensible options
+      are everybody or nobody, and reasonable people choose differently.
+      What exists is group-level stratification that works and does not
+      individuate: OLGA and OLGIM histological staging, serum pepsinogen with
+      antibody status, strain virulence markers (cagA, vacA s1m1), family history,
+      salt intake, and the age at acquisition. **Every one of them shifts a
+      population risk and none tells a person their odds** — `osteoarthritis`'s
+      complaint, in an infection.
+      `scale: null` because nobody can price the answer.
+    who_could: [academic, sponsor, philanthropy, nonprofit]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: evidence-incomplete
+    blocks: a screen-and-treat recommendation outside high-incidence countries
+    obstacles: []
+    what: >
+      **THE TRIALS ARE WHERE THE CANCER IS, AND THE QUESTION IS BEING ASKED WHERE
+      IT IS NOT.** Matsu's 53% incidence reduction came from a population with
+      64.2% prevalence and high baseline gastric cancer incidence; the Chinese
+      cluster-randomised work is in Linqu County, chosen for the same reason.
+      Whether the same programme pays in a country where gastric cancer is
+      uncommon — against the cost of the programme and the antibiotic exposure —
+      has not been established, and the authors of the global prevalence
+      meta-analysis say so in their own conclusions: the strategy **"should be
+      confirmed in large-scale clinical trials."**
+      **This is the honest reason most countries do not screen, and it should be
+      recorded as evidence rather than as neglect** — unlike the `diagnosis`
+      blocker above, which is neglect in the places where the evidence does
+      exist. The two coexist and point at different actors.
+      Filed `evidence-incomplete` rather than `knowledge` because the studies that
+      would settle it are ordinary, large, expensive and nobody's obligation.
+    who_could: [academic, government, payer, health-system, nonprofit]
+    scale: 2.0e9
+    standing: documented
+    src: recall
+
+  - kind: tooling
+    blocks: choosing a regimen that works, and knowing when it stops working
+    obstacles: []
+    what: >
+      **REGIMENS ARE CHOSEN EMPIRICALLY BECAUSE SUSCEPTIBILITY TESTING IS RARELY
+      PERFORMED, SO RESISTANCE LOWERS CURE RATES SILENTLY AND NOBODY MEASURES
+      THE DECLINE.** Molecular detection of 23S rRNA mutations gives
+      clarithromycin resistance without culture. Local resistance surveillance
+      would recover much of the lost `efficacy` with no new drug.
+      `mycoplasma-genitalium` is the proof: resistance-guided therapy, adopted in
+      Australian and European guidelines, is that record's `efficacy` move.
+      **AND THE SURVEILLANCE INFRASTRUCTURE WENT THE WRONG WAY.**
+      Clarithromycin-resistant *H. pylori* was named a **high-priority** pathogen
+      in WHO's 2017 bacterial priority pathogens list and **was removed in the
+      2024 revision**, one of five dropped. A published open letter from
+      researchers in the field disputes that removal. Listing drives research
+      funding, diagnostic development and national surveillance, so the decision
+      is consequential and it is contested by named parties — which is what
+      `disputed` means in this register, and the first time this record uses it.
+      **The register takes no position on whether the removal was correct** and
+      records that it is argued about.
+    who_could: [academic, health-system, software, government, regulator]
+    scale: 5.0e8
+    standing: disputed
+    src: recall
+
+assertion:
+  id: FND-A-0151
+  rated: 2026-11-07
+  by: [claude]

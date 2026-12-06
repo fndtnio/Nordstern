@@ -1,4 +1,11 @@
-# A register of open questions — design note, not yet built
+# A register of open questions
+
+**Part I** — the design note, 2026-08-23, against 48 records.
+**Part II** — the gene-editing pass, 2026-11-20, against 170.
+
+---
+
+## Part I — design note, not yet built
 
 Jeremy's proposal, 2026-08-23: progress is not only a disease count. What blocks
 a disease matters as much, and the biggest **open questions in biology** are
@@ -8,6 +15,16 @@ diseases.*
 
 This note records what the existing corpus says about that idea, the decisions it
 forces, and what to build first. **Nothing here is built.**
+
+> **STATUS, added 2026-11-20.** Part I below is the design note as written on
+> 2026-08-23, against 48 records, and it is left exactly as it was. It *was*
+> built: the register it proposes is `Engpass/`, now 23 obstacles against 170
+> records, and it took option A's recommendation (bottom-up, Nordstern is truth
+> for the link) and §B's rule (every obstacle must say what becomes possible if
+> answered). Read Part I as a record of the reasoning, not as a to-do list.
+> **Part II is a second, later use of the same instrument** — the first time the
+> question was turned around and asked of one proposed answer rather than of the
+> diseases.
 
 ---
 
@@ -194,3 +211,189 @@ If the goal is a process that solves medicine, this corpus currently says:
   Nordstern's own `prognostic` axis rather than away from it.
 
 Both halves are the process. Neither register is the whole of it.
+
+---
+---
+
+# Part II — the gene-editing pass
+
+**2026-11-20. Jeremy's question:** *grant the best tools ever invented — modify
+a mutation in any number of cells, the exact ones. How many diseases does that
+take off the board? Should we double down, or is it not that many compared with
+all the others?*
+
+This is Part I's instrument turned around. Part I asked *which question blocks
+the most diseases.* This asks **what one specific answer would be worth**, which
+is the form the resource question actually arrives in.
+
+## The answer, in one table
+
+Against 170 records. Classification is judged, record by record, and the
+assignments are listed below so they can be argued with individually — **argue
+with the lines, not with the totals.**
+
+| | records | counted deaths/yr | share of the register's counted mortality |
+|---|---|---|---|
+| **A** — the lesion *is* the disease; edit ends it | 10 | 43k | 0.06% |
+| **B** — edit prevents it; gives back nothing already lost | 5 | 24k | 0.03% |
+| **E** — host-factor edit (HIV, CCR5) | 1 | 630k | 0.83% |
+| **A + B + E — off the board** | **16 of 170 (9%)** | **698k** | **0.92%** |
+| **C** — a minority stratum only; record stays on the board | 17 | 9.4M | 12.35% |
+| **A + B + C + E — touched at all** | **33 of 170 (19%)** | | |
+
+**Strip HIV and a perfect editor removes 0.09% of the deaths this register
+counts.**
+
+- **A:** `sickle-cell` (HBB) · `cystic-fibrosis` (CFTR) · `pku` (PAH) ·
+  `wilsons-disease` (ATP7B) · `familial-hypercholesterolaemia` ·
+  `neonatal-diabetes` (KATP) · `polycythaemia-vera` (edit the JAK2 clone) ·
+  `msmds` (ACTA2 R179) · `spinal-muscular-atrophy` (SMN1) · `cml` (BCR-ABL).
+- **B**, all window-gated: `tay-sachs` · `huntington` · `duchenne` ·
+  `usher-syndrome` · `prion-disease` (inherited forms only).
+- **C:** the germline-predisposition fraction of seven cancers, plus the
+  monogenic strata of `parkinsons`, `alzheimers`, `obesity`, `heart-failure`,
+  `hearing-loss`, `epilepsy`, `anaemia`, `congenital-heart-disease`, `mcas`,
+  `al-amyloidosis`.
+
+## The top ten killers are untouched
+
+Sepsis 11M · hypertension 10.8M · ischaemic heart disease 9M · stroke 6.6M ·
+obesity 5M · COPD 3.5M · type-2 diabetes 3.4M · neonatal conditions 2.3M ·
+lung cancer 1.8M · diarrhoeal disease 1.5M.
+
+**54.9M deaths/year — 72% of the register's counted mortality — and 0.0M of it
+is editable.** Obesity carries an MC4R stratum; the rest have no sequence lesion
+to aim at.
+
+Two further exclusions worth stating because they are structural and not
+oversights:
+
+- **Seven records have no target at all.** `me-cfs`, `heds`, `keloid`,
+  `depression`, `bipolar`, `low-back-pain`, `multiple-symmetric-lipomatosis` rate
+  `mechanism: correlates` or `none`. A perfect editor is useless without a
+  target, and for these nobody has one.
+- **Aneuploidy is out.** `patau-syndrome` is a whole extra chromosome. That is
+  not a mutation, and no editor the question describes reaches it.
+
+## The case for — and it is not the count
+
+**1. The editable records are the worst-served in the whole register.**
+
+```
+reach 0        huntington          reach 0.03     tay-sachs
+reach 0        msmds               reach 0.085    familial-hypercholesterolaemia
+reach 0        prion-disease       reach 0.14     spinal-muscular-atrophy
+reach 0.0009   sickle-cell         reach 0.14     duchenne
+```
+
+A small number of records, and the delta per record is close to total. Nothing
+reaches these people now.
+
+**2. The real prize is a category, not a record count.** A perfect editor
+dissolves `function-restoration` (FND-O-0023's sibling, FND-O-0020) — the
+obstacle holding that medicine's chemistry is subtractive, that a lost function
+leaves nothing to bind, and that this is why *TP53* sits in seventeen records
+with no move against it. That file's own hole says so: *"loss of function becomes
+the EASY case — you write the normal sequence back."* That covers most of
+recessive monogenic disease and half of cancer genetics, and it does not appear
+in any per-record tally.
+
+## The case against — and the register makes it twice, from the data
+
+**1. The question grants away the bottleneck.** *"Any number of cells, the exact
+ones"* **is** `cell-targeting` (FND-O-0008). That obstacle is cited by **14
+records, derived from the records themselves** — and six of the fourteen are in
+the editable set: `cystic-fibrosis`, `duchenne`, `huntington`, `msmds`,
+`sickle-cell`, `tay-sachs`. Meanwhile `function-restoration`, the obstacle
+editing answers, is **cited by nobody** — top-down, four `alleged` claims.
+
+The register has already recorded, from the disease side and without being asked,
+that for exactly these diseases the thing in the way is **getting there**. The
+question hands that over for free and then asks what is left.
+
+**2. The experiment has already been run, and `sickle-cell` is the result.** A
+near-perfect editor for it exists, is approved and is curative. The record's
+`access` is **0.001**, its reach is 0.0009, its toll is `catastrophic`, and its
+two blockers are:
+
+```
+cost        exa-cel / lovo-cel (curative)
+logistics   hydroxyurea (disease-modifying)
+```
+
+**Neither is knowledge.** We built the tool and one patient in a thousand gets
+it.
+
+**3. And the blocker mix across the editable set reproduces Part I's finding.**
+
+```
+16 editable records, 76 blockers
+  knowledge                          16
+  cost + logistics + diagnosis       30
+  policy · no-sponsor · regulatory    9
+  evidence-incomplete · tooling · … 21
+```
+
+Part I found 23% knowledge / 77% everything-else across the whole register and
+concluded that the knowledge blockers need a different instrument because money
+cannot triage them. **Inside the subset where editing is the answer, the ratio is
+not better — it is about two to one against the thing you would be doubling down
+on.** The ten `diagnosis` blockers are the window problem of category B: find
+the patient before the damage.
+
+## Verdict on the resource question
+
+**Do not double down on the editing chemistry. It is the part that is nearly
+done, and it is not what binds.** Three places the same money does more, in
+order:
+
+1. **Delivery** — `cell-targeting`, the most-cited capability obstacle among
+   precisely these records. Every route that restores a function is a large
+   molecule or a nucleic acid, so delivery is the next obstacle in every case.
+2. **Cost and manufacturing** — `sickle-cell` is the proof that an approved cure
+   at a reach of 0.0009 is a payment and manufacturing problem wearing a
+   biology problem's clothes.
+3. **Newborn diagnosis** — ten `diagnosis` blockers, and the whole of category B
+   is window-gated. A perfect editor does nothing for a symptomatic Tay-Sachs
+   child, and editing does not supply a screening programme.
+
+**Push editing as a bet on dissolving `function-restoration`** — the one argument
+whose upside is not a 9% record count — and fund delivery as the thing that
+turns it into treatment.
+
+## What is wrong with this analysis
+
+- **Eight of the sixteen have no deaths figure at all** — `sickle-cell`, `pku`,
+  `huntington`, `msmds`, `spinal-muscular-atrophy`, `usher-syndrome`,
+  `familial-hypercholesterolaemia`, `polycythaemia-vera`. So **0.92% is not a
+  measurement of the editable burden; it is a measurement of what this register
+  has counted**, and the editable diseases are disproportionately the ones it has
+  not. Sickle cell alone kills on the order of a few hundred thousand a year.
+  Filling those eight would roughly double the share and would not change the
+  conclusion — but the number is soft and should not be quoted as precise.
+- **The 76.2M denominator double-counts.** `sepsis`, `amr-infection` and
+  `neonatal-conditions` overlap the specific records. `bucket` is the register's
+  partition; `deaths` is not.
+- **One line was drawn by fiat.** If *"the exact cells we wanted"* means reverting
+  every driver in every cell of an established tumour, including micrometastases,
+  a large part of the cancer block comes off the board too. But that grant
+  includes **finding every cancer cell in a body**, which is no longer an editing
+  question. Cancer is therefore in C. Counted the other way this is a different
+  and much larger answer, and the honest statement is that the result is
+  sensitive to where that line goes.
+- **The classification is judged and unsourced.** The weakest assignments are
+  `cml` (already managed, so a small win), `congenital-heart-disease` (22q11 is a
+  *deletion*), and `polycythaemia-vera` (editing a clone that is already
+  established is closer to the cancer case than to the germline one).
+- **A perfect editor has no toll in this analysis, and a real one would.**
+  Off-target edits, the conditioning regimen that makes an autologous HSC
+  transplant possible, and germline-versus-somatic consent are all absent.
+  `toll` is an axis in this register for a reason and nothing above uses it.
+
+## For `gaps.md`, if it survives review
+
+The register cannot weigh a therapeutic modality by burden, because the records a
+modality would help are selected against having burden figures: rare monogenic
+disease is where `burden` is thinnest and where `src: recall` is commonest. **A
+modality-level question is answerable here by record count and not by lives**,
+and that asymmetry is a property of the corpus rather than of the modality.

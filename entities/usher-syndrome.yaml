@@ -1,0 +1,760 @@
+slug: usher-syndrome
+id: FND-D-0168
+name: Usher syndrome
+also: [USH, Usher's syndrome, hereditary deaf-blindness, retinitis pigmentosa with congenital deafness]
+common: deaf-blindness
+mondo: MONDO:0019501
+kind: syndrome
+residual: false
+contested: false
+
+# gaps.md #34 ASKED FOR THIS RECORD BY NAME AND SAID WHAT IT WOULD SETTLE:
+# "Worth resisting the obvious move of adding an `organs:` block until a second
+# record forces it — one example is a curiosity, two is a shape."
+#
+# THIS IS THE SECOND, AND IT IS CLEANER THAN THE FIRST. MSMDS is heterogeneous
+# across four organs with four muddy answers. Usher is heterogeneous across
+# exactly two, with maximally divergent ones: **the ear is managed by a device
+# that bypasses the broken protein entirely, and the eye has nothing approved.**
+# Every patient has both. One gene, two sensory organs, opposite verdicts.
+#
+# AND THE SPLIT BREAKS FOUR FIELDS, NOT ONE. `mechanism` is settled for the ear
+# and open for the eye. `intervention` is a working prosthesis for the ear and
+# `none` for the eye. `window` runs on two clocks that differ by a factor of
+# thirty — months for the ear, decades for the eye — and `closes_on` is one
+# string. `residue` is legitimate for the ear and categorically inapplicable to
+# the eye, because the eye's damage is still being done. MSMDS exposed one field;
+# this exposes four, which is what makes it a shape.
+#
+# THE RECORD ALSO DECLINES TO USE `strata`, DELIBERATELY, AND THAT REFUSAL IS THE
+# ARGUMENT. The three clinical types are real, genetically defined, and partition
+# the patients cleanly. They do **not** differ in capability — all three get a
+# hearing device and all three go blind — so the schema does not license strata
+# here. The division that *does* span the ladder is by organ, and organs do not
+# partition anybody. The register's only tool for "one entity, more than one
+# answer" is both unavailable and pointed at the wrong axis.
+
+burden:
+  prevalence:
+    value: 8.0e5
+    units: >
+      people worldwide — **and this is arithmetic over a fourfold range, not a
+      count.** The cited review gives 4–17 per 100,000; the value here is roughly
+      the middle of that applied to world population, so the honest statement is
+      somewhere between 325,000 and 1.4 million. **The low end is probably the
+      measured one and the high end the real one**, because the diagnosis
+      requires somebody to look at the retina of a deaf person, and most of the
+      world does not
+    src:
+      id: 10.3390/audiolres14020023
+      retrieved: 2026-11-18
+      quote: >
+        With a prevalence of 4-17/100,000, it is the most common cause of
+        deaf-blindness worldwide.
+  deaths:
+    value: 0.0
+    units: >
+      deaths/year attributed — **and the zero is literal.** Usher syndrome does
+      not shorten life. It is the register's third large record with no mortality
+      at all, after `hearing-loss` and `cataract`, and like them it is invisible
+      to every derivation built on the survival axis
+    src: reasoning
+  note: >
+    **THE ENTITY IS DEFINED BY THE CONJUNCTION, AND THE CONJUNCTION IS WHAT
+    MEDICINE HAS NO ANSWER FOR.**
+    Usher syndrome is autosomal recessive sensorineural hearing loss plus
+    retinitis pigmentosa, caused by biallelic mutation in any of about nine genes
+    whose products form one physical complex. It accounts for roughly half of all
+    inherited deaf-blindness and is the commonest cause of deaf-blindness of any
+    aetiology.
+    **The clinical types are a timetable, not three diseases.** Type 1 —
+    principally *MYO7A*, with *USH1C*, *CDH23*, *PCDH15* and *USH1G* — is profound
+    congenital deafness, **absent vestibular function**, and retinal degeneration
+    beginning in the first decade. Type 2 — principally ***USH2A***, the single
+    commonest gene — is moderate-to-severe congenital hearing loss, normal
+    balance, and retinal onset in the second decade. Type 3 — *CLRN1*, enriched in
+    Finnish and Ashkenazi Jewish populations — is progressive postlingual hearing
+    loss with a variable retinal course. Globally type 2 is the largest group.
+    **The vestibular sign is the one a clinician can use.** Type 1 infants have no
+    functioning balance organ and walk late — a mean of about twenty-two months in
+    one implanted series — and that is frequently the only thing distinguishing
+    them, at eighteen months, from a deaf child who will keep their sight.
+    **AND THAT DISTINCTION IS NOT RELIABLY MADE EVEN FROM THE GENOME.** The same
+    four USH1 genes cause isolated recessive deafness (DFNB) when the mutations
+    are hypomorphic and Usher syndrome when they are not — so whether a deaf child
+    will also go blind turns on a mutation-class call that a 2025 PNAS cohort
+    found has been made wrongly in the published literature. This is a prognostic
+    problem wearing a diagnostic one's clothes, and it is in `blockers`.
+
+axes:
+  mechanism: partial
+  intervention: symptomatic
+  prevention: risk-reduction
+  ongoing: moderate
+  efficacy:
+    value: 0.70
+    units: >
+      fraction-of-patients (meaningful functional benefit from a hearing aid or
+      cochlear implant) — **and the number answers one of the two questions this
+      record asks.** Nothing available alters the retinal course in any patient,
+      so a figure that reads 0.70 is reporting the ear and silently scoring the
+      eye as if it were not there. Rated against the syndrome the field is named
+      for — deaf-blindness — it would be far lower, and the schema cannot say
+      which question the field is answering. See `holes`
+    src: reasoning
+  access:
+    value: 0.25
+    units: >
+      fraction-of-patients (fitted with a device they use) — a little above
+      `hearing-loss`'s 0.20, because congenital profound deafness is prioritised
+      by implant programmes where they exist and is caught by newborn hearing
+      screening where that exists. **Both of those are high-income facts.**
+      Cochlear implantation reaches under a tenth of eligible adults even in
+      wealthy countries
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: n/a
+  witness: >
+    **DIAGNOSTIC IS `objective` AND THE RECORD'S PROBLEM IS NOT ACCURACY, IT IS
+    WHEN ANYBODY ASKS.**
+    Audiometry establishes the hearing loss in the first weeks of life.
+    Electroretinography detects retinal dysfunction years before a patient
+    notices anything. Panel or exome sequencing names the gene and both variants.
+    Every one of those tools is objective, cheap by the standards of this
+    register, and available. **The modal patient is nonetheless diagnosed with
+    Usher syndrome in their teens, when night blindness forces an eye
+    appointment** — which is to say, after the deafness has been managed for a
+    decade by people who did not know what they were managing.
+    So the register is in the position it was in for the four cancers in the
+    `the gift of time` pass: the `diagnostic` axis scores whether the answer is
+    right and has no field for whether anyone asked in time. That earliness lives
+    only in `window.caught_in_time`, which gaps.md #22 already says is an outcome
+    rather than a lever.
+    **PROGNOSTIC IS `partial`, AND IT IS GENEROUS.** The type predicts the
+    trajectory well at population level: USH1 goes blind earlier than USH2, and
+    the gene predicts the type. Within a genotype it predicts much less —
+    rate of visual field loss varies substantially between siblings carrying the
+    same two variants, which is `cystic-fibrosis`'s modifier problem arriving in
+    a second organ.
+    **And the deeper prognostic failure is upstream of all of that.** The USH1
+    genes also cause isolated recessive deafness, and the determinant is whether a
+    missense variant is hypomorphic or null. A 2025 cohort study of 450 families
+    found missense variants in those genes reported as causing isolated deafness
+    which, paired with a loss-of-function allele, produce Usher. **The question
+    "will this deaf child go blind" has a genetic answer and the classification
+    underneath it is not sound.**
+    **PREDICTIVE IS `n/a`, ON HUNTINGTON'S GROUNDS, AND THE REASON IS THE WORST
+    SENTENCE IN THE RECORD.** `n/a` means there is no selection question — either
+    nothing course-altering to predict a response to, or a treatment that works in
+    essentially everyone. **Both hold here, in different organs.** For the retina
+    there is nothing approved to be selected for. For the ear, a multicentre
+    cohort with a mean of nearly eight years of post-implantation follow-up
+    reports that *every single patient* benefited regardless of age at
+    implantation or causative mutation — a treatment that works in essentially
+    everyone, which is the schema's second ground.
+    **Meanwhile the predictive test is already perfect and has nothing to
+    select for.** Genotype determines eligibility for every investigational
+    retinal therapy absolutely: the antisense oligonucleotide works only on
+    *USH2A* exon 13, the dual-vector gene therapy only on *MYO7A*. This is
+    `cystic-fibrosis`'s *"a genetic test that names the drug"*, in a disease where
+    the drug does not exist. Measurement without capability, which is exactly what
+    Huntington's is in the schema for.
+    The honest counter is recorded in `holes`: a 2024 review reports that variants
+    in *PCDH15* influence cochlear implant outcome quality, which is a selection
+    question with a partial answer, and it sits against the cohort finding above.
+
+toll:
+  severity: minor
+  permanent: true
+  what: >
+    **THE TOLL IS BORROWED FROM `hearing-loss` AND IT IS THE SMALLEST THING IN
+    THIS RECORD.**
+    A hearing aid carries essentially no medical risk. Cochlear implantation is
+    surgery under general anaesthesia with the usual small risks — facial nerve
+    injury, wound problems, device failure requiring reimplantation — plus an
+    elevated risk of bacterial meningitis, which is why pneumococcal vaccination
+    is required beforehand, and **permanent loss of any residual natural hearing
+    in the implanted ear**, which sets the `permanent` flag on an otherwise mild
+    toll. In profound congenital deafness there is usually nothing left to lose,
+    which is why this is `minor` here and arguable in the parent record.
+    **What is deliberately NOT counted here is the intravitreal injection**, which
+    carries endophthalmitis and cataract risk and is the delivery route for the
+    antisense oligonucleotide in trials. Nothing is approved, so it is not the
+    price of anything working, and putting it in `toll` would credit this record
+    with a treatment it does not have.
+  incidence:
+    value: 0.03
+    units: >
+      fraction-of-treated (permanent harm from treatment — chiefly loss of
+      residual hearing after cochlear implantation, and device complications) —
+      a reasoned estimate carried across from `hearing-loss`, where the same
+      devices are rated the same way
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **THE PERMANENT DAMAGE IS THE DESTRUCTION OF THE COMPENSATION, AND NO OTHER
+    RECORD IN THIS REGISTER HOLDS THAT SHAPE.**
+    `hearing-loss` establishes that the permanent harm of deafness is to language,
+    not to hearing, and that there are **two** ways to prevent it: accessible
+    speech through a device, or a fluent sign language from infancy. A deaf child
+    given either has full language. That record's whole ethical architecture, and
+    the `contested: true` flag it carries, rest on the second route being
+    genuinely equivalent to the first.
+    **In Usher syndrome the second route expires.** Sign language is visual.
+    Lip-reading is visual. So is the fingerspelling, the interpreter across the
+    room, the visual alerting device, the captioned screen, and essentially every
+    accommodation built for deafness. Retinitis pigmentosa takes the peripheral
+    field first, which is the field a signer reads, and then the rest. **The
+    standard remedy for one of this syndrome's two disabilities is administered
+    through the organ the other disability destroys.**
+    What is left is tactile: protactile and tactile sign language, received
+    hand-over-hand. It works, it is a genuine and living language practice, and it
+    is slower, requires a trained partner in physical contact, and is available to
+    almost nobody outside a few countries with deaf-blind services.
+    This is a residue and not a window because it is what remains **after** the
+    hearing intervention has done everything it can. The implant keeps working.
+    The world it was opening closes anyway.
+    **AND THE REGISTER'S MOST RESIDUE-SHAPED FACT IS DELIBERATELY EXCLUDED FROM
+    THIS FIELD.** Photoreceptors lost to retinitis pigmentosa do not come back,
+    and neither do cochlear hair cells. But `check.py`'s own rule is that a
+    residue cannot mean damage from a disease that is still doing it — Huntington's
+    and ME/CFS are the named cases — and the retina here is still degenerating.
+    So the single most permanent thing about Usher syndrome has no field, and the
+    reason is correct. See `holes`.
+  incidence:
+    value: 0.60
+    units: >
+      fraction-of-affected (permanent loss of the visual channel through which
+      deafness was being accommodated) — a reasoned estimate. Near-universal in
+      type 1, where profound congenital deafness meets first-decade retinal onset;
+      lower and later in type 2, where useful aided hearing often outlasts useful
+      vision
+    src: reasoning
+
+window:
+  what: >
+    **THERE ARE TWO WINDOWS, THEY RUN ON CLOCKS THAT DIFFER BY A FACTOR OF ABOUT
+    THIRTY, AND THIS FIELD HAS ONE `closes_on`.**
+    **The ear's window is months.** It is `hearing-loss`'s window unchanged: the
+    critical period for language acquisition. Newborn screening by one month,
+    diagnosis by three, intervention by six; implantation before about twelve
+    months produces markedly better spoken language than implantation at three
+    years. It closes on language rather than on hearing.
+    **The eye's window is decades.** Retinal gene therapy, exon skipping and every
+    other live approach are preservation strategies: they act on photoreceptors
+    that are still alive. Applied after the outer nuclear layer is gone there is
+    nothing to rescue. The only approved therapy for any inherited retinal
+    disease, for a different gene, **does not halt degeneration even in the
+    patients it is licensed for.** So the eye's window is the whole of childhood
+    and adolescence, and it is being spent waiting for a treatment.
+    **AND THE TWO WINDOWS GIVE OPPOSITE ADVICE, WHICH IS THE HARDEST THING IN THIS
+    RECORD.** For isolated congenital deafness, `hearing-loss` records that early
+    sign language and early implantation are both complete answers to language
+    deprivation, and that the choice between them is contested on grounds of
+    culture and identity rather than outcome. **For a child with Usher syndrome
+    that equivalence does not hold, because one of the two answers has an expiry
+    date.** The clinical argument for implanting early and building spoken
+    language is therefore stronger here than anywhere in the parent record — and
+    it is an argument made to deaf parents, about a deaf child, by people
+    outside the community, which is precisely the history that `hearing-loss`'s
+    toll field describes and condemns.
+    The register states the asymmetry and takes no position on the decision.
+  closes_on: >
+    **two things, and the field can hold one.** The critical period for language
+    acquisition in early childhood — months to a few years, identical to
+    `hearing-loss`. And photoreceptor survival in the outer nuclear layer —
+    decades, and still open in most patients when the diagnosis is finally made,
+    which is the only encouraging sentence in this record
+  caught_in_time:
+    value: 0.30
+    units: >
+      fraction-of-cases (reaching accessible language within the critical period)
+      — **this answers the ear's clock only**, and is carried across from
+      `hearing-loss` because the implant decision is driven by the deafness and
+      happens on the same timetable whether or not anybody has recognised the
+      syndrome. The eye's clock has no number here and would be much higher, since
+      almost everybody still has living photoreceptors at diagnosis. **One field,
+      two clocks, and the smaller number wins by convention rather than by
+      argument**
+    src: reasoning
+
+moved:
+  - date: 1995
+    axis: mechanism
+    from: correlates
+    to: partial
+    why: >
+      **THE FIRST USHER GENE, AND THE PAPER ALREADY NAMED THE THING THAT IS STILL
+      UNSOLVED.** Positional work on the shaker-1 mouse led to myosin VIIA, and
+      *MYO7A* became USH1B — about three quarters of type 1 at the time. A
+      clinical association acquired a gene and a protein.
+      Read the abstract's second sentence thirty years later: it records abnormal
+      microtubule organisation in the **connecting cilium** of patients'
+      photoreceptors. The cilium was in the first paper. What the Usher proteins
+      actually do there is still the open half of this record's `mechanism`.
+    src:
+      id: 10.1038/374060a0
+      retrieved: 2026-11-18
+      quote: >
+        Usher syndrome represents the association of a hearing impairment with
+        retinitis pigmentosa and is the most frequent cause of deaf-blindness in
+        humans.
+
+  - date: 2007
+    axis: mechanism
+    from: partial
+    to: partial
+    why: >
+      **A NULL MOVE, AND IT IS THE SHARPEST ONE IN THE REGISTER: A DISCOVERY THAT
+      COMPLETELY SETTLED ONE ORGAN AND COULD NOT MOVE THE AXIS.**
+      Cadherin 23 and protocadherin 15 were shown to interact in trans to form the
+      **tip link** — the filament connecting adjacent stereocilia that gates the
+      mechanotransduction channel. A later optical-trap measurement found that
+      PCDH15's stiffness matches published values for the gating spring itself.
+      So the Usher proteins are not merely required for hearing. **They are the
+      mechanical element that converts sound into an electrical signal**, and
+      two of them are the spring. For the ear this is `established` by any
+      standard the register applies elsewhere.
+      **The axis did not move, because the axis is also the retina's**, where the
+      same proteins sit at the photoreceptor connecting cilium doing something
+      nobody has pinned down, and where no animal carrying these mutations
+      reproduces the human disease. One slot, two organs, and the slot reports the
+      worse of them. gaps.md #34.
+    src:
+      id: 10.1038/nature06091
+      retrieved: 2026-11-18
+      quote: >
+        Here we demonstrate that two cadherins that are linked to inherited forms
+        of deafness in humans interact to form tip links.
+
+  - date: 2017
+    axis: intervention
+    from: symptomatic
+    to: symptomatic
+    why: >
+      **A SECOND NULL MOVE: THE FIELD'S LANDMARK APPROVAL, FOR A DIFFERENT GENE.**
+      Voretigene neparvovec was approved for biallelic *RPE65* retinal dystrophy —
+      the first gene therapy for an inherited retinal disease anywhere, and the
+      event that made retinal gene therapy a real category. Nine years on it
+      remains **the only approved therapy for any inherited retinal degeneration**,
+      and the review literature is explicit that it does not halt the degeneration
+      even in the patients it is for.
+      Recorded because the register should be able to show a record standing still
+      through its own field's defining success. Nothing about Usher syndrome
+      changed in 2017 except the plausibility of the sentence *"a retinal gene
+      therapy could exist"*, and this schema has no field for plausibility.
+    src:
+      id: 10.3390/vision10040083
+      retrieved: 2026-11-18
+      quote: >
+        Although several approaches have shown improved structural and functional
+        outcomes in preclinical and early-phase studies, RPE65-directed gene
+        augmentation (voretigene neparvovec) remains the only approved therapy,
+        and even it does not halt degeneration.
+
+  - date: 2026
+    axis: intervention
+    from: symptomatic
+    to: symptomatic
+    why: >
+      **A THIRD NULL MOVE, AND THE ONE MOST LIKELY TO BE READ AS PROGRESS.**
+      Two programmes reached or completed enrolment this year, and they attack the
+      same cargo problem from opposite directions. **AAVB-081** splits *MYO7A*
+      across two AAV8 vectors because the gene does not fit in one; phase 1/2
+      enrolment completed in January with fifteen patients across three doses, and
+      the sponsor reported no serious adverse events and early visual-function
+      signals at an August data cutoff. **Ultevursen** gives up on delivering the
+      gene at all: an antisense oligonucleotide injected into the vitreous that
+      makes the cell skip *USH2A* exon 13 and produce a shorter usherin that still
+      works. Its phase 2b completed enrolment in July — 81 patients, sham-
+      controlled, two years, primary completion 2028.
+      **The axis does not move and should not.** Nothing is approved; one dataset
+      is a company statement rather than a publication and is recorded here as
+      such; the controlled trial reads out in 2028. **What is worth recording is
+      the shape**: the two commonest Usher genes are among the largest in the
+      genome — *USH2A* is about 15.6 kb of coding sequence across 72 exons, *MYO7A*
+      about 6.6 kb — against an AAV capacity near 4.7 kb. Neither fits. One
+      programme cuts the vehicle in half and the other abandons the vehicle.
+      **Both are ways of refusing a cargo limit rather than solving it**, and the
+      register has no field that says so.
+    src:
+      id: 10.1016/j.ymthe.2025.09.038
+      retrieved: 2026-11-18
+      quote: >
+        An investigational antisense oligonucleotide (ASO) for USH2A c.2299delG,
+        QR-421a, designed to bypass the mutation, has already shown promise in
+        phase 1/2 clinical trials.
+
+witness:
+  mechanism: >
+    `partial`, and the hole is an organ.
+    **THE USHER PROTEINS ARE ONE PHYSICAL COMPLEX THAT EVOLUTION REUSED IN TWO
+    CELL TYPES, WHICH IS WHY ONE GENE TAKES TWO SENSES AND NOTHING ELSE.**
+    In the cochlea the answer is complete. A hair cell carries a graded staircase
+    of stereocilia; cadherin 23 and protocadherin 15 reach between adjacent
+    stereocilia to form the **tip link**, the filament whose tension gates the
+    mechanotransduction channel, with myosin VIIA, harmonin and SANS anchoring and
+    positioning the apparatus. Break any component and the bundle does not
+    assemble correctly, the channel is not gated, and there is no hearing —
+    because there is no transducer. Direct measurement puts PCDH15's stiffness at
+    the published value for the gating spring. **This is not a pathway with an
+    arrow missing. It is a named mechanical part, measured.**
+    **In the photoreceptor the same proteins sit at the connecting cilium — the
+    narrow neck through which everything bound for the light-sensing outer segment
+    must be hauled, continuously, for life — and what they do there is not
+    settled.** Candidate roles include cargo transport through the cilium, the
+    periciliary membrane complex, and structural support of the calyceal
+    processes. The 1995 paper that found the first gene already noted abnormal
+    axonemal microtubules in patients' photoreceptors. Thirty-one years later that
+    is still roughly where the retinal mechanism is.
+    **AND THE REASON IT IS STILL THERE IS THAT NO ANIMAL GETS THE DISEASE.** Mice
+    carrying the mutations go deaf and keep their sight; the same is true of a dog
+    breed carrying a *MYO7A* mutation. The ear is modelled faithfully and the eye
+    is not modelled at all, in the same animal. See `blockers`.
+    So the record rates `partial` and the hole is nameable in one word: the
+    retina. The alternative — rating `established` on the strength of the cochlear
+    mechanism — would be defensible in a register with an organ axis and is not
+    defensible in this one.
+  intervention: >
+    `symptomatic`, and the rating is doing violence to half the record in each
+    direction.
+    **FOR THE EAR, MEDICINE HAS AN ANSWER AND IT IS BETTER THAN `symptomatic`
+    SUGGESTS.** Hearing aids improve thresholds by around 20 dB on average in
+    type 2. For severe-to-profound loss, cochlear implantation restores average
+    thresholds to the high thirties within a year and holds them for fifteen to
+    twenty. In a paediatric series, open-set speech perception was present in 92%
+    of implanted children with Usher syndrome. A multicentre cohort reports that
+    every implanted patient benefited, irrespective of age at implantation or
+    mutation. **`hearing-loss` rates the same devices `suppressive`.**
+    **FOR THE EYE THERE IS NOTHING, AND `symptomatic` OVERSTATES THAT TOO.** No
+    approved therapy alters the course of Usher retinitis pigmentosa. Not one.
+    What exists is low-vision rehabilitation, orientation and mobility training,
+    and lighting and contrast management — real, valuable, and not an intervention
+    on the disease.
+    **THE RATING IS THEREFORE THE WORSE ORGAN, AND THAT IS THE MSMDS FAILURE
+    REPEATED ON PURPOSE.** gaps.md #34 describes it exactly: *"A schema that only
+    knows how to split populations will keep flattening multi-system disease to
+    its worst organ, which is how MSMDS ends up rated `symptomatic` with no trace
+    that the PDA was genuinely fixed."* Here it is again, with no trace that the
+    cochlear implant is one of the most effective interventions in this corpus.
+    `symptomatic` rather than `none` because the implant is real and the course is
+    untouched. `symptomatic` rather than `suppressive` because `suppressive` means
+    near-normal life indefinitely treated, and a person with Usher syndrome on a
+    working implant is going blind on schedule. **Both halves of that sentence are
+    true and the ladder has one rung for them.** The choice is `holes` #1.
+  prevention: >
+    `risk-reduction`, matching `cystic-fibrosis` and `sickle-cell`, and the same
+    objection applies with the same force.
+    Nothing prevents Usher syndrome in a person who has it. What exists is carrier
+    screening, prenatal diagnosis and preimplantation genetic testing — **the
+    prevention of a birth rather than of a disease**, a decision belonging
+    entirely to prospective parents, recorded by this register in the field it
+    uses for a bed net. `cystic-fibrosis` states the rating and declines to treat
+    it as equivalent, and this file does the same.
+    **There is a second thing in this field that is not prevention of the syndrome
+    and is prevention of most of its harm: finding it at birth.** Newborn hearing
+    screening already detects the deafness in high-income countries. Adding the
+    Usher genes to the deafness panel that often follows costs almost nothing
+    marginally and converts a teenage diagnosis into a neonatal one. It does not
+    prevent anything about the retina today. It is the precondition for everything
+    in `window`, for any future retinal therapy arriving in time, and for the
+    family knowing what is coming. **The axis cannot hold it**, because
+    `prevention` is about the disease and this is about the clock.
+  ongoing: >
+    `moderate`, carried from `hearing-loss` and understating the second half.
+    The treatment burden proper is a device: processor wear, mapping appointments,
+    batteries, replacement, and speech and language therapy in childhood. That is
+    `moderate` by this register's standard and nothing like dialysis.
+    **What the field does not measure is that the accommodation has to be rebuilt
+    repeatedly, because the disability keeps changing.** A person with Usher
+    syndrome re-learns mobility as the visual field narrows, re-learns how to
+    receive language as visual sign becomes tactile, and re-learns independent
+    travel more than once. `ongoing` is defined as the cost of being *treated*, so
+    none of that counts — the same boundary that keeps captioning out of
+    `hearing-loss`'s intervention axis, arriving here as a continuous demand
+    rather than a one-off.
+
+holes:
+  - >
+    **`intervention: symptomatic` IS THE RECORD'S FIRST AND LARGEST JUDGEMENT CALL,
+    AND IT IS JEREMY'S.** `suppressive` is defensible: `hearing-loss` rates the
+    same devices `suppressive`, and the cochlear implant evidence here is stronger
+    than the evidence in the parent record. `symptomatic` is defensible: the person
+    is going blind and `suppressive` promises near-normal life. The consequence is
+    not cosmetic — `symptomatic` derives `capability: unsolved` and puts this in the
+    **engineering problem** quadrant beside Huntington's, while `suppressive`
+    derives `managed`. **One rung, and the register says either "nothing alters the
+    course" or "held".** Neither is true of this patient.
+  - >
+    **gaps.md #34 NOW HAS ITS SECOND RECORD AND SAID THAT MAKES IT A SHAPE.** The
+    question it parked — whether to add an `organs:` block — is now live, and this
+    record is a better test than MSMDS because the split is binary and the two
+    answers are maximally far apart. The minimum viable version is a per-organ
+    override of `intervention`, `efficacy` and `mechanism`, shaped like `strata`
+    but **not** summing to 1, because organs are not a partition of patients. The
+    flag that would fall out of it — this record spans the ladder *within* a
+    patient — has no counterpart today: **⧉ fires only on strata, so it cannot fire
+    here, and this is the record it was describing.**
+  - >
+    **`efficacy: 0.70` IS A NUMBER ABOUT THE EAR IN A FIELD THAT CLAIMS TO BE
+    ABOUT THE PATIENT.** Rated against the hearing intervention it is defensible
+    and arguably low. Rated against the syndrome the record is named for it is
+    badly wrong, because nothing available touches the retina in anybody. The
+    schema has one `efficacy` and no way to declare which question it answered.
+    This is `cystic-fibrosis`'s *"a genotype frequency wearing a response rate's
+    clothing"* in a second disguise.
+  - >
+    **THE MOST PERMANENT FACT ABOUT THIS DISEASE HAS NO FIELD.** Photoreceptors and
+    hair cells do not regenerate. `residue` is the obvious home and `check.py` is
+    right to exclude it: a residue cannot mean damage from a disease that is still
+    doing it, and the retina is still doing it. So the loss sits in `window` and in
+    a blocker, and the field built for *"what the disease already took"* cannot
+    hold the clearest instance of it in the register, because the taking has not
+    finished. Compare `tissue-repair`'s own line that ten records describe damage
+    that is permanent **by assumption**.
+  - >
+    **`caught_in_time: 0.30` ANSWERS ONE OF TWO CLOCKS.** The ear's is months; the
+    eye's is decades and is mostly still open at diagnosis. A single fraction
+    cannot carry a conjunction of two timings that differ by a factor of thirty,
+    and the convention this record used — report the worse one — is the same
+    flattening the `intervention` rating performs, in a second field.
+  - >
+    **`predictive: n/a` IS CONTESTED BY A SOURCE IN THIS FILE.** The cohort finding
+    that every implanted patient benefited supports `n/a`; a 2024 review reporting
+    that *PCDH15* variants influence cochlear implant outcome quality supports
+    `partial`. The register cannot hold both, and the deeper point survives either
+    way: the genotype already names the drug for every investigational retinal
+    therapy, and the drugs do not exist. **Perfect predictive measurement, nothing
+    to predict.**
+  - >
+    **WHETHER TO TAG `function-restoration` (FND-O-0020) IS JEREMY'S CALL AND THE
+    RECORD DELIBERATELY DOES NOT.** Usher is a loss-of-function disease and the two
+    live programmes split precisely along that obstacle's line: the antisense
+    oligonucleotide **refuses** the restoration problem — edit the message, accept
+    a shorter protein — in the same way CFTR modulators and substrate removal do,
+    while the dual-vector gene therapy attempts restoration head-on and is in
+    humans now. That obstacle currently has no Nordstern record citing it, so a tag
+    here would convert it from top-down to derived. **It is not tagged, because the
+    obstacle was written in this workspace and tagging it would be the register
+    citing itself.**
+  - >
+    **THE MONDO TERM IS THE SYNDROME AND THE ONTOLOGY CARVES FINER.**
+    MONDO:0019501 is Usher syndrome; types 1, 2 and 3 and most individual genes
+    have their own Mondo terms. This record is written at the syndrome level
+    because that is where the clinical entity and the burden figure live. It is
+    gaps.md #255's problem inverted — carving **coarser** than the ontology rather
+    than finer — and the consequence is the same: a `sourceable` field whose source
+    is not shaped like the record.
+  - >
+    **THE PREVALENCE IS A FOURFOLD RANGE AND THE VALUE IS ITS MIDDLE.** 4 to 17 per
+    100,000 is not a measurement, it is a spread of measurements taken in
+    populations with different ascertainment. The low end is what registries find;
+    the high end is what genetic screening finds. Every derived quantity in this
+    record that multiplies by burden inherits that fourfold uncertainty silently.
+  - >
+    Every scalar in `axes`, `toll`, `residue` and `window` is `reasoning`. The
+    citations in this file support mechanism, standard of care and trial status,
+    and **not one of them touches a rating** — which is the third tier working as
+    designed and worth saying out loud on a record this heavily cited.
+
+blockers:
+  - kind: knowledge
+    blocks: any treatment at all for the retinal half of this syndrome
+    obstacles: [tissue-repair]
+    what: >
+      **NOTHING RESTORES A PHOTORECEPTOR AND NOTHING RESTORES A HAIR CELL, AND
+      THIS DISEASE IS THE SLOW LOSS OF BOTH.**
+      Every live retinal approach is **preservation**, not repair: supply a working
+      copy of the gene, or edit the message so a shorter working protein is made,
+      before the cell dies. None of them has anything to offer a retina whose outer
+      nuclear layer is gone. The only approved therapy for any inherited retinal
+      degeneration, for a different gene, does not halt degeneration even where it
+      is licensed.
+      **And the two commonest Usher genes do not fit in the vehicle.** *USH2A* is
+      about 15.6 kb of coding sequence across 72 exons and *MYO7A* about 6.6 kb,
+      against an AAV packaging capacity near 4.7 kb. The field's two responses are
+      to split the cargo across two vectors and hope they reassemble, or to stop
+      delivering a gene and deliver an oligonucleotide that makes the patient's own
+      transcript skip the broken exon. **Both are ways of refusing the cargo limit
+      rather than raising it**, both are in trials, and neither is approved.
+      `scale: null`, because this is a question rather than a purchase.
+    who_could: [academic, sponsor, manufacturer, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    blocks: the retinal therapy, upstream of all of it — there is nothing to test it in
+    obstacles: [no-model-system, animal-translation]
+    what: >
+      **THE SAME ANIMAL IS A FAITHFUL MODEL OF ONE ORGAN AND NO MODEL AT ALL OF THE
+      OTHER, AND THAT SHAPE IS NEW TO BOTH OBSTACLES.**
+      Mice carrying Usher mutations go deaf, lose vestibular function, and circle —
+      the shaker-1 and whirler phenotypes are among the oldest in mouse deafness
+      genetics and they reproduce the human ear closely. **They do not develop
+      retinal degeneration.** Neither does a Doberman breed carrying a *MYO7A*
+      mutation, in which the paper's own conclusion is that MYO7A appears not to be
+      required for retinal function in dogs or rodents, unlike humans.
+      So every therapeutic hypothesis about the retina has, for thirty years, been
+      tested against a phenotype the animal does not have. Surrogate endpoints —
+      protein localisation, melanosome position, transducin translocation under
+      light stress — stand in for the thing that matters, which is whether the cell
+      survives a human lifetime.
+      **This is `no-model-system`'s complaint, not `animal-translation`'s, and the
+      record is tagged with both deliberately.** The eye has no proxy at all; the
+      ear has an excellent one; they are the same mouse. Neither obstacle has an
+      instance where the two verdicts apply to a single animal, and this record
+      should say so rather than pick one.
+      **The wall is partly down and recently.** Patient-derived iPSC retinal
+      organoids now carry the mutations, grow photoreceptors with connecting cilia,
+      and have been used to measure exon-skipping efficiency and cilium structure
+      in human cells. That is the first proxy the retinal half of this disease has
+      ever had, which is why `no-model-system` reads `partly-answered` and why this
+      blocker is priced rather than `null`: organoid banks and a large-animal model
+      are purchasable, unusually for a `knowledge` blocker.
+    who_could: [academic, sponsor, philanthropy, government]
+    scale: 1.0e8
+    standing: documented
+    src: recall
+
+  - kind: diagnosis
+    blocks: every future retinal therapy, by spending the window before anyone looks
+    obstacles: [who-progresses]
+    what: >
+      **THE GENOTYPE IS READABLE IN THE FIRST WEEK OF LIFE AND THE DIAGNOSIS IS
+      TYPICALLY MADE IN THE TEENS, WHEN THE PATIENT NOTICES THEY CANNOT SEE AT
+      NIGHT.**
+      The sequence of failures is ordinary and complete. Newborn hearing screening
+      finds the deafness. A genetic panel often follows and frequently does not
+      include, or does not report on, the Usher genes. Nobody performs an
+      electroretinogram on a deaf toddler with no visual complaint. The child is
+      managed as deaf for a decade. **The syndrome is then diagnosed by an
+      ophthalmologist, at the point where the window the retina had is partly
+      spent and the family's planning assumptions have all been wrong for ten
+      years.**
+      This blocker costs nothing today, because there is no retinal therapy to be
+      early for. **It will cost everything the moment there is one**, and the lead
+      time on fixing it is a generation, because the people who would benefit from
+      a neonatal diagnosis in 2040 are being screened now.
+      **AND THERE IS A HARDER PROBLEM UNDERNEATH IT THAT GENETICS DOES NOT
+      CURRENTLY SOLVE.** Four of the USH1 genes also cause isolated recessive
+      deafness, and which disease a given missense variant produces depends on
+      whether it is hypomorphic or null. A 2025 study of 450 families from five
+      countries found variants reported as causing isolated deafness which, paired
+      with a loss-of-function allele, produce Usher syndrome — so a proportion of
+      children have been told they will not go blind on the basis of a
+      classification that was wrong. **"Which deaf child will also lose their
+      sight" is `who-progresses` asked of a genome, and the genome is answering
+      through a literature that needs re-reading.**
+    who_could: [health-system, academic, government, software]
+    scale: 5.0e8
+    standing: documented
+    src:
+      id: 10.1073/pnas.2518445122
+      retrieved: 2026-11-18
+      quote: >
+        Biallelic missense mutations in MYO7A, CDH23, PCDH15, USH1C cause either
+        DFNB forms or Usher syndrome type 1 (USH1) (USH1/DFNB genes).
+
+  - kind: no-sponsor
+    blocks: eight of the nine genes
+    obstacles: []
+    what: >
+      **A RARE DISEASE DIVIDED BY NINE GENES IS NINE MARKETS, AND MOST OF THEM ARE
+      TOO SMALL TO BE ONE.**
+      Between 325,000 and 1.4 million people worldwide have Usher syndrome.
+      *USH2A* takes roughly half of them and *MYO7A* most of type 1; both have a
+      programme in clinical trials. **The remaining seven genes share a population
+      that is small, globally dispersed, and in several cases concentrated in
+      specific founder populations** — *CLRN1* in Finland and among Ashkenazi Jews,
+      private mutations across North Africa and the Middle East, where a 2026
+      cohort found 22 of 25 variants in USH1 genes and none in USH3 at all.
+      And the therapies now in trials are **mutation-specific, not gene-specific**.
+      The antisense oligonucleotide furthest along addresses *USH2A* exon 13 — one
+      region of one gene, reaching a fraction of the largest subgroup. Every
+      additional variant is a new product with its own trial.
+      **This is `cystic-fibrosis` gaps.md #190 before the good part.** There the
+      field's attention followed the nine in ten who could be treated and left the
+      tenth harder to help than before. Here the fragmentation is the starting
+      condition: no subgroup has yet been rescued, and the first two to be will
+      make the remainder commercially worse by taking the trial infrastructure, the
+      comparator and the attention with them.
+    who_could: [sponsor, philanthropy, patient-org, government, regulator]
+    scale: 1.0e9
+    standing: documented
+    src:
+      id: 10.1007/s00439-025-02814-1
+      retrieved: 2026-11-18
+      quote: >
+        Usher syndrome (USH) is a rare genetic disorder accounting for almost 50%
+        of all hereditary deaf-blindness cases.
+
+  - kind: evidence-incomplete
+    blocks: showing that anything worked, in a degeneration that takes forty years
+    obstacles: [validation-throughput]
+    what: >
+      **THE ENDPOINT PROBLEM IS THE BINDING CONSTRAINT ON THE RETINAL PROGRAMMES,
+      AND IT IS NOT ABOUT MONEY.**
+      A treatment that preserves photoreceptors succeeds by causing something not
+      to happen over decades. The phase 2b now running is two years long against a
+      disease that takes thirty, with 81 patients, and it is the largest
+      interventional trial this syndrome has ever had. **Whatever it reads out in
+      2028 will be a surrogate** — rate of visual field constriction, ellipsoid zone
+      width on OCT, microperimetry — and the register holds four drugs approved on
+      surrogates and subsequently withdrawn.
+      Three specific things make it worse here than in the parent problem. The
+      **natural history varies between siblings with identical variants**, so the
+      control arm is noisy in a disease with few patients to spare. The **treated
+      eye is often compared against the patient's own fellow eye**, which is
+      efficient and assumes no systemic effect. And a **sham intravitreal injection
+      arm** is an invasive comparator in children, which constrains what can be
+      asked and of whom.
+      This is `cystic-fibrosis`'s 2080 problem in a shorter-lived organ:
+      **registries are the only instrument that works on this timescale**, they are
+      infrastructure rather than research, and they are funded as research. The
+      Finnish visual-impairment register has thirty-five years of Usher data and is
+      the kind of thing almost nowhere else has.
+    who_could: [academic, sponsor, regulator, patient-org, health-system]
+    scale: 3.0e8
+    standing: documented
+    src: recall
+
+  - kind: logistics
+    blocks: the hearing device, and every accommodation for the half that is blind
+    obstacles: []
+    what: >
+      **TWO DELIVERY FAILURES, AND THE SECOND ONE HAS ALMOST NO INFRASTRUCTURE AT
+      ALL.**
+      The first is inherited from `hearing-loss` and is simply true here: cochlear
+      implantation reaches under a tenth of eligible adults even in wealthy
+      countries, hearing-aid coverage is around 17% globally and below 3% in parts
+      of Africa and South Asia, and a device requires an audiology service to fit,
+      map and maintain it for life.
+      **The second has no parallel in the register.** Deaf-blindness is served by
+      tactile and protactile interpreting, deaf-blind-specific orientation and
+      mobility instruction, intervenor or support-service-provider schemes, and
+      braille or refreshable-braille access — a set of services that exists at
+      national scale in a handful of countries and essentially nowhere else. A
+      person who loses the visual channel through which their deafness was being
+      accommodated needs a new channel built, by a trained partner, in physical
+      contact.
+      `hearing-loss` records that *"automatic captioning has probably done more for
+      more people with hearing loss in the last decade than any device"* and that
+      it appears nowhere in the schema. **The equivalent sentence here is that the
+      single most valuable intervention for an adult with Usher syndrome may be a
+      trained tactile interpreter, and the register has no field for a person.**
+    who_could: [health-system, government, nonprofit, patient-org, payer]
+    scale: 2.0e9
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0169
+  rated: 2026-11-18
+  by: [claude, jeremy]

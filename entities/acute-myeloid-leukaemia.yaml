@@ -1,0 +1,594 @@
+slug: acute-myeloid-leukaemia
+id: FND-D-0147
+name: acute myeloid leukaemia
+also: [AML, acute myelogenous leukemia, acute non-lymphocytic leukaemia]
+common: a leukaemia
+mondo: MONDO:0018874
+kind: disease
+residual: false
+contested: false
+
+# THE SAME LINEAGE AS `cml`, AND THE OPPOSITE ANSWER TO EVERY QUESTION THAT
+# RECORD IS PROUD OF.
+#
+# CML is one translocation, one fusion protein, one drug, and near-normal life
+# expectancy on a daily tablet. AML is the myeloid cell going wrong in a few
+# dozen different ways at once, and the induction regimen is **the same two
+# drugs it was in 1973** — cytarabine and an anthracycline, "7+3". Five-year
+# relative survival in the United States is 33.4%. Worldwide, GBD counts
+# 144,646 new cases and 130,189 deaths in the same year: **nine deaths for
+# every ten diagnoses.**
+#
+# NINE DRUGS WERE APPROVED FOR AML BETWEEN 2017 AND 2020 and the backbone did
+# not change. Midostaurin, enasidenib, CPX-351, gemtuzumab ozogamicin
+# (reinstated), ivosidenib, gilteritinib, glasdegib, venetoclax, oral
+# azacitidine. The largest of them, venetoclax with azacitidine, moved median
+# overall survival in patients unfit for intensive chemotherapy from 9.6 months
+# to 14.7. **That is the modern era of AML therapy: a drug count that looks like
+# CML's and an effect size measured in months.** This record exists to hold that
+# contrast next to `cml`, which is why it was written.
+#
+# THE MEDIAN AGE AT DIAGNOSIS IS 70, AND THAT IS THE DISEASE. AML has the
+# steepest age gradient of any cancer in this register. Five-year survival runs
+# roughly 55% at 18–40, 42% at 41–60, 19% at 61–70, and **2% beyond 70** — and
+# half of all patients are past that last line. Almost everything written about
+# curing AML describes a minority of patients who are not the typical one. A
+# record that reported only the 33.4% would be reporting the exception.
+#
+# AND THERE IS A GENUINE CURE HIDING INSIDE IT. Acute promyelocytic leukaemia —
+# roughly one AML in fifteen, t(15;17), PML-RARA — was once the subtype most
+# likely to kill you in the first week, by haemorrhage. All-trans retinoic acid
+# and arsenic trioxide now cure it **without chemotherapy at all**, with
+# long-term survival around 99% in standard-risk disease. It is one of
+# oncology's unambiguous triumphs and it is a *stratum of this record*, not a
+# record of its own.
+#
+# WHICH MAKES "IS AML SOLVED" A MALFORMED QUESTION — the ⧉ flag, for the same
+# reason `uveal-melanoma` earns it. At diagnosis AML is at least four diseases
+# with four answers: a near-certain cure, a coin flip, a year bought, and
+# nothing. A karyotype and a molecular panel tell you which, on day one.
+
+burden:
+  incidence:
+    value: 1.45e5
+    units: >
+      new cases/year worldwide (GBD 2021: 144,646) — up 82% since 1990 on an
+      ageing population, with age-standardised rates far flatter than the
+      absolute count. Unlike `uveal-melanoma`, **GBD carries a line for this
+      disease**, so the `sourceable` tier means something here
+    src:
+      id: doi:10.3389/fmed.2025.1629111
+      retrieved: 2026-10-19
+      quote: >
+        Global new AML cases increased from 79,373 in 1990 to 144,646 in 2021
+  deaths:
+    value: 1.3e5
+    units: >
+      deaths/year worldwide (GBD 2021: 130,189), up 73.8% since 1990
+    src:
+      id: doi:10.3389/fmed.2025.1629111
+      retrieved: 2026-10-19
+      quote: >
+        The absolute number of global AML deaths steadily increased from 74,918
+        in 1990 to 130,189 in 2021
+  note: >
+    **THE DEATHS-TO-CASES RATIO IS 0.90, AND IT IS THE MOST INFORMATIVE NUMBER
+    IN THIS RECORD.** Against a United States five-year relative survival of
+    33.4%, a global ratio of nine deaths per ten diagnoses says that most of the
+    world is not getting the outcome the trials describe. AML is cured, where it
+    is cured at all, by four to six weeks of inpatient aplasia with transfusion
+    support, broad-spectrum antimicrobials and intensive care on standby, and
+    for many by an allogeneic transplant afterwards. **Every one of those is
+    infrastructure, not a molecule**, and the gap between 0.33 and 0.10 is
+    mostly a statement about who has a blood bank. That is unusual in this
+    register's cancer set, where the access gap is normally about the price of a
+    drug.
+    The incidence rise is largely ageing plus better ascertainment; therapy-
+    related AML, after cytotoxic chemotherapy or radiotherapy for an earlier
+    cancer, is a real and growing minority and is the one component that is
+    iatrogenic.
+
+survival:
+  horizon: 5 years from diagnosis
+  untreated:
+    value: 0.00
+    units: >
+      fraction alive — **and for once this is not a guess.** Untreated AML
+      kills in weeks to a few months through marrow failure: infection,
+      haemorrhage, or leukostasis. It was described before any treatment
+      existed and is still seen in patients who decline therapy or present too
+      late. Where `uveal-melanoma` records the register's least defensible
+      untreated figure, this is among its most solid
+    src: recall
+  treated:
+    value: 0.33
+    units: >
+      fraction alive at five years — US SEER 21, 2016–2022. Five-year survival
+      approximates cure better in AML than in most cancers: relapse is
+      overwhelmingly an event of the first two to three years, so the curve
+      genuinely flattens. The figure is a population average across an age
+      range in which outcome varies more than twentyfold
+    src:
+      id: https://seer.cancer.gov/statfacts/html/amyl.html
+      retrieved: 2026-10-19
+      quote: >
+        5-Year Relative Survival 33.4% 2016-2022
+  witness: >
+    **A LARGE GAIN THAT BELONGS ALMOST ENTIRELY TO PEOPLE UNDER SIXTY.** From
+    near-zero to a third is one of the bigger untreated-to-treated moves in the
+    register, and it was bought by 7+3 and allogeneic transplantation, both
+    decades old, not by the modern drugs. Within that average sit a subtype
+    cured at 99% without chemotherapy, a young fit population cured around half
+    the time, and a population over seventy for whom the five-year figure is a
+    rounding error. The horizon is right for this disease, unlike
+    `uveal-melanoma`, because AML either kills early or does not come back.
+
+axes:
+  mechanism: partial
+  intervention: disease-modifying
+  prevention: none
+  ongoing: moderate
+  efficacy:
+    value: 0.30
+    units: >
+      fraction-of-patients (long-term survival, taken as cure) — slightly below
+      the 33.4% five-year figure because a minority of five-year survivors still
+      relapse or die of late transplant complications. Weighting the four strata
+      below gives 0.28, which is the same number within the precision either
+      deserves
+    src: reasoning
+  access:
+    value: 0.30
+    units: >
+      fraction-of-patients (reaching care capable of delivering the outcome
+      above) — derived, and the derivation is the point: best-care efficacy is
+      about 0.30, while the global deaths-to-cases ratio of 0.90 implies a
+      worldwide survival nearer 0.10, so roughly a third of patients reach care
+      that can deliver what the trials show. Intensive induction needs weeks of
+      inpatient transfusion and infection support; allogeneic transplant needs a
+      programme and a donor registry. **This is an infrastructure access figure,
+      not a drug-price one**
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: good
+  predictive: partial
+  witness: >
+    DIAGNOSTIC is `objective` and fast. Blasts on a blood film, marrow
+    morphology, flow cytometry immunophenotyping, then karyotype and a
+    molecular panel. The diagnosis is usually certain within hours and the
+    full risk classification within days. There is no diagnostic-delay story
+    here of the kind `endometriosis` carries; AML announces itself.
+    PROGNOSTIC is `good`. The ELN risk classification sorts patients into
+    favourable, intermediate and adverse groups on cytogenetics and molecular
+    markers — core binding factor rearrangements and NPM1 at one end, complex
+    karyotype, TP53 and monosomies at the other — and measurable residual
+    disease after induction refines it further. Predicted and observed outcomes
+    track well.
+    **AND UNLIKE `uveal-melanoma`, THE ANSWER CHANGES WHAT IS DONE.** Risk group
+    decides who goes to allogeneic transplant in first remission, which is the
+    single largest therapeutic decision in the disease. This register has a
+    record where near-perfect prognosis has no lever; this is the counter-case,
+    where imperfect prognosis has one.
+    PREDICTIVE is `partial`, and genuinely so rather than as a hedge. FLT3-ITD
+    or TKD selects midostaurin and gilteritinib; IDH1 and IDH2 mutations select
+    ivosidenib and enasidenib; CD33 expression bears on gemtuzumab. These are
+    real companion biomarkers that change the prescription. But a clear majority
+    of patients carry no targetable lesion, and in those who do, the targeted
+    agent adds months rather than converting the disease.
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **THE TREATMENT IS A MONTH OF ENGINEERED MARROW FAILURE, AND IT KILLS SOME
+    OF THE PEOPLE IT IS GIVEN TO.** Intensive induction means four to six weeks
+    in hospital with no neutrophils and no platelets: neutropenic sepsis,
+    mucositis severe enough to need opiates and parenteral nutrition, daily
+    transfusion. Induction mortality runs a few percent in fit younger patients
+    and far higher with age — which is precisely why half of all patients are
+    never offered it.
+    Survivors carry permanent cost. Anthracyclines are cardiotoxic with a
+    cumulative dose ceiling; fertility is frequently lost and the diagnosis
+    rarely leaves time to preserve it; a second malignancy is a real late risk.
+    **Allogeneic transplant is a different order of toll again** — ten to twenty
+    percent non-relapse mortality, and chronic graft-versus-host disease in a
+    large minority of survivors, which can mean indefinite immunosuppression,
+    sicca, sclerotic skin and lung disease. That stratum is below.
+    Rated `major` rather than `catastrophic` to keep that top band meaningful:
+    the register reserves it for treatments that mutilate, and a cured
+    chemotherapy-only patient in remission at five years is usually living a
+    recognisably ordinary life.
+  incidence:
+    value: 0.85
+    units: >
+      fraction-of-treated (severe treatment toxicity — prolonged aplasia,
+      documented infection, or transfusion dependence during therapy) — close
+      to universal among those given any active regimen, intensive or low
+      intensity
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    What the disease leaves in those it does not kill and treatment did not
+    cause: AML itself damages little outside the marrow, because almost nobody
+    survives it untreated long enough to accumulate organ damage. The residue
+    that matters is the one case where the leukaemia arrives already having
+    harmed — hyperleukocytosis with leukostasis causing stroke or respiratory
+    failure at presentation, and the disseminated intravascular coagulation of
+    APL, which causes intracranial haemorrhage before any drug is given. Both
+    are injuries of the first days and both leave permanent deficits in
+    survivors.
+  incidence:
+    value: 0.05
+    units: >
+      fraction-of-cases (permanent deficit from presenting leukostasis or
+      haemorrhage, chiefly neurological) — a recalled approximation
+    src: recall
+
+window:
+  what: >
+    **DAYS, AND IN ONE SUBTYPE HOURS.** AML is a medical emergency at
+    presentation. Hyperleukocytosis, tumour lysis and neutropenic sepsis are
+    managed in the first forty-eight hours or they kill.
+    The sharpest window in the record belongs to APL. Its early deaths are
+    haemorrhagic and they happen *before or just after diagnosis*, which means
+    the intervention that saves them is starting all-trans retinoic acid **on
+    clinical suspicion, before the genetics confirm it** — a drug cheap and safe
+    enough to give on a guess. Early mortality in APL trial populations is low
+    and in unselected registry populations is several times higher, and the
+    whole of that difference is how fast ATRA was started. **It is one of the
+    purest examples in this register of a window measured against logistics
+    rather than biology.**
+    There is no screening window. AML has a precursor state — clonal
+    haematopoiesis of indeterminate potential, and its higher-risk cousin clonal
+    cytopenia of undetermined significance — which is common with age, detectable
+    on a sequencing panel, and progresses to AML in a very small fraction per
+    year. Nothing is known to prevent that progression, so detecting it earlier
+    buys surveillance and anxiety. See `polycythaemia-vera`, whose JAK2 clone is
+    the same phenomenon in a different lineage.
+  closes_on: >
+    presentation with established leukostasis, intracranial haemorrhage, or
+    sepsis; in APL, the hours before ATRA is started
+  caught_in_time:
+    value: 0.80
+    units: >
+      fraction-of-cases (reaching treatment before a presenting complication
+      causes permanent harm or death) — high where acute haematology exists,
+      much lower elsewhere, and the figure is a judgement
+    src: reasoning
+
+strata:
+  - name: acute promyelocytic leukaemia (t(15;17), PML-RARA)
+    fraction:
+      value: 0.07
+      units: fraction-of-diagnoses
+      src: recall
+    intervention: curative
+    efficacy:
+      value: 0.90
+      units: >
+        fraction-of-stratum (long-term survival) — around 99% in standard-risk
+        patients who survive the first fortnight, lower across all-comers
+        because early haemorrhagic death is what remains
+      src: recall
+    toll: minor
+    what: >
+      **THE CURE INSIDE THE RECORD, AND IT IS CHEMOTHERAPY-FREE.** All-trans
+      retinoic acid plus arsenic trioxide differentiates the blast rather than
+      killing it. The APL0406 trial reported 50-month overall survival of 99.2%
+      against 92.6% for retinoic acid with chemotherapy — the control arm was
+      already excellent, and the experimental arm removed the chemotherapy. The
+      toll is `minor` against everything else in this disease: differentiation
+      syndrome and QT prolongation, both managed, and none of the aplasia.
+      **This stratum alone is why the record cannot be rated as one disease.**
+
+  - name: fit, under about 60, non-APL
+    fraction:
+      value: 0.28
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.50
+      units: >
+        fraction-of-stratum (long-term survival) — strongly dependent on ELN
+        risk group: favourable-risk NPM1-mutated or core binding factor disease
+        does far better than this, adverse-risk or TP53-mutated far worse
+      src: recall
+    toll: major
+    what: >
+      Intensive 7+3 induction, consolidation, and allogeneic transplant in first
+      remission for intermediate and adverse risk. This is the population the
+      textbooks describe and roughly a quarter of the patients. Where the
+      transplant happens, the toll moves toward the band below.
+
+  - name: aged about 60 to 75, or unfit for intensive therapy
+    fraction:
+      value: 0.30
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: disease-modifying
+    efficacy:
+      value: 0.20
+      units: fraction-of-stratum (long-term survival)
+      src: reasoning
+    toll: major
+    what: >
+      **WHERE THE MODERN DRUGS LIVE, AND WHERE THEY BUY MONTHS.** Venetoclax
+      with azacitidine is now standard for those unfit for intensive therapy:
+      median overall survival 14.7 months against 9.6, with complete remission
+      in 66.4% against 28.3%. A real and widely adopted advance, and the median
+      patient is still dead inside two years. Reduced-intensity allogeneic
+      transplant cures a minority of this group and is the only route that does.
+
+  - name: over about 75, or frail at any age
+    fraction:
+      value: 0.35
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: symptomatic
+    efficacy:
+      value: 0.05
+      units: >
+        fraction-of-stratum (long-term survival) — registry five-year survival
+        beyond age 70 is around 2%, and this figure allows for the fitter end of
+        the band reaching an active regimen
+      src: recall
+    toll: major
+    what: >
+      **THE LARGEST STRATUM AND THE ONE NOBODY MEANS WHEN THEY SAY AML IS
+      TREATABLE.** A substantial fraction of these patients receive no
+      antileukaemic therapy at all, and the honest comparator for those who do
+      is weeks to months of life against the toxicity of getting them. The
+      record's `intervention` rating for this stratum is `symptomatic` and that
+      is not pessimism; it is what the registry curves show.
+
+moved:
+  - date: 1973
+    axis: intervention
+    from: none
+    to: curative
+    why: >
+      **"7+3" — seven days of continuous cytarabine with three days of an
+      anthracycline.** The regimen that turned a uniformly fatal disease into
+      one curable in a substantial minority of younger patients, and it remains
+      the backbone of intensive induction more than fifty years later. Recorded
+      because its persistence is the record's central fact: **no cytotoxic
+      backbone in oncology has gone so long unreplaced.**
+    src: recall
+
+  - date: 1988
+    axis: intervention
+    from: none
+    to: curative
+    why: >
+      **ALL-TRANS RETINOIC ACID IN APL**, first reported in a Shanghai series,
+      turning the subtype with the worst early mortality into the one with the
+      best outcome. The first differentiation therapy in clinical oncology: the
+      drug does not kill the blast, it makes it grow up. Arsenic trioxide
+      followed, and the pairing is now standard. A stratum move of a size no
+      record-level axis can show.
+    src: recall
+
+  - date: 2013
+    axis: toll
+    from: major
+    to: minor
+    why: >
+      **APL0406 — CHEMOTHERAPY REMOVED FROM A CURATIVE REGIMEN.** Retinoic acid
+      plus arsenic trioxide against retinoic acid plus chemotherapy in
+      standard-risk APL: 50-month event-free survival 97.3% against 80.0%, and
+      overall survival 99.2% against 92.6%. **A toll move with the efficacy
+      already at the ceiling** — the rarest shape in this register, and the
+      opposite of the usual trade. Applies to the APL stratum only.
+    src: recall
+
+  - date: 2020
+    axis: intervention
+    from: symptomatic
+    to: disease-modifying
+    why: >
+      **VENETOCLAX WITH AZACITIDINE (VIALE-A)** in patients ineligible for
+      intensive chemotherapy: median overall survival 14.7 months against 9.6
+      with azacitidine alone, composite complete remission 66.4% against 28.3%.
+      The most consequential of the 2017–2020 approvals and now the standard of
+      care for the older unfit population, which is most of the disease.
+      Recorded against the 60–75 stratum. **Record-level `efficacy` does not
+      move**, because five extra months of median survival is not a change in
+      the fraction cured — the same shape `uveal-melanoma` records for
+      tebentafusp.
+    src: recall
+
+witness:
+  mechanism: >
+    `partial`, and the hole is not in the description — it is in what the
+    description buys.
+    THE GENETICS ARE EXTRAORDINARILY WELL CHARACTERISED. AML was the first
+    cancer to have its genome comprehensively sequenced across a cohort, and the
+    result is a disease with relatively few mutations per case falling into a
+    small number of functional classes: signalling (FLT3, RAS, KIT), the
+    transcription-factor fusions (PML-RARA, RUNX1-RUNX1T1, CBFB-MYH11),
+    NPM1, the epigenetic regulators (DNMT3A, TET2, IDH1/2, ASXL1), the cohesin
+    complex, the spliceosome, and TP53. Most patients carry a driver from
+    several of these classes at once, and the order of acquisition is partly
+    reconstructable. We also know where it comes from: clonal haematopoiesis,
+    the same age-related process behind `polycythaemia-vera`'s JAK2 clone.
+    **AND DRUGGING THE DRIVER HAS MOSTLY NOT CURED ANYONE.** FLT3 and IDH
+    inhibitors produce remissions and are followed by resistance, usually
+    through a second lesion in the same pathway. The reason is the leukaemic
+    stem cell: a quiescent population that the targeted agents, and often the
+    cytotoxics, do not eliminate, and which rebuilds the disease. **Why
+    differentiation therapy works in APL and nowhere else, and what makes the
+    leukaemic stem cell survivable, are the two named holes** — and either
+    answer is the thing that would change the record.
+  intervention: >
+    `disease-modifying`, and this is the record's most arguable rating.
+    THE CASE FOR `curative`: a third of all patients are alive at five years, a
+    threshold that approximates cure in this disease; APL is cured at 99%; fit
+    younger patients are cured about half the time; and curative intent is the
+    standard of care wherever intensive therapy can be given.
+    THE CASE FOR `disease-modifying`, which the record takes: **the ladder
+    should describe the modal patient, and the modal AML patient is seventy
+    years old.** For the two strata that together make up roughly two-thirds of
+    diagnoses, cure is uncommon or vanishing, and the drugs of the last decade
+    buy months. `uveal-melanoma` rates `curative` on the same reasoning in
+    reverse — there the modal patient *is* cured, and the strata carry the
+    caveat. Here the modal patient is not, so the caveat would have to carry the
+    rating, which is backwards.
+    **This is the call to check before the record is trusted.** It is the single
+    judgement that most changes how the register reads AML, and it turns on
+    whether the ladder means "a cure exists" or "the typical patient is cured".
+  prevention: >
+    `none`. There is no screening, no vaccine and no established modifiable
+    cause for the great majority of cases, which arise from clonal
+    haematopoiesis as a function of age.
+    Two genuine risk-reduction levers exist and neither is large. Benzene is an
+    established leukaemogen and occupational exposure limits act on it; tobacco
+    carries a modest attributable fraction. **Therapy-related AML is the
+    iatrogenic one** — alkylating agents and topoisomerase-II inhibitors given
+    for an earlier cancer cause a proportion of cases years later, and
+    de-escalating cytotoxic therapy where equally effective alternatives exist
+    is a real prevention lever that is pursued for other reasons.
+    CHIP is the interesting absence. A common, detectable, age-related precursor
+    with a small annual conversion rate and **no intervention known to change
+    it** — testing for it today means telling someone they may develop a
+    leukaemia and offering nothing. That is `uveal-melanoma`'s problem again, a
+    register-wide shape, and here it sits on the prevention axis rather than the
+    prognostic one.
+  ongoing: >
+    `moderate`, and it is an average over two very different survivorships. A
+    patient cured by chemotherapy alone needs counts monitored for a few years,
+    then little: cardiac surveillance for the anthracycline dose and awareness
+    of second-malignancy risk. **An allogeneic transplant survivor can need
+    immunosuppression for years**, infection prophylaxis, endocrine replacement
+    and management of chronic graft-versus-host disease, which is itself a
+    chronic multi-organ illness. Those on venetoclax-based therapy continue
+    indefinite cyclical treatment with ongoing cytopenias and transfusion need.
+    The cured chemotherapy-only patient would be `low` and the transplanted one
+    `high`; `moderate` is the honest average and conceals the split.
+
+holes:
+  - The four strata and their fractions are reasoned, not measured. Real
+    practice divides on fitness rather than on age, and fitness is assessed
+    clinically with no agreed instrument, so the 0.28 / 0.30 / 0.35 split is a
+    reconstruction from the age distribution and should be read as such.
+  - The age-band survival figures quoted in the header (55 / 42 / 19 / 2 percent)
+    come from a Netherlands Cancer Registry series, not from SEER, and mix
+    relative with overall survival across sources. The direction and the size of
+    the cliff are solid; the individual numbers are not interchangeable.
+  - `access` at 0.30 is derived from the global deaths-to-cases ratio against
+    best-care efficacy. That arithmetic assumes the GBD death and incidence
+    estimates are consistent with each other, which for a disease diagnosed only
+    where haematology exists is exactly the assumption most likely to be wrong —
+    undercounted incidence in low-income settings would inflate the apparent
+    ratio and make access look worse than it is.
+  - Whether the 2017–2020 approvals have moved population survival at all is not
+    yet visible: SEER 2016–2022 straddles their introduction, and the record
+    cannot presently distinguish a drug effect from better supportive care.
+  - The rate at which clonal haematopoiesis progresses to AML, and what if
+    anything modifies it, is poorly quantified — which is why `prevention` is
+    `none` rather than `risk-reduction`.
+  - Paediatric AML is a materially different disease with better outcomes and is
+    folded into this record without a stratum, in the way `childhood-all` is
+    held separately from adult ALL. That asymmetry is a known inconsistency.
+
+blockers:
+  - kind: knowledge
+    blocks: cure in the two-thirds of patients who are not young, fit or APL
+    obstacles: []
+    what: >
+      **THE LEUKAEMIC STEM CELL SURVIVES EVERYTHING THAT WORKS ON THE BLAST.**
+      Targeted inhibitors of FLT3 and IDH produce remissions and are followed by
+      resistance through a second lesion in the same pathway; cytotoxics clear
+      the bulk and leave the quiescent population that rebuilds the disease.
+      Alongside it sits the unexplained success of APL: differentiation therapy
+      cures one subtype completely and has never been made to work in another,
+      and nobody can say why the PML-RARA blast can be talked into maturing when
+      others cannot. Either answer would change the record more than any drug of
+      the last decade did. `scale: null`.
+    who_could: [academic, sponsor, philanthropy, manufacturer]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: logistics
+    blocks: curative-intent treatment outside high-income health systems
+    obstacles: []
+    what: >
+      **THE LARGEST BLOCKER IN THIS RECORD BY THE NUMBER OF LIVES, AND IT IS NOT
+      A DRUG.** Curing AML takes four to six weeks of inpatient care through
+      profound aplasia: reliable platelet and red-cell transfusion, rapid
+      broad-spectrum antimicrobials, microbiology, and a bed that can be held.
+      Cure in intermediate and adverse risk usually takes an allogeneic
+      transplant on top, which needs a programme, a donor registry and long
+      follow-up. The cytotoxic backbone itself is off patent and cheap. **A
+      global deaths-to-cases ratio of 0.90 against a best-care survival of a
+      third is mostly this**, and it is a health-system blocker that no
+      pharmaceutical decision touches.
+    who_could: [health-system, government, nonprofit, philanthropy]
+    scale: 1.0e10
+    standing: documented
+    src: recall
+
+  - kind: diagnosis
+    blocks: risk-directed and targeted therapy
+    obstacles: []
+    what: >
+      Every decision that distinguishes modern AML care from 1973 requires a
+      karyotype and a molecular panel within days of presentation: who goes to
+      transplant, who gets midostaurin, who gets an IDH inhibitor, and —
+      urgently — who has APL and must start retinoic acid tonight. Cytogenetics
+      and next-generation sequencing with a clinical turnaround are
+      unavailable across much of the world, so patients there receive the
+      backbone without any of the stratification, and APL in particular is
+      diagnosed late or missed, converting the most curable subtype into an
+      early haemorrhagic death.
+    who_could: [health-system, government, nonprofit, manufacturer]
+    scale: 1.0e9
+    standing: documented
+    src: recall
+
+  - kind: cost
+    blocks: venetoclax and the targeted agents
+    obstacles: []
+    what: >
+      Venetoclax, gilteritinib, midostaurin, ivosidenib and enasidenib are
+      patented and priced in the tens of thousands of dollars a year or more,
+      given until progression in a population whose median survival on them is
+      measured in months. The cost-per-month-gained is poor by the standards
+      payers usually apply and the drugs are reimbursed anyway, which is worth
+      recording as the opposite of this register's usual cost complaint.
+      Arsenic trioxide, which cures a subtype outright, is cheap — and remains
+      unavailable or unregistered in parts of the world where APL is still
+      treated with chemotherapy.
+    who_could: [manufacturer, payer, government, regulator]
+    scale: 1.0e9
+    standing: documented
+    src: recall
+
+  - kind: evidence-incomplete
+    blocks: treatment choice for the older fit patient
+    obstacles: []
+    what: >
+      The largest open clinical question in the disease is what to do with a
+      fit patient of sixty-five to seventy-five: intensive induction, or
+      venetoclax with azacitidine, which was trialled only in those deemed
+      ineligible for intensive therapy and is now widely used beyond that
+      population. Randomised comparison in the overlap is thin, "fitness" has no
+      agreed definition, and practice varies by centre on judgement. Related and
+      equally unsettled: whether measurable residual disease should direct
+      transplant, and how long venetoclax-based therapy should continue in a
+      patient in remission.
+    who_could: [academic, sponsor, nonprofit, regulator]
+    scale: 5.0e8
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0148
+  rated: 2026-10-19
+  by: [claude]

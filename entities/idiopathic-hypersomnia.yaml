@@ -1,0 +1,640 @@
+slug: idiopathic-hypersomnia
+id: FND-D-0183
+name: idiopathic hypersomnia
+also: [IH, central disorder of hypersomnolence, idiopathic hypersomnia with long sleep time, primary hypersomnia]
+mondo: unresolved
+kind: disease
+residual: false
+contested: false
+
+# **THE SAME COMPLAINT AS `narcolepsy-type-1`, WITH NONE OF THE MECHANISM, AND
+# THE PAIR IS THE POINT.**
+#
+# Narcolepsy type 1 is this register's cleanest mechanism-first record: about
+# seventy thousand hypocretin neurons gone, counted in autopsied brains,
+# measured as an absence in living cerebrospinal fluid, and in 2026 the chain
+# was closed by putting the missing signal back. `mechanism: established`.
+#
+# This record is a person who cannot stay awake, who sleeps eleven hours and
+# wakes unrefreshed, who needs an hour and several alarms to become
+# functional — and for whom **hypocretin is normal, there is no biomarker, no
+# imaging finding, no autopsy series, and no mechanism at all.** Read the two
+# records together: **one symptom, two diseases, `established` against `none`.**
+#
+# IT IS DEFINED BY EXCLUSION AND BY A TEST, AND THE TEST DOES NOT REPRODUCE.
+# The diagnosis rests on the multiple sleep latency test — and administered
+# twice to the same drug-free patients a median of 1.9 years apart, its
+# classification held in **81.3% of narcolepsy type 1 and 25.0% of idiopathic
+# hypersomnia.** Three patients in four get a different diagnosis on retest.
+# **Every number in this file sits on top of that**, which is why the holes
+# section is long and why `measurement.diagnostic` reads `objective` while the
+# witness spends its length explaining that objective is not the same as
+# reliable.
+#
+# AND THERE IS A REAL ADVANCE IN HERE, WHICH IS WHY THE RECORD IS NOT MERELY A
+# COMPLAINT. Until August 2021 **no drug had regulatory approval for this
+# disease anywhere.** Low-sodium oxybate now does, on a phase 3 randomised
+# withdrawal study across fifty sleep centres. One drug, one trial design, one
+# manufacturer — and the first time in the history of the condition that a
+# person could be prescribed something licensed for what they have.
+#
+# THE OTHER REASON IT IS HERE. The register holds `me-cfs` and that record does
+# not mention sleep once. Patients routinely arrive having been told they have
+# one and then the other; the quote that prompted this record was a person
+# saying they *"had something similar to CFS, called hypersomnia."* **That is
+# not a layman being imprecise. It is an accurate description of the
+# diagnostic situation**, and no field in this register can express it.
+
+burden:
+  prevalence:
+    value: 1.1e-4
+    units: >
+      fraction-of-adults diagnosed in a given year — 11.1 per 100,000 US adults
+      in 2023, from medical claims. **And the same study's all-time-lookback
+      prevalence is 49.0 per 100,000 and rising steeply**, which is the same
+      population counted a second way and a 4.5-fold difference. Both numbers
+      are *diagnosed* prevalence, not true prevalence, in a disease whose
+      diagnostic test agrees with itself a quarter of the time
+    src:
+      id: 10.1093/sleepadvances/zpag011
+      retrieved: 2026-11-30
+      quote: >
+        Unweighted annual prevalence of diagnosed IH from 2019 to 2023 was 12.1,
+        11.1, 11.0, 10.5, and 11.1 per 100 000 persons, respectively. Unweighted
+        all-time lookback prevalence of diagnosed IH from 2019 to 2023 was 32.7,
+        37.3, 40.6, 43.3, and 49.0 per 100 000 persons, respectively.
+  note: >
+    **THERE IS NO `deaths` FIELD IN THIS BLOCK AND THAT IS THE HONEST FORM.**
+    Nobody has counted, and the mechanism of death would be a road:
+    hypersomnolence impairs driving and operating machinery, and the disorders
+    of hypersomnolence carry excess accident risk as a group. But no series
+    attributes deaths to *this* diagnosis, and a diagnosis this unstable could
+    not support the attribution if one tried. **An omitted field says that
+    better than a fabricated value would** — the register's other uncounted
+    burdens use `src: unknown` on a number somebody estimated, and here there is
+    no number to attach it to.
+    **AND THE DENOMINATOR IS A DIAGNOSTIC ARTEFACT.** Annual diagnosed prevalence has been flat near 11 per
+    100,000 for five years while the all-time count climbed from 32.7 to 49.0,
+    which is what accumulation looks like when people are diagnosed and the
+    diagnosis is not removed. **It says more about coding than about disease.**
+    And the figures are from one country's insurance claims. A Taiwanese
+    national-insurance study found narcolepsy prevalence of 9.98 per 100,000 and
+    noted that **far fewer patients in the claims database received treatment
+    for hypersomnolence than in the hospital cohort** — so even the treated
+    fraction depends on which database is asked.
+    **AND THE INCIDENCE MAY NOT BE STABLE IN TIME.** A 2026 European analysis
+    reports incidence peaks in 2010 and 2013 across the central disorders of
+    hypersomnolence, aligned with influenza A/H1N1 and B/Victoria activity — the
+    same signal that produced narcolepsy's Pandemrix association. Whether that
+    reaches this diagnosis or only the narcolepsies it is pooled with is exactly
+    the kind of question an unstable diagnosis cannot answer.
+
+axes:
+  mechanism: none
+  intervention: suppressive
+  prevention: none
+  ongoing: high
+  efficacy:
+    value: 0.55
+    units: >
+      fraction-of-patients (meaningful reduction in daytime sleepiness on the
+      one approved drug) — **lower than the trial reads, on purpose.** The phase
+      3 design titrated everyone open-label for ten to fourteen weeks and
+      randomised only those who reached a stable dose: 154 enrolled, 115
+      randomised. The 25% who did not get that far are in this denominator and
+      not in the trial's
+    src: reasoning
+  access:
+    value: 0.15
+    units: >
+      fraction-of-patients (reaching diagnosis and the licensed treatment).
+      **Two gates in series and both are narrow.** Diagnosis needs an overnight
+      polysomnogram plus a next-day multiple sleep latency test at a specialist
+      centre; treatment is an oxybate — a schedule-controlled drug taken twice
+      a night, in a restricted distribution programme, expensive, and not
+      licensed for this indication outside the United States
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: none
+  predictive: none
+  witness: >
+    **`objective` IS THE RIGHT VALUE AND IT IS BADLY MISLEADING, AND THIS RECORD
+    EXISTS PARTLY TO SAY SO.**
+    The diagnosis is made by instrument. An overnight polysomnogram excludes
+    sleep apnoea and insufficient sleep; the next day a **multiple sleep latency
+    test** gives the patient five twenty-minute nap opportunities and measures
+    how fast they fall asleep. A mean sleep latency of eight minutes or less,
+    with fewer than two sleep-onset REM periods, is idiopathic hypersomnia.
+    Alternatively a twenty-four-hour recording showing eleven hours or more of
+    sleep. **These are numbers from machines, which is what `objective` means in
+    this schema.**
+    **AND THE TEST DOES NOT REPRODUCE.** The same drug-free patients, the same
+    protocol, a median of 1.9 years apart: classification held in **81.3% of
+    narcolepsy type 1, 47.1% of narcolepsy type 2, 25.0% of idiopathic
+    hypersomnia and 42.1% of unspecified excessive sleepiness.** The authors'
+    own conclusion is that the classification *"is not stable"* and that the
+    test *"needs to be repeated at regular intervals."*
+    **THREE QUARTERS OF PEOPLE WITH THIS DIAGNOSIS WOULD BE GIVEN A DIFFERENT
+    ONE IF TESTED AGAIN.** Not because they changed — a longer test-retest
+    interval was associated with *improvement* and normalisation, and no
+    association was found with the clinical course. **The instrument moves.**
+    A 2026 review states the position without hedging: idiopathic hypersomnia
+    *"poses unique challenges due to ambiguous diagnostic criteria and poor test
+    reliability."*
+    **PROGNOSTIC AND PREDICTIVE ARE `none` AND THERE IS NOTHING TO ARGUE
+    ABOUT.** Nothing measured at diagnosis predicts course, and nothing predicts
+    which patient responds to which drug. The one approved treatment is tried
+    and either tolerated or not.
+    **AND THE SUBJECTIVE INSTRUMENT IS BETTER BEHAVED THAN THE OBJECTIVE ONE**,
+    which is the uncomfortable part. The Epworth Sleepiness Scale — a
+    questionnaire — was the phase 3 trial's primary endpoint, and a
+    disease-specific scale has since been psychometrically validated against
+    that trial's data. **The thing that moves reliably is what the patient
+    says**, and the thing the diagnosis rests on is the thing that does not.
+
+# NO `window` BLOCK, AND THE ABSENCE IS DELIBERATE.
+#
+# A window means capability changes with timing. Diagnostic delay here is
+# measured in years — a 2026 review finds it longest in women, children and
+# marginalised groups — and those are years of lost education, work and
+# driving. **But nothing shows that earlier treatment changes the disease**, as
+# distinct from shortening the time a person spends untreated. The second is
+# real and large and is recorded in `residue`; the first is a claim nobody has
+# made. `childhood-all` leaves `window` out for its own reasons and states them;
+# this record does the same.
+
+strata:
+  - name: with long sleep time (eleven hours or more in twenty-four)
+    fraction:
+      value: 0.45
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.55
+      units: >
+        fraction-of-stratum with meaningful improvement on the approved drug.
+        The trial's post-hoc sleep-time analysis exists because prolonged
+        nocturnal sleep is prominent in many patients and was not the primary
+        endpoint
+      src: reasoning
+    toll: minor
+    what: >
+      **THE PHENOTYPE THAT IS HARDEST TO MISTAKE FOR ANYTHING ELSE AND EASIEST
+      TO MISTAKE FOR LAZINESS.** Eleven hours or more of sleep a day, unrefreshed
+      on waking, with **sleep inertia** — a period of confusion and impaired
+      performance after waking that can last an hour and is severe enough to
+      have earned its own name, *sleep drunkenness*.
+      The International Classification of Sleep Disorders dropped *with long
+      sleep time* as a formal subtype in its third edition, so this stratum is a
+      clinical reality the nosology no longer names. **The register is splitting
+      a group the field merged**, which is a judgement and is flagged below.
+  - name: without long sleep time — diagnosed on the nap test alone
+    fraction:
+      value: 0.40
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.55
+      units: fraction-of-stratum, as above and on the same reasoning
+      src: reasoning
+    toll: minor
+    what: >
+      **THE STRATUM WHOSE DIAGNOSIS IS MOST LIKELY TO CHANGE.** Normal sleep
+      duration, mean sleep latency at or under eight minutes, fewer than two
+      sleep-onset REM periods. **Move the SOREMP count by one and this is
+      narcolepsy type 2**, which is why the retest consistency for both sits
+      under half.
+      Nothing distinguishes this group from narcolepsy type 2 except a threshold
+      on a test that moves, and nothing distinguishes either from the
+      fatigue-dominant presentations of `me-cfs` except that somebody ordered
+      the nap test. **This stratum is where the disease's boundaries are
+      argument rather than finding.**
+  - name: refractory, intolerant, or unable to obtain the licensed drug
+    fraction:
+      value: 0.15
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: symptomatic
+    efficacy:
+      value: 0.20
+      units: >
+        fraction-of-stratum getting useful benefit from off-label stimulants and
+        wake-promoting agents — modafinil, solriamfetol, pitolisant,
+        methylphenidate — none licensed for this disease
+      src: reasoning
+    toll: minor
+    what: >
+      **THE STRATUM THE APPROVAL DID NOT REACH, AND MOST OF THE WORLD IS IN
+      IT.** Oxybate is licensed for idiopathic hypersomnia in the United States
+      and not elsewhere, so outside it every patient is in this stratum by
+      geography alone. Inside it, the drug is a controlled substance taken twice
+      a night through a restricted distribution programme, and 25% of the trial's
+      enrolled patients never reached a stable dose.
+      What is left is the pharmacy of narcolepsy, used off-label: alerting agents
+      that treat the sleepiness and nothing else. **A 2026 review names the
+      barriers as high medication costs, restrictive coverage and absent global
+      availability** rather than as absent science, which makes this a delivery
+      stratum in a disease whose other strata are knowledge problems.
+
+toll:
+  severity: minor
+  permanent: false
+  what: >
+    **THE TREATMENT'S PRICE IS REAL, NIGHTLY, AND NOT PERMANENT — WHICH MAKES IT
+    THE LIGHTEST TOLL IN ANY `ongoing: high` RECORD HERE.**
+    From the phase 3 safety population of 154: nausea in 22%, headache 18%,
+    dizziness 12%, anxiety 11%, vomiting 11%. No deaths.
+    **The structural costs are heavier than the pharmacological ones.** Oxybate
+    is gamma-hydroxybutyrate: a schedule-controlled drug with central nervous
+    system and respiratory depressant effects, taken **twice in one night** —
+    the patient sets an alarm to wake and take the second dose — indefinitely,
+    with no alcohol and no other sedatives, and a distribution programme that
+    has to be re-engaged at every refill. The low-sodium formulation exists
+    because the original's sodium load was itself a cardiovascular problem at
+    these doses.
+    **And `toll: minor` with `permanent: false` is a statement about the drug,
+    not about the illness.** What this disease costs a person is in `residue`,
+    because none of it is caused by the treatment.
+  incidence:
+    value: 0.45
+    units: >
+      fraction-of-treated with at least one treatment-emergent adverse event
+      worth reporting — read off the trial's own symptom frequencies, which
+      overlap, so this is a reasoned floor rather than a sum
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **A SUPPRESSIVE RECORD ASKS THIS AS *BACK TO BASELINE WHILE TREATED*, AND
+    THE ANSWER IS NO.**
+    Treatment reduces sleepiness; it does not return the day. The trial's own
+    numbers say so plainly: Epworth scores fell from a mean of 15.7 to 6.1 —
+    a large, real improvement that lands **above** the usual normal-sleepiness
+    cut-off rather than at it. **Sleep inertia in particular is the symptom
+    patients rank as most disabling and the one least addressed** by anything
+    available.
+    **AND THE DIAGNOSTIC DELAY HAS ALREADY TAKEN SOMETHING THAT TREATMENT
+    CANNOT GIVE BACK.** Onset is typically adolescence or the early twenties —
+    school, training, first jobs, learning to drive. A 2026 review finds the
+    delay longest in women, children and marginalised groups, and attributes it
+    to limited access to sleep testing and insurance barriers rather than to
+    difficulty recognising the complaint. **By the time a diagnosis exists, the
+    years it explains are gone**, and this register has no field for that
+    anywhere except here.
+    Reported alongside: higher rates of psychiatric comorbidity, poorer quality
+    of life, and — in the same review — **higher rates of suicidality in males**,
+    which is a finding that deserves its own record and does not have one.
+  incidence:
+    value: 0.70
+    units: >
+      fraction-of-treated with residual symptoms or lasting consequences of the
+      years before diagnosis — reasoned from the post-treatment Epworth mean
+      and from the delay literature, and **the softest number in this file after
+      the diagnostic one**
+    src: reasoning
+
+moved:
+  - date: 2017
+    axis: diagnostic
+    from: objective
+    to: objective
+    why: >
+      **A NULL MOVE, AND IT IS THE MOST IMPORTANT ENTRY IN THIS RECORD.** The
+      axis does not move because the test did not change and is still the
+      diagnostic criterion. **What arrived was the size of its error.**
+      The same drug-free patients were given the same polysomnogram and nap test
+      twice, a median of 1.9 years apart. Classification held in 81.3% of
+      narcolepsy type 1 — and in **25.0% of idiopathic hypersomnia**, 47.1% of
+      narcolepsy type 2, 42.1% of unspecified excessive sleepiness.
+      **Three patients in four would be given a different diagnosis on retest**,
+      and not because they changed: a longer interval was associated with
+      *improved* sleep latency and normalisation, and no association was found
+      with the clinical course or with the clinician's reason for retesting.
+      This is the register's fourth distinct kind of diagnostic failure and the
+      schema has one word for all four. `cellulitis`: no test exists.
+      `osteosarcoma`: the test works and nothing can be done with the answer.
+      `soft-tissue-sarcoma`: the test is objective and expert review changes the
+      answer. **Here the test is objective, is the definition of the disease,
+      and does not agree with itself.**
+    src:
+      id: 10.1093/sleep/zsx164
+      retrieved: 2026-11-30
+      quote: >
+        At the first PSG-MSLT, patients with NCHS were classified as having NT2
+        (22.7%), IH (26.7%), or UnsEDS (50.6%). A positive PSG-MSLT was confirmed
+        in 72.7% of NT1. The classification consistency at retesting was
+        significantly lower for the NT2 (47.1%), IH (25.0%), and UnsEDS (42.1%)
+        categories than NT1 (81.3%).
+  - date: 2021
+    axis: intervention
+    from: symptomatic
+    to: suppressive
+    why: >
+      **THE FIRST DRUG EVER LICENSED FOR THIS DISEASE, AND THE TRIAL SAYS SO IN
+      ITS OWN BACKGROUND:** *"Until August, 2021, no medication had regulatory
+      approval for the treatment of idiopathic hypersomnia."*
+      A phase 3 study across fifty specialist sleep centres in six EU countries
+      and the United States. Everyone was titrated on lower-sodium oxybate
+      open-label for ten to fourteen weeks, then held two weeks at a stable
+      dose; 115 of the 154 enrolled were then randomised to continue or to
+      switch to a matched placebo. Epworth scores had already fallen from 15.7
+      to 6.1. In the withdrawal period the placebo group worsened and the treated
+      group held: **least-squares mean difference −6.5, 95% CI −8.0 to −5.0,
+      p<0.0001.**
+      **THE DESIGN IS A RANDOMISED WITHDRAWAL AND THE RECORD SHOULD NOT PRETEND
+      OTHERWISE.** It demonstrates that stopping the drug makes people worse,
+      which is a real and strong result and is **not** the same claim as beating
+      naive placebo from baseline. It also enriches for responders by
+      construction, because only those who tolerated titration were randomised.
+      The axis moves to `suppressive` rather than `disease-modifying` for exactly
+      the reason the design shows: withdraw it and the disease comes straight
+      back. Funded by the manufacturer, which is stated here because the trial
+      states it.
+    src:
+      id: 10.1016/s1474-4422(21)00368-9
+      retrieved: 2026-11-30
+      quote: >
+        During the double-blind, randomised withdrawal period, ESS scores
+        increased (worsened) in participants randomly assigned to placebo but
+        remained stable in those assigned to lower-sodium oxybate (least squares
+        mean difference -6·5; 95% CI -8·0 to -5·0; p<0·0001).
+  - date: 2026
+    axis: access
+    from: 0.15
+    to: 0.15
+    why: >
+      **A SECOND NULL: THE DRUG EXISTS AND REACHING IT DID NOT GET EASIER.** Five
+      years after the approval, a review of disparities in these two diseases
+      names what stands between a patient and treatment, and none of it is
+      science — *"prolonged diagnostic delays, especially in women, children, and
+      marginalized groups, compounded by limited access to essential sleep tests
+      and insurance-related barriers"*, then *"high medication costs, restrictive
+      coverage, and a lack of global drug availability, leaving many patients
+      with persistent symptoms."*
+      **Two gates in series, and the first one is a test that does not
+      reproduce.** A patient needs a specialist centre to be diagnosed at all,
+      and then needs a controlled substance that is licensed for this indication
+      in one country. The axis does not move because nothing moved it.
+    src:
+      id: 10.1016/j.jsmc.2025.10.013
+      retrieved: 2026-11-30
+      quote: >
+        It highlights prolonged diagnostic delays, especially in women,
+        children, and marginalized groups, compounded by limited access to
+        essential sleep tests and insurance-related barriers. Treatment
+        inequities stem from high medication costs, restrictive coverage, and a
+        lack of global drug availability, leaving many patients with persistent
+        symptoms. IH poses unique challenges due to ambiguous diagnostic criteria
+        and poor test reliability.
+
+witness:
+  mechanism: >
+    **`none`, AND THE WORD IS CHOSEN AGAINST THE COMPARISON NEXT DOOR.**
+    `narcolepsy-type-1` rates `established` because somebody counted the
+    missing neurons. Here there is **no biomarker, no imaging finding, no
+    autopsy series, no animal model and no cerebrospinal-fluid abnormality** —
+    hypocretin is normal, which is in fact part of the diagnostic definition.
+    **The disease is specified by what it is not.** Not narcolepsy type 1 (no
+    cataplexy, hypocretin present). Not narcolepsy type 2 (fewer than two
+    sleep-onset REM periods). Not sleep apnoea, not insufficient sleep, not a
+    circadian disorder, not a drug effect, not a psychiatric disorder — each
+    excluded by the overnight study or by history. **What remains is the
+    diagnosis**, and the name says so: *idiopathic*.
+    **THE ONE MECHANISTIC PROPOSAL OF THE LAST FIFTEEN YEARS IS NOT SETTLED AND
+    IS NOT CITED HERE.** A hypothesis that an endogenous substance in
+    cerebrospinal fluid potentiates GABA-A signalling generated real interest
+    and a line of treatment attempts with GABA-A antagonists. **It has not
+    become consensus and the replication record is mixed**, and this record
+    declines to carry it rather than reproduce a claim it cannot source to a
+    reliable retrieval. That is a hole and it is listed as one.
+    **WHAT IS KNOWN AT THE LEVEL OF ASSOCIATION, WHICH IS NOT MECHANISM.**
+    Female predominance in the diagnosed population. Onset in adolescence or
+    early adulthood. Severe sleep inertia as a distinguishing feature rather
+    than a severity marker. A possible post-infectious component — a 2026
+    European analysis reports incidence peaks in 2010 and 2013 across these
+    disorders aligned with influenza activity, the same signal that produced
+    narcolepsy's vaccine association. **A case could be made for `correlates`
+    on those; the record says `none`, and the hole explains why.**
+  intervention: >
+    `suppressive`, and the demonstration of suppression is literally the trial
+    design: take it away and the disease returns within two weeks.
+    **Lower-sodium oxybate**, 2.5 to 9.0 g a night, in two doses — the second
+    taken after waking deliberately in the middle of the night. Everything else
+    is off-label: modafinil and armodafinil, solriamfetol, pitolisant,
+    methylphenidate and amphetamines, and in some centres clarithromycin or
+    flumazenil on the unsettled GABA-A reasoning.
+    **THE CEILING IS THAT EVERY AGENT TREATS THE SLEEPINESS AND NONE TREATS THE
+    DISEASE.** An alerting drug raises the floor of wakefulness; it does nothing
+    for sleep inertia, nothing for the unrefreshing quality of the sleep itself,
+    and nothing for the long sleep duration. **The symptom patients rate as most
+    disabling has no treatment aimed at it.**
+    `disease-modifying` is not available as a rating because there is no
+    identified disease process to modify — which is `mechanism: none` arriving
+    as a therapeutic ceiling rather than as a philosophical complaint.
+  prevention: >
+    `none`, and trivially so: there is no known cause, so there is nothing to
+    avoid, nothing to screen for and no population to target. If the influenza
+    signal in the 2026 incidence analysis turns out to reach this diagnosis
+    rather than only the narcolepsies pooled with it, that would be the first
+    thread — and it would be prevention of a *cause*, which currently does not
+    exist as a concept here.
+  ongoing: >
+    `high`, and it is the drug rather than the disease that earns it.
+    An oxybate is taken **twice every night, indefinitely**, with an alarm set
+    to take the second dose; alcohol and other sedatives are out; the drug is
+    schedule-controlled and dispensed through a restricted programme that must
+    be re-engaged at every refill. Add the monitoring that a controlled
+    central-nervous-system depressant attracts.
+    **And the nap test is supposed to be repeated.** The test-retest study's own
+    recommendation is that the MSLT *"needs to be repeated at regular
+    intervals,"* which means the diagnosis itself is an ongoing cost — a second
+    overnight stay and a second day of naps, periodically, to confirm that the
+    person still has what they were told they have.
+
+holes:
+  - >
+    **`mechanism: none` IS THE RECORD'S CENTRAL CALL AND `correlates` IS
+    DEFENSIBLE.** For `correlates`: female predominance, consistent age of
+    onset, sleep inertia as a specific feature, and a 2026 incidence analysis
+    tying peaks across these disorders to influenza seasons. Against, and the
+    reason the record says `none`: those are features of the phenotype and of
+    who gets diagnosed, not associations with anything causal, and **the
+    strongest candidate mechanism of the last fifteen years is unsettled enough
+    that this file declines to cite it.** Jeremy's call.
+  - >
+    **EVERY NUMBER IN THIS RECORD INHERITS A 25% REPRODUCIBILITY AND THE SCHEMA
+    CANNOT PROPAGATE THAT.** Prevalence, strata fractions, efficacy and access
+    are all stated for a population defined by a test that reclassifies three
+    quarters of it on retest. **The uncertainty is not in the measurements; it
+    is in the membership.** No field here can say *this number describes a group
+    whose boundaries move*, and a reader will take 1.1e-4 and 0.55 as if they
+    described a stable set of people.
+  - >
+    **THE EFFICACY VALUE IS LOWER THAN THE TRIAL AND HIGHER THAN THE WORLD.**
+    0.55 is reasoned: the trial randomised 115 of 154 enrolled, so a quarter
+    never reached a stable dose and belong in the denominator. But the trial
+    population was recruited at fifty specialist sleep centres, which is not
+    where most people with this diagnosis are, and the third stratum —
+    everyone outside the United States — cannot get the drug at all.
+    **`src: reasoning` is doing a lot of work and it should be read sceptically.**
+  - >
+    **THE BOUNDARY WITH `me-cfs` AND WITH NARCOLEPSY TYPE 2 MAY NOT BE REAL, AND
+    THE REGISTER NOW HOLDS BOTH SIDES OF IT WITHOUT A RELATION TO SAY SO.**
+    Narcolepsy type 2 differs from this by one threshold on the same unstable
+    test, and the two reclassify into each other. `me-cfs` is a separate record
+    that **does not mention sleep once**, while fatigue, unrefreshing sleep and
+    cognitive slowing are common to both. The quote that prompted this record
+    was a patient describing the overlap from the inside.
+    **There is no `same_question_as` relation** — gaps.md #258's third or fourth
+    arrival — so a reader cannot see from either record that the other might be
+    the same illness.
+  - >
+    **THE LONG-SLEEP-TIME STRATUM SPLITS A GROUP THE NOSOLOGY MERGED.** The
+    third edition of the International Classification of Sleep Disorders removed
+    *idiopathic hypersomnia with long sleep time* as a subtype. This record
+    reinstates it as a stratum because the phenotype is clinically distinct and
+    the trial itself ran a post-hoc analysis on sleep time. **That is a
+    judgement against a standards body and it is flagged rather than hidden.**
+  - >
+    **THERE IS NO `deaths` FIELD AND THERE PROBABLY SHOULD BE A NUMBER.** Severe
+    hypersomnolence impairs driving; these disorders carry excess accident risk
+    as a group. Nobody has attributed deaths to this diagnosis, and a diagnosis
+    this unstable could not carry the attribution — **so the record omits the
+    field where there is probably a real figure.** The first draft wrote
+    `value: unknown`, which **no other record in the corpus does**; the field is
+    optional and omitting it is the form the register already has.
+  - >
+    **NO MONDO ID.** `mondo: unresolved`, which makes 39 of 183 records. This one
+    almost certainly has an identifier and the resolver has not been run.
+  - >
+    **KLEINE-LEVIN SYNDROME IS ABSENT AND IS THE OTHER HALF OF THIS PROMPT.**
+    Recurrent hypersomnia with episodes of weeks' duration, cognitive and
+    behavioural disturbance, and complete return to normal between — in
+    teenagers. It is a genuinely different shape from anything in this register,
+    which holds nothing episodic and neurological, and it is not in this record
+    because it is not this disease.
+
+blockers:
+  - kind: diagnosis
+    obstacles: []
+    blocks: knowing who has this disease, including the people who already have the diagnosis
+    what: >
+      **THE DEFINING TEST AGREES WITH ITSELF ONE TIME IN FOUR, AND EVERY OTHER
+      PROBLEM IN THIS RECORD SITS ON TOP OF THAT.** The same patients, drug-free,
+      the same protocol, 1.9 years apart: 25.0% classification consistency
+      against narcolepsy type 1's 81.3%. The authors' recommendation is to repeat
+      the test periodically, which is an honest response to an unreliable
+      instrument and not a solution to one.
+      **WHAT IT COSTS, CONCRETELY.** A trial cannot cleanly enrol the disease. A
+      prevalence estimate cannot mean what it says. A patient cannot be sure
+      what they have, and neither can the next clinician. **And the one approved
+      drug is licensed for a population that cannot be reliably identified** —
+      which is a strange thing to be true of an approval and is true here.
+      What would close it: a biomarker, or an instrument whose answer is stable,
+      or a redrawing of these categories that stops pretending a threshold on a
+      nap test is a disease boundary. **The field has written down that the
+      criteria are ambiguous and the tests unreliable; it has not replaced
+      them.**
+      `scale: null` — this is not a money problem until somebody knows what to
+      measure.
+    who_could: [academic, sponsor, health-system]
+    scale: null
+    standing: documented
+    src:
+      id: 10.1093/sleep/zsx164
+      retrieved: 2026-11-30
+      quote: >
+        The PSG-MSLT measures and classification are not stable in patients with
+        NCHS, with frequent diagnostic changes, particularly for NT2 and IH,
+        compared with NT1. MSLT needs to be repeated at regular intervals to
+        confirm a stable hypersomnia and provide an accurate diagnosis of NT2 and
+        IH.
+  - kind: knowledge
+    obstacles: []
+    blocks: any treatment aimed at the disease rather than at the sleepiness
+    what: >
+      **THERE IS NOTHING TO AIM AT.** Hypocretin is normal, so the one thing that
+      worked for narcolepsy type 1 — replace the missing signal — has no
+      analogue here. No biomarker, no animal model, no autopsy series. Every
+      drug in use raises wakefulness by a general mechanism borrowed from
+      another disease.
+      **AND THE SYMPTOM THAT MATTERS MOST HAS NO TARGET AT ALL.** Sleep inertia —
+      the hour of unusable confusion after waking — is what patients rate as
+      most disabling and is not what any available agent addresses. An alerting
+      drug acts on the waking day; this happens at its boundary.
+      **The comparison with the record next door is the whole of the argument.**
+      Narcolepsy type 1 went from no mechanism to counted neurons to a receptor
+      agonist in twenty-six years. This disease has had the same clinical
+      attention over the same period and has no mechanism yet, which suggests
+      the difficulty is finding something to count rather than effort.
+      `scale: null` — nobody knows what to try.
+    who_could: [academic, sponsor, philanthropy, patient-org]
+    scale: null
+    standing: documented
+    src: recall
+  - kind: cost
+    obstacles: []
+    blocks: the only licensed treatment, for most of the people who have the disease
+    what: >
+      **THE DRUG EXISTS AND IS LICENSED IN ONE COUNTRY.** Lower-sodium oxybate is
+      approved for idiopathic hypersomnia in the United States and not elsewhere,
+      so outside it every patient is treated off-label with narcolepsy drugs.
+      Inside it, a 2026 review names *"high medication costs, restrictive
+      coverage, and a lack of global drug availability, leaving many patients
+      with persistent symptoms."*
+      The access-limiting step before the pharmacy is the diagnosis: an overnight
+      polysomnogram plus a next-day nap test at a specialist centre, which the
+      same review identifies as *"limited access to essential sleep tests and
+      insurance-related barriers."* **A test that is hard to get and does not
+      reproduce is the gate to a drug that is hard to afford.**
+      `scale` is an order-of-magnitude guess at the cost of licensing and
+      reimbursing an existing drug across the major markets, which is a
+      regulatory and pricing exercise rather than a discovery.
+    who_could: [manufacturer, regulator, payer, government, health-system]
+    scale: 3.0e8
+    standing: documented
+    src:
+      id: 10.1016/j.jsmc.2025.10.013
+      retrieved: 2026-11-30
+      quote: >
+        Treatment inequities stem from high medication costs, restrictive
+        coverage, and a lack of global drug availability, leaving many patients
+        with persistent symptoms.
+  - kind: evidence-incomplete
+    obstacles: []
+    blocks: knowing whether the one approved drug beats placebo from baseline
+    what: >
+      **THE APPROVAL RESTS ON A RANDOMISED WITHDRAWAL, WHICH ANSWERS A NARROWER
+      QUESTION THAN IT APPEARS TO.** Everyone was titrated open-label for ten to
+      fourteen weeks and only those who reached a stable dose were randomised;
+      the comparison is then *continue* against *stop*. The result is strong —
+      least-squares mean difference −6.5, 95% CI −8.0 to −5.0 — and it
+      establishes that withdrawal worsens the disease in people already doing
+      well on the drug.
+      **It does not establish the effect of starting it in an unselected
+      patient**, and it cannot, by construction. 39 of 154 enrolled never
+      reached randomisation.
+      This is a defensible design for a rare disease with a controlled
+      substance, and naming its limit is not an objection to the approval. **The
+      gap is that there is one trial, one design, one manufacturer, and no
+      head-to-head against the off-label agents** that most patients in the world
+      will actually receive. A clinician choosing between oxybate and modafinil
+      has no evidence that distinguishes them — the same shape
+      `eosinophilic-oesophagitis` records after eleven trials.
+      `scale` is a reasoned estimate for a comparative trial against an active
+      alerting agent.
+    who_could: [academic, sponsor, payer, government]
+    scale: 4.0e7
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0184
+  rated: 2026-11-30
+  by: [claude]

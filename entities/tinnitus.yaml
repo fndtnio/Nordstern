@@ -1,0 +1,348 @@
+slug: tinnitus
+id: FND-D-0187
+name: tinnitus
+also: [ringing in the ears, subjective tinnitus, tinnitus aurium]
+mondo: MONDO:0700322
+kind: complaint
+residual: true
+contested: false
+
+# THE SECOND `complaint` IN 187 RECORDS, AND THE FIRST ONE THAT IS A PERCEPT.
+#
+# `low-back-pain` has been the register's only `kind: complaint` since the seed
+# set. This is the second, and it is a harder case, because back pain at least
+# has a body part you can point an instrument at. **Tinnitus has nothing.** There
+# is no objective test for subjective tinnitus anywhere in medicine. The entity
+# consists entirely of a patient saying they hear something, and the guideline
+# that governs it opens by conceding exactly that: *"Tinnitus is the perception
+# of sound without an external source"* (AAO-HNS 2026 guideline update,
+# `10.1002/ohn.70417`).
+#
+# **IT IS NAMED FOR THE EAR AND IT LIVES IN THE BRAIN.** Mondo does not file it
+# under ear disease at all — MONDO:0700322 defines it as *"A central nervous
+# system dysperception disorder."* Hearing loss is the strongest and most
+# reproducible association, and it is not a chain: most people with hearing loss
+# do not have tinnitus, and tinnitus occurs with normal audiograms. What is
+# reproducible is the correlation. What is missing is why this ear, this person,
+# this sound.
+#
+# **THE LARGEST ENTITY IN THE REGISTER THAT CARRIES NO NUMBER AT ALL.**
+# 740 million adults, and:
+#   - no `deaths` figure, and the zero that `hearing-loss` can honestly write is
+#     NOT available here — the guideline makes a **strong** recommendation to ask
+#     about self-harm, so the mortality is not zero, it is unmeasured;
+#   - no `ylds`, because **GBD has no standalone tinnitus cause.** It is carried
+#     as a disability-weight modifier inside hearing loss — "hearing loss with
+#     and without tinnitus" — so there is no number to copy.
+# Consequence: `knowledge_gap` and `delivery_gap` are both null, and this record
+# is invisible to every weighted view the register has. That is gaps.md #109's
+# problem arriving from the disability side instead of the prevention side, and
+# it is the reason this record was written.
+#
+# **AND THE BEST-SUPPORTED TREATMENT DOES NOT TREAT THE SOUND.** CBT is the one
+# therapy the 2026 guideline recommends, and what it reduces is the impact.
+# Against audiological care the Cochrane estimate (`10.1002/14651858.CD012614.pub2`)
+# is **−5.65 THI points against an MCID of 7** — the best evidence for the best treatment sits *below the
+# threshold of clinical importance*. That is `symptomatic` in its most literal
+# available form.
+
+burden:
+  prevalence:
+    value: 7.4e8
+    units: >
+      adults worldwide — a pooled prevalence of 14.4% of adults, rising from
+      9.7% at 18-44 to 23.6% at 65 and over. **More than 120 million of them
+      describe it as a major problem**, which is the number that should drive
+      this record and is not the one that gets quoted
+    src:
+      id: 10.1001/jamaneurol.2022.2189
+      retrieved: 2026-12-05
+      quote: >
+        The pooled prevalence of any tinnitus among adults was 14.4% (95% CI,
+        12.6%-16.5%) ... this comprehensive systematic review on the prevalence
+        and incidence of tinnitus suggests that tinnitus affects more than 740
+        million adults globally and is perceived as a major problem by more than
+        120 million people, mostly aged 65 years or older.
+  note: >
+    **THERE IS NO `ylds` FIELD AND NO `deaths` FIELD, AND BOTH OMISSIONS ARE
+    DELIBERATE.**
+    `ylds` is absent on the `strongyloidiasis` precedent — that record omits
+    `deaths` because *"Strongyloidiasis has no cause of its own in the Global
+    Burden of Disease study"*, and the same is true here. **GBD does not estimate
+    tinnitus as a cause.** It appears only as a disability-weight split inside
+    hearing loss — "hearing loss with and without tinnitus" — so the burden is
+    modelled and not separable. The register's other uncounted burdens use
+    `src: unknown` on a number somebody estimated; for tinnitus YLDs nobody has
+    estimated one, so there is no placeholder to flag.
+    **AND THE `deaths` ABSENCE IS NOT A ZERO.**
+    `hearing-loss` can write `deaths: 0.0` and defend it. This record cannot:
+    the 2026 guideline's third Key Action Statement (`10.1002/ohn.70417`) is a
+    **strong** recommendation that *"Clinicians should inquire about risks for
+    self-harm in a patient with bothersome tinnitus"*, which is not a
+    statement a field makes about a condition with no mortality. The honest entry
+    is therefore no entry — per `_gap_inputs`, a missing `deaths` keeps the record
+    out of the mortality ranking, where a fabricated `0.0` would rank it last.
+    The register has no field that can hold *"people die of this and nobody counts
+    them"*, and this is the clearest instance of that hole it holds.
+    The erratum on the prevalence citation above was checked: it is
+    `10.1001/jamaneurol.2022.4248`, titled *"Error in Open Access Status"*, and it
+    is administrative. **None of the quoted figures is affected.**
+
+axes:
+  mechanism: correlates
+  intervention: symptomatic
+  prevention: risk-reduction
+  ongoing: low
+  efficacy:
+    value: 0.35
+    units: >
+      fraction-of-patients (clinically meaningful reduction in tinnitus impact
+      over control, best available intervention) — **A JUDGED CONSTRUCT AND A
+      WEAK ONE.** It is anchored on two incompatible measurements: Cochrane's CBT
+      effect versus no intervention (SMD -0.56, low certainty) and TENT-A3's
+      58.6% responder rate in moderate-or-worse tinnitus against 43.2% on sound
+      alone. Neither measures a change in the percept, and the two populations
+      are not the same
+    src: reasoning
+  access:
+    value: 0.35
+    units: >
+      fraction-of-patients (able to obtain CBT delivered for tinnitus, a fitted
+      hearing aid where indicated, or bimodal neuromodulation) — a reasoned
+      estimate dominated by the supply of therapists trained in tinnitus-specific
+      CBT, which is small everywhere and absent in most of the world
+    src: reasoning
+
+measurement:
+  diagnostic: complaint
+  prognostic: none
+  predictive: none
+  witness: >
+    **THE PUREST `complaint` RATING IN THE REGISTER, AND IT IS NOT A GRADING OF
+    QUALITY — IT IS A STATEMENT THAT NO INSTRUMENT EXISTS.** `low-back-pain` is
+    rated `complaint` because imaging finds things that do not correspond to the
+    pain. Here there is nothing to image. Subjective tinnitus has no biomarker,
+    no audiometric signature, no imaging finding and no test; audiometry
+    characterises the *hearing loss* that frequently accompanies it and is silent
+    on the percept itself. The instruments in use — the Tinnitus Handicap
+    Inventory, the Tinnitus Functional Index — are questionnaires about
+    distress, which is why every endpoint in every trial below is a
+    questionnaire score.
+    **THAT IS NOT A MEASUREMENT PROBLEM DOWNSTREAM OF THE SCIENCE. IT IS
+    UPSTREAM OF IT.** A field that cannot measure its own phenotype cannot
+    falsify a mechanism for it, and the `knowledge` blockers below say so.
+    Objective correlates are claimed and none is diagnostic, which is a different
+    and weaker statement than the literature's usual framing.
+    PROGNOSTIC is `none`. Some tinnitus resolves, most does not, and nothing at
+    onset says which. The guideline's own scope decision concedes the point by
+    defining its target population by duration — persistent means six months or
+    longer — rather than by any feature of the condition.
+    PREDICTIVE is `none` rather than `n/a`, and the distinction is deliberate.
+    `n/a` would mean there is nothing course-altering to select between. There
+    are three recommended options with different costs and different
+    populations, and no way to say in advance which patient benefits from which.
+    That is a live selection question nobody can answer, not an absent one.
+
+toll:
+  severity: minor
+  permanent: false
+  what: >
+    **THE RECOMMENDED TREATMENTS TAKE ALMOST NOTHING, AND THAT IS WHY THE
+    GUIDELINE'S RECOMMENDATIONS *AGAINST* ARE THE INFORMATIVE HALF.**
+    CBT's harm profile in Cochrane is close to empty: *"six studies reported none
+    and in one study one participant in the CBT condition worsened."* TENT-A3
+    reports *"no device related serious adverse events."* A hearing aid takes
+    nothing.
+    The toll that exists is iatrogenic and belongs to the things that are
+    prescribed anyway. The 2026 guideline (`10.1002/ohn.70417`) makes recommendations **against**
+    antidepressants, anticonvulsants, anxiolytics and intratympanic medications
+    for a primary indication of tinnitus, against dietary supplements, and
+    against rTMS — a list that is longer than its list of recommended treatments.
+    Those drugs carry real harms and are being given for an indication the
+    evidence does not support, so the modal patient's toll is driven by what is
+    recommended against rather than by what is recommended.
+    `minor` rather than `none` records that; `permanent: false` records that the
+    harm stops when the prescription does.
+  incidence:
+    value: 0.02
+    units: >
+      fraction-of-treated (persistent harm attributable to treatment) — a
+      reasoned estimate over a population mostly receiving CBT, a hearing aid, or
+      nothing, with a minority receiving drugs the guideline recommends against
+    src: reasoning
+
+witness:
+  mechanism: >
+    `correlates`, and the rating is the honest one rather than the generous one.
+    **WHAT IS REPRODUCIBLE:** hearing loss, noise exposure, age, ototoxic drugs
+    (`testicular-cancer`'s cisplatin residue names tinnitus explicitly), head and
+    neck injury, and somatosensory modulation — tinnitus that changes with jaw or
+    neck movement, which the 2026 guideline (`10.1002/ohn.70417`) now addresses
+    in its own statement.
+    The association with hearing loss is strong, dose-dependent and found
+    everywhere it is looked for.
+    **WHAT IS NOT A CHAIN:** most people with hearing loss do not have tinnitus,
+    and tinnitus occurs in people with normal audiograms. The leading account —
+    central gain, in which the auditory system raises its own amplification after
+    losing peripheral input and the amplified noise becomes audible — is
+    plausible, has animal support, and **predicts neither of those two
+    observations.** It is a how-possibly account of a phenotype nobody can
+    measure, which is the combination this register is least able to upgrade.
+    Mondo's own term is the finding in one line: a **central nervous system
+    dysperception disorder**, filed away from the ear it is named after.
+    `correlates` rather than `partial` is a judgement and it is the one to argue
+    with first. `partial` would require naming the hole in a chain; here the
+    chain has not been assembled.
+  intervention: >
+    `symptomatic`, and for once the rung is not an insult to a treatment that
+    quietly works — **it is the literal description.**
+    **NOTHING CHANGES THE SOUND.** Every recommended intervention changes the
+    patient's relationship to the sound, their hearing, or their distress. CBT is
+    the one the 2026 guideline recommends, and Cochrane's 2020 review of 28
+    studies and 2733 participants (`10.1002/14651858.CD012614.pub2`) grades the
+    central result **low certainty**: against no intervention, a standardised
+    mean difference of **-0.56** (95% CI -0.83 to -0.30; 10 studies; 537
+    participants), *"equivalent to a score 10.91 points lower
+    in the CBT group, with an estimated minimal clinically important difference
+    (MCID) for this scale being 7 points."* Against audiological care — the
+    comparison that matters, because it is what the patient would otherwise get —
+    the effect is a mean difference of **-5.65** (95% CI -9.79 to -1.50; 3
+    studies; 444 participants) **against an MCID of 7 points**, at moderate
+    certainty.
+    **The better-graded comparison is the one that falls below the threshold of
+    clinical importance.**
+    **THE ONE DEVICE WITH A REGULATORY AUTHORISATION, READ HONESTLY.** TENT-A3
+    (`10.1038/s41467-024-50473-z`, NCT05227365) tested bimodal neuromodulation —
+    sound plus electrical tongue stimulation — in **112 participants serving as
+    their own control**, six weeks of sound alone
+    then six weeks of both. In moderate-or-worse tinnitus the bimodal responder
+    rate was 58.6% against 43.2% for sound alone (p = 0.022), and the trial states
+    plainly that this is *"not observed in the full cohort across all severity
+    groups."* It is a single-arm sequential design, the comparison is against the
+    first six weeks of the same patients, and the authorisation it produced is an
+    **FDA De Novo**, not a drug approval. The honest summary is a modest benefit
+    in the severe tail, measured on a questionnaire, against a within-patient
+    control.
+    **AND THE FIELD HAS TESTED THINGS AND FOUND THEM WANTING**, which is more
+    than most records in this register can say. Antidepressants, anticonvulsants,
+    anxiolytics, intratympanic drugs, dietary supplements and rTMS all carry
+    explicit recommendations *against*. There is no approved drug for tinnitus
+    anywhere, and the absence is not for want of looking.
+  prevention: >
+    `risk-reduction`, not `prophylaxis`, and the gap between those two rungs is
+    where almost all of the avoidable burden sits.
+    Hearing protection, noise exposure limits, and avoiding or monitoring ototoxic
+    drugs genuinely reduce incidence. None of it is a vaccine, nothing confers
+    protection on an unexposed person, and per SCHEMA.md `risk-reduction` does not
+    rescue a record into `preventable`. So this record reads `unsolved` and reads
+    it correctly — unlike `measles`, where that same reading was wrong and was
+    fixed.
+    **The prevention story here is almost entirely the prevention story of
+    `hearing-loss`**, which is the register's argument for the two records being
+    read together rather than merged: one shared set of exposures, two different
+    phenotypes, and no account of why a given ear produces one, the other, or
+    both.
+  ongoing: >
+    `low`. CBT is a course of 3 to 22 weeks and then it is over. A hearing aid is
+    the ongoing burden of a hearing aid, which `hearing-loss` rates `moderate` and
+    which belongs to that record. Bimodal neuromodulation is a daily session for a
+    defined period. Nothing here is dialysis, and nothing here is a drug taken for
+    life — because there is no drug.
+
+holes:
+  - **The percept cannot be measured, and everything else follows from that.**
+    Every endpoint cited in this record is a questionnaire about distress. A
+    mechanism for tinnitus cannot be falsified against a questionnaire, and a
+    drug for tinnitus cannot be endpointed on one either.
+  - **`mechanism: correlates` versus `partial` is the rating most likely to be
+    wrong**, and it turns on whether central gain counts as an assembled chain
+    with a named hole. This record says it does not. That is arguable.
+  - **No `strata`, and the record probably needs them.** Capability genuinely
+    differs by severity: Lenire's indication is a Tinnitus Handicap Inventory
+    score of 38 or higher, and TENT-A3's benefit appears only in the
+    moderate-or-worse group. The fractions that would make a `strata` block
+    legal — how the 740 million divide by severity — were not located, and
+    inventing them to satisfy the schema is the failure this register exists to
+    refuse. The published split that does exist (14.4% any, 2.3% severe) is a
+    prevalence ratio over different denominators, not a fraction-of-diagnoses.
+  - **`efficacy` is anchored on two measurements that do not commute** — a
+    standardised mean difference from a low-certainty meta-analysis and a
+    responder rate from a single-arm trial in a severity-restricted subgroup.
+    The number is a placeholder for a judgement, not a synthesis.
+  - **Whether sleep is involved in consolidation is open and the evidence located
+    is thin.** A 2026 bioRxiv preprint (`10.64898/2026.06.01.729258`, Milinski
+    and colleagues, awaiting peer review) reports that 8 mice kept awake for six
+    hours after noise exposure showed fewer behavioural signs of tinnitus than 6
+    mice allowed to sleep, and proposes non-REM plasticity as a route by which
+    sleep helps tinnitus take hold. **Fourteen mice, a preprint, no effect sizes,
+    and the headline claim is the authors' proposed mechanism rather than a
+    measured result.** It is recorded here as an open question and is deliberately
+    not cited as evidence for any axis. The register should not move on it.
+  - **Rated as one entity, and pulsatile tinnitus is not the same object.** A
+    pulsatile, heartbeat-synchronous sound is frequently a vascular lesion with a
+    findable cause and sometimes a definitive treatment. It is folded into this
+    record because the burden figures fold it in, and that is an error of
+    convenience inherited from the source.
+  - **`residual: true` is a judgement call.** Primary tinnitus is defined by the
+    exclusion of a findable cause, which matches `idiopathic-pulmonary-fibrosis`'s
+    stated rule. It also makes this the sixth residual record and the second that
+    is also a `complaint`, and `check.py` will warn that it has no strata.
+
+blockers:
+  - kind: knowledge
+    blocks: any treatment that changes the sound rather than the response to it
+    obstacles: []
+    what: >
+      **NOBODY KNOWS WHAT GENERATES THE PERCEPT, SO THERE IS NOTHING TO AIM AT.**
+      There is no approved drug for tinnitus in any jurisdiction, and the 2026
+      guideline recommends against the drug classes that are prescribed anyway.
+      That is not a pricing failure or an access failure; no molecule has a target.
+      The central-gain account is not specific enough to generate one, and the two
+      observations it does not explain — hearing loss without tinnitus, tinnitus
+      without hearing loss — are exactly the ones a target would have to respect.
+      `scale: null`, because this cannot be bought.
+    who_could: [academic, sponsor, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    blocks: measuring the thing being treated
+    obstacles: []
+    what: >
+      **THE DEEPER OF THE TWO, AND THE ONE THAT GATES THE OTHER.**
+      Subjective tinnitus has no objective measure. Every trial endpoint in this
+      record is a questionnaire about how much the sound bothers the patient —
+      the Tinnitus Handicap Inventory, the Tinnitus Functional Index — and a
+      questionnaire cannot distinguish a quieter sound from a less distressed
+      person. Both are worth having and they are not the same outcome, and no
+      trial in this record can tell them apart.
+      This is why the field's negative results are hard to interpret and its
+      positive ones are hard to believe. A biomarker would not treat anybody and
+      would change what every subsequent trial is able to claim.
+    who_could: [academic, sponsor, philanthropy, software]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: logistics
+    blocks: cognitive behavioural therapy delivered for tinnitus
+    obstacles: []
+    what: >
+      The one treatment the guideline recommends requires a trained therapist for
+      3 to 22 weeks, and the supply is small in high-income health systems and
+      close to absent elsewhere. Cochrane notes its evidence base is *"mostly from
+      Europe"* and that the therapy was *"mostly conducted in hospitals or
+      online"* — the online arm being the only part of this that could plausibly
+      scale to a 740-million-person denominator.
+      Filed `logistics` rather than `cost` because the constraint is trained
+      people and time, not price.
+    who_could: [health-system, nonprofit, government, software]
+    scale: 1.0e9
+    standing: alleged
+    src: recall
+
+assertion:
+  id: FND-A-0188
+  rated: 2026-12-05
+  by: [claude, jeremy]

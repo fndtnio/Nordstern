@@ -1,0 +1,403 @@
+slug: presbyopia
+id: FND-D-0166
+name: presbyopia
+also: [age-related long-sightedness, loss of near vision, loss of accommodation, reading glasses, short arms]
+kind: disease
+common: needing reading glasses
+mondo: MONDO:0001330
+residual: false
+contested: false
+
+# THE REGISTER'S FIRST RECORD WITH ESSENTIALLY COMPLETE PENETRANCE, AND MONDO
+# DEFINES IT AS NORMAL.
+#
+# Mondo's own text for MONDO:0001330: *"The normal decreasing elasticity of the
+# crystalline lens that leads to loss of accommodation."* **The disease ontology
+# calls this one normal**, which no other record here can say, and it is the
+# cleanest statement in either register of the problem that an entity can be
+# universal, progressive, disabling, and not a departure from anything.
+#
+# WHY IT IS BEING SPLIT OUT, AND IT IS A FINDING ABOUT THE REGISTER.
+# `presbyopia` was already in the corpus — as a **synonym**, in
+# `refractive-error`'s `also:` list. That record is explicitly the register's
+# control for the whole delivery argument: *"nothing to discover, nothing to
+# invent, nothing to manufacture at scale that is not already manufactured at
+# scale."* **That sentence is false for presbyopia.** Myopia, hyperopia and
+# astigmatism are mismatches of eyeball geometry, fixable in full by a shaped
+# piece of plastic. Presbyopia is the loss of a DYNAMIC capability — the ability
+# to change focus — and nothing restores it. A static lens substitutes for it.
+# So the register's purest *delivery* record had a **knowledge** problem hidden
+# inside its synonym list, and nothing could see it, because `also:` is not a
+# rateable thing. This is the third split in a week after `al-amyloidosis` and
+# the two lipomatosis records, and the first where the thing being split out was
+# not a separate Mondo child but a word in a field nobody rates.
+#
+# Written 2026-11-15, as the first of several records on the ageing side.
+
+burden:
+  prevalence:
+    value: 1.8e9
+    units: >
+      people with presbyopia worldwide (2015), **a quarter of everyone alive**,
+      of whom 826 million had near vision impairment because they had no
+      correction or an inadequate one. Global unmet need for correction, 45%
+    src:
+      id: 10.1016/j.ophtha.2018.04.013
+      retrieved: 2026-11-15
+      quote: >
+        We estimate there were 1.8 billion people (prevalence, 25%; 95%
+        confidence interval [CI], 1.7-2.0 billion [23%-27%]) globally with
+        presbyopia in 2015, 826 million (95% CI, 686-960 million) of whom had
+        near VI because they had no, or inadequate, vision correction. Global
+        unmet need for presbyopia correction in 2015 is estimated to be 45%.
+  note: >
+    **PREVALENCE IS THE WRONG QUESTION FOR THIS ENTITY AND THE FIELD'S OWN
+    NUMBER SAYS SO.** 25% is not a disease frequency, it is the fraction of the
+    world currently old enough. Penetrance among people over about 50 is
+    **effectively complete** — there is no resistant subgroup, no protective
+    allele, no lucky family. The register has no field for *everybody gets
+    this*, and `prevalence` silently reports a demographic fact as an
+    epidemiological one.
+    `deaths` and `dalys` are absent. Nobody dies of it. The burden that exists
+    is economic and is large: a 2015 modelling study put the global potential
+    productivity loss from uncorrected presbyopia in the hundreds of billions of
+    dollars, concentrated in working-age adults in low-income countries where up
+    to 94% of cases are uncorrected or undercorrected. **The register cannot
+    hold that** — there is no field for a condition whose cost is other people's
+    output.
+
+axes:
+  mechanism: established
+  intervention: suppressive
+  prevention: none
+  ongoing: low
+  efficacy:
+    value: 0.95
+    units: >
+      fraction-of-patients for whom correction restores comfortable near
+      vision. **Deliberately below `refractive-error`'s 0.98, and the gap is the
+      record.** A shaped lens substitutes for a *static* focus and the thing
+      that was lost is *dynamic* — so the correction is a pair of glasses you
+      take on and off, or a progressive lens with peripheral distortion, or
+      monovision, which trades stereopsis for range. It works, and it is not the
+      same as having accommodation
+    src: reasoning
+  access:
+    value: 0.55
+    units: >
+      fraction-of-patients corrected — the direct complement of the measured 45%
+      global unmet need. **The gradient is the whole story**: correction
+      coverage is predicted by Human Development Index, Gini coefficient and
+      health expenditure, and the burden concentrates in rural areas of
+      low-resource countries
+    src:
+      id: 10.1016/j.ophtha.2018.04.013
+      retrieved: 2026-11-15
+      quote: >
+        Global unmet need for presbyopia correction in 2015 is estimated to be
+        45% (95% CI, 41%-49%). People with presbyopia are more likely to have
+        adequate optical correction if they live in an urban area of a more
+        developed country with higher health expenditure and lower inequality.
+
+measurement:
+  diagnostic: objective
+  prognostic: good
+  predictive: n/a
+  witness: >
+    **THE MOST PREDICTABLE ENTITY IN THE REGISTER.** Amplitude of accommodation
+    declines on a schedule so regular that it is used as a biological age
+    estimate: roughly 14 dioptres in childhood, falling near-linearly, through
+    the ~3 dioptres around age 45 at which near work becomes uncomfortable, to
+    effectively zero by the late fifties. `prognostic: good` understates it —
+    the course is close to deterministic and it is the same course in everyone.
+    `diagnostic: objective`: a near-vision chart and a refraction, in minutes,
+    anywhere.
+    **`predictive: n/a` is claimed on `SCHEMA.md`'s own narrow grounds** — the
+    treatment works in essentially everyone, so there is no selection question
+    to answer. It is the hepatitis C case: the measurement gap is closed by the
+    treatment being good rather than by the test being good. Note what that
+    conceals — there IS a live choice (glasses, progressives, monovision,
+    multifocal lenses, miotic drops) and nothing predicts who will tolerate
+    which. That is a preference question, not an efficacy one, and the schema
+    cannot tell those apart.
+
+toll:
+  severity: none
+  permanent: false
+  what: >
+    **The best-demonstrated treatment costs the patient nothing permanent**,
+    exactly as in `refractive-error`, and the record is rated on it.
+    The other routes are not free and are named here so the `none` is not read
+    as covering them. The approved miotic drops work by **constricting the
+    pupil** — a pinhole effect, which increases depth of field and does not
+    restore accommodation at all — at the cost of dimmer vision, brow ache and
+    reduced night driving, with a theoretical retinal-detachment concern for
+    pilocarpine in susceptible eyes. Surgical options go further: monovision
+    trades stereopsis, and refractive lens exchange removes a clear lens
+    altogether, which ends accommodation permanently to relieve the loss of
+    accommodation, and carries the risks of intraocular surgery in an otherwise
+    healthy eye.
+  incidence:
+    value: 0.0
+    units: fraction-of-treated (permanent harm from spectacle correction)
+    src: reasoning
+
+residue:
+  severity: minor
+  permanent: true
+  what: >
+    `SCHEMA.md` says a `suppressive` record asks this as *back to baseline while
+    treated*, and the honest answer is **no, and the gap is dynamic**.
+    A corrected presbyope sees well at the distance their current lens is
+    ground for. What they have not got back is **continuous focus** — the
+    ability to look from a dashboard to a road sign to a phone without changing
+    anything. Progressives approximate it with peripheral distortion, monovision
+    approximates it by giving each eye a different job, and neither is
+    accommodation. It is `minor` deliberately: it is permanent, consequential in
+    specific tasks, and not life-altering — the same use of the value as
+    `h-pylori-ulcer`'s residual gastric risk.
+    The lens also goes on stiffening and growing underneath the correction, so
+    the prescription is a moving target for about fifteen years and then stops
+    moving because there is nothing left to lose.
+  incidence:
+    value: 1.0
+    units: fraction-of-treated (loss of dynamic accommodation, permanent, in everyone)
+    src: reasoning
+
+moved:
+  - date: 1286
+    axis: intervention
+    from: none
+    to: suppressive
+    why: >
+      **SPECTACLES, IN ITALY, AND NOTHING HAS IMPROVED ON THEM.** The oldest
+      entry in the register by six centuries. `refractive-error` carries the
+      same date for the same invention, and for presbyopia it is more nearly the
+      end of the story: a convex lens held in front of the eye substitutes for
+      the focusing power the lens can no longer supply, works immediately,
+      works in essentially everyone, and can be verified before the patient
+      leaves the room.
+      **The 740 years since have added convenience and not capability.**
+    src: recall
+
+  - date: 2021
+    axis: efficacy
+    from: 0.95
+    to: 0.95
+    why: >
+      **A NULL MOVE, AND IT IS THE FIRST DRUG FOR THIS CONDITION IN SEVEN
+      CENTURIES.** Pilocarpine 1.25% eye drops were approved for presbyopia, the
+      first pharmacological treatment ever licensed for it.
+      The axis does not move, and the reason is not that the drug fails. It is
+      that **the thirteenth-century technology already works in essentially
+      everybody**, so there is no headroom in `efficacy` for a new treatment to
+      occupy — only headroom in convenience, which this schema does not measure.
+      It is also worth being exact about what the drug does: it constricts the
+      pupil and creates a **pinhole**, increasing depth of field. **It does not
+      act on the lens, the zonules or the ciliary muscle, and it restores no
+      accommodation whatsoever.** A symptomatic treatment for a condition whose
+      correction was already symptomatic.
+    src: recall
+
+  - date: 2026
+    axis: efficacy
+    from: 0.95
+    to: 0.95
+    why: >
+      **A SECOND NULL MOVE, FROM AN ACTIVE AND CROWDED PIPELINE.** Aceclidine is
+      now approved; a meta-analysis of five randomised trials in 883
+      participants found it roughly sixfold more likely than placebo to give a
+      ≥3-line improvement in distance-corrected near acuity (RR 6.28, 95% CI
+      4.22-9.35). A dual-agent carbachol-plus-brimonidine drop was approved on
+      two phase 3 trials. Phentolamine and further combinations are in
+      submission.
+      **Every one of them is a miotic. Every one of them works by the pinhole.**
+      A genuine wave of pharmaceutical development, real randomised evidence,
+      and not one agent addresses the lens — so the register records the whole
+      of it as a null move, twice. **Recorded because a field's productivity and
+      a patient's prospects are different quantities** (compare `lupus`'s
+      belimumab entry, and gaps.md #252).
+    src:
+      id: 10.1080/08820538.2026.2716333
+      retrieved: 2026-11-15
+      quote: >
+        Five trials involving 883 randomized participants were included. In the
+        primary analysis of parallel-group trials, aceclidine significantly
+        increased the likelihood of achieving a >= 3-line improvement in
+        distance-corrected near visual acuity compared with placebo (RR 6.28,
+        95% CI 4.22-9.35).
+
+witness:
+  mechanism: >
+    `established`, and the chain is short, physical and testable.
+    **The lens grows for your whole life and never removes anything.** Its
+    epithelium lays down new fibre cells at the equator which are laid over the
+    existing mass like the rings of a tree; the cells in the core lose their
+    nuclei and organelles, and **the crystallin proteins in them are never
+    replaced**. A recent review of lens ageing puts it directly: the lens is
+    uniquely vulnerable because *"its core fiber cells, crystallin proteins, and
+    lipids persist for decades without turnover."* The nucleus accordingly grows
+    and stiffens, and a stiffer lens cannot round up when the zonules slacken,
+    so accommodative amplitude falls.
+    **AND THE MOTOR IS NOT THE PROBLEM, WHICH IS THE PART THAT MAKES THIS
+    `established`.** A 2024 review of the ageing ciliary muscle reports that its
+    **contractile capacity remains unaltered** with age, alongside constant
+    muscarinic receptor concentration and binding affinity; what changes is the
+    muscle's resting geometry, displaced anteriorly and medially, attributed
+    primarily to accrued connective tissue and to tension from the thickening
+    lens. The muscle still pulls. The thing it pulls on has grown.
+    **The refutation test is clean**: show that ciliary contractility fails with
+    age, or that an old lens left in a young eye accommodates, and the
+    lens-centric account dies.
+    **The named hole is the quantitative split.** Lens stiffness, lens geometry,
+    zonular insertion and capsular elasticity all shift with age and their
+    relative contributions are still argued; the record rates `established`
+    because the *location* of the failure is settled, not because the weights
+    are.
+  intervention: >
+    **A lens in front of the eye, and after 740 years still nothing better.**
+    Reading glasses, bifocals, progressives, multifocal contacts, monovision.
+    Miotic drops — pilocarpine, aceclidine, carbachol with brimonidine —
+    increase depth of field by shrinking the pupil. Surgery substitutes a
+    multifocal intraocular lens or sets one eye for near.
+    `suppressive` rather than `symptomatic`, **for consistency with
+    `refractive-error`, which rates the same intervention the same way**: with
+    correction the person functions normally, indefinitely, and without it they
+    do not. The argument for `symptomatic` is real and is flagged in `holes` —
+    nothing touches the lens, and the two records have to agree whichever way it
+    goes.
+    **Nothing restores accommodation. Not one approved treatment acts on the
+    lens at all.**
+
+holes:
+  - >
+    **THE RATING CALL: `suppressive` or `symptomatic`, and it binds two records
+    together.** Drafted `suppressive` to match `refractive-error`, which rates
+    spectacles the same way. The case for `symptomatic` is that the correction
+    substitutes for a lost function without touching the process — the lens goes
+    on stiffening under the glasses — and that `suppressive` should mean the
+    disease is held rather than worked around. **Whatever is decided has to be
+    applied to both records**, because it is the same piece of glass.
+  - >
+    **AND THE SPLIT LEAVES A SYNONYM IN THE WRONG PLACE.** `presbyopia` is still
+    in `refractive-error`'s `also:` list, where it was the only route to it. Now
+    that this record exists a search for the word is ambiguous. **Proposed, not
+    done**, because `also:` holds *the words people actually search for* and
+    editing another record's taxonomy is the owner's call.
+  - >
+    **`prevalence` reports a demographic fact as an epidemiological one.**
+    Penetrance over 50 is effectively complete; 25% is the fraction of the world
+    old enough. The register has no field for *everybody gets this*, and this is
+    the record that most needs one.
+  - >
+    **The economic burden has nowhere to go.** Hundreds of billions of dollars
+    of lost productivity, concentrated in working-age adults in countries where
+    up to 94% of cases are uncorrected. `burden` holds prevalence, deaths and
+    DALYs, and a condition whose cost is other people's output is invisible.
+  - >
+    **There is no `window`, and the absence is a claim.** Almost every
+    age-related record here has one — catch it early and the answer changes.
+    Here it does not: correction works as well at 70 as at 45, and nothing
+    applied early slows the lens. **An age-related condition with no window at
+    all is rare enough to be worth noticing**, and it follows from the treatment
+    being a substitution rather than an intervention.
+  - >
+    **THIS RECORD DERIVES `restored`, AND IT SHOULD NOT.** `residue.incidence`
+    here is **1.0** — every corrected presbyope has permanently lost dynamic
+    accommodation, without exception — and the derivation still reads `restored`
+    because it is computed from `severity` alone and `minor` on both sides means
+    nothing permanent. The schema's own precedent says `minor` should still
+    derive `restored` (`h-pylori-ulcer`'s residual gastric risk), and that is
+    right there, where the residue is minor **and uncommon**. Here it is minor
+    **and universal**, and the two produce the same word. `restored` is a claim
+    about the patient and it is being made from a field that cannot see how many
+    patients. **Minimal move: let the derivation read `incidence` as well as
+    `severity`**, or say explicitly that it does not.
+  - >
+    A 2026 review proposes that the loss of cyclic ciliary-muscle engagement at
+    presbyopia contributes to deteriorating aqueous outflow and so to open-angle
+    glaucoma risk, which rises steeply across the presbyopic decades. **Recorded
+    as a hypothesis and nothing more** — its own authors grade it as a
+    threshold-lowering modifier in susceptible eyes, not a cause. If it held, it
+    would be an instance of one age-related loss generating another disease, and
+    the register has no way to express that either.
+
+blockers:
+  - kind: knowledge
+    blocks: anything that restores accommodation (would be curative)
+    what: >
+      **NOTHING RESTORES ACCOMMODATION, AND THE ARCHITECTURE IS WHY.** The lens
+      has no turnover to exploit: its core cells have no nuclei and no
+      organelles, its crystallins are the original proteins, and there is no
+      cell population to target, no process to inhibit, and nothing to replace
+      the material with. Every approved treatment substitutes for the lost
+      function from outside — a lens in front of the eye, or a smaller pupil.
+      **This is `growth-control` seen from an angle the obstacle's other seven
+      records do not have.** FND-O-0015 asks what sets a tissue's size and what
+      stops it there. Its "will not stop" face is cancer and the benign
+      overgrowths. **The lens is a tissue that was never given a stop at all** —
+      continuous lifelong accretion with no removal is the normal design, and
+      the universal disabling condition in every human over fifty is the
+      arithmetic consequence of it. Nothing here has gone wrong.
+    who_could: [academic, nonprofit]
+    scale: null
+    standing: documented
+    src:
+      id: 10.1016/j.preteyeres.2026.101446
+      retrieved: 2026-11-15
+      quote: >
+        The lens is uniquely vulnerable to aging because its core fiber cells,
+        crystallin proteins, and lipids persist for decades without turnover,
+        relying on stable protein solubility, redox homeostasis, membrane
+        integrity, and tightly coordinated epithelial renewal.
+    obstacles: [growth-control]
+
+  - kind: candidate-untested
+    blocks: chemical softening of the lens (would be disease-modifying)
+    what: >
+      **THE ONLY LINE OF WORK AIMED AT THE LENS ITSELF, AND IT IS PRE-CLINICAL.**
+      If the nucleus stiffens because its never-replaced proteins accumulate
+      disulfide and non-disulfide crosslinks and advanced glycation end
+      products, then breaking those bonds or removing those adducts should
+      soften it. Agents that cleave disulfides, and **deglycating enzymes** such
+      as fructosyl amino oxidase, have been proposed on exactly that reasoning.
+      A separate line restores the eye's own geometry rather than the lens:
+      intravitreal hyaluronic acid in presbyopic monkeys increased accommodative
+      lens thickening and amplitude, with the effect still present months later.
+      Neither has a human efficacy trial. **Recorded as a blocker rather than as
+      capability**, and worth noting that a cheap drop that softened the lens
+      would be the first treatment in this record's history to be aimed at the
+      disease instead of around it.
+    who_could: [academic, nonprofit, sponsor]
+    scale: 1e8
+    standing: documented
+    src: reasoning
+
+  - kind: logistics
+    blocks: spectacle correction (suppressive)
+    what: >
+      **826 MILLION PEOPLE CANNOT SEE TO READ BECAUSE NOBODY HAS HANDED THEM A
+      LENS**, and the correction coverage is predicted by Human Development
+      Index, Gini coefficient and health expenditure rather than by anything
+      clinical. The burden sits in rural areas of low-income countries where up
+      to 94% of cases are uncorrected or undercorrected, and the thing missing
+      is a refraction and a few dollars of plastic.
+      This is `refractive-error`'s argument exactly, and the two records make it
+      jointly: **the single largest treatable visual burden on the planet is a
+      distribution problem with no scientific content.** Which is why splitting
+      them mattered — the delivery case is just as strong, and it was being used
+      to carry a knowledge problem that it does not cover.
+    who_could: [health-system, nonprofit, government, manufacturer]
+    scale: 1e9
+    standing: documented
+    src:
+      id: 10.1016/j.ophtha.2018.04.013
+      retrieved: 2026-11-15
+      quote: >
+        There is a significant burden of VI from uncorrected presbyopia, with
+        the greatest burden in rural areas of low-resource countries.
+
+assertion:
+  id: FND-A-0167
+  rated: 2026-11-15
+  by: [claude]

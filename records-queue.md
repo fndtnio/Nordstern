@@ -550,3 +550,247 @@ as a move within `efficacy` plus a notch in `ongoing`. Nothing anywhere says
 complaint; none states it as cleanly, because in those the treatment burden is
 the status quo rather than something that was lifted. **If "same survival,
 transformed life" ever becomes a field, this is the record that forced it.**
+
+---
+
+### `al-amyloidosis` — written 2026-11-15, and it moves `attr-cardiomyopathy`'s argument
+
+Absent from the 162 and not in this queue. "Amyloidosis" appeared in the corpus
+only as a **complication of dialysis** (`chronic-kidney-disease`'s toll) and as
+amyloid-beta in the Alzheimer's discussion — a different protein and a different
+disease. The one amyloid entity queued was `attr-cardiomyopathy`, **which is a
+different disease from this one**: ATTR is heart and peripheral nerve, AL is
+kidney, heart, liver and gut, and the two are treated with nothing in common.
+
+It arrived from someone newly diagnosed describing it as a misfolding protein
+stored in organ tissues, naming kidney, heart and possibly liver as what would
+fail. **That combination is AL's pattern, not ATTR's.** The register had nothing
+to say — and the nearest thing it had queued would have been the wrong disease.
+
+**Written as FND-D-0163 with five real citations** — ANDROMEDA, the US claims
+prevalence study, Dispenzieri's 2003 troponin paper, the HealthTree diagnostic-
+journey survey, and the Brazilian access consensus. Derived: `established` ·
+`disease-modifying` · **partial** · `costly` · reach 0.125 · barely · `both` ·
+`known & modifiable`, with ⧉ because the strata span capability and ⧗ because the
+window is real.
+
+**The record's centre is `residue`, and it is the sharpest instance in the
+corpus.** Every effective therapy acts on the **supply** of the misfolded
+protein; nothing touches what is already deposited. So the clone can be
+suppressed on schedule and the patient still dies of a heart that was full
+before anyone looked — and the daratumumab-era cohorts measure exactly that,
+reporting haematologic response rates in Mayo stage IIIb *comparable* to
+earlier-stage disease alongside far shorter survival. `SCHEMA.md`'s sentence —
+*cure means the destruction stopped, not that it was reversed* — has no better
+example.
+
+**And it is the second instance of #252, in the same disease family as the first.**
+`attr-cardiomyopathy` was queued because the register had no row where *a
+validated causal target was hit hard and the patient was not helped*. The phase
+3 CARES programme of anselamimab, an anti-fibril antibody aimed at the deposit
+itself, **missed its primary endpoint** in June 2026, with a large kappa-subgroup
+benefit off a negative trial. Recorded here as a null `moved` entry.
+**Two instances is the bar this corpus uses**, so #252's schema question now has
+two citing records and does not need `attr-cardiomyopathy` to be written first.
+
+**Two ratings left unsettled, both flagged in `holes` and neither taken:**
+
+1. **`intervention`** — drafted `disease-modifying`. The case for `suppressive`
+   is real: in haematologic complete response the disease is arrested rather than
+   slowed and many patients stop treatment, which is closer to a treated lymphoma
+   than to something held down. The case against is a median survival under seven
+   years in referral cohorts, common relapse, and a field that still calls AL
+   incurable.
+2. **`mechanism`** — drafted `established`, on the grounds that the chain is
+   complete and has survived removal of the cause, with a dose-response between
+   depth of clonal suppression and organ recovery measured in humans. Organ
+   tropism is partly explained by light-chain germline gene usage and not fully.
+   **On the `lupus` precedent an unexplained organ distribution was enough for
+   `partial`**, and the difference claimed here is that the tropism refines
+   *which* phenotype rather than breaking the chain to it.
+
+**One proposed gaps.md entry, not written:** AL and ATTR look alike and are
+treated oppositely, and the distinction needs mass spectrometry on the deposit.
+The schema can say `diagnostic: objective` and cannot say *the objective test
+distinguishes this entity from the one in the next record and is often not done*.
+Mistyping is a safety problem with no field.
+
+**Still queued and unaffected:** `road-injury` keeps the head of the queue;
+`opioid-use-disorder`, `alcohol-use-disorder`, `attr-cardiomyopathy` and
+`lipoprotein-a-elevation` keep their places. `attr-cardiomyopathy` is now the
+*second* amyloid record rather than the first, and its own argument — `efficacy`
+with an *on top of what* — is untouched by this one.
+
+---
+
+### `multiple-symmetric-lipomatosis` + `msl-partial-lipodystrophy` — written 2026-11-15, as **two** records
+
+Madelung's disease. Absent from the 163, absent from this queue, absent from
+gaps.md; the word "lipoma" appeared in the corpus once, inside
+`renal-cell-carcinoma`. Written as **two records, split the way Mondo splits it**
+— FND-D-0164 on MONDO:0007908 and FND-D-0165 on MONDO:1060153 — on the explicit
+instruction to split rather than merge.
+
+**The split is vindicated by the quadrant map, which is the best possible
+evidence for it.** The two halves of one eponym land in **different cells**:
+
+| | mechanism | intervention | quadrant | reach |
+|---|---|---|---|---|
+| `multiple-symmetric-lipomatosis` | `correlates` | `symptomatic` | **frontier** | 0.195 |
+| `msl-partial-lipodystrophy` | `partial` | `symptomatic` | **engineering problem** | 0.1225 |
+
+One sits with `me-cfs`, `keloid` and `low-back-pain` — nobody knows what it is
+and nothing works. The other sits with `huntington`, `tay-sachs` and
+`prion-disease` — the cause is a named variant in a named gene and nothing
+works. **A single record would have averaged a frontier problem and an
+engineering problem into one row that was true of neither**, and no field in the
+schema would have shown the loss. `kind` splits too: `syndrome` against
+`disease`.
+
+**The second record's finding is regulatory, and it is the sharper of the two.**
+MFN2-related MSL produces measurably **suppressed leptin** in the overgrown
+tissue — hypoleptinaemia while carrying kilograms of excess fat — and a 2026
+case report has metreleptin producing 17% weight loss with improved
+triglycerides, insulin sensitivity and liver fat. Metreleptin is licensed. Its
+label states that safety and effectiveness for the complications of **partial**
+lipodystrophy *have not been established*, and this disease is a partial
+lipodystrophy by definition. So: **deficiency measured, hormone licensed, label
+excludes the patient by name**, recorded as a `regulatory` blocker with the FDA
+label quoted, and as a null `moved` entry so the gap is visible rather than
+inferred. `predictive: partial` on that record is a marker for a treatment these
+patients cannot get.
+
+**The pair also makes `growth-control` (FND-O-0015) a four-record obstacle and
+adds a face it did not have.** BPH and fibroids are growths in an organ; keloid
+is repair that will not terminate; classic MSL is one tissue expanding where it
+should not; and the MFN2 form is **the same tissue expanding above and
+disappearing below, in one patient at once.** That turns the obstacle's question
+from *what starts and stops growth* into *what sets a tissue's set-point by
+location*, and there is no animal that reproduces it — mouse *Mfn1* loss is
+pro-adipogenic and *Mfn2* loss is not, the opposite direction to the human
+phenotype, so `no-model-system` is tagged on both knowledge blockers.
+
+**THE SCHEMA QUESTION, AND IT NOW HAS TWO INSTANCES.** Mondo is a **hierarchy**
+and Nordstern is a **flat list of separately rateable entities**. MONDO:1060153
+is a *child* of MONDO:0007908, so the parent record's term formally includes the
+child record's patients. `al-amyloidosis` hit the identical problem five days
+earlier — MONDO:0019438 includes the localized form that record excludes.
+Splitting a record by mechanism makes the parent over-cover by exactly the child,
+and nothing in `SCHEMA.md` can say *this record is the parent term minus these
+slugs*. **Two instances is this corpus's bar**, and a scope field is the minimal
+move; `check.py` could then verify the result is a partition rather than a hope.
+Both records flag it in `holes`.
+
+**Three ratings left unsettled, none taken:**
+
+1. **`msl-partial-lipodystrophy`'s `intervention`** — drafted `symptomatic`, and
+   it would plausibly be `disease-modifying` if the label allowed the drug. Rated
+   on best-*demonstrated*, which is one case report. **The register is recording
+   a disease whose rung is set by a regulatory sentence rather than by a
+   mechanism, and that may be the wrong instinct.**
+2. **`multiple-symmetric-lipomatosis`'s `prevention: risk-reduction`** — every
+   source recommends alcohol cessation and nobody has measured what it buys. If
+   `risk-reduction` requires evidence of risk *reduction* rather than the
+   plausible inverse of a risk factor, the honest rating is `none`.
+3. **Neither record has a `survival` block**, and the omissions are unequal.
+   Classic MSL mostly does not kill, with a documented lethal tail — airway
+   compromise, and one 2024 case of transformation to liposarcoma with hepatic
+   metastasis and death, three such cases in the whole literature. The MFN2 form
+   kills through its metabolic complications, which live in other records.
+   **A benign disease with a lethal tail, and a disease that kills by making
+   another disease worse, have the same non-answer here.**
+
+**One further hole worth its own line.** `msl-partial-lipodystrophy` can carry no
+`residue` block, because `SCHEMA.md` rejects a residue on a record with no
+capability and a `symptomatic` record has none — so the permanent neuropathy, the
+established diabetes and the lipoatrophy itself, all of which persist through
+everything that is done, have nowhere to be recorded. The rule is right in
+general and wrong here.
+
+**Still queued and unaffected:** `road-injury` keeps the head of the queue;
+`opioid-use-disorder`, `alcohol-use-disorder`, `attr-cardiomyopathy` and
+`lipoprotein-a-elevation` keep their places. `alcohol-use-disorder` gains a
+second citer — `cirrhosis` names it as its largest upstream cause, and classic
+MSL is now the register's clearest entity where chronic alcohol use is the
+dominant associated feature of something that is not liver, brain or cancer.
+
+---
+
+### `presbyopia` — written 2026-11-15, first of the ageing records
+
+The name for "your eyesight declines with age" is **presbyopia**, and it was
+already in the corpus — as a **synonym in `refractive-error`'s `also:` list**.
+Written out as FND-D-0166 on MONDO:0001330, whose own definition reads *"The
+**normal** decreasing elasticity of the crystalline lens that leads to loss of
+accommodation."* No other record here is defined as normal by the ontology that
+holds it.
+
+Derives: `established` · `suppressive` · **managed** · `clean` · reach 0.522 ·
+partly · `restored` · **known & treatable**.
+
+**THE SPLIT IS A FINDING ABOUT THE REGISTER, AND IT IS A NEW KIND.** The
+`al-amyloidosis` and lipomatosis splits were Mondo parent/child. This one was a
+**word in a field nobody rates**. `refractive-error` is explicitly the
+register's control for the whole delivery argument — *"nothing to discover,
+nothing to invent"* — and that sentence is false for presbyopia, which was
+inside it. Myopia is a geometry mismatch a lens fixes in full; presbyopia is the
+loss of a **dynamic** capability that nothing restores. **The purest delivery
+record in the corpus was carrying a knowledge problem in its synonym list, and
+no derivation could see it**, because `also:` holds search terms and search
+terms are not rateable. Worth a sweep: how many other `also:` entries are
+entities.
+
+**Why it is the right first record on the ageing side.** 1.8 billion people, a
+quarter of everyone alive, and **penetrance over fifty is effectively complete**
+— no resistant subgroup, no protective allele. The mechanism is lifelong
+accretion with no removal: the lens lays down fibre cells over the existing mass
+for your whole life, the core cells lose their nuclei, and *"core fiber cells,
+crystallin proteins, and lipids persist for decades without turnover."* It
+stiffens, and a stiff lens cannot round up. **And the ciliary muscle's
+contractile capacity is unaltered with age**, with constant muscarinic receptor
+concentration and binding affinity — the motor still pulls, the thing it pulls
+on has grown. That is what makes `mechanism: established` defensible and gives
+it a clean refutation test.
+
+It is the **eighth** record citing `growth-control` (FND-O-0015), and it adds a
+face the other seven do not have. The obstacle's "will not stop" face is cancer
+and the benign overgrowths — things that went wrong. **The lens was never given
+a stop at all.** Continuous lifelong accretion is the normal design, and the
+universal disabling condition in everyone over fifty is its arithmetic. Nothing
+here malfunctions.
+
+**Two null `moved` entries, and they are the point of the record.** Pilocarpine
+in 2021 was the first drug ever licensed for presbyopia — 735 years after
+spectacles — and `efficacy` does not move, because the thirteenth-century
+technology already works in essentially everybody. 2026 added aceclidine
+(meta-analysis of five RCTs, 883 participants, RR 6.28 for a ≥3-line gain) and
+an approved carbachol/brimonidine combination, with more in submission. **Every
+one of them is a miotic working by the pinhole effect. Not one acts on the
+lens.** A real wave of randomised evidence that cannot move the axis, because
+the problem was never efficacy.
+
+**Three things left open, none taken:**
+
+1. **`suppressive` or `symptomatic`, and it binds two records.** Drafted
+   `suppressive` to match `refractive-error`, which rates the same piece of
+   glass the same way. The case for `symptomatic` is that the correction
+   substitutes for a lost function while the lens goes on stiffening underneath
+   it. **Whichever is chosen has to be applied to both.**
+2. **The synonym is now in the wrong place.** `presbyopia` still sits in
+   `refractive-error`'s `also:`, so a search for the word is ambiguous.
+   Proposed, not done — `also:` is the owner's taxonomy.
+3. **This record derives `restored` and should not.** `residue.incidence` is
+   **1.0** — everyone permanently loses dynamic accommodation — and the
+   derivation reads `severity` alone, so a `minor` residue in 100% of patients
+   and a `minor` residue in 2% produce the same word. `h-pylori-ulcer` set the
+   precedent correctly for *minor and uncommon*; this is *minor and universal*.
+   Minimal move: let the derivation read `incidence`, or state that it does not.
+
+**And two things the record cannot hold, both worth their own gaps entry.**
+`prevalence: 25%` is not a disease frequency, it is the fraction of the world
+old enough — there is no field for *everybody gets this*, and this is the record
+that most needs one. And the burden that actually exists is economic: hundreds
+of billions in lost productivity, concentrated in working-age adults in
+countries where up to 94% of cases are uncorrected. `burden` holds prevalence,
+deaths and DALYs, and a condition whose cost is other people's output is
+invisible.

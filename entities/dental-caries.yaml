@@ -1,0 +1,625 @@
+slug: dental-caries
+id: FND-D-0173
+name: Dental caries
+also: [tooth decay, caries, cavities, untreated caries, early childhood caries, root caries]
+common: tooth decay — holes dissolved in teeth by acid from sugar
+mondo: unresolved
+kind: disease
+residual: false
+contested: false
+
+# **THE MOST PREVALENT DISEASE ON EARTH, AND THE REGISTER DID NOT HOLD IT UNTIL
+# TODAY.** 2.5 billion people. WHO calls it *"the most common noncommunicable
+# disease (NCD) worldwide"*. It was added two days after `periodontitis`, in a
+# register of 173 records that had nothing about the mouth until this week, and
+# the reason for both absences is the same one `periodontitis` names: teeth are a
+# separate profession, so they were somewhere else.
+#
+# **THE CENTRE OF THIS RECORD IS A SENTENCE FROM A 2015 SYSTEMATIC REVIEW:**
+# *"The global age-standardized prevalence and incidence of untreated caries
+# remained static between 1990 and 2010."*
+# Twenty years. On a disease whose mechanism is **established**, whose principal
+# preventive costs a few cents a day, and whose treatment is a hundred-year-old
+# dental procedure. **The register has no other record where so much is known
+# and so little moved.**
+#
+# AND IT IS `periodontitis`'s PAIR, DELIBERATELY. Same tissue, same profession,
+# same coverage exclusion, same `suppressive` ladder, same permanent residue —
+# and the axis they differ on is **not** the one I predicted. See the first hole.
+
+burden:
+  prevalence:
+    value: 2.5e9
+    units: >
+      people with untreated dental caries — **2 billion with permanent teeth
+      affected and 510 million children with deciduous teeth affected.** The
+      figure counts *untreated* disease, which makes it partly a statement about
+      access rather than about incidence; see the fourth hole
+    src:
+      id: https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries
+      retrieved: 2026-11-24
+      quote: >
+        There are 2 billion people with permanent teeth with caries and 510
+        million children with deciduous teeth with caries.
+  deaths:
+    value: 0.0
+    units: >
+      deaths/year directly attributed. **Odontogenic sepsis and Ludwig's angina
+      kill, and are counted as sepsis.** In any mortality-weighted view the most
+      prevalent disease in the world is worth nothing
+    src: reasoning
+  note: >
+    **THE NUMBER THAT MAKES THE RECORD IS NOT THE PREVALENCE, IT IS THE
+    DERIVATIVE.** The GBD metaregression that established the modern figures also
+    established that nothing had changed: untreated caries in permanent teeth was
+    *"the most prevalent condition worldwide, affecting 2.4 billion people"* in
+    2010, and the age-standardised prevalence and incidence were **static since
+    1990.** The absolute count rose with population; the rate did not fall.
+    **AND THE BURDEN MOVED THROUGH THE LIFESPAN RATHER THAN SHRINKING.** The same
+    review reports *"evidence that the burden of untreated caries is shifting
+    from children to adults, with 3 peaks in prevalence at ages 6, 25, and 70
+    y."* Childhood caries, young-adult coronal caries and root caries in the old
+    are three different diseases in one row, and the register holds them as one
+    because nothing gives defensible fractions for them.
+    WHO reports caries affecting *"60% to 90% of school children"* in
+    industrialised countries, which is the figure to keep in mind when reading
+    the prevention axis below: **this is what a disease looks like after eighty
+    years of the most successful preventive intervention in public health.**
+
+axes:
+  mechanism: established
+  intervention: suppressive
+  prevention: risk-reduction
+  ongoing: moderate
+  efficacy:
+    value: 0.85
+    units: >
+      fraction-of-patients in whom available care — fluoride, dietary advice,
+      sealants, restoration, arrest — controls the disease and retains the
+      dentition. **Higher than `periodontitis`'s 0.70 because the mechanism is
+      understood and the tools act on it directly**
+    src: reasoning
+  access:
+    value: 0.15
+    units: >
+      fraction-of-patients receiving both the preventive and the restorative
+      half. **A composite of two very different numbers** — fluoride toothpaste
+      has nearly global commercial reach, restorative care does not — which the
+      register cannot separate; see the third hole
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: none
+  witness: >
+    **THE DIAGNOSIS IS LOOKING AT A TOOTH, AND THE HARD PART IS THE THRESHOLD.**
+    Visual-tactile examination with good light and a dry tooth, supplemented by
+    radiographs for lesions between teeth, identifies cavitated caries reliably.
+    `objective` is earned: there is a hole, and anybody can see it.
+    **What is not reliable is the early end**, which is the end that matters,
+    because that is where the disease is still reversible. A white-spot lesion is
+    demineralised enamel with an intact surface, it will remineralise under the
+    right conditions, and deciding whether one is present — and whether it is
+    active or arrested — is a judgement with real inter-examiner variation. The
+    ICDAS system exists to standardise exactly that, which is evidence that it
+    needed standardising.
+    **`prognostic: partial` AND THE BEST PREDICTOR IS THE SAME RETROSPECTIVE
+    TRAP `periodontitis` HAS.** Caries risk assessment instruments exist and
+    perform modestly, and the strongest single predictor of future caries is
+    **past caries experience.** A patient is identified as high-risk by having
+    already had the disease, which is useful clinically and is not prediction.
+    **`predictive: none`.** For a given lesion in a given patient the options are
+    restore, seal, arrest chemically, or monitor and remineralise — four genuinely
+    different treatments with different costs, different tissue loss and
+    different failure modes — and **nothing identifies which one this lesion
+    needs.** The choice is made on operator preference, training era and what the
+    payment system reimburses, which is a sentence the register should be
+    uncomfortable printing about the most common disease in the world.
+
+toll:
+  severity: minor
+  permanent: true
+  what: >
+    **THE TREATMENT REMOVES SOUND TOOTH AND STARTS A CYCLE THAT ENDS IN LOSING
+    THE TOOTH.** A restoration requires cutting away the lesion and some healthy
+    tissue around it. Restorations fail — the systematic review of posterior
+    composites finds the *"main reasons for failure were caries and fracture"* —
+    and each replacement is larger than the one before. The sequence runs
+    filling, bigger filling, crown, root canal, extraction, and **every step is
+    iatrogenic tissue loss performed for a good reason.** The profession's own
+    name for it is the restorative cycle, and minimally invasive dentistry exists
+    as a reaction to it.
+    **THE PREVENTIVE HAS A TOLL OF ITS OWN AND IT IS WORTH NAMING SEPARATELY.**
+    Fluoride is the intervention in this record and *"toothpastes with higher
+    fluoride concentration increases the risk of fluorosis (enamel defects) in
+    developing teeth."* Dental fluorosis is permanent, it is cosmetic at the
+    doses in question, and it is the clearest small instance in the register of a
+    population preventive whose price is paid in the mouths of children who were
+    never going to get the disease.
+    **`minor` AND `permanent: true`, FOR THE SAME REASON `periodontitis` IS.**
+    Nothing is lost that the patient was using, and nothing that is lost comes
+    back.
+  incidence:
+    value: 0.90
+    units: >
+      fraction-of-restored-patients with permanent loss of sound tooth structure
+      — effectively all of them, since the procedure requires it
+    src: reasoning
+
+residue:
+  # `major` AND THE BIOLOGY IS UNUSUALLY ABSOLUTE ABOUT IT. Enamel is acellular.
+  # The ameloblasts that secrete it die when the tooth erupts, so there is no
+  # cell anywhere in an adult body capable of making more. Dentine has limited
+  # reparative capacity through odontoblasts; enamel has none at all. A cavitated
+  # lesion is therefore permanent in a way almost nothing else in this register
+  # is permanent — not a repair that fails, but a repair with no mechanism.
+  severity: major
+  permanent: true
+  what: >
+    **ENAMEL HAS NO CELLS, SO THERE IS NOTHING THAT COULD REPAIR IT.** The
+    ameloblasts that lay it down are lost when the tooth erupts into the mouth.
+    Every other tissue in this register that fails to regenerate fails because a
+    repair process is insufficient, mis-directed or too slow. **Here there is no
+    repair process to criticise.** Demineralised enamel with an intact surface
+    can remineralise, chemically, from saliva — and once the surface collapses,
+    the lost volume is gone for the life of the patient.
+    So the residue of treated caries is a mouth of restored teeth: functional,
+    comfortable, and permanently dependent on materials that fail on a
+    ten-to-twenty-year timescale. **A filled tooth is permanently a filled
+    tooth.** And where the cycle completes, the residue is an extracted tooth and
+    eventually edentulism — 350 million people, counted in a row this register
+    does not hold.
+  incidence:
+    value: 0.90
+    units: >
+      fraction-of-treated-patients left with permanent loss of dental hard
+      tissue. It is nearly everybody who had a cavitated lesion, because
+      cavitation is itself the permanent loss
+    src: reasoning
+
+window:
+  what: >
+    **THIS IS THE SHARPEST WINDOW IN THE REGISTER, BECAUSE THE DISEASE HAS A
+    LITERAL THRESHOLD AND IT IS VISIBLE.** Caries is a balance. Acid from
+    bacterial fermentation of free sugars drops the plaque pH below the point at
+    which hydroxyapatite dissolves; saliva, fluoride and time push the other way.
+    **While the enamel surface is intact the process is reversible** — a
+    white-spot lesion treated with fluoride and a changed diet remineralises, and
+    the tooth is sound again.
+    **When the surface collapses, it stops being reversible forever**, because of
+    the sentence in `residue`: there is no cell that could rebuild it. Everything
+    after cavitation is carpentry.
+    **CONTRAST WITH `periodontitis`, WHICH IS THE POINT OF HAVING BOTH.** There
+    the window *"closes continuously and never slams"* — every month of delay
+    converts directly into permanent attachment loss. Here there is a discrete
+    event, before which the disease can be undone and after which it cannot.
+    **One disease of the same tissue has a gradient and the other has a cliff**,
+    and the register had no way to show that until it held both.
+    **AND THE CLIFF IS CROSSED UNOBSERVED IN MOST OF THE WORLD.** The reversible
+    phase is painless and asymptomatic and requires somebody to look at a dry
+    tooth in good light. Pain arrives when the lesion reaches the pulp, which is
+    several steps past the threshold.
+  closes_on: >
+    cavitation of the enamel surface — before it, the lesion can remineralise and
+    the tooth returns to sound; after it, enamel has no cells capable of rebuilding
+    the lost volume and every treatment is a replacement material
+  caught_in_time:
+    value: 0.25
+    units: >
+      fraction-of-lesions reached while still reversible. **A judgement, and the
+      weakest figure here.** It follows from the reversible phase being
+      asymptomatic, from detection at that stage being the unreliable end of the
+      diagnostic axis, and from 2.5 billion people having lesions that are by
+      definition already untreated
+    src: reasoning
+
+moved:
+  - date: 1945
+    axis: prevention
+    from: none
+    to: risk-reduction
+    why: >
+      **GRAND RAPIDS, MICHIGAN, PUT FLUORIDE IN THE WATER AND THE IDEA THAT A
+      POPULATION'S TEETH COULD BE CHANGED BY A UTILITY WAS ESTABLISHED.** It
+      followed the observation that communities with naturally fluoridated water
+      had less decay and mottled enamel, which is one of the cleaner natural
+      experiments in public health history.
+      It belongs in the register as **the first intervention anywhere that
+      treated a disease by altering the environment of an entire population
+      without their individual participation** — the shape that vaccination
+      programmes, iodised salt and folate fortification all share, and the one
+      the sugar blocker below argues is still available and unused.
+    src: recall
+  - date: 2003
+    axis: prevention
+    from: risk-reduction
+    to: risk-reduction
+    why: >
+      **THE EFFECT OF FLUORIDE TOOTHPASTE WAS FINALLY QUANTIFIED, AND THE NUMBER
+      IS 24%.** Seventy trials, 42,300 children: *"the D(M)FS pooled PF was 24%
+      (95% confidence interval (CI), 21 to 28%)."* Not elimination — a quarter
+      less decay than brushing with a non-fluoride paste.
+      **A null move on the rating with a finding inside it that matters for the
+      2024 entry below.** The same review reports the effect *"was not influenced
+      by exposure to water fluoridation"* — which is to say the toothpaste
+      works whether or not the water is fluoridated, and is the mechanism by
+      which fluoridation's measurable benefit could shrink without fluoride
+      becoming less effective.
+    src:
+      id: 10.1002/14651858.cd002278
+      retrieved: 2026-11-24
+      quote: >
+        For the 70 that contributed data for meta-analysis (involving 42,300
+        children) the D(M)FS pooled PF was 24% (95% confidence interval (CI), 21
+        to 28%; p<0.0001).
+  - date: 2015
+    axis: access
+    from: 0.15
+    to: 0.15
+    why: >
+      **A NULL MOVE, AND IT IS THE MOST IMPORTANT ENTRY IN THIS RECORD.** The
+      systematic review and metaregression that produced the modern burden
+      figures also measured the trend, and there was none: *"The global
+      age-standardized prevalence and incidence of untreated caries remained
+      static between 1990 and 2010."*
+      Two decades, across 74 and 67 countries and more than 4.7 million people
+      examined, with fluoride toothpaste already universal in the rich world.
+      **Nothing in this register makes the case for `access` being the binding
+      constraint more directly than a rate that did not move while the science
+      did not change.**
+    src:
+      id: 10.1177/0022034515573272
+      retrieved: 2026-11-24
+      quote: >
+        In 2010, untreated caries in permanent teeth was the most prevalent
+        condition worldwide, affecting 2.4 billion people, and untreated caries
+        in deciduous teeth was the 10th-most prevalent condition, affecting 621
+        million children worldwide. The global age-standardized prevalence and
+        incidence of untreated caries remained static between 1990 and 2010.
+  - date: 2024
+    axis: prevention
+    from: risk-reduction
+    to: risk-reduction
+    why: >
+      **THE EVIDENCE FOR WATER FLUORIDATION GOT SMALLER, AND THIS RECORD TAKES NO
+      SIDE ON WHETHER THAT IS REAL.** The Cochrane update restricted itself to
+      contemporary evidence and found, in studies since 1975, *"an increase in
+      the proportion of caries-free children in the areas with water fluoridation
+      of 0.04 for primary teeth and 0.03 for permanent teeth"*, with **no
+      evidence at all in adults**, across 157 non-randomised studies.
+      The review's own explanation is the 2003 entry above: the benefit *"may be
+      smaller than they were before the widespread addition of fluoride to
+      toothpaste"* — a preventive losing its measurable margin because a better
+      one got everywhere first, which is a real and under-recorded way for an
+      intervention to stop looking effective.
+      **AND IT IS DISPUTED IN PRINT BY PEOPLE WHO THINK THE METHOD IS WRONG FOR
+      THE QUESTION.** A 2026 critique argues that *"evaluations of public health
+      programmes are seldom amenable to methods such as randomised controlled
+      trials"*, that the approach excludes *"much relevant information"*, and
+      notes the review *"has been quoted around the world and has particularly
+      impacted decisions in the USA."*
+      Recorded as a null move because the rating does not change either way:
+      fluoride was `risk-reduction` before and after. **What changed is how much
+      of it the water is responsible for, and that is now a live scientific and
+      political argument that the register should log rather than adjudicate.**
+    src:
+      id: 10.1002/14651858.cd010856.pub3
+      retrieved: 2026-11-24
+      quote: >
+        Studies conducted after 1975 showed that adding fluoride to water may
+        lead to slightly less tooth decay in children's baby teeth.
+
+witness:
+  mechanism: >
+    **`established`, AND IT IS THE ONLY AXIS WHERE THIS RECORD AND
+    `periodontitis` GENUINELY DIVERGE.** Caries is a chemical balance with a
+    named threshold. Cochrane states it in one line: *"a disease of the hard
+    tissues of the teeth caused by an imbalance, over time, in the interactions
+    between cariogenic bacteria in dental plaque and fermentable carbohydrates
+    (mainly sugars)."* Acidogenic organisms ferment free sugars, plaque pH falls
+    below the point at which hydroxyapatite dissolves, mineral leaves the tooth;
+    saliva, fluoride and time return it. Fluoride works by shifting that
+    equilibrium — it is incorporated as fluorapatite, which dissolves at a lower
+    pH, and it promotes remineralisation.
+    **THE TEST OF AN ESTABLISHED MECHANISM IS WHETHER IT PREDICTS AN
+    INTERVENTION, AND THIS ONE DID.** Fluoride was found empirically and then
+    explained, and the explanation correctly predicted that higher
+    concentrations, more frequent use and supervised brushing would all work
+    better — which Cochrane's meta-regression confirms. **Periodontitis has a
+    framework; caries has a mechanism that was used to design something.**
+    **WHAT REMAINS OPEN IS NOT THE CHEMISTRY.** The necessary dietary cause is
+    identified — WHO: *"the consumption of free sugars in foods and beverages is
+    the most common risk factor for dental caries"* — and the residual
+    unexplained variation is in saliva, in the oral community's acidogenic shift
+    and in enamel formation. Those are real and they do not make the mechanism
+    partial. **The reason 2.5 billion people have this disease is not that
+    anybody is confused about what causes it.**
+  intervention: >
+    **FOUR THINGS, ONE OF WHICH IS NOT A TREATMENT AT ALL.** Remineralise the
+    lesion while the surface is intact. Arrest it chemically — 38% silver
+    diamine fluoride arrested 81.2% of active root caries lesions against 21.3%
+    with a control in a recent randomised trial, at a cost of a few cents and a
+    brush, with the price being a permanent black stain. Seal it. Or cut it out
+    and replace it with a material.
+    **`suppressive` AND THE CASE FOR `curative` IS REAL ENOUGH TO STATE.** Drill
+    a cavity, fill it, and that lesion is gone. But the register rates the
+    disease and not the lesion, and the disease is a lifelong balance that
+    returns the moment the diet and the fluoride stop. The register's definition
+    of `suppressive` — near-normal function indefinitely on treatment, relapse
+    if it stops — is met exactly, and the restorative cycle is what relapse looks
+    like.
+    **THE INTERVENTION IS ALSO A HUNDRED YEARS OLD AND THE ALTERNATIVES ARE
+    CHEAPER THAN IT.** Atraumatic restorative treatment and silver diamine
+    fluoride need no electricity, no suction, no anaesthetic and no drill, and
+    they exist because the standard of care is unaffordable for most of the
+    people who have the disease. **A record whose first-line therapy is being
+    displaced downward by cost rather than upward by efficacy is unusual here.**
+  prevention: >
+    **`risk-reduction`, AND I EXPECTED TO RATE IT HIGHER. SEE THE FIRST HOLE.**
+    Fluoride toothpaste is the single most successful preventive intervention in
+    the history of this disease and its pooled prevented fraction is **24%**.
+    Water fluoridation's contemporary measured effect is an increase in the
+    caries-free proportion of **0.04 and 0.03**. WHO recommends free sugars below
+    10% of energy and ideally below 5%, on moderate-quality evidence for the
+    first threshold and low-quality evidence for the second.
+    **Put those three numbers together and the honest rating is the strong end of
+    `risk-reduction` and nothing above it.** This is a disease that still affects
+    *"60% to 90% of school children"* in the countries that have done the most
+    about it.
+    **AND THE UNUSED LEVER IS NOT MEDICAL.** The necessary cause is a food
+    ingredient, which makes this the register's clearest case of a disease
+    preventable by changing what is sold rather than what is prescribed.
+    Sugar-sweetened beverage taxation is recommended as cost-effective and its
+    caries effect is modelled rather than measured — which is the gap the sugar
+    blocker below records.
+  ongoing: >
+    `moderate`, and oddly distributed. Materials science is well funded because
+    restorations are a product; cariology, remineralisation and the ecology of
+    the plaque community are not. **The three most valuable open problems in this
+    record — regenerating enamel, durably shifting the acidogenic community, and
+    detecting a reversible lesion reliably — are all small fields**, while the
+    industry around replacing lost tooth structure is very large.
+    That asymmetry is itself a finding and it is the same one `periodontitis`
+    records: effort tracks what can be billed for.
+
+holes:
+  - >
+    **I PREDICTED THIS RECORD WOULD DIFFER FROM `periodontitis` ON `prevention`
+    AND IT DOES NOT.** Proposing caries as the next record, I argued that
+    fluoride makes it *"genuinely preventable at population scale, where
+    periodontitis's prevention is weak"*, and that the contrast would test the
+    axis. **It did test the axis, and the answer went the other way.** Fluoride
+    toothpaste prevents 24% of decay; the contemporary water-fluoridation effect
+    is a 3-4 percentage-point shift in the caries-free proportion; the disease
+    still affects most schoolchildren in the countries with the best programmes.
+    Both records rate `risk-reduction`.
+    **The real divergence is `mechanism` — `established` here, `partial` there —
+    and it is a better contrast than the one I expected**, because it separates
+    *knowing what causes a disease* from *being able to stop it*, on two diseases
+    of the same tissue. Recorded because a prediction that failed is worth more
+    in the file than out of it.
+  - >
+    **NO STRATA, AND THE RECORD NEEDS THEM.** Its own burden note names three
+    diseases in one row — early childhood caries, young-adult coronal caries and
+    root caries in the old, at the *"3 peaks in prevalence at ages 6, 25, and 70
+    y"* — with different lesion sites, different interventions and different
+    efficacies. **Nothing available gives defensible fractions**, and inventing
+    them to populate a block would be exactly the failure the strata field
+    exists to expose. The highest-value addition to this record is sourced
+    fractions for those three.
+  - >
+    **`access: 0.15` IS TWO NUMBERS PRETENDING TO BE ONE.** Fluoride toothpaste
+    reaches most of the world through ordinary commerce, with no health system
+    involved. Restorative care reaches a small minority. The register has one
+    `access` axis per record, `reach` multiplies it by one `efficacy`, and **a
+    disease whose preventive and curative halves have access figures an order of
+    magnitude apart cannot be expressed.** The same problem would hit any record
+    where a consumer product does the prevention.
+  - >
+    **THE BURDEN FIGURE IS PARTLY AN ACCESS FIGURE, WHICH BREAKS AN ASSUMPTION
+    THE DERIVATIONS MAKE.** The 2.5 billion is *untreated* caries. Treated caries
+    is not in it. So `prevalence` falls when access rises, independently of
+    incidence — and `reach = efficacy x access` assumes burden and access are
+    separate quantities. **This is the first record where they are not**, and any
+    view that ranks by prevalence is ranking partly by how poor the patients are.
+  - >
+    **THE 2024 FLUORIDATION EVIDENCE IS CONTESTED AND THE DISPUTE IS POLITICAL.**
+    The Cochrane update is logged as a null move, its finding quoted, and the
+    published critique quoted against it — including that it *"has particularly
+    impacted decisions in the USA."* **The record deliberately takes no side**,
+    and that is a real limitation rather than neutrality: if the critique is
+    right, the `prevention` witness understates fluoridation and the first hole's
+    conclusion is partly an artefact of a methodology argument.
+  - >
+    **`intervention: suppressive` IS DEFENSIBLE AND `curative` IS ARGUABLE.** An
+    individual lesion is definitively removed by a restoration. The rating treats
+    the disease as the lifelong balance rather than the lesion, which is
+    consistent with how the register rates `periodontitis` and inconsistent with
+    how a patient would describe having a filling.
+  - >
+    **`deaths: 0.0` ON THE MOST PREVALENT DISEASE IN THE WORLD.** Odontogenic
+    infections kill and are counted as sepsis. **This is the fourth record in a
+    week whose conclusion is limited by burden measurement** — after the
+    gene-editing pass, `eosinophilic-oesophagitis` and `periodontitis` — and the
+    gaps.md entry those three were said to deserve should now be written, because
+    the pattern is no longer anecdotal.
+  - >
+    **TWO OBSTACLES WERE LEFT UNTAGGED, AND ONE OF THEM IS THIS REGISTER'S
+    PUREST INSTANCE.** `tissue-repair` (FND-O-0002) asks whether destroyed tissue
+    can be repaired. **Enamel is acellular and the cells that made it are dead,
+    so this is not a repair that fails but a repair with no mechanism** — a
+    stronger case than `periodontitis`, where the same obstacle was left untagged
+    yesterday for the same reason. If either record is ever tagged it should be
+    this one. `microbiome-control` (FND-O-0018) also fits, through the acidogenic
+    shift in the plaque community, and is left for the same reason: **tagging is
+    a rating decision and consistency matters more than being right twice.**
+  - >
+    **NO MONDO IDENTIFIER.** Left `unresolved` rather than guessed, and the choice
+    matters the way `prion-disease`'s did: there are separate terms for dental
+    caries, early childhood caries and root caries, and this record is the family.
+
+blockers:
+  - kind: knowledge
+    obstacles: []
+    blocks: rebuilding a tissue that has no cells to rebuild it
+    what: >
+      **ENAMEL IS THE ONLY TISSUE IN THIS REGISTER WITH NO CELLULAR REPAIR
+      MECHANISM AT ALL, AND THAT IS WHY EVERY TREATMENT IS CARPENTRY.** The
+      ameloblasts that secrete it undergo apoptosis as the tooth erupts. There is
+      no stem cell niche, no resident population, no wound-healing programme. A
+      cavitated lesion cannot be healed because there is nothing there that heals.
+      **This is a sharper statement of `tissue-repair` than the myocardium or the
+      alveolar wall.** In those organs the repair happens and produces the wrong
+      tissue. Here the repair does not happen because the machinery was
+      dismantled on schedule, decades earlier, as part of normal development.
+      **So the open question has an unusual shape: not *why does repair fail*,
+      but *could the programme be restarted at all*** — which is
+      `programme-restart` (FND-O-0019) as much as `tissue-repair`, and is why
+      this blocker names neither. Work on inducing enamel-like mineralisation
+      with peptides and biomimetic matrices exists, is early, and would change
+      the `residue` of the most prevalent disease in the world if it worked.
+      `scale: null`: there is no costed programme, because the field's research
+      taxonomy treats enamel regeneration as materials science.
+    who_could: [academic, philanthropy, sponsor, manufacturer]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: diagnosis
+    obstacles: []
+    blocks: finding the lesion while it can still be undone
+    what: >
+      **THE DISEASE IS REVERSIBLE AT A STAGE THAT IS HARD TO SEE AND
+      IRREVERSIBLE AT A STAGE THAT IS OBVIOUS.** A cavitated lesion is
+      unmistakable and already permanent. A white-spot lesion is reversible and
+      requires a clean, dry, well-lit tooth and a trained judgement about whether
+      the demineralisation is active or arrested — a judgement with genuine
+      inter-examiner variation, which is why ICDAS exists.
+      **So the diagnostic effort is concentrated at the wrong end of the
+      window.** Radiographs detect lesions between teeth that are typically past
+      the threshold by the time they are radiographically visible. The
+      technologies aimed at the early end — transillumination, laser
+      fluorescence, quantitative light-induced fluorescence — have been available
+      for years and have not displaced looking at the tooth.
+      **And the structural problem underneath it is that nobody is looking.**
+      Finding a reversible lesion requires an examination that most of the world's
+      population does not receive, on a disease that produces no symptom until it
+      is several steps past the point of no return. **The cheapest moment to
+      treat this disease is the one at which nobody knows it exists.**
+    who_could: [health-system, academic, government, manufacturer]
+    scale: 1.0e10
+    standing: documented
+    src: recall
+
+  - kind: policy
+    obstacles: []
+    blocks: the most prevalent disease on earth being outside every benefit package
+    what: >
+      **WHO STATES IT FLATLY: *"Prevention and treatment for dental caries is
+      usually not part of national health benefit packages."*** For the most
+      common noncommunicable disease in the world. The consequence is the one the
+      same source names — *"paying for necessary oral health care is among the
+      leading reasons for catastrophic health expenditures"* — and
+      *"in low-income settings, the majority of dental caries goes untreated."*
+      **This is `periodontitis`'s policy blocker and it is worse here only
+      because the scale is larger**: the same profession, the same exclusion, the
+      same separation of the mouth from the body in the architecture of health
+      financing. The two records should be read as one argument.
+      **What makes it a policy blocker rather than a cost one is that the cheap
+      half is excluded too.** A fluoride varnish application, a sealant, a
+      supervised toothbrushing programme in a school and an atraumatic
+      restoration are all inexpensive, effective and routinely unfunded. **The
+      exclusion is categorical rather than economic** — it is about which
+      building the treatment happens in.
+    who_could: [government, payer, legislator, health-system, patient-org]
+    scale: 1.0e11
+    standing: documented
+    src: recall
+
+  - kind: policy
+    obstacles: []
+    blocks: a necessary cause that is sold, advertised and subsidised
+    what: >
+      **THE REGISTER'S CLEAREST CASE OF A DISEASE WITH A NECESSARY CAUSE THAT IS
+      A CONSUMER PRODUCT.** WHO: *"the consumption of free sugars in foods and
+      beverages is the most common risk factor for dental caries."* The
+      recommendation is below 10% of energy intake and ideally below 5%. Most of
+      the world is above both.
+      **Recorded separately from the coverage blocker because the actor is
+      different and so is the instrument.** Fluoridation established that a
+      population's teeth can be changed by altering its environment without
+      individual participation. The equivalent move here is taxation,
+      reformulation, marketing restriction and labelling — and the WHO position
+      is that sugar-sweetened beverage taxation is cost-effective, **with the
+      caries benefit modelled rather than measured.**
+      **That missing measurement is the research gap this blocker names.** Dozens
+      of jurisdictions have introduced SSB taxes, they constitute a large natural
+      experiment, and the register could not find a measured effect on caries
+      incidence. **An intervention recommended on modelling, deployed at scale,
+      and never evaluated against the outcome it was partly justified by** is a
+      shape worth logging — and it is the same shape as the fluoridation evidence
+      problem one blocker away.
+      **`documented` FOR THE CAUSE, NOT FOR THE CURE.** That free sugars are the
+      necessary dietary cause and that intake exceeds the recommended threshold
+      almost everywhere are both measured. **That regulating the supply would
+      reduce caries incidence is the modelled part**, and locating the
+      uncertainty there rather than discounting the whole blocker is the point of
+      the paragraph above.
+    who_could: [government, legislator, payer, academic, manufacturer]
+    scale: 5.0e9
+    standing: documented
+    src: recall
+
+  - kind: cost
+    obstacles: []
+    blocks: a standard of care priced beyond most of the people who need it
+    what: >
+      **RESTORATIVE DENTISTRY IS SKILLED MANUAL WORK PERFORMED ONE TOOTH AT A
+      TIME, AND ITS COST CANNOT BE MANUFACTURED DOWN.** A filling requires a
+      trained operator, a powered handpiece, suction, anaesthetic, materials and
+      chair time. There is no version of it that scales like a vaccine, which is
+      why the field's answer to global caries is explicitly a cheaper and worse
+      treatment: atraumatic restorative treatment and silver diamine fluoride,
+      both of which exist because the standard of care is unaffordable.
+      **The inverse care gradient is severe and documented** — the untreated
+      burden sits where the care does not, and the out-of-pocket model means the
+      people with the most disease pay the largest share of a bill they mostly do
+      not pay at all.
+      **And the cost structure interacts with the diagnosis blocker in the worst
+      possible direction.** The cheap interventions act early, when the lesion is
+      reversible and invisible; the expensive one acts late, when it is cavitated
+      and obvious. **Fee-for-service reimbursement pays for the second and not
+      the first**, so the payment system is aligned against the window.
+    who_could: [payer, government, health-system, manufacturer, nonprofit]
+    scale: 2.0e11
+    standing: documented
+    src: recall
+
+  - kind: adherence
+    obstacles: []
+    blocks: a preventive that only works if performed twice a day, forever
+    what: >
+      **THE 24% PREVENTED FRACTION IS A NUMBER ABOUT A HABIT.** Cochrane's
+      meta-regression found the effect of fluoride toothpaste increased with
+      *"higher frequency of use, and supervised brushing"* — which is to say the
+      intervention's efficacy is partly a measurement of whether the patient
+      performs it and whether anybody is watching. The dietary half is harder
+      still: reducing free sugars below 10% of energy is a permanent change to
+      what a household eats and buys.
+      **This is `periodontitis`'s adherence blocker in its second instance, and
+      having both makes the generalisation visible**: both diseases of the mouth
+      are treated primarily by actions the patient takes daily for life, and the
+      register has `efficacy` for things done to patients and `adherence` only as
+      a blocker. **Two records now carry an efficacy figure with a behavioural
+      assumption inside it**, which is an argument that the schema is missing an
+      axis rather than that these two records are unusual.
+    who_could: [health-system, academic, patient-org, software, government]
+    scale: 1.0e9
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0174
+  rated: 2026-11-24
+  by: [claude, jeremy]

@@ -304,6 +304,31 @@ strata:
       question.
 
 moved:
+  - date: 2025
+    axis: mechanism
+    from: established
+    to: established
+    why: >
+      **A NULL MOVE BY NECESSITY — `mechanism` WAS ALREADY `established` AND THIS
+      IS STILL THE MOST IMPORTANT MECHANISTIC ADDITION THE RECORD HAS HAD SINCE
+      THE SEQUENCE WAS DRAWN.** The adenoma-carcinoma sequence described *what*
+      happens, step by step, and never said what caused the first step. Colibactin
+      from *pks+* *E. coli* now accounts for about 25% of *APC* driver mutations,
+      with a signature reproduced in organoids against an isogenic control.
+      **The axis cannot record it, and that is a finding about the axis.**
+      `established` is the ceiling, so a record whose stepwise pathology was
+      complete and whose first cause was unknown reads identically to one where
+      both are known. **The register has no way to distinguish "we can describe
+      every step" from "we know what starts it"** — and this is the clearest case
+      in the corpus of those two being different things.
+    src:
+      id: 10.1038/s41586-025-09025-8
+      retrieved: 2026-11-24
+      quote: >
+        SBS88 and ID18 were also enriched in early-onset colorectal cancers,
+        being 3.3 times more common in individuals who were diagnosed before 40
+        years of age than in those over 70 years of age, and were imprinted early
+        during colorectal cancer development.
   - date: 2000
     axis: access
     from: 0.15
@@ -345,11 +370,39 @@ witness:
     surgery prevents cancers in people who do not have cancer. It is the register's
     clearest case of a *diagnosis in one patient producing prevention in another*,
     and no field can express it.
-    **THE NAMED HOLE IS YOUNG-ONSET DISEASE.** Incidence under fifty has risen
-    since roughly the 1990s in many countries, it is not explained by Lynch
-    syndrome or any known familial cause, and diet, obesity, the microbiome, early
-    antibiotic exposure and birth-cohort effects are all candidates with none
-    established.
+    **AND SOMETHING NOW CAUSES THE FIRST STEP, WHICH NOTHING PREVIOUSLY DID.**
+    The adenoma-carcinoma sequence begins with loss of *APC*, and the sequence has
+    been drawn for forty years without an account of what damages it. **A
+    bacterium is an answer for roughly a quarter of them.** *E. coli* carrying the
+    *pks* pathogenicity island make colibactin, which alkylates adenines in
+    AT-rich motifs, producing interstrand crosslinks that collapse replication
+    forks into double-strand breaks. The result is two mutational signatures —
+    **SBS88 and ID18** — reproduced in human intestinal organoids against an
+    isogenic *pks*-mutant control, and then found across thousands of human
+    cancer genomes.
+    **This is the register's only instance of a named organism writing a readable
+    fingerprint into a human genome**, and it is causal in a way nothing else in
+    the microbiome-and-cancer literature is.
+    **THE NAMED HOLE IS YOUNG-ONSET DISEASE, AND COLIBACTIN IS THE FIRST
+    CANDIDATE WITH A MECHANISM BEHIND IT.** Incidence under fifty has risen since
+    roughly the 1990s in many countries and is not explained by Lynch syndrome or
+    any known familial cause; diet, obesity, early antibiotic exposure and
+    birth-cohort effects remain candidates with none established. **The microbiome
+    is no longer on that list in the same way.** Across 981 colorectal cancer
+    genomes from eleven countries, the colibactin signatures carried higher
+    mutation loads in the countries with higher incidence, were **3.3 times more
+    common in people diagnosed before forty than in those over seventy**, were
+    *"imprinted early during colorectal cancer development"*, and accounted for
+    about a quarter of *APC* driver mutations. In Japan, roughly half of
+    early-onset cases carry the signature.
+    **AND THE TEMPORAL GAP IS WHAT MAKES IT BOTH CONVINCING AND USELESS.** The
+    imprinting happens in early life and the cancer appears decades later, so the
+    signature is a record of a childhood exposure read off a tumour in a
+    forty-year-old. **By the time the disease exists the mutations are already
+    written and there is nothing to undo** — which means the only lever this
+    finding offers is prevention in healthy children at population scale, against
+    a commensal organism nobody can selectively remove. It is a cause with no
+    intervention attached, and the `knowledge` blocker below is where that sits.
   intervention: >
     `curative`, and the surgery has been the backbone for a century.
     Resection cures most localised and regional disease. Adjuvant chemotherapy
@@ -442,6 +495,24 @@ holes:
   - Screening ages — fifty, then forty-five — are thresholds somebody chose, and
     the register records the consequence and not the choice (gaps.md #90).
 
+  - >
+    **THE COLIBACTIN FINDING MAKES AN OBSTACLE LINK EARNABLE AND IT IS NOT
+    TAGGED.** `microbiome-control` (FND-O-0018) carries an `alleged` claim on this
+    record, written on 2026-11-24, on the strength of exactly the evidence now in
+    the `mechanism` witness. **Tagging a blocker here would convert it to
+    `derived`** — the register catching up with itself rather than a new
+    assertion. It is left untagged because tagging is a rating decision, and
+    because this record is now the fifth in a week to park one.
+  - >
+    **AND THE FINDING SITS AWKWARDLY ON EVERY AXIS THIS RECORD HAS.** It is not a
+    `prevention` move, because nothing prevents colibactin exposure. It is not an
+    `intervention` move, because the mutations are written decades before
+    diagnosis. It is not a `mechanism` move, because that axis was already at its
+    ceiling. **A cause was identified for a quarter of the initiating events in
+    one of the commonest cancers on earth, and the register's eight axes record
+    nothing.** The `moved` entry above says so, and it is the strongest argument
+    in the corpus for an axis that measures *how much of the disease is
+    explained* rather than how well it is described.
 blockers:
   - kind: logistics
     blocks: endoscopy capacity, which is people and rooms rather than product

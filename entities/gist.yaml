@@ -1,0 +1,563 @@
+slug: gist
+id: FND-D-0180
+name: gastrointestinal stromal tumour
+also: [GIST, gastrointestinal stromal tumor, KIT-mutant GIST, PDGFRA-mutant GIST]
+kind: disease
+residual: false
+contested: false
+
+# **THE SARCOMA WHERE THE DRIVER WAS DRUGGABLE, AND THE REASON THE OTHER
+# SARCOMA RECORDS ARE LEGIBLE.**
+#
+# `ewing-sarcoma`: one perfect target, a fusion transcription factor, undruggable
+# for thirty years. `osteosarcoma`: no target at all, chromothripsis, forty years
+# flat. `rhabdomyosarcoma`: the same fusion-transcription-factor problem again.
+# **And then this one — a receptor kinase, constitutively active, inhibited by a
+# tablet.**
+#
+# Before 2001, metastatic GIST had a median survival of around a year and a half
+# and was untreatable: it does not respond to the cytotoxic chemotherapy that
+# cures Ewing sarcoma, and it does not respond to radiotherapy. Imatinib took
+# median survival past five years. **Nothing about the tumour was easier. The
+# target was a different class of molecule.**
+#
+# SO THIS RECORD IS THE CONTROL EXPERIMENT FOR THE OTHERS, and the register
+# should read the four sarcoma records as one argument: **when the driver is a
+# kinase, precision oncology works and the disease is transformed; when the
+# driver is a transcription factor, or absent, the same era of research produces
+# nothing.** That is not a statement about effort, funding or trial design. It
+# is a statement about what kind of molecule you are allowed to interfere with,
+# and it is the clearest instance in the register of a *methodological* rather
+# than a biological constraint. See `stuck-at fault` in the Glossary: this is
+# that card's switch, in a tumour, with a drug against it.
+#
+# AND IT IS STILL NOT A CURE ONCE IT HAS SPREAD. Stop the drug and the disease
+# comes back; resistance arrives by second mutations in the same gene. Read the
+# strata.
+
+burden:
+  incidence:
+    value: 1.2e-5
+    units: >
+      cases per person-year — **recalled, not sourced.** Roughly 10 to 15 per
+      million a year, which makes GIST the commonest sarcoma of any kind and an
+      order of magnitude commoner than the bone sarcomas in this register. Median
+      age in the fifties and sixties. Microscopic GISTs are found incidentally in
+      a substantial fraction of adult stomachs at autopsy and almost none of them
+      ever matter, which makes the true denominator a question rather than a
+      number
+    src: recall
+  deaths:
+    value: 1.0e4
+    units: >
+      deaths/year worldwide — **order of magnitude only and mine**, from a
+      recalled incidence, a recalled metastatic fraction and the knowledge that
+      most patients now live years rather than months. The figure would have
+      been several times higher in 2000, which is the point of the record
+    src: reasoning
+  note: >
+    **THE COMMONEST SARCOMA, AND IT WAS NOT A DIAGNOSIS UNTIL THE 1990s.** These
+    tumours were called leiomyosarcomas and leiomyoblastomas of the gut and were
+    treated as smooth-muscle tumours; recognising that they arise from the
+    interstitial cells of Cajal and express KIT created the entity. **So the
+    incidence series are short, the historical literature is mislabelled, and
+    some of the "chemotherapy-resistant leiomyosarcoma" of the old textbooks was
+    this disease.**
+    Incidental microscopic tumours complicate the burden badly. Small KIT-mutant
+    lesions are common in older stomachs and nearly all are biologically inert,
+    so measured incidence depends on how many endoscopies and resections a
+    health system performs. This is the same overdiagnosis structure the register
+    rates in `thyroid-cancer` and flags in gaps.md #254, in a disease where
+    nobody has quantified it.
+
+axes:
+  mechanism: established
+  intervention: curative
+  prevention: none
+  ongoing: moderate
+  efficacy:
+    value: 0.80
+    units: >
+      fraction-of-patients (alive at 5 years, all stages, modern management) —
+      **recalled.** Localised resected disease is largely cured, with risk of
+      recurrence set by size, site and mitotic rate; metastatic disease is
+      controlled for years rather than cured, with median survival past five
+      years on sequential kinase inhibitors against about eighteen months before
+      imatinib
+    src: recall
+  access:
+    value: 0.45
+    units: >
+      fraction-of-patients (receiving mutation testing, specialist resection and
+      the right kinase inhibitor). **Imatinib has been generic since the
+      mid-2010s and costs very little**, which is why this is higher than most
+      targeted-therapy records. What limits access is the molecular testing that
+      chooses the drug, the surgical expertise, and the later-line inhibitors,
+      which are neither generic nor cheap
+    src: reasoning
+
+survival:
+  horizon: 5 years from diagnosis of metastatic disease
+  untreated:
+    value: 0.10
+    units: >
+      fraction alive. **Historical, not a randomised arm**: before kinase
+      inhibitors, metastatic GIST had a median survival of roughly 12 to 19
+      months, and it resisted both cytotoxic chemotherapy and radiotherapy. The
+      comparison is era against era
+    src: recall
+  treated:
+    value: 0.50
+    units: >
+      fraction alive at 5 years on sequential kinase inhibitors, with median
+      overall survival past five years in the imatinib-era series. **A tablet
+      produced a larger survival change in this disease than any cytotoxic
+      regimen in any other sarcoma**
+    src: recall
+  witness: >
+    **THE SINGLE LARGEST THERAPEUTIC MOVE IN THE SARCOMA SET AND IT CAME FROM A
+    DRUG DEVELOPED FOR ANOTHER DISEASE.** Imatinib was made against BCR-ABL for
+    `cml`; it inhibits KIT because the kinase domains are similar. **The
+    transformation of GIST was a side effect of a drug aimed somewhere else**,
+    which is worth keeping in a register that rates `ongoing` research activity
+    per disease: the activity that saved this disease was not in it.
+    The numbers here are recalled rather than cited and they are not
+    controversial: untreatable to multi-year control, in one step, in 2001. What
+    the block cannot show is the shape of the benefit — this is not a cure rate
+    moving, it is **a survival curve being stretched**, and the register's
+    `survival` block has no way to distinguish those.
+
+measurement:
+  diagnostic: objective
+  prognostic: good
+  predictive: good
+  witness: >
+    **ALL THREE MEASUREMENT AXES ARE AS GOOD AS THIS REGISTER RATES THEM, AND
+    THAT IS UNIQUE IN THE SARCOMA SET.**
+    **DIAGNOSTIC is `objective`.** Morphology plus KIT (CD117) and DOG1
+    immunohistochemistry, then sequencing of *KIT* and *PDGFRA*. The entity is
+    defined by what it expresses and by what is mutated in it.
+    **PROGNOSTIC is `good`.** Tumour size, anatomical site and mitotic count
+    combine into risk tables that predict recurrence after resection well enough
+    to decide who receives adjuvant therapy — and they are used that way.
+    Gastric tumours behave better than small-bowel tumours of the same size,
+    which the tables encode. **Rupture of the tumour, spontaneous or at
+    operation, is close to a guarantee of recurrence.**
+    **PREDICTIVE is `good`, AND IT IS THE ONLY RECORD IN THE SARCOMA SET RATED
+    SO.** The mutation chooses the drug. *KIT* exon 11 responds best to standard
+    imatinib; exon 9 needs a higher dose; **the *PDGFRA* D842V substitution does
+    not respond to imatinib at all and responds to avapritinib in the large
+    majority of patients**; SDH-deficient and other wild-type tumours do not
+    respond to imatinib and need a different approach entirely. Giving imatinib
+    to an unsequenced GIST is a coin toss in a minority of patients and
+    unnecessary.
+    **This is what the other three sarcoma records are missing**, and the
+    difference is not in how hard anyone looked.
+
+window:
+  what: >
+    **THE WINDOW IS THE OPERATION, AND THE THING THAT CLOSES IT IS SOMETIMES THE
+    SURGEON.** A localised GIST removed intact, with negative margins and
+    without rupturing the capsule, is frequently cured. **Rupture — spontaneous
+    before surgery or iatrogenic during it — seeds the peritoneum and converts a
+    curable disease into one that needs indefinite drug therapy**, which is why
+    rupture is treated as an indication for adjuvant imatinib on its own.
+    The earlier window is diagnostic and soft: these tumours grow silently in
+    the stomach wall and present with bleeding, anaemia, vague pain, or as an
+    incidental finding at endoscopy, so size at diagnosis is partly luck. Unlike
+    the bone sarcomas there is no screaming symptom being dismissed; there is
+    frequently no symptom at all.
+  closes_on: >
+    capsule rupture and peritoneal seeding, or distant metastasis to liver.
+    Once either has happened, kinase inhibition controls the disease and does
+    not eradicate it
+  caught_in_time:
+    value: 0.65
+    units: >
+      fraction-of-cases (localised, resectable, removed intact) — reasoned, and
+      dependent on surgical expertise in a way most of this register's windows
+      are not
+    src: reasoning
+
+strata:
+  - name: localised, resected, low risk of recurrence
+    fraction:
+      value: 0.45
+      units: fraction-of-cases
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.95
+      units: fraction-of-stratum (recurrence-free long term after resection alone)
+      src: recall
+    toll: minor
+    what: >
+      Small gastric tumours with low mitotic counts, removed intact. **Surgery
+      alone, no drug, and recurrence is uncommon.** The risk tables identify this
+      group reliably, which is why they do not receive adjuvant imatinib — one of
+      the few places in oncology where a prognostic tool is used to give people
+      *less* treatment and the register should note that explicitly.
+  - name: localised, resected, high risk of recurrence
+    fraction:
+      value: 0.25
+      units: fraction-of-cases
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.65
+      units: >
+        fraction-of-stratum (recurrence-free long term with resection plus
+        adjuvant imatinib) — adjuvant therapy for three years improved
+        recurrence-free and overall survival against one year in a randomised
+        trial, and some of the benefit is delay rather than prevention
+      src: recall
+    toll: minor
+    what: >
+      Large tumours, high mitotic rate, small-bowel site, or rupture. **Three
+      years of adjuvant imatinib is standard and it was established by a trial
+      comparing three years against one** — a duration question, like
+      `rhabdomyosarcoma`'s maintenance result and `ewing-sarcoma`'s interval
+      compression. **Three of the four sarcoma records' most recent genuine
+      advances are changes in how long or how often, not in what.**
+      Whether the adjuvant benefit is cure or deferral is still argued, because
+      recurrences cluster after the drug stops.
+  - name: metastatic or unresectable
+    fraction:
+      value: 0.30
+      units: fraction-of-cases
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.85
+      units: >
+        fraction-of-stratum achieving disease control on first-line imatinib —
+        high, durable for years, and **not a cure**: resistance arrives by
+        secondary mutations and the sequence then moves to sunitinib,
+        regorafenib and ripretinib with progressively shorter benefit
+      src: recall
+    toll: minor
+    what: >
+      **THE STRATUM THAT DEMONSTRATES BOTH HALVES OF PRECISION ONCOLOGY.**
+      Control in the great majority, for years, with a generic tablet — and
+      then resistance, driven by second-site mutations in the same kinase,
+      frequently several different ones in different metastases in the same
+      patient. That polyclonal resistance is why each later-line inhibitor buys
+      months rather than years.
+      **And it is suppressive in the strict sense**: a study that stopped
+      imatinib in patients with oligometastatic disease in apparent remission
+      found most progressed, with 42% still progression-free at three years and
+      a median time to progression of ten months in those who relapsed.
+      *PDGFRA* D842V is the exception that proves the predictive axis —
+      imatinib-refractory, avapritinib-sensitive.
+
+toll:
+  severity: minor
+  permanent: false
+  what: >
+    **THE LIGHTEST TOLL OF ANY CANCER RECORD IN THIS REGISTER THAT RATES
+    `curative`, AND THE CONTRAST WITH THE OTHER SARCOMAS IS THE POINT.**
+    `osteosarcoma` deafens the children it cures. This disease is treated with a
+    tablet: periorbital oedema, fatigue, diarrhoea, muscle cramps, rash, mild
+    cytopenias. Unpleasant, dose-reducible, and not permanent.
+    The real costs are structural rather than toxic. **Indefinite daily therapy**
+    is itself a burden — adherence over years, monitoring, and the knowledge
+    that stopping means relapse. Surgery means a gastric or small-bowel
+    resection with its own long-term consequences. The later-line inhibitors are
+    harder: sunitinib causes hypertension, hand-foot syndrome and
+    hypothyroidism, and regorafenib is poorly tolerated by many.
+    **AND THE FINANCIAL TOLL WAS ONCE THE LARGEST PART AND LARGELY IS NOT NOW.**
+    Imatinib's price was the central controversy of early targeted therapy and
+    is the reason this disease is an access story as well as a biology one.
+    Generic entry changed that for first-line treatment and not for the rest of
+    the sequence.
+  incidence:
+    value: 0.05
+    units: >
+      fraction-of-treated left with permanent harm — low, and dominated by
+      surgical consequences rather than drug toxicity
+    src: reasoning
+
+residue:
+  severity: minor
+  permanent: true
+  what: >
+    Scoped tightly, and small. A partial gastrectomy or small-bowel resection
+    leaves altered digestion, occasionally dumping or bile-acid diarrhoea, and
+    rarely nutritional deficiency. Tumour bleeding before diagnosis can leave
+    iron deficiency that resolves with treatment.
+    **Nothing like the structural destruction the bone sarcomas leave**, which
+    is worth stating plainly: a cured GIST patient usually has a normal body.
+    The `residual` flag on this record is false and the residue is genuinely a
+    footnote rather than a diplomatic one.
+  incidence:
+    value: 0.15
+    units: >
+      fraction-of-patients with lasting gastrointestinal consequences of
+      resection — reasoned, and mostly minor
+    src: reasoning
+
+moved:
+  - date: 1998
+    axis: mechanism
+    from: none
+    to: established
+    why: >
+      **THE ENTITY AND ITS CAUSE ARRIVED TOGETHER.** Gain-of-function mutations
+      in *KIT* were identified in these tumours, which until then had been
+      classified as smooth-muscle tumours of the gut and treated, unsuccessfully,
+      as sarcomas. The same work tied them to the interstitial cells of Cajal.
+      **A tumour acquired a mechanism and a lineage in one step, three years
+      before it acquired a treatment** — and the treatment followed directly
+      from the mechanism, which is the sequence precision oncology is supposed
+      to follow and almost never does.
+    src: recall
+  - date: 2001
+    axis: intervention
+    from: symptomatic
+    to: suppressive
+    why: >
+      **A DRUG MADE FOR A LEUKAEMIA TRANSFORMED A SARCOMA IN ONE PATIENT AND
+      THEN IN EVERY PATIENT.** Imatinib inhibits BCR-ABL in `cml` and also
+      inhibits KIT. The first GIST patient treated responded dramatically; the
+      phase 2 and phase 3 programmes followed within two years; and metastatic
+      GIST went from a median survival of roughly eighteen months with no
+      effective therapy to multi-year disease control.
+      **This is the register's cleanest instance of a mechanism-first cure** —
+      target identified, existing inhibitor recognised, disease transformed —
+      and it is also an instance of luck, because the right molecule already
+      existed for another reason. The axis moves to `suppressive` rather than
+      `curative` because the disease returns when the drug stops.
+    src: recall
+  - date: 2012
+    axis: intervention
+    from: suppressive
+    to: curative
+    why: >
+      **THE CURATIVE RATING COMES FROM ADJUVANT THERAPY, AND IT CAME FROM A
+      DURATION TRIAL.** Three years of adjuvant imatinib after complete
+      resection of high-risk GIST improved recurrence-free survival and overall
+      survival compared with one year. Combined with surgery's own cure rate in
+      low-risk disease, that is what makes this record `curative` rather than
+      `suppressive` overall.
+      It belongs beside `ewing-sarcoma`'s interval compression and
+      `rhabdomyosarcoma`'s maintenance result: **three of the four sarcoma
+      records' most recent real gains are changes in schedule or duration of an
+      existing agent.** Whether three years cures or defers is unsettled,
+      because recurrences cluster after the drug is stopped.
+    src: recall
+  - date: 2020
+    axis: measurement
+    from: partial
+    to: good
+    why: >
+      **THE MUTATION STARTED CHOOSING THE DRUG, WHICH IS WHAT `predictive: good`
+      MEANS.** *KIT* exon 9 tumours need a higher imatinib dose than exon 11.
+      Avapritinib produces responses in the large majority of *PDGFRA* D842V
+      tumours, which are imatinib-refractory — a subgroup defined by one amino
+      acid substitution with its own drug. Ripretinib entered the sequence for
+      refractory disease. SDH-deficient and other wild-type GISTs were separated
+      out as not imatinib-responsive.
+      **The register has very few `predictive: good` ratings and this is the
+      only sarcoma with one.** The entry is filed on `measurement` because what
+      changed was the status of the test, not the existence of the drugs.
+    src: recall
+
+witness:
+  mechanism: >
+    `established`, and it is the shortest and most actionable chain in the
+    sarcoma set. **A gain-of-function mutation in the *KIT* receptor tyrosine
+    kinase — most often in exon 11, the juxtamembrane domain that holds the
+    kinase off — removes the brake, so the receptor signals without its ligand.**
+    A minority carry activating *PDGFRA* mutations instead, which do the same
+    thing to a related receptor. The cell of origin is the interstitial cell of
+    Cajal, the pacemaker cell of gut motility, which is why these tumours arise
+    in the wall of the stomach and bowel and express KIT in the first place.
+    **THIS IS THE `stuck-at fault` PATTERN WITH A DRUG AGAINST IT.** The
+    Glossary's card defines a switch whose output no longer follows its inputs,
+    using JAK2 V617F; exon 11 KIT is the same lesion in a different receptor.
+    The difference between this record and `polycythaemia-vera` is only which
+    kinase, and the difference between this record and `ewing-sarcoma` is that a
+    kinase has a pocket that a small molecule fits into.
+    **THE WILD-TYPE MINORITY IS THE PART THAT IS NOT ESTABLISHED.** Ten to
+    fifteen percent of GISTs have neither *KIT* nor *PDGFRA* mutations. Many are
+    SDH-deficient — a succinate dehydrogenase defect, sometimes germline, often
+    in young patients, metabolically rather than kinase driven — and others
+    carry *BRAF*, *NF1* or rare fusions. **They are called wild-type GIST, which
+    is a name for not being the thing the disease is defined by**, and they do
+    not respond to the treatment that defines the record.
+  intervention: >
+    `curative` for localised disease and `suppressive` once it has spread, and
+    the record rates the former because most patients present with it.
+    **Complete resection without rupturing the tumour**, then three years of
+    adjuvant imatinib for high-risk tumours. **No chemotherapy and no
+    radiotherapy** — this tumour ignores both, which is the historical reason it
+    had no treatment at all before 2001.
+    **For metastatic disease the sequence is kinase inhibition, indefinitely:**
+    imatinib first, at a dose set by the mutation; sunitinib, regorafenib and
+    ripretinib as resistance arrives; avapritinib for *PDGFRA* D842V. Surgery to
+    residual disease on drug is used and its benefit is not established by trial.
+    **THE CEILING IS RESISTANCE AND IT IS POLYCLONAL.** Secondary mutations
+    appear in the same kinase, differently in different metastases in the same
+    patient, so a single next-line inhibitor cannot cover them all. That is why
+    each later line buys months, and it is the same arithmetic that limits
+    targeted therapy in `cml` blast crisis and in lung cancer.
+  prevention: >
+    `none`, and legitimately. The mutations are somatic and sporadic, there is no
+    exposure to avoid, and the incidental microscopic tumours that are common in
+    older stomachs almost never progress — so there is nothing to screen for and
+    finding more of them would cause harm rather than prevent it.
+    **The exception is small, genetic and real.** Germline *KIT* and *PDGFRA*
+    mutations cause familial GIST syndromes, and SDH germline defects
+    (Carney-Stratakis) predispose to GIST with paraganglioma. These families can
+    be identified and surveilled, which is prevention of late diagnosis rather
+    than of the disease.
+  ongoing: >
+    `moderate`, and the activity is unusually well targeted because the target is
+    known. Live work: inhibitors covering broader ranges of resistance mutations,
+    better coverage of the wild-type and SDH-deficient groups that current drugs
+    do not help, circulating tumour DNA to track resistance clones as they
+    emerge, and the question of whether anyone can ever stop treatment.
+    **It is `moderate` rather than `high` because the disease is in a late,
+    incremental phase** — each new inhibitor adds months in refractory
+    patients — and because the first-line problem has been solved well enough
+    that the remaining questions are about the tail.
+
+holes:
+  - >
+    **THIS RECORD'S MAIN VALUE IS AS A CONTROL FOR THREE OTHER RECORDS AND THE
+    REGISTER CANNOT SAY SO.** `ewing-sarcoma` and `rhabdomyosarcoma` are blocked
+    by an undruggable fusion transcription factor; `osteosarcoma` by having no
+    recurrent driver at all; this one was transformed because its driver is a
+    kinase. **The four together argue that the binding constraint is the target's
+    molecular class, not the tumour's difficulty** — and there is no relation in
+    either register for *this record is the positive control for that one*. Same
+    missing `same_question_as` as gaps.md #258 and #259.
+  - >
+    **`intervention: curative` IS DOING AWKWARD WORK AGAIN.** Localised disease
+    is cured by surgery; metastatic disease is controlled and not cured, as the
+    discontinuation data show. The record resolves to `curative` on the strength
+    of the localised majority, exactly as `cellulitis` and `ewing-sarcoma` do,
+    and the ⧉ flag will fire. **Three records in three days have hit this** — see
+    the note in `ewing-sarcoma`'s holes.
+  - >
+    **EVERY SURVIVAL AND INCIDENCE NUMBER IN THIS RECORD IS `recall`.** The
+    pre-imatinib median survival, the imatinib-era median, the incidence, the
+    stratum fractions, the adjuvant trial result and the resistance sequence are
+    all from clinical knowledge rather than from a retrieved source. **For a
+    record whose purpose is to be the comparison case, that is the weakest thing
+    about it**, and the one citable fact I did retrieve — that most patients
+    progress when imatinib is stopped — is in a small discontinuation study
+    rather than in the pivotal trials.
+  - >
+    **THE OVERDIAGNOSIS DENOMINATOR IS UNQUANTIFIED AND IT MATTERS FOR THE
+    EFFICACY RATING.** Microscopic KIT-mutant lesions are common in older
+    stomachs and almost all are inert. If a meaningful share of diagnosed
+    low-risk GISTs are in that category, the 95% recurrence-free figure in the
+    first stratum is partly a statement about finding harmless things.
+    `thyroid-cancer` carries the same problem and the register's overtreatment
+    flag, per gaps.md #254, fires on neither.
+  - >
+    **THE WILD-TYPE AND SDH-DEFICIENT MINORITY IS A DIFFERENT DISEASE INSIDE
+    THIS RECORD.** Ten to fifteen percent of patients, frequently young, often
+    germline, metabolically driven, and unresponsive to the drug this record is
+    about. They have no stratum of their own because they would be a fourth
+    partition of a few percent, and they are the group for whom none of the good
+    news here applies. **A record named after its druggable majority hides the
+    patients the drug does not help** — the same structural criticism the
+    Glossary's `cancer-associated fibroblast` card makes about naming.
+
+blockers:
+  - kind: knowledge
+    obstacles: []
+    blocks: ever stopping the drug
+    what: >
+      **KINASE INHIBITION IN THIS DISEASE IS SUPPRESSION, AND NOBODY KNOWS WHO
+      COULD STOP.** Patients in apparent complete remission on imatinib mostly
+      relapse when it is withdrawn — a discontinuation study in oligometastatic
+      disease left 42% progression-free at three years and found a median time
+      to progression of ten months among those who relapsed. So treatment is
+      indefinite by default, for years or decades, in people who are otherwise
+      well.
+      The question is whether any patient harbours no residual disease and could
+      be released, and the obvious instrument is circulating tumour DNA against
+      the known mutation — a near-perfect patient-specific marker that is not
+      validated for stopping decisions. **This is the same unanswered question
+      `cml` has about treatment-free remission**, where the answer turned out to
+      be yes for a identifiable minority, and nobody has done the equivalent
+      work here.
+      `scale: null` — the cohorts exist and the assay exists; what is missing is
+      the trial and the confidence to run it.
+    who_could: [academic, sponsor, health-system]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    obstacles: []
+    blocks: resistance that arrives as several different mutations at once
+    what: >
+      **THE CEILING ON PRECISION ONCOLOGY, VISIBLE IN ONE DISEASE.** Resistance
+      to imatinib comes from secondary mutations in the same kinase, and
+      different metastases in the same patient acquire different ones. A
+      next-line inhibitor that covers one does not cover the others, so
+      sequential single agents produce progressively shorter benefit while the
+      tumour burden is increasingly heterogeneous.
+      Approaches: inhibitors with broader mutational coverage, combinations
+      given before resistance emerges rather than after, and switching driven by
+      circulating tumour DNA rather than by imaging progression. **None has
+      changed the shape of the curve.** The general version of this problem is
+      the reason targeted monotherapy plateaus in most solid tumours, and this
+      is the cleanest system in which to study it, because every resistance
+      lesion is in one gene that can be sequenced from blood.
+      `scale: null` — a biology and trial-design problem.
+    who_could: [academic, sponsor, manufacturer]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    obstacles: []
+    blocks: the wild-type and SDH-deficient tumours, for whom none of this works
+    what: >
+      Ten to fifteen percent of GISTs have no *KIT* or *PDGFRA* mutation. Many
+      are SDH-deficient, frequently in young patients, sometimes germline, and
+      driven by a metabolic defect rather than by a kinase. **They do not respond
+      to imatinib, and the record's entire therapeutic story does not apply to
+      them.**
+      What they need is not another kinase inhibitor. SDH deficiency produces a
+      distinctive epigenetic state through succinate accumulation and
+      2-oxoglutarate-dependent enzyme inhibition, which connects this group to
+      the Glossary's `methylation` card and to the register's other
+      metabolically-driven tumours. **Nobody has a treatment, the group is too
+      small to power a trial of its own, and its members are young.**
+      `scale: null` — the obstacle is that nothing is known to try.
+    who_could: [academic, sponsor, philanthropy, patient-org]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: cost
+    obstacles: []
+    blocks: the lines after the first, in most of the world
+    what: >
+      **IMATINIB IS GENERIC AND CHEAP AND THE REST OF THE SEQUENCE IS NEITHER.**
+      First-line treatment of the commonest sarcoma now costs very little, which
+      is a genuine and underappreciated global-health fact. Sunitinib,
+      regorafenib, ripretinib and avapritinib are not generic, and avapritinib —
+      the only effective drug for *PDGFRA* D842V — is the clearest case: a
+      subgroup defined by a single amino acid, with one drug that works, priced
+      as an orphan therapy.
+      **The access-limiting step before any of that is the sequencing**, because
+      without a mutation result the predictive axis cannot be used and the
+      patient receives standard-dose imatinib whether or not it can help. A
+      mutation test is cheap relative to a year of any of these drugs and is
+      unavailable in much of the world.
+    who_could: [government, health-system, manufacturer, nonprofit]
+    scale: 5.0e8
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0181
+  rated: 2026-11-25
+  by: [claude, jeremy]

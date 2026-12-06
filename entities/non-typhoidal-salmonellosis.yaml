@@ -1,0 +1,370 @@
+slug: non-typhoidal-salmonellosis
+id: FND-D-0153
+name: non-typhoidal salmonellosis
+also: [NTS, non-typhoidal Salmonella, invasive non-typhoidal salmonellosis, iNTS, Salmonella gastroenteritis, salmonella food poisoning]
+kind: disease
+common: salmonella
+mondo: unresolved
+residual: false
+contested: false
+
+# MONDO HAS NO TERM FOR THIS ENTITY AND THE REASON IS WORTH KEEPING.
+# It has `salmonellosis` (MONDO:0000827), which CONTAINS typhoid — already
+# FND-D-0075 — and it has `invasive non-typhoidal salmonellosis`
+# (MONDO:0017944), which is ONE OF THIS RECORD'S TWO STRATA. Neither is the
+# entity. Resolving to the parent would double-count typhoid; resolving to the
+# child would silently drop 99% of the cases.
+#
+# The register borrows identifiers and never mints them, so the honest value is
+# `unresolved` with the reason written down. It is gaps.md #160 (flat list vs
+# graph) arriving from the ontology's side for the first time: the carve is not
+# wrong, it is a DIFFERENT carve, and a borrowed-identifier policy has no way to
+# say so.
+#
+# Written 2026-11-09 out of the foodborne audit. THE PAIR WITH `typhoid` IS THE
+# POINT: the rare Salmonella has a record, a vaccine and a programme; the common
+# one kills more people and had nothing. gaps.md #230's bias, exactly.
+
+burden:
+  cases:
+    value: 7.8e7
+    units: >
+      foodborne illnesses/year worldwide (WHO FERG, 2010, non-typhoidal
+      *Salmonella enterica*) — **the largest case count of any bacterial
+      foodborne hazard**
+    src: recall
+  deaths:
+    value: 7.75e4
+    units: >
+      deaths/year from **invasive** NTS disease (GBD 2017). Roughly 86% of them
+      in sub-Saharan Africa
+    src:
+      id: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6892270/
+      retrieved: 2026-11-09
+      quote: >
+        422 000 (78.9%) illnesses and 66 500 (85.9%) deaths in countries in
+        sub-Saharan Africa
+  note: >
+    **THE TWO NUMBERS ABOVE COME FROM DIFFERENT ESTIMATES WITH DIFFERENT
+    DENOMINATORS AND MUST NOT BE DIVIDED INTO EACH OTHER.** The case count is
+    foodborne illness of any severity; the death count is invasive disease,
+    which is mostly **not** foodborne in the setting where it kills. Dividing
+    them would produce a case fatality of 0.1% that describes no population.
+    This record is two diseases sharing an organism, and the strata say so.
+    GBD 2017 put invasive NTS at about 535,000 illnesses and 77,500 deaths;
+    GBD 2021 estimated about 510,000 incident cases. Earlier estimates ranged
+    from 597,000 cases/63,300 deaths to 3.4 million cases/681,000 deaths — **a
+    five-fold spread**, which is itself the most reliable fact about how well
+    this disease is counted.
+
+survival:
+  horizon: 30 days from onset of invasive non-typhoidal Salmonella disease
+  untreated:
+    value: 0.50
+    units: >
+      fraction alive. Reconstructed, and marked: untreated iNTS in a malnourished
+      or HIV-positive child is a bacteraemia with no source control, and the
+      pre-antibiotic comparator does not exist for this organism in this
+      population
+    src: reasoning
+  treated:
+    value: 0.80
+    units: >
+      fraction alive with an appropriate antibiotic. **Case fatality near 20%
+      even with appropriate antimicrobial therapy** — the number that makes iNTS
+      different from almost every other treatable bacteraemia
+    src:
+      id: https://academic.oup.com/ofid/article/10/Supplement_1/S32/7188895
+      retrieved: 2026-11-09
+      quote: mortality as estimated at 20%, even with appropriate antimicrobial therapy
+  witness: >
+    The horizon covers invasive disease only. For the gastroenteritis that most
+    of the world means by "salmonella", survival at thirty days is essentially
+    1.0 untreated, and a survival row for it would be a number about nothing.
+
+axes:
+  mechanism: established
+  intervention: curative
+  prevention: risk-reduction
+  ongoing: none
+  efficacy:
+    value: 0.80
+    units: >
+      fraction-of-patients (survival of invasive disease on an active antibiotic).
+      **The ceiling is unusually low for a treatable bacterial infection**, and
+      it is not an access artefact: a fifth of patients die on correct therapy,
+      because the host is already failing before the organism arrives
+    src: reasoning
+  access:
+    value: 0.35
+    units: >
+      fraction-of-patients. Where the deaths are, blood culture is scarce, the
+      presentation is indistinguishable from severe malaria, and resistance to
+      the affordable agents is widespread. The drug is not the constraint; the
+      laboratory is
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: none
+  predictive: partial
+  witness: >
+    **An objective test that is unavailable precisely where it decides who
+    lives.** Diagnosis is blood culture, which is definitive and cheap in
+    principle and absent across most of sub-Saharan Africa in practice.
+    **The clinical problem is that iNTS has no syndrome of its own.** It
+    presents as fever in a child, with none of typhoid's rose spots and none of
+    a focal source, and it is routinely treated as malaria — frequently
+    alongside genuine malaria, since malaria is one of its strongest risk
+    factors. Where rapid malaria tests have been deployed well, the residual
+    febrile illness they expose is substantially this.
+    `predictive: partial` is earned rather than polite: susceptibility testing
+    genuinely predicts response, which is more than most records can say — and
+    it is available to a small minority of the patients who need it.
+    `prognostic: none` — nothing identifies the gastroenteritis case that will
+    become a bacteraemia before it does.
+
+strata:
+  - name: gastroenteritis in an immunocompetent host
+    fraction:
+      value: 0.99
+      units: fraction-of-cases
+      src: reasoning
+    intervention: symptomatic
+    efficacy:
+      value: 0.999
+      units: fraction-of-stratum (survival)
+      src: reasoning
+    toll: none
+    what: >
+      What most of the world calls salmonella food poisoning: diarrhoea, fever
+      and cramps for a few days to a week, from eggs, poultry, meat, produce or
+      a reptile. **Self-limiting, and antibiotics are actively unhelpful** — they
+      do not shorten it meaningfully and they prolong carriage and select
+      resistance. `intervention: symptomatic` is the correct and slightly
+      counterintuitive rating: the course is unchanged by anything medicine
+      does, and the course is fine.
+      The burden here is economic and it is enormous: recalls, outbreak
+      investigations, lost work. It is not mortality.
+
+  - name: invasive disease
+    fraction:
+      value: 0.01
+      units: fraction-of-cases
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.80
+      units: fraction-of-stratum (survival on an active antibiotic)
+      src: reasoning
+    toll: minor
+    what: >
+      Bacteraemia, meningitis, osteomyelitis, endovascular infection.
+      **In sub-Saharan Africa this is a different disease with a different
+      epidemiology, and it is one of the leading causes of bacteraemia in
+      children on the continent.** Its risk factors are the continent's other
+      diseases: HIV in adults, and in children malaria, severe anaemia,
+      malnutrition and recent measles. It is caused disproportionately by a
+      distinct lineage, *S.* Typhimurium ST313, which is genome-degraded in the
+      way host-restricted pathogens are and behaves more like typhoid than like
+      the foodborne organism it is classified with.
+      **Outside Africa the same stratum exists and is tiny**: infants, the very
+      old, the immunosuppressed, and people on acid suppression.
+
+toll:
+  severity: minor
+  permanent: true
+  what: >
+    The treatment takes almost nothing. Fluoroquinolones carry a small risk of
+    tendinopathy and are avoided in children; ceftriaxone takes nothing
+    permanent. The honest entry is `minor` rather than `none` because of what
+    antibiotic use in the **gastroenteritis** stratum does: it prolongs
+    faecal carriage, and at population scale it is a major driver of resistance
+    in an organism that moves between animals and people.
+  incidence:
+    value: 0.01
+    units: fraction-of-treated (permanent harm attributable to therapy)
+    src: reasoning
+
+residue:
+  severity: minor
+  permanent: true
+  what: >
+    **Reactive arthritis** follows a minority of Salmonella gastroenteritis
+    cases, is sometimes chronic, and is one of the clearest instances in the
+    register of a brief infection leaving a long illness. Post-infectious
+    irritable bowel syndrome follows more cases than that and is both real and
+    poorly bounded. Survivors of NTS meningitis — a rare and mostly infant
+    presentation — are left with the deficits of any bacterial meningitis, which
+    is `major` in that tiny group and does not set the record-level value.
+  incidence:
+    value: 0.05
+    units: fraction-of-cured (reactive arthritis or persistent post-infectious bowel symptoms)
+    src: recall
+
+moved:
+  - date: 2009
+    axis: mechanism
+    from: partial
+    to: established
+    why: >
+      **THE AFRICAN EPIDEMIC TURNED OUT TO BE A DIFFERENT ORGANISM.** Invasive
+      NTS had been explained as ordinary foodborne *Salmonella* meeting an
+      immunocompromised population — a host-side story. Genome sequencing of
+      Malawian and Kenyan isolates identified a distinct *S.* Typhimurium
+      lineage, **ST313**, with genome degradation and pseudogene accumulation
+      resembling the host-restricted typhoidal serovars rather than the
+      broad-host-range foodborne ones, and with a different clinical behaviour.
+      The chain became pathogen-side as well as host-side: a lineage adapted to
+      invasive human disease, transmitted substantially person-to-person rather
+      than through food, in a population whose defences are down.
+      **It also reframed the prevention question entirely.** Food safety is the
+      answer to one stratum of this record and close to irrelevant to the other.
+    src: recall
+
+  - date: 2015
+    axis: prevention
+    from: none
+    to: risk-reduction
+    why: >
+      **NOT A VACCINE — THE NEIGHBOURS' PROGRAMMES.** iNTS incidence in parts of
+      southern and eastern Africa fell substantially over roughly a decade, and
+      the causes credited are antiretroviral rollout, malaria control and
+      improved child nutrition. **Nothing aimed at *Salmonella* did it.**
+      Recorded as a move because the register's job is to say what reduced the
+      disease, and here the honest answer is three other diseases' control
+      programmes. It is `risk-reduction` and not `prophylaxis` because there is
+      still nothing that prevents this infection specifically, and `SCHEMA.md`
+      is explicit that `risk-reduction` does not count toward capability — so
+      this move changes the verdict not at all, which is itself the finding.
+    src: recall
+
+witness:
+  mechanism: >
+    Well established and in two registers at once. The foodborne disease is a
+    classic invasion story: *Salmonella* uses the SPI-1 type III secretion
+    system to inject effectors that rearrange the host actin cytoskeleton and
+    drive its own uptake across the intestinal epithelium, then the SPI-2 system
+    to survive and replicate inside the vacuole of the macrophage that took it
+    up. The diarrhoea is the inflammatory response, and the organism exploits it
+    — the inflamed gut generates tetrathionate, which *Salmonella* can respire
+    and the resident anaerobes cannot, so the host's own defence hands it a
+    growth advantage over the microbiome. **That is one of the cleanest known
+    instances of a pathogen farming the inflammation it caused**, and it is a
+    claim on `microbiome-control` (FND-O-0018) from the pathogen's side.
+    The invasive disease adds the ST313 lineage story above, plus a host side
+    that is unusually well evidenced: the children who get iNTS have recently had
+    malaria, are anaemic, or are malnourished, and the adults have HIV.
+  intervention: >
+    **For gastroenteritis, the correct treatment is nothing**, and giving
+    antibiotics is a well-documented and still widespread error. Rehydration,
+    and that is the whole of it.
+    **For invasive disease, an active antibiotic, if one can be identified.**
+    Ceftriaxone, azithromycin or a fluoroquinolone depending on susceptibility —
+    and multidrug resistance in African ST313 is common and growing, including
+    extended-spectrum beta-lactamase production, which removes ceftriaxone. A
+    fifth of patients die anyway.
+    **There is no licensed vaccine.** Glycoconjugate and GMMA-based candidates
+    against Typhimurium and Enteritidis are in early clinical development, with
+    bivalent and trivalent constructs aimed at exactly the African iNTS problem;
+    none has an efficacy result. Contrast `typhoid`, where conjugate vaccines are
+    licensed, prequalified and in Gavi-supported national programmes — **the same
+    genus, and the difference is a programme.**
+
+holes:
+  - >
+    **The case count and the death count describe different diseases and the
+    record cannot reconcile them.** Strata carry the split, but every derived
+    quantity that multiplies a record-level `efficacy` by a record-level burden
+    — `reach`, `knowledge_gap`, `delivery_gap` — is computing across two
+    populations that share nothing but an organism. This record should probably
+    be two records, and the register has no way to express that they are the
+    same thing.
+  - >
+    **How much of iNTS is foodborne is genuinely unknown.** If ST313 is largely
+    transmitted person-to-person, then the record's single largest mortality
+    figure does not belong to the foodborne audit that produced the record.
+    Nobody has settled the transmission route of the invasive African disease,
+    and the control strategy depends entirely on the answer.
+  - >
+    `untreated` survival is reconstructed rather than measured, and is marked
+    in the field.
+  - >
+    **Whether `intervention: curative` is the right record-level rating is
+    arguable.** It is true of the 1% and false of the 99%, where the rating is
+    `symptomatic` and the course is unaltered because it does not need altering.
+    The modal patient rule says `symptomatic`; the mortality says `curative`.
+    The record takes `curative` and flags the choice. **This is a judgement call
+    and it changes the derived capability from `unsolved` to `curable`.**
+
+blockers:
+  - kind: diagnosis
+    blocks: antibiotic therapy for invasive disease (curative)
+    what: >
+      **Blood culture is the diagnosis and it is absent where the deaths are.**
+      A child with fever in a high-burden setting is treated for malaria;
+      if a rapid test excludes malaria there is frequently no next test and no
+      way to know whether a bacteraemia is present or which drug would treat it.
+      Susceptibility testing — which this record rates `predictive: partial`
+      precisely because it works — reaches a small minority.
+      This is a laboratory-capacity blocker rather than a scientific one, and it
+      is shared with every bacteraemia in the same settings.
+    who_could: [health-system, government, nonprofit, philanthropy]
+    scale: 1e9
+    standing: documented
+    src: recall
+
+  - kind: candidate-untested
+    blocks: an iNTS vaccine (prophylaxis)
+    what: >
+      Glycoconjugate and GMMA vaccine candidates against *S.* Typhimurium and
+      *S.* Enteritidis exist and have entered early clinical trials, including
+      constructs built for the African invasive problem. **None has an efficacy
+      result**, and the trial that would produce one is expensive, must be run
+      in children in high-burden settings, and has no obvious commercial market.
+      The comparison that makes this actionable is in the register already:
+      typhoid conjugate vaccine went from candidate to prequalified to national
+      programmes with Gavi support, against a smaller death toll.
+    who_could: [sponsor, nonprofit, philanthropy, government]
+    scale: 5e8
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    blocks: reducing the 20% case fatality on correct therapy
+    what: >
+      **A fifth of patients die on an antibiotic the organism is susceptible
+      to.** Nobody knows what to do about that. The deaths are presumed to be a
+      function of the host — advanced HIV, severe anaemia, malnutrition,
+      concurrent malaria — rather than of the drug, which means the therapeutic
+      question is not antimicrobial at all and nothing is aimed at it.
+      This is the same shape as `sepsis`: the infection is treated and the
+      patient dies of what the infection set in motion.
+    who_could: [academic, nonprofit]
+    scale: null
+    standing: alleged
+    src: reasoning
+    obstacles: [who-progresses]
+
+  - kind: policy
+    blocks: prevention in the food chain (risk-reduction)
+    what: >
+      **The one intervention with a demonstrated national-scale effect on this
+      organism is agricultural, and it is not available to medicine.** Sweden,
+      Finland and Denmark drove *Salmonella* out of poultry flocks by control at
+      the farm; the UK's Lion Code vaccination of laying hens against *S.*
+      Enteritidis was followed by a large fall in human cases. These are
+      regulatory and veterinary programmes.
+      `prevention: risk-reduction` is the correct rating and `SCHEMA.md` says
+      `risk-reduction` does not count — so the most effective prevention anyone
+      has demonstrated for this disease contributes nothing to its verdict.
+      **Second record in two days to hit that wall; see `listeriosis`.**
+    who_could: [government, regulator, legislator, manufacturer]
+    scale: 1e9
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0154
+  rated: 2026-11-09
+  by: [claude, jeremy]

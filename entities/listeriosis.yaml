@@ -1,0 +1,388 @@
+slug: listeriosis
+id: FND-D-0152
+name: listeriosis
+also: [listeria, Listeria monocytogenes infection, invasive listeriosis, neonatal listeriosis, granulomatosis infantiseptica, Listeria infection, infection by Listeria monocytogenes]
+kind: disease
+common: listeria
+mondo: MONDO:0005828
+residual: false
+contested: false
+
+# THE THIRD INSTANCE OF HARM DISPLACED ONTO SOMEONE WHO IS NOT THE PATIENT, AND
+# THE CLEANEST ONE. `retinopathy-of-prematurity` and `migraine` are the other two,
+# and `records-queue.md` has been holding the schema decision open on two
+# instances. Here the displacement is the whole disease: the person who is
+# infected gets a flu-like illness and recovers; the harm lands on a fetus who is
+# not the patient, is not counted in `efficacy`, and has no row anywhere.
+#
+# Written 2026-11-09 out of a foodborne-illness audit (gaps.md #230's pattern:
+# coverage tracks control programmes, and food safety's programmes are
+# REGULATORY rather than clinical, so the diseases never got clinical records).
+
+burden:
+  cases:
+    value: 2.3e4
+    units: >
+      invasive cases/year worldwide — the smallest case count of any record in
+      the register that carries a mortality figure at all. **The point of this
+      record is not its burden.**
+    src: recall
+  deaths:
+    value: 5.5e3
+    units: >
+      deaths/year worldwide, from the same 2010 systematic estimate. Divided
+      through, that is a case fatality near a quarter — **the highest of any
+      common foodborne pathogen**, and roughly a hundred times non-typhoidal
+      *Salmonella*'s per case
+    src: recall
+  note: >
+    **THESE TWO NUMBERS DO NOT CONTAIN THE HARM THIS RECORD IS ABOUT.** Both
+    count the infected person. A pregnancy-associated case in which the mother
+    has a fever for two days and the fetus dies is counted here as one illness
+    and zero deaths, and it is counted that way by every surveillance system the
+    estimate is built from. See `holes`.
+    The counts are small and the attention is not: listeriosis drives a
+    disproportionate share of food recalls, because the organism grows at
+    refrigerator temperature in ready-to-eat food that will not be cooked again.
+
+survival:
+  horizon: 30 days from onset of invasive (bacteraemic or CNS) listeriosis
+  untreated:
+    value: 0.30
+    units: >
+      fraction alive. **THE WEAKEST NUMBER IN THIS RECORD AND IT IS MARKED AS
+      SUCH.** There is no modern untreated series and there will not be one;
+      this is reconstructed from the natural history of untreated bacterial
+      meningitis and from the case fatality of listerial rhombencephalitis where
+      effective therapy was delayed
+    src: reasoning
+  treated:
+    value: 0.80
+    units: >
+      fraction alive on ampicillin, with or without gentamicin — and this figure
+      is a real-world one that already includes the cases where the diagnosis
+      was late or the empiric regimen could not work
+    src: recall
+  witness: >
+    The gap between these two is smaller than it looks and the reason is in
+    `blockers`. Ampicillin works. The deaths are concentrated in people who were
+    old or immunosuppressed before they were infected, and in people whose
+    empiric therapy did not cover the organism.
+
+axes:
+  mechanism: established
+  intervention: curative
+  prevention: risk-reduction
+  ongoing: none
+  efficacy:
+    value: 0.80
+    units: >
+      fraction-of-patients (survival of invasive disease on appropriate therapy).
+      **READ THIS NUMBER WITH THE HOLES.** It is computed on the infected person.
+      In the pregnancy-associated stratum it is close to 1.0 — mothers almost
+      always recover — while a quarter of those same cases end in fetal loss or
+      neonatal death. **The axis is at its most flattering exactly where the
+      disease is at its worst**
+    src: recall
+  access:
+    value: 0.75
+    units: >
+      fraction-of-patients. Ampicillin is off-patent, oral and ubiquitous, so
+      this is not a drug-supply number — it is a recognition number. The
+      shortfall is the patients who get a cephalosporin
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: none
+  predictive: none
+  witness: >
+    **Diagnosis is objective and that is not the problem.** *Listeria* grows in
+    an ordinary blood or CSF culture bottle; no special request is needed, and
+    the laboratory will find it if the sample is taken.
+    **The problem is one rung earlier and it is a drug, not a test.** Third-
+    generation cephalosporins — ceftriaxone, cefotaxime — are the backbone of
+    empiric therapy for community-acquired meningitis and for sepsis of unknown
+    source, and ***Listeria* is intrinsically resistant to all of them.** A
+    patient started on the standard regimen is on a drug that cannot work, and
+    stays on it until a culture returns. Guidelines handle this by telling
+    clinicians to add ampicillin for patients over fifty and for the
+    immunosuppressed — which is a rule of thumb standing in for a test, and it
+    fails in the people who fall outside the rule.
+    `prognostic: none` because nothing distinguishes the listerial bacteraemia
+    that stays a bacteraemia from the one that seeds the brainstem, and
+    rhombencephalitis is where the deaths are. `predictive: none` rather than
+    `n/a`: the schema forbids `n/a` below 0.85 efficacy, and the refusal is
+    right here — twenty percent of treated patients die and nothing says which.
+
+strata:
+  - name: pregnancy-associated
+    fraction:
+      value: 0.17
+      units: fraction-of-invasive-cases
+      src: recall
+    intervention: curative
+    efficacy:
+      value: 0.99
+      units: >
+        fraction-of-stratum (**maternal** survival) — and this is the number the
+        record exists to argue with
+      src: reasoning
+    toll: none
+    what: >
+      The mother has a fever, aches, sometimes diarrhoea, and would not come to
+      medical attention at all but for the pregnancy. She is treated and
+      recovers. **About a quarter of these pregnancies end in miscarriage,
+      stillbirth or neonatal death**, and the timing decides almost everything:
+      first-trimester infection is nearly always fatal to the fetus, third-
+      trimester infection usually is not. Pregnant women are perhaps ten to
+      twenty times more susceptible than other adults, which is why the advice
+      about soft cheese and deli meat exists.
+
+  - name: non-pregnancy invasive disease
+    fraction:
+      value: 0.83
+      units: fraction-of-invasive-cases
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.75
+      units: fraction-of-stratum (survival)
+      src: recall
+    toll: minor
+    what: >
+      Bacteraemia, meningitis, and the one that is nearly unique to this
+      organism — **rhombencephalitis**, a brainstem encephalitis with cranial
+      nerve palsies that looks like nothing else and kills a large share of the
+      people who get it. Overwhelmingly the old, the pregnant-adjacent
+      immunosuppressed, transplant recipients, and people on corticosteroids or
+      TNF blockers. This is where essentially all of the deaths in the burden
+      figure are.
+
+toll:
+  severity: minor
+  permanent: true
+  what: >
+    The cure itself takes very little. Ampicillin for two to six weeks takes
+    nothing permanent; the gentamicin often added for synergy in CNS disease is
+    the only part that does, and aminoglycoside ototoxicity and vestibular loss
+    are permanent when they occur. **A small toll, honestly recorded, so that the
+    `residue` below is not read as part of it.**
+  incidence:
+    value: 0.03
+    units: fraction-of-treated (permanent vestibular or cochlear injury, where an aminoglycoside was used)
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    What the disease has already taken by the time the antibiotic works.
+    Survivors of listerial rhombencephalitis are frequently left with permanent
+    cranial nerve deficits, ataxia and swallowing difficulty; survivors of
+    listerial meningitis carry the usual deficits of bacterial meningitis. And
+    the surviving neonate of a late-pregnancy infection may be left with the
+    consequences of disseminated granulomatous sepsis.
+    **This is the `window` arriving as damage**, exactly as `SCHEMA.md` says the
+    two travel together: a better antibiotic would not reduce it, and an earlier
+    one would.
+  incidence:
+    value: 0.25
+    units: fraction-of-cured (surviving CNS disease with permanent neurological deficit)
+    src: reasoning
+
+window:
+  what: >
+    **The window here closes inside someone else.** Maternal infection does not
+    begin as fetal infection. The organism circulates in the mother's blood and
+    then crosses the placenta, invading via the InlA-E-cadherin and InlB-Met
+    interactions on the syncytiotrophoblast, and once the placenta is seeded it
+    becomes a reservoir that reinfects the mother and cannot be sterilised while
+    the pregnancy continues. Ampicillin given to a bacteraemic mother before
+    that crossing can leave a normal pregnancy. Given after, it treats her and
+    not the fetus.
+    Gestational age is the other half: first-trimester infection is nearly
+    always fatal to the fetus, and third-trimester infection usually is not.
+  closes_on: transplacental seeding of the placenta; advancing bacteraemia into the brainstem
+  caught_in_time:
+    value: 0.35
+    units: >
+      fraction-of-patients. A deliberately uncomfortable estimate: a febrile
+      illness in pregnancy is common, blood cultures are not routinely drawn for
+      it, and the diagnosis is usually made after the fetal loss rather than
+      before it
+    src: reasoning
+
+moved:
+  - date: 1981
+    axis: mechanism
+    from: correlates
+    to: established
+    why: >
+      **FOOD, ESTABLISHED BY AN OUTBREAK OF COLESLAW.** *Listeria monocytogenes*
+      was described in 1926 and was understood for fifty years as a veterinary
+      organism and a sporadic cause of human sepsis of unexplained source. The
+      Nova Scotia outbreak of 1981 — traced to cabbage fertilised with manure
+      from a flock with listeriosis, and reported by Schlech and colleagues —
+      established foodborne transmission in humans and converted a list of
+      associations into a chain.
+      **The delay is the interesting part and it was not a shortage of
+      microbiology.** The organism was culturable the whole time. What was
+      missing was the question: nobody was looking at food, because sporadic
+      cases do not look like outbreaks, and a disease with a long incubation
+      period and a ubiquitous vehicle hides inside its own background rate.
+    src: recall
+
+  - date: 2008
+    axis: efficacy
+    from: 0.80
+    to: 0.80
+    why: >
+      **A NULL MOVE, RECORDED BECAUSE THE ATTEMPT WAS REAL.** Cross-species work
+      on the internalin pathway established that InlA binds human E-cadherin and
+      **not** mouse E-cadherin, which is why the ordinary mouse is a poor model
+      of oral listeriosis and why humanised E-cadherin and gerbil models were
+      built. The biology got substantially clearer across this period. **No axis
+      moved**: the treatment is still ampicillin, the maternal-fetal transmission
+      problem is untouched, and nothing reached a patient.
+      It is here as a marker that `mechanism: established` and *we can do
+      something new* are different claims — gaps.md #252 in miniature, in a
+      record where the mechanism really is established.
+    src: recall
+
+witness:
+  mechanism: >
+    As complete a chain as the register holds for a bacterial infection, and
+    unusually, the chain is known at the level of individual protein-protein
+    contacts. *L. monocytogenes* is a facultative intracellular organism: it is
+    taken into a host cell, escapes the vacuole using listeriolysin O, and then
+    **moves by polymerising the host's own actin** with ActA, driving itself into
+    the neighbouring cell without ever re-entering the extracellular space —
+    which is why antibody is of so little use and why defence is cell-mediated.
+    The barrier crossings are the specific part: InlA engages E-cadherin on the
+    intestinal epithelium and the placental syncytiotrophoblast; InlB engages
+    Met. **The InlA-E-cadherin interaction is species-specific**, binding human
+    and guinea-pig E-cadherin and not mouse, which is a clean instance of the
+    obstacle `animal-translation` names — and here it was found, named, and
+    engineered around rather than blundered into.
+    It also grows at 4°C, which is the single fact that makes it a food problem:
+    refrigeration, which controls almost every other foodborne pathogen,
+    selects for this one.
+  intervention: >
+    **Ampicillin, and nothing newer.** High-dose ampicillin or penicillin G for
+    two to three weeks for bacteraemia and four to six for CNS disease, often
+    with gentamicin for synergy; trimethoprim-sulfamethoxazole for the
+    penicillin-allergic. No randomised trial defines any of this and none is
+    going to be run — the disease is too rare and the comparator would be a drug
+    that does not work.
+    **What is not available is anything at all for the fetus.** There is no
+    intervention aimed at interrupting transplacental transmission, no vaccine
+    anywhere near use, and no post-exposure prophylaxis after a recall. A
+    pregnant woman who learns she ate the implicated product is offered
+    observation.
+
+holes:
+  - >
+    **THE PRINCIPAL HOLE IS IN THE SCHEMA, NOT IN THE SCIENCE, AND THIS RECORD
+    WAS WRITTEN TO FORCE IT.** `efficacy` is defined as a fraction of patients,
+    and in the pregnancy-associated stratum the patient lives and the fetus
+    dies. Rated honestly on its own terms the stratum reads 0.99 — the best
+    number in the record — and describes the outcome nobody would accept.
+    This is the **third** instance of harm displaced onto someone who is not the
+    patient, after `retinopathy-of-prematurity` (infant deaths from oxygen
+    restriction, per case of blindness prevented) and `migraine` (valproate
+    teratogenicity). `records-queue.md` records that two instances is the bar
+    this corpus normally uses; this is the third, and it is the one where the
+    displaced harm is the **entire clinical significance of the disease** rather
+    than a side effect of its treatment. The field is still not built and this
+    record cannot derive anything from prose.
+  - >
+    **The non-invasive form is not in this record's denominators.** Febrile
+    listerial gastroenteritis in healthy people — self-limiting, usually
+    recognised only in outbreak investigations — is excluded from the burden
+    figures and from the strata, which cover invasive disease. Including it
+    would raise the case count by an unknown and probably large multiple and
+    drive the apparent case fatality down, and no estimate exists that would let
+    the record do it honestly.
+  - >
+    **`untreated` survival is reconstructed, not measured**, and is the number
+    in this record most likely to be wrong. It is flagged in the field itself.
+  - >
+    Why the fetal loss is so nearly total in the first trimester and so nearly
+    absent in the third is not settled — placental immune maturity, the
+    structure of the trophoblast at different gestations, and simple duration of
+    exposure before delivery all plausibly contribute and have not been separated.
+
+blockers:
+  - kind: diagnosis
+    blocks: ampicillin (curative)
+    what: >
+      **The standard empiric regimen cannot treat this disease.** Third-
+      generation cephalosporins have no activity against *L. monocytogenes*, and
+      they are what a patient with community-acquired meningitis or undifferen-
+      tiated sepsis receives. The correction in guidelines is an age-and-risk
+      rule — add ampicillin over fifty, or if immunosuppressed — which is a
+      heuristic substituting for a test, and the patients it misses are the ones
+      who do not look like the rule.
+      There is no rapid test that says *this is Listeria* in the hours when the
+      regimen is chosen. Culture answers in a day or two, which is the right
+      answer at the wrong time.
+    who_could: [academic, health-system, software]
+    scale: 1e8
+    standing: documented
+    src: recall
+    obstacles: [validation-throughput]
+
+  - kind: knowledge
+    blocks: anything aimed at the fetus
+    what: >
+      **Nothing exists that is aimed at the harm this disease actually does.**
+      Treating the mother is established; interrupting transplacental
+      transmission is not attempted. No candidate intervention targets the
+      InlA-E-cadherin crossing, no prophylaxis is offered after a known
+      exposure in pregnancy, and the outcome that matters is not an endpoint in
+      any trial because there are no trials.
+      This is not a cost or a sponsor problem. **Nobody knows what to do**, and
+      the reason the question is not being worked on is partly that the register's
+      own instrument — fraction of patients surviving — reports this disease as
+      largely solved.
+    who_could: [academic, nonprofit]
+    scale: null
+    standing: alleged
+    src: reasoning
+    obstacles: [animal-translation]
+
+  - kind: policy
+    blocks: prevention (risk-reduction)
+    what: >
+      **The real intervention for this disease is regulatory and it is not
+      medicine.** Listeriosis is prevented by temperature control, shelf-life
+      limits, environmental sampling in ready-to-eat food plants, and recalls —
+      and the countries with aggressive programmes have measurably lower rates.
+      The register has no axis that can hold this: `prevention:
+      risk-reduction` is the correct rating and `SCHEMA.md` states plainly that
+      `risk-reduction` **does not count** towards capability. So the most
+      effective thing anyone does about listeriosis is invisible in the derived
+      verdict.
+    who_could: [government, regulator, legislator]
+    scale: 1e8
+    standing: documented
+    src: recall
+
+  - kind: adherence
+    blocks: prevention (risk-reduction)
+    what: >
+      The individual half of prevention is a list of foods for pregnant women to
+      avoid — soft cheese, deli meat, smoked fish, pre-cut fruit — sustained for
+      nine months, against a risk that is real and tiny. Compliance is partial
+      and the advice is widely experienced as noise. `alleged` because the
+      register has not checked the effectiveness literature for it.
+    who_could: [health-system, patient-org]
+    scale: 1e7
+    standing: alleged
+    src: reasoning
+
+assertion:
+  id: FND-A-0153
+  rated: 2026-11-09
+  by: [claude, jeremy]

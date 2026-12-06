@@ -1,0 +1,700 @@
+slug: migraine-with-aura
+id: FND-D-0185
+name: migraine with aura
+also: [MwA, classic migraine, migraine aura, acephalgic migraine, aura without headache, scintillating scotoma]
+mondo: unresolved
+kind: disease
+residual: false
+contested: true
+
+# **THE REGISTER ALREADY HAS `migraine`, AND THIS RECORD EXISTS BECAUSE ONE
+# NUMBER IN ONE 2026 STUDY SPLITS IT IN HALF.**
+#
+# Sixty-four million hospital admissions. Ninety-day readmission for acute
+# ischaemic stroke, adjusted for cardiovascular risk:
+#
+#   migraine **with** aura      aHR **1.98**  (95% CI 1.68–2.35)  p<0.001
+#   migraine **without** aura   aHR **0.86**  (95% CI 0.62–1.21)  p=0.392
+#   any migraine, all together  aHR **1.00**  (95% CI 0.94–1.06)  p=0.960
+#
+# **The pooled number is 1.00. The disease averages its own signal away.**
+# `migraine` (FND-D-0134) holds both populations in one record with aura as an
+# alias, and that record cannot state the only hard outcome difference anybody
+# has measured between them.
+#
+# AND IT CLOSES A HOLE THE OTHER RECORD LEFT OPEN. `migraine`'s hole 4 says:
+# *"NO `residue` BLOCK, AND THE OMISSION IS DELIBERATE BUT NOT CONFIDENT…
+# White matter hyperintensities are commoner in migraine with aura and their
+# clinical significance is genuinely unknown. If they turn out to matter, this
+# record needs a residue block."* **This record has a residue block, and it is
+# not hyperintensities — it is strokes, counted.**
+#
+# WHAT AURA IS. Twenty to thirty minutes, usually, of the visual field coming
+# apart: a shimmering arc that grows and drifts and leaves a blind patch behind
+# it, or numbness marching up an arm, or speech that will not assemble. Then it
+# passes completely, and in most people a headache follows. **The first time, it
+# is indistinguishable from a stroke**, and so is the fortieth if it lasts too
+# long.
+#
+# `contested: true`, and the contest is this record's own existence. Every
+# classification treats aura as a subtype of migraine, not a disease. The case
+# for splitting is the stroke number, a treatment question the parent record
+# cannot ask, and a presentation — aura with no headache at all — that is not a
+# headache disorder. **The case against is that this is one illness and the
+# register is now double-counting its patients.** Both are in the holes.
+
+burden:
+  prevalence:
+    value: 0.0225
+    units: >
+      fraction-of-population — **derived, and the derivation is the honest part.**
+      Taking migraine at roughly 9% of adults and the aura fraction at 20–30% of
+      people with migraine gives about 2%. Only the second factor is cited here;
+      the first is carried from `migraine`, whose own holes record that its
+      prevalence figure is uncited recall. **So this number inherits an
+      uncited denominator**
+    src:
+      id: 10.1111/head.70267
+      retrieved: 2026-11-30
+      quote: >
+        Approximately 20%-30% of people with migraine experience migraine with
+        aura (MwA).
+  incidence:
+    value: 1.0e-3
+    units: >
+      new cases per person-year — **reasoned, not measured.** Onset clusters in
+      the second and third decades and aura can begin years after the headaches
+      do, which makes incidence of *the aura* a different question from
+      incidence of the migraine, and nobody has separated them
+    src: reasoning
+  note: >
+    **THIS RECORD'S PATIENTS ARE ALSO COUNTED IN `migraine`, AND THE REGISTER
+    HAS NO WAY TO SAY SO.** FND-D-0134 claims the whole burden of migraine with
+    aura listed among its `also:` names. Adding this record does not remove them
+    from there, so the two prevalence figures now overlap by exactly this
+    record's size. **That is a real defect introduced by writing this file**, and
+    the only clean fixes are a rating change to `migraine`'s burden or a relation
+    the schema does not have. Both are Jeremy's call and neither is done here.
+    **No `deaths` field.** Aura does not kill. The strokes in `residue` do kill
+    people, and attributing a death to the aura rather than to the stroke is a
+    chain nobody has counted — so the field is absent rather than guessed, the
+    same shape as `kleine-levin-syndrome`.
+
+axes:
+  mechanism: partial
+  intervention: suppressive
+  prevention: none
+  ongoing: moderate
+  efficacy:
+    value: 0.45
+    units: >
+      fraction-of-patients getting a meaningful reduction in aura days.
+      **Discounted below what the one study reports, on purpose.** Erenumab cut
+      monthly aura days from 8.0 to about 3.1 in eighty patients — but
+      single-arm, single-centre, open-label, no control, and the study's own
+      exploratory analysis found bigger falls in those who started highest,
+      which is what regression to the mean looks like
+    src: reasoning
+  access:
+    value: 0.20
+    units: >
+      fraction-of-patients reaching recognition and an anti-CGRP antibody.
+      **Worse than `migraine`'s 0.25 for two reasons:** aura is routinely worked
+      up as a transient ischaemic attack before it is called aura, and the only
+      drug with any aura-specific evidence is a monthly injectable biologic
+      under prior authorisation in most systems
+    src: reasoning
+
+measurement:
+  diagnostic: clinical
+  prognostic: partial
+  predictive: none
+  witness: >
+    **`clinical`, AND THE FIELD'S COMPLAINT IS NOT THAT THE TEST IS BAD BUT THAT
+    THE EVENT IS GONE BEFORE ANYONE CAN LOOK AT IT.**
+    There is no test. The diagnosis is a history of stereotyped, fully reversible
+    neurological episodes that spread and evolve over minutes. A 2026 review
+    names the obstacle precisely: aura *"remains incompletely characterized…
+    because of its unpredictable onset, brief duration, individual and symptom
+    variability, and reliance on retrospective clinical assessment."*
+    **Every published description of an aura is a memory of one.** That is a
+    different failure from the four this register already holds — `cellulitis`
+    has no test, `osteosarcoma` has a test and no use for the answer,
+    `soft-tissue-sarcoma` has a test experts disagree about, and
+    `idiopathic-hypersomnia` has a test that contradicts itself. **Here the
+    thing to be measured lasts twenty minutes, starts without warning, and is
+    over before the patient reaches anyone with an instrument.**
+    **`prognostic: partial`, AND IT IS THE ONE AXIS WHERE THIS RECORD BEATS ITS
+    PARENT.** Aura is not just a symptom, it is a marker: it nearly doubles
+    ninety-day stroke risk after a hospital admission while its absence does
+    not. **That is prognostic information that changes a decision** — vascular
+    risk assessment, and in particular whether to prescribe a combined oral
+    contraceptive. `migraine` rates `partial` too, on attack frequency; this
+    record rates it on a hard outcome.
+    **`predictive: none`.** Nothing identifies who will respond to anything. The
+    erenumab study's one predictor of improvement was a high baseline aura count,
+    which is the shape of an artefact rather than a biomarker.
+
+strata:
+  - name: typical visual aura
+    fraction:
+      value: 0.70
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.45
+      units: fraction-of-stratum with a meaningful reduction in aura days
+      src: reasoning
+    toll: minor
+    what: >
+      The scintillating scotoma: a shimmering, often zigzag arc that expands
+      across one visual hemifield over five to twenty minutes and leaves a blind
+      area behind the advancing edge. **The expansion rate is the thing worth
+      knowing**, because it is the one quantity that ties the symptom to a
+      physical event — a 2026 single-patient high-density EEG study measured a
+      spreading voltage buildup at an estimated **3.8 mm/min** across the
+      occipital and temporal electrodes during aura, which is the speed cortical
+      spreading depolarisation travels in every other preparation it has been
+      seen in.
+  - name: aura with sensory, speech, brainstem or motor features
+    fraction:
+      value: 0.20
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.40
+      units: fraction-of-stratum, reasoned and lower — the trial population was not stratified this way
+      src: reasoning
+    toll: minor
+    what: >
+      Numbness or tingling that marches over minutes, dysphasia, vertigo,
+      diplopia, or — in hemiplegic migraine — weakness. **This stratum is the one
+      that gets admitted.** The deficits are the deficits of a stroke, they
+      evolve rather than arrive, and the evolution is the only bedside clue.
+      Hemiplegic migraine is the one corner of this disease with named genes
+      (`CACNA1A`, `ATP1A2`, `SCN1A`), which makes it the place a mechanism could
+      be nailed down and a stratum rather than its own record because nobody has.
+  - name: prolonged or persistent aura, or aura with no headache at all
+    fraction:
+      value: 0.10
+      units: fraction-of-diagnoses
+      src: reasoning
+    intervention: symptomatic
+    efficacy:
+      value: 0.15
+      units: fraction-of-stratum helped by anything — nothing is indicated and nothing has been trialled here
+      src: reasoning
+    toll: minor
+    what: >
+      Aura lasting beyond an hour, sometimes days or longer, and **aura that
+      never produces a headache**, which is not a headache disorder in any
+      meaningful sense and is diagnosed by exclusion after a stroke work-up.
+      A 2026 systematic review set out to characterise non-motor aura lasting
+      over sixty minutes and found the clinical course and imaging *"poorly
+      characterized"*, with the central problem that it **mimics cerebral
+      ischaemia.** **This is the stratum where the diagnosis is made by what the
+      scan does not show**, and where a person may be thrombolysed for a migraine
+      or sent home with a stroke.
+
+toll:
+  severity: minor
+  permanent: false
+  what: >
+    **THE TREATMENT'S PRICE IS SMALL AND IS NOT WHY THIS DISEASE IS SERIOUS.**
+    The one agent with aura-specific evidence is a monthly subcutaneous anti-CGRP
+    antibody; its known burden is constipation, injection-site reactions and a
+    rise in blood pressure in some patients. Nothing here is permanent and
+    nothing here is disfiguring.
+    **The sharper cost is a decision rather than a side effect.** Because aura
+    raises stroke risk, standard practice withholds combined hormonal
+    contraception from women who have it — a real restriction on a
+    non-therapeutic choice, imposed on the basis of risk rather than disease, and
+    borne overwhelmingly by women. The register has no field for *a treatment the
+    diagnosis takes away from you*, and this is the second record to want one.
+    **And the diagnostic work-up is itself a toll.** A first aura usually buys an
+    emergency presentation, a CT or MRI, and in the complex strata an admission —
+    which is appropriate, repeatable, and not free.
+  incidence:
+    value: 0.25
+    units: >
+      fraction-of-treated with a treatment-attributable problem worth recording,
+      reasoned from the anti-CGRP safety profile rather than from any
+      aura-specific series
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **THE STROKES. THIS IS THE RECORD.**
+    Among 64,808,935 hospital admissions in the United States between 2016 and
+    2019, 1,257,671 carried a migraine diagnosis and 75,460 were admitted with
+    migraine **with** aura. Within ninety days, 272,812 patients were readmitted
+    with acute ischaemic stroke. Adjusted for cardiovascular risk factors,
+    migraine with aura carried **aHR 1.98 (95% CI 1.68–2.35, p<0.001)**.
+    **Migraine without aura carried 0.86 (0.62–1.21, p=0.392), and migraine
+    pooled carried 1.00 (0.94–1.06, p=0.960).**
+    A stroke is permanent and this register's `stroke` record holds what it
+    costs. **So the residue of this disease is another disease already in the
+    register, and nothing here can express that relation** — not a `blocks`
+    field, not an obstacle, not a link.
+    **WHAT THE NUMBER IS AND IS NOT.** It is an association in administrative
+    claims data among people already sick enough to be in hospital, drawn with
+    inverse-probability weighting and Cox models from ICD-10 codes — not a cohort
+    of outpatients, not a mechanism, and the authors say the pathomechanism needs
+    investigating. The paper also reports that *"modest associations emerged in
+    sensitivity analyses"* for the other groups, which is the right way to say
+    that the clean separation above is cleaner in the primary analysis than
+    everywhere else. **It is still the only hard-outcome difference anybody has
+    measured between having aura and not having it**, and it is the reason this
+    file exists.
+    Reported alongside, and deliberately not cited here: white matter
+    hyperintensities are commoner in migraine with aura, and
+    `migraine`'s hole 4 already records that their clinical significance is
+    unknown. This record does not promote them.
+  incidence:
+    value: 0.004
+    units: >
+      fraction-of-patients — **an absolute, not the hazard ratio, and far
+      smaller than the ratio makes it sound.** 0.42% of all admitted patients
+      were readmitted with stroke within ninety days; roughly doubling that is
+      still under one in a hundred. Reasoned from the paper's own base rate.
+      **A doubled risk of a rare event is still a rare event**, and a record that
+      let `major` and `permanent: true` imply otherwise would be lying
+    src: reasoning
+
+moved:
+  - date: 2026
+    axis: prognostic
+    from: none
+    to: partial
+    why: >
+      **THE SPLIT ARRIVED AS A NUMBER, AND IT IS WHY THIS RECORD WAS WRITTEN.**
+      Aura had been described as a stroke risk factor for years. What 2026 added
+      was the comparison inside one dataset of sixty-four million admissions:
+      with aura **1.98**, without aura **0.86**, pooled **1.00**.
+      **The axis moves because the measurement now changes a decision.** Knowing
+      a patient's migraine has aura alters vascular risk assessment and
+      contraceptive advice; knowing they have migraine does not. The parent
+      record rates `prognostic: partial` on attack frequency predicting course.
+      This rates it on a hard outcome, measured, with the no-aura comparison
+      inside the same study.
+      Recorded here rather than on `migraine` because **`migraine` cannot hold
+      it**: a record whose population is both groups has to report 1.00.
+    src:
+      id: 10.1212/wnl.0000000000218771
+      retrieved: 2026-11-30
+      quote: >
+        After adjusting for cardiovascular risk factors, migraine with aura was
+        associated with an elevated risk for 90-day AIS (adjusted hazard ratio
+        [aHR] 1.98, 95% CI 1.68-2.35, p < 0.001). In the primary analysis,
+        similar risk was not demonstrated in the overall migraine group (aHR
+        1.00, 95% CI 0.94-1.06, p = 0.960), migraine without aura group (aHR
+        0.86, 95% CI 0.62-1.21, p = 0.392), and unspecified migraine group (aHR
+        0.96, 95% CI 0.90-1.03, p = 0.257); however, modest associations emerged
+        in sensitivity analyses.
+  - date: 2026
+    axis: intervention
+    from: symptomatic
+    to: suppressive
+    why: >
+      **THE FIRST PROSPECTIVE ANSWER TO A QUESTION THE DRUG'S OWN TRIALS NEVER
+      ASKED.** Anti-CGRP antibodies were licensed on headache endpoints, and the
+      study's background states the position plainly: their *"impact on aura is
+      unclear."*
+      Eighty adults with prospectively confirmed frequent aura, erenumab 140 mg
+      every four weeks for twenty-four weeks, aura days recorded in diaries
+      throughout. Baseline **8.0 (SD 5.1) monthly aura days**; change at
+      twenty-four weeks **−4.9 (95% CI −5.8 to −4.0)**, p<0.001; still **−3.2
+      (−4.2 to −2.2)** twelve weeks after stopping.
+      **AND THE DESIGN CANNOT CARRY THE WORD `suppressive` BY ITSELF, WHICH IS
+      WHY THERE IS A BLOCKER FOR IT.** Single centre, single arm, open label, no
+      control. Aura frequency varies enormously within a person; the study's own
+      exploratory analysis found the largest falls in those who began highest
+      (β = −0.60), which is the signature of regression to the mean as much as of
+      a drug working. The axis moves because a prespecified prospective
+      measurement in diary-confirmed patients is real evidence and more than this
+      disease had before. **It does not move further, and `symptomatic` remains
+      defensible.**
+    src:
+      id: 10.1186/s10194-026-02338-7
+      retrieved: 2026-11-30
+      quote: >
+        At baseline, participants reported a mean of 8.0 (SD, 5.1) monthly aura
+        days. After 24 weeks of treatment, the mean change in monthly aura days
+        was - 4.9 (95% CI, - 5.8 to - 4.0) compared to baseline (p < 0.001).
+  - date: 2026
+    axis: mechanism
+    from: partial
+    to: partial
+    why: >
+      **A NULL MOVE, AND IT RECORDS HOW THIN THE HUMAN EVIDENCE FOR THE TEXTBOOK
+      MECHANISM STILL IS.**
+      Cortical spreading depolarisation has been the accepted account of aura for
+      decades, and it is built almost entirely on animal preparations. In humans,
+      *"clear features of cortical spreading depolarisation during migraine aura
+      have recently been demonstrated using intracranial depth electrodes in a
+      patient with MwA and comorbid epilepsy"* — **one patient, who had
+      electrodes in his head for another illness** — *"however, in patients with
+      MwA without comorbid epilepsy, direct detection of CSD in a non-invasive
+      setting is still lacking."*
+      The 2026 study that supplies this quote is itself **n = 1**: a 45-year-old
+      with aura, 256-channel high-density EEG, fourteen recordings of which eight
+      ictal, and in **two of four** aura recordings a spreading voltage buildup
+      with a contralateral maximum and rising delta power, travelling at an
+      estimated **3.8 mm/min**. The authors write that this *"reflects"* CSD —
+      they suggest, they do not assert.
+      **The axis does not move, in either direction.** It stays `partial`
+      because a mechanism seen twice, in two individuals, by two methods, both
+      consistent with sixty years of animal work, is neither `established` nor
+      merely `correlates`. And a 2026 review of spreading depolarisation itself
+      notes that *"a nuanced debate surrounds the fundamental mechanism underlying
+      SD initiation"* — **the explanation for aura has an unexplained mechanism
+      underneath it.**
+    src:
+      id: 10.1111/head.70267
+      retrieved: 2026-11-30
+      quote: >
+        Clear features of cortical spreading depolarization (CSD) during migraine
+        aura have recently been demonstrated using intracranial depth electrodes
+        in a patient with MwA and comorbid epilepsy; however, in patients with
+        MwA without comorbid epilepsy, direct detection of CSD in a non-invasive
+        setting is still lacking.
+
+witness:
+  mechanism: >
+    `partial`, and the word is carried over from `migraine` rather than earned
+    separately — which is itself worth saying, because **aura is the one part of
+    migraine with a named physical event behind it.**
+    **THE ACCOUNT.** A slow wave of near-complete breakdown of transmembrane ion
+    gradients crosses the cortex at roughly three millimetres a minute: neurons
+    and glia depolarise, cells swell, blood flow changes, metabolism is
+    challenged. Behind the advancing front, cortex is briefly silenced — which is
+    why the symptom marches, and why what it leaves behind is an absence rather
+    than a flicker. The march of a visual aura across the field *is* the march of
+    a wave across the occipital cortex, and the arithmetic of the two matches.
+    **WHY IT IS NOT `established`.** In humans the wave itself has been caught
+    twice: once invasively, in a patient who had depth electrodes for epilepsy,
+    and once suggestively, in a single patient on scalp EEG. Non-invasive
+    detection in ordinary patients does not yet exist. And the layer below is
+    open — a 2026 review of spreading depolarisation says the debate about what
+    *initiates* it is unsettled, with the current hypotheses converging on
+    failure of ionic homeostasis and sodium-potassium ATPase insufficiency.
+    **WHAT IS MISSING IS THE JOIN.** Why aura occurs in some attacks and not
+    others in the same person, why twenty to thirty per cent of people with
+    migraine get it at all, how the wave produces the headache that usually
+    follows, and — the question this record's `residue` makes urgent — **whether
+    the wave has anything to do with the stroke risk, or whether both are
+    downstream of something vascular nobody has identified.** The stroke paper's
+    own closing line asks for exactly that.
+  intervention: >
+    `suppressive`, on one uncontrolled study, and the register should read that
+    word with the blocker attached.
+    **Preventives.** Erenumab reduced monthly aura days from 8.0 to about 3.1
+    over twenty-four weeks in eighty patients, with the effect partly persisting
+    three months after the last dose. That is the only prospective,
+    diary-confirmed aura-specific evidence for any drug.
+    **Acute treatment.** There is effectively none. Triptans and gepants treat
+    the headache, and the aura is usually over before the headache starts.
+    **Nothing reliably stops an aura in progress** — which is why the third
+    stratum rates `symptomatic` and 0.15, and why the people whose aura lasts
+    days have nothing at all.
+    **THE CEILING IS THAT NO TREATMENT TOUCHES THE OUTCOME THAT MATTERS MOST.**
+    The stroke risk in `residue` is managed, when it is managed, by subtraction:
+    withholding combined hormonal contraception, treating blood pressure,
+    stopping smoking. **No drug has been shown to reduce stroke risk in people
+    with aura by reducing their aura** — the trial that would test whether
+    suppressing the wave suppresses the hazard has not been run, and it is the
+    most interesting unrun trial in this file.
+  prevention: >
+    `none`, for the disease. Nobody can stop a person from developing aura; there
+    is no cause to avoid and no population to screen.
+    **The word nearly fails here, and the reason is instructive.** There *is* a
+    well-established preventive act associated with this diagnosis: not giving
+    combined oral contraceptives to women who have aura. But that prevents the
+    **stroke**, not the aura — it is risk reduction for a different record — and
+    the schema's `prevention` axis asks only about the disease the record names.
+    **So a genuine, guideline-level, decades-old preventive intervention is
+    invisible on this record's axes** and appears only in `toll` and in the
+    holes.
+    Recorded with care: the one 2026 paper reanalysing that association carries a
+    published **Correction**, and neither the paper nor the correction had a
+    readable abstract, so **no number from it is cited anywhere in this file.**
+  contested: >
+    **THE CONTEST IS WHETHER THIS IS ONE DISEASE OR TWO, AND THE PARTIES ARE NOT
+    EVENLY MATCHED IN KIND.**
+    **For one disease — the classifications, and they are the formal authority.**
+    The International Classification of Headache Disorders, maintained by the
+    International Headache Society, treats migraine with aura and migraine
+    without aura as **subtypes of migraine**, not as separate disorders, and
+    every coding system and clinical guideline downstream follows it. The
+    register's own `migraine` record (FND-D-0134) was written that way and lists
+    *migraine with aura* among its alternative names. **This record is not aware
+    of a published position paper arguing the pooled case explicitly**, because
+    the pooled case is the default and defaults do not get argued — which is
+    stated here rather than dressed up as a reviewed controversy.
+    **For two — the people doing the measuring, increasingly, in their study
+    designs.** The 2026 readmission analysis did not pool: it built three
+    cohorts, with aura, without aura and unspecified, and reported that the
+    hazard separates (1.98 against 0.86, with the pooled figure 1.00). The 2026
+    erenumab study enrolled *migraine with aura* as its own population with
+    aura-specific diary endpoints, because its background records that the
+    drug's effect on aura *"is unclear"* — a sentence that only makes sense if
+    aura is a thing that can be treated or missed separately.
+    **And the third party is this register, which has now taken a side.** The
+    split here is justified on the stroke divergence, on a treatment question the
+    parent cannot ask, and on aura without headache not being a headache
+    disorder. **It is a minority position against the formal nosology**, it
+    double-counts patients while it stands (see the holes), and the condition for
+    withdrawing it is written down: if `strata` ever becomes two-dimensional, the
+    four cells of frequency × aura inside `migraine` are a better answer than two
+    records, and this one should go.
+  ongoing: >
+    `moderate`, matching `migraine`, and for mostly the same reasons with one
+    addition.
+    A monthly self-injected antibody, indefinitely, with blood-pressure
+    monitoring. Diary-keeping, which the evidence base depends on and which
+    patients bear. Attack-level avoidance of whatever triggers a given person.
+    **The addition is the vigilance.** A person with aura is asked to hold two
+    incompatible attitudes at once: treat this twenty-minute neurological event
+    as benign and routine, **and** go to an emergency department the time it is
+    different. There is no rule that reliably separates the two — the third
+    stratum exists precisely because prolonged aura and ischaemia look alike —
+    so the cost is a standing judgement call, repeated for life, with a stroke on
+    one side and a wasted admission on the other.
+
+holes:
+  - >
+    **THE REGISTER NOW DOUBLE-COUNTS THESE PATIENTS AND I HAVE NOT FIXED IT.**
+    `migraine` (FND-D-0134) lists *migraine with aura* in its `also:` and claims
+    the full burden. This record claims twenty to thirty per cent of those same
+    people. **Adding a subtype record did not subtract anything from the parent**,
+    so the register's prevalence now over-counts by this record's size.
+    `type-1-diabetes` / `type-2-diabetes` / `neonatal-diabetes` avoid this by
+    partitioning cleanly; `hepatitis-b` / `hepatitis-c` are different viruses.
+    **This is the first subtype split in the register where the parent still
+    covers the child**, and the clean fixes — amend `migraine`'s burden, or add a
+    `subtype_of` relation the schema does not have — are both Jeremy's.
+  - >
+    **WHETHER THIS SHOULD BE A RECORD AT ALL IS THE LIVE QUESTION, HENCE
+    `contested: true`.** Every classification in use treats aura as a subtype of
+    one disease, and most of this file's blockers, access figures and ongoing
+    burden are `migraine`'s with a different cover. **The case for splitting is
+    three things the parent cannot say**: that stroke risk doubles with aura and
+    not without it, that the best migraine drug's effect on aura was unknown
+    until 2026 and is still uncontrolled, and that aura without headache is not a
+    headache disorder.
+    **The alternative is better and the schema cannot do it.** `migraine` should
+    have strata on **two** dimensions — frequency (episodic/chronic, which it
+    has) **crossed with** aura (which it does not) — and `strata` is a flat list.
+    Its own hole 1 already asks for the frequency split and reaches for
+    `glaucoma` as precedent. **Four cells, not two lists.** If the schema grows
+    that, this record should probably be withdrawn.
+  - >
+    **`intervention: suppressive` RESTS ON EIGHTY PATIENTS WITH NO CONTROL
+    GROUP.** Single-centre, single-arm, open-label, and the study's own
+    exploratory analysis found the largest reductions in those who started with
+    the most aura days — regression to the mean has exactly that signature.
+    `symptomatic` is defensible and the axis is the most likely thing in this
+    file to be wrong. **Jeremy's call**, and the same shape as
+    `kleine-levin-syndrome`'s lithium rating one record earlier.
+  - >
+    **THE STROKE NUMBER IS AN ADMINISTRATIVE-CLAIMS ASSOCIATION AND THE RECORD
+    LEANS ITS WHOLE WEIGHT ON IT.** ICD-10 codes, patients already admitted to
+    hospital, ninety days, one country, 2016–2019. It is large, adjusted and
+    internally controlled, and it is not a cohort of outpatients, not randomised,
+    and not a mechanism. The authors note that *"modest associations emerged in
+    sensitivity analyses"* for the groups that showed nothing in the primary
+    analysis — **so the clean separation this record is built on is cleanest in
+    the analysis the authors chose to lead with.** One study. No independent
+    replication of this specific three-way comparison is cited because none was
+    found.
+  - >
+    **`burden.prevalence` INHERITS AN UNCITED NUMBER.** The 20–30% aura fraction
+    is cited; the migraine prevalence it multiplies is carried from
+    `migraine`, whose hole 5 says **every number in that record is `recall` or
+    `reasoning`**. So 0.0225 is a cited fraction of an uncited base. Stated here
+    rather than laundered into a clean-looking figure.
+  - >
+    **EVERY STRATUM FRACTION IS REASONED, AND THE THIRD ONE IS A BAG.**
+    0.70 / 0.20 / 0.10 is judgement from the clinical literature, not
+    measurement. And the third stratum holds two different things — prolonged
+    aura and aura without headache — because each is too small to stand alone and
+    the register has no way to mark a stratum as *heterogeneous on purpose*.
+  - >
+    **THE SCHEMA CANNOT SAY THAT ONE RECORD'S RESIDUE IS ANOTHER RECORD.** The
+    lasting harm here is ischaemic stroke, and `stroke` is FND-D-00xx in this
+    same register with its own axes, toll and blockers. The relation *this disease
+    causes that disease* does not exist — no field, no obstacle, no link — so the
+    strokes are described in prose in `residue` and the two records sit side by
+    side not knowing about each other. Related to, but not the same as, the
+    missing `same_question_as` of gaps.md #258; this one is causal, not
+    epistemic. **Sixth distinct relation the register has wanted.**
+  - >
+    **THE RETRACTION CHECK MISSED A CORRECTION, AND THAT IS A FINDING ABOUT THE
+    METHOD RATHER THAN ABOUT THIS DISEASE.** Europe PMC's
+    `commentCorrectionList` returned **no flags** for
+    `10.1097/aog.0000000000006335`, while `10.1097/aog.0000000000006409` —
+    *"Modernizing the Analysis of Migraine With Aura, Oral Contraceptives, and
+    Risk of Stroke: **Correction**"* — exists as its own indexed article. The
+    correction was found by a title search, not by the check that is supposed to
+    catch it. **Every citation in this register is screened by that field**, so
+    the screen has a known blind spot, and it belongs in Louis's design.
+    Neither paper had a readable abstract, so nothing from either is cited.
+  - >
+    **NO MONDO ID.** 41 of 185 records. Migraine with aura certainly has one, and
+    so does the parent, which is also `unresolved`.
+  - >
+    **NO `window` BLOCK, AND THERE IS AN ARGUMENT FOR ONE.** The third stratum
+    turns on a time-critical decision: prolonged aura mimics ischaemia, and a
+    patient in an emergency department is either thrombolysed or not within
+    hours. That is capability changing with timing, which is what a window is.
+    **It is left out because nobody has characterised the outcomes** — the 2026
+    systematic review on prolonged aura found exactly that — and a window block
+    with no `caught_in_time` value would be a guess dressed as a field.
+
+blockers:
+  - kind: diagnosis
+    obstacles: []
+    blocks: measuring aura at all, and telling it from a stroke while it is happening
+    what: >
+      **THE EVENT IS OVER BEFORE ANYONE WITH AN INSTRUMENT ARRIVES.** Aura is
+      *"unpredictable"* in onset, *"brief"* in duration, variable between and
+      within people, and documented by *"retrospective clinical assessment"* —
+      the field's own words. So the primary data of this disease is recollection,
+      and the diagnostic criterion is a pattern of recollections.
+      **TWO CONSEQUENCES, BOTH EXPENSIVE.** A trial cannot measure aura except
+      through diaries, which is what the erenumab study did and why its evidence
+      is as soft as it is. And in the emergency department the live question —
+      *is this an aura or an infarct* — has no test, which is why the complex and
+      prolonged strata are worked up as strokes every time. That work-up is the
+      right thing to do and it is a cost paid repeatedly by people who are not
+      having strokes.
+      **WHAT WOULD CLOSE IT: CATCHING THE WAVE FROM OUTSIDE THE SKULL.** Direct
+      detection of spreading depolarisation has required an implanted subdural
+      electrode strip for decades, which restricts it to neurosurgical patients.
+      A 2026 **preprint** reports a non-invasive EEG method for detecting
+      spreading depolarisations; a 2026 single-patient high-density EEG study
+      reports a spreading voltage buildup at 3.8 mm/min during aura and says it
+      *"reflects"* CSD. **Both are n small and one is not peer reviewed**, and
+      together they are the first credible route to measuring this disease while
+      it is happening.
+      `scale: null` — the instruments exist and the question is validation, not
+      money.
+    who_could: [academic, health-system, patient-org]
+    scale: null
+    standing: documented
+    src:
+      id: 10.3389/fneur.2026.1967778
+      retrieved: 2026-11-30
+      quote: >
+        Despite advances in understanding its neurobiology, including the role of
+        cortical spreading depolarization, migraine aura remains incompletely
+        characterized. This is most likely because of its unpredictable onset,
+        brief duration, individual and symptom variability, and reliance on
+        retrospective clinical assessment.
+  - kind: evidence-incomplete
+    obstacles: []
+    blocks: knowing whether any drug reduces aura, and whether reducing aura reduces stroke
+    what: >
+      **TWO MISSING TRIALS, AND THE SECOND IS THE IMPORTANT ONE.**
+      **First: a controlled aura trial.** The only aura-specific evidence for any
+      drug is single-arm, single-centre, open-label, eighty patients. The
+      background to that study states that anti-CGRP antibodies' *"impact on aura
+      is unclear"*, and after it the honest position is that it is less unclear.
+      Aura frequency is highly variable within a person and the study's own
+      exploratory analysis found the biggest falls in the highest baselines, so
+      **a placebo arm is not a formality here, it is the whole question.**
+      **Second, and nobody has proposed it: does suppressing aura suppress the
+      stroke risk?** This record's `residue` is a near-doubling of ninety-day
+      ischaemic stroke, absent in migraine without aura. There is now a drug that
+      appears to cut aura days by more than half. **Whether the hazard follows the
+      aura down is unknown, unasked, and the single most consequential open
+      question on this record** — if it does, aura becomes a modifiable stroke
+      risk factor; if it does not, the wave and the stroke are both symptoms of
+      something else and the mechanism story needs rebuilding.
+      `scale` is a reasoned estimate for a randomised aura-endpoint trial plus
+      the much larger outcome trial the second question needs.
+    who_could: [academic, sponsor, government, patient-org]
+    scale: 2.0e8
+    standing: documented
+    src:
+      id: 10.1186/s10194-026-02338-7
+      retrieved: 2026-11-30
+      quote: >
+        Anti-calcitonin gene-related peptide (CGRP) monoclonal antibodies
+        effectively prevent migraine headache, but their impact on aura is
+        unclear.
+  - kind: knowledge
+    obstacles: []
+    blocks: why the wave happens at all, and why only in some people and some attacks
+    what: >
+      **THE EXPLANATION FOR AURA HAS AN UNEXPLAINED MECHANISM UNDERNEATH IT.**
+      Cortical spreading depolarisation accounts for the symptom beautifully —
+      the march, the scotoma left behind, the speed. But a 2026 review of
+      spreading depolarisation itself reports that *"a nuanced debate surrounds
+      the fundamental mechanism underlying SD initiation and the primary
+      conductances involved,"* with current hypotheses converging on failure of
+      ionic homeostasis and sodium-potassium ATPase insufficiency.
+      **So the question recedes rather than closes.** Why does the wave start?
+      Why in twenty to thirty per cent of people with migraine and not the rest?
+      Why in this attack and not the last one? How does it produce the headache
+      that usually follows — and does it produce the stroke risk, or merely
+      accompany it?
+      **Hemiplegic migraine is where this is most likely to be cracked**, because
+      it is the one stratum with named genes — `CACNA1A`, `ATP1A2`, `SCN1A`, all
+      ion-handling — which is the shape of an answer to a question about ionic
+      homeostasis. That it has not been cracked there is the measure of the
+      difficulty.
+      `scale: null` — nobody knows what to buy.
+    who_could: [academic, philanthropy]
+    scale: null
+    standing: documented
+    src:
+      id: 10.1152/advan.00201.2025
+      retrieved: 2026-11-30
+      quote: >
+        Although many paradigms reliably induce SD, a nuanced debate surrounds
+        the fundamental mechanism underlying SD initiation and the primary
+        conductances involved.
+  - kind: tooling
+    obstacles: []
+    blocks: seeing a spreading depolarisation in an ordinary patient
+    what: >
+      **SIXTY YEARS OF A MECHANISM THAT CAN ONLY BE SEEN THROUGH A HOLE IN THE
+      SKULL.** Detection of spreading depolarisation *"still requires invasive
+      subdural electrocorticography using an implanted subdural electrode strip,
+      restricting monitoring to a small subset of neurosurgical patients"* — so
+      the physical event that defines this disease has been directly observed in
+      people who have it essentially once, in a patient who had electrodes
+      implanted for epilepsy.
+      **This is a tooling blocker and not a knowledge one**, which is why it is
+      filed separately: nobody needs a new idea, they need an instrument that
+      reaches the cortex from outside. Two 2026 attempts exist — a non-invasive
+      EEG detection method (**preprint, not peer reviewed**) and a 256-channel
+      scalp recording in a single patient that found a 3.8 mm/min spreading
+      voltage buildup during aura. **Neither is validated and both are the right
+      shape.**
+      What it would unlock: an objective endpoint for trials, an answer to the
+      aura-versus-infarct question in the emergency department, and the first
+      chance to ask whether the wave and the stroke risk are the same story.
+      `scale` is a reasoned estimate for validating a non-invasive detection
+      method against the invasive standard in enough patients to be believed.
+    who_could: [academic, manufacturer, sponsor, health-system]
+    scale: 3.0e7
+    standing: documented
+    src:
+      id: 10.64898/2026.10.28.26365092
+      retrieved: 2026-11-30
+      quote: >
+        However, despite decades of investigation, SD detection still requires
+        invasive subdural electrocorticography (ECoG) using an implanted subdural
+        electrode strip, restricting monitoring to a small subset of
+        neurosurgical patients.
+
+assertion:
+  id: FND-A-0186
+  rated: 2026-11-30
+  by: [claude]

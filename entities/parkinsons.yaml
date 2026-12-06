@@ -415,6 +415,32 @@ holes:
     `alzheimers` with no field connecting them.
   - >
     Every scalar is `recall` or `reasoning`.
+  - >
+    **WHAT THE EXPRESSION OF CONCERN ON EXENATIDE-PD3 IS ABOUT IS NOT KNOWN HERE.**
+    `closed[0].standing: disputed` rests on the notice existing — confirmed
+    through Europe PMC's linked records for `10.1016/s0140-6736(24)02808-3` —
+    and **the notice text itself could not be read**: the Lancet returned HTTP
+    403 and PubMed a cookie gate on 2026-12-01. So the register cannot say
+    whether the concern touches the primary outcome or only conduct at one of the
+    six sites, and those have opposite implications for whether the avenue is
+    actually closed. This is a paywall hole in the sense `Laufbild/PROCESS.md`
+    means it: named, dated, and on the list to read when journal access exists.
+  - >
+    **The numbers in `closed[0]` come from two places and only one is the `src`.**
+    The design and the 194 randomised are quoted from the trial's own abstract.
+    The effect size (0.92; 95% CI -1.56 to 3.39; p=0.47), the phase 2 ~3.5-point
+    difference and the LIXIPARK figures were read in the abstract of a 2026
+    review, `10.3389/fnagi.2026.1969490`; the 9% against 11% serious adverse
+    events came from secondary reporting. **No primary trial paper was read in
+    full for any of them.** Stated so that a reader checking the entry knows
+    which claims are one remove from the source.
+  - >
+    **Five more dead candidates sit in this record's prose and are not in
+    `closed`**: selegiline, coenzyme Q10, creatine, isradipine and inosine, plus
+    alpha-synuclein antibodies missing their primary endpoints. Each needs its own
+    citation and its own retraction check before it gets an entry, and writing
+    them from this file's existing prose would be exactly the guess the register
+    forbids. The gap is deliberate and this is the record of it.
 
 blockers:
   - kind: knowledge
@@ -556,6 +582,89 @@ blockers:
     scale: 4.0e9
     standing: documented
     src: recall
+
+closed:
+  # THE FIRST `closed` ENTRY IN THIS REGISTER. It was written from prose this
+  # record already contained — the exenatide failure is narrated three times, in
+  # `window`, in `witness.intervention` and in the knowledge blocker — and the
+  # conversion changed the claim, which is the argument for the block existing.
+  #
+  # THE PROSE SAYS GLP-1 REPURPOSING WAS "THE FIELD'S BEST HOPE" AND "READ OUT
+  # NEGATIVE". READ QUICKLY, THAT CLOSES THE CLASS. IT DOES NOT.
+  - claim: >
+      That a GLP-1 receptor agonist would slow Parkinson's disease — the first
+      credible disease-modifying bet in the register's `symptomatic` rating, and
+      a repurposing bet, which is why it was cheap enough to be the field's
+      leading hope for roughly eight years.
+      The case was built on neurotrophic effects in cell and animal models, on
+      epidemiology in people taking these drugs for diabetes, and on a
+      single-centre phase 2 (`10.1016/s0140-6736(17)31585-4`) whose motor
+      advantage **persisted through a twelve-week washout** — the pattern that
+      separates disease modification from symptomatic benefit, and the reason
+      this was taken seriously rather than filed with the other negatives.
+    date: 2025
+    ended_by: >
+      **Exenatide-PD3**: extended-release exenatide 2 mg once weekly against
+      visually identical placebo, 194 participants randomised 1:1 at six UK
+      research hospitals, 96 weeks, primary outcome MDS-UPDRS part III off
+      dopaminergic medication, intention-to-treat.
+      **No effect. Adjusted coefficient 0.92, 95% CI -1.56 to 3.39, p=0.47** —
+      a confidence interval straddling zero at the dose, formulation and duration
+      the field had asked for. Serious adverse events 9% on drug against 11% on
+      placebo, so it did not fail on safety; it failed on not working.
+      The size of the miss is the useful part: phase 2 had shown roughly a
+      3.5-point between-group difference, and phase 3 of the same molecule
+      returned 0.92 with the interval crossing zero.
+    scope: candidate
+    # `disputed`, NOT `documented`, AND THIS IS THE FIELD EARNING ITS KEEP ON THE
+    # FIRST ENTRY EVER WRITTEN. The trial that closed this avenue now carries a
+    # Lancet EXPRESSION OF CONCERN (`10.1016/S0140-6736(26)01241-9`, 2026 Jun 27;
+    # 407(10548):2588, by the editors of the Lancet). Per Europe PMC's linked
+    # records the notice exists; its text could not be read — the Lancet returned
+    # 403 and PubMed a cookie gate — so WHAT THE CONCERN IS ABOUT IS A HOLE, and
+    # it is recorded as one below rather than guessed at.
+    #
+    # Secondary reporting states the journal was notified on 2026-05-18 of a
+    # regulatory inspection at King's College Hospital NHS Foundation Trust, one
+    # of the six sites, by the trial's own corresponding author, and has asked
+    # that author's institution to investigate. NOT READ DIRECTLY, so it is not
+    # the `src` and it is not asserted here as fact.
+    #
+    # The direction this cuts is not obvious and must not be assumed: a conduct
+    # problem at one of six sites is not a reason to believe the drug works. But
+    # a register that files an avenue as dead on the authority of a paper under
+    # investigation, without saying so, is doing the thing this schema exists to
+    # stop.
+    standing: disputed
+    left: >
+      **Not nothing, and not the class.**
+      **The class is still open, and this is the correction the prose needed.**
+      Lixisenatide, a different GLP-1 agonist, read out **positive** in early
+      Parkinson's in the phase 2 LIXIPARK trial — a 3.08-point between-group
+      difference on MDS-UPDRS part III, 95% CI 0.86 to 5.30, p=0.007 (Meissner
+      et al., N Engl J Med 2024;390:1176-1185). Oral semaglutide is in phase 2
+      (MOST-ABLE). A 2026 meta-analysis finds the current evidence does not
+      support GLP-1 agonists as disease-modifying in Parkinson's
+      (`10.1007/s10072-026-09084-3`) — which is *not supported*, not *refuted*,
+      and the distinction is the whole reason `scope` is a field.
+      **A cohort and a measurement programme.** The PD3 participants have already
+      produced work that outlives the drug: data-driven subtyping found 26.5%
+      (26/98) to be fast motor progressors invisible to the prespecified
+      analysis, and smartphone-derived features predicted 96-week progression at
+      AUC 0.78 against 0.53 for clinical scores alone
+      (`10.1136/bmjno-2026-001740`). A trial that cannot detect its own fast
+      progressors is underpowered in a way more drug will not fix.
+      **A calibration on the field's surrogate.** Washout-persistent motor
+      benefit in phase 2 did not survive phase 3. That is a fact about the
+      endpoint, not about exenatide, and it prices every neuroprotection trial
+      that comes after it.
+    src:
+      id: 10.1016/s0140-6736(24)02808-3
+      retrieved: 2026-12-01
+      quote: >
+        We did a phase 3, multicentre, double-blind, parallel-group, randomised,
+        placebo-controlled trial at six research hospitals in the UK. 194 were
+        randomly assigned to exenatide (n=97) or placebo (n=97).
 
 assertion:
   id: FND-A-0088

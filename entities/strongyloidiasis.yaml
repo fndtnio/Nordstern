@@ -1,0 +1,606 @@
+slug: strongyloidiasis
+id: FND-D-0167
+name: strongyloidiasis
+also: [Strongyloides stercoralis infection, threadworm infection, strongyloidosis]
+common: threadworm
+mondo: MONDO:0005974
+kind: disease
+residual: false
+contested: false
+
+# THE WORLD'S LARGEST DEWORMING PROGRAMMES RUN THROUGH THESE VILLAGES AND HAND
+# OUT THE WRONG TABLET.
+#
+# Six hundred million people carry a worm that a single dose of ivermectin
+# clears in about nine cases in ten. Mass deworming reaches hundreds of millions
+# of them every year with albendazole or mebendazole, which clears this
+# particular worm poorly, and the lymphatic-filariasis programme across most of
+# Asia uses diethylcarbamazine plus albendazole, which does not treat it at all.
+# Where ivermectin IS used at scale — for onchocerciasis, and for LF in Africa
+# and the Americas — Strongyloides prevalence falls as a side effect that nobody
+# was aiming at and nobody counts.
+#
+# THE FIRST WHO GUIDELINE ON THIS DISEASE WAS PUBLISHED IN 2024. It contains
+# exactly one recommendation, and it is conditional.
+#
+# AND THE DISEASE IS A TIME BOMB WITH A DETONATOR MEDICINE HOLDS. The autoinfective
+# cycle means the infection does not clear and does not end: larvae reinvade the
+# same host, so a person infected at twenty is still infected at eighty. It is
+# usually mild or silent for all of that time. Then somebody prescribes
+# corticosteroids — for COPD, for a brain tumour, for COVID-19 — and the worm
+# multiplies without a brake, pierces the bowel, disseminates, drags gut bacteria
+# into the blood, and kills more than sixty percent of the people it does this to.
+#
+# So the window in this record does not close on a disease stage. IT CLOSES ON A
+# PRESCRIPTION, and the prescription is written by a doctor who did not know.
+
+burden:
+  prevalence:
+    value: 6.139e8
+    units: >
+      people infected (modelled global prevalence, 2017) — the second-largest
+      prevalence in this register after soil-transmitted helminthiasis, with an
+      interval wide enough to be its own finding: 313.1 to 910.1 million
+    src:
+      id: 10.3390/pathogens9060468
+      retrieved: 2026-11-16
+      quote: >
+        We estimate the global prevalence of strongyloidiasis in 2017 to be 8.1%
+        (95% CI: 4.2-12.4%), corresponding to 613.9 (95% CI: 313.1-910.1)
+        million people infected. The South-East Asia, African, and Western
+        Pacific Regions accounted for 76.1% of the global infections.
+  note: >
+    THERE IS NO `deaths` FIELD IN THIS RECORD AND THE OMISSION IS DELIBERATE.
+    Strongyloidiasis has no cause of its own in the Global Burden of Disease
+    study, so the deaths from hyperinfection are counted — where they are counted
+    at all — as the sepsis, pneumonia or meningitis caused by the gut organisms
+    the larvae carried through the bowel wall with them. `msmds` and `noma` record
+    an unobtainable figure as a flagged placeholder with `src: unknown`; that
+    option was rejected here because any number would have to be built by
+    multiplying a prevalence nobody is sure of by a hyperinfection rate nobody has
+    measured by a case fatality from autopsy-era case series, and the result would
+    read as data. The consequence is that `knowledge_gap` and `delivery_gap`
+    return nothing for a disease that plainly kills people, which is the correct
+    behaviour of the guard and an uncomfortable output. See `holes`.
+        THE PREVALENCE INTERVAL IS THE RECORD IN MINIATURE. A three-fold range on the
+    number of people infected — 313 million to 910 million — is not statistical
+    modesty, it is the diagnostic blocker showing through the burden field. The
+    standard stool methods miss most infections, so every input to that model is
+    an undercount by an unknown factor, and the correction for test sensitivity
+    is itself an estimate.
+    NOT THE SAME ENTITY AS `soil-transmitted-helminths` (FND-D-0029), and the
+    distinction is not pedantic. Strongyloides shares the transmission route with
+    Ascaris, Trichuris and the hookworms, and shares neither the life cycle nor
+    the drug: it is the only one of the five that reproduces inside the host, and
+    the only one the benzimidazole tablet does not reliably clear. The four are
+    one record because one tablet treats all of them. This is a separate record
+    for exactly the same reason, read backwards.
+
+axes:
+  mechanism: established
+  intervention: curative
+  prevention: risk-reduction
+  ongoing: low
+  efficacy:
+    value: 0.85
+    units: >
+      fraction-of-patients (clearance of infection at TWELVE MONTHS after a single
+      200 ug/kg dose of ivermectin) — read the horizon, it is doing the work. The
+      same drug reads 95.7% when cure is assessed at 14-21 days. For a parasite
+      whose defining trick is reinvading the host it already occupies, a
+      three-week cure is a measurement of the drug and a twelve-month cure is a
+      measurement of the disease
+    src:
+      id: 10.1016/S1473-3099(19)30289-0
+      retrieved: 2026-11-16
+      quote: >
+        At 12 months in the modified full-analysis set, 86% (95% CI 79 to 91; 102
+        of 118 participants) had responded to treatment in the single-dose group
+        compared with 85% (77 to 90; 96 of 113 participants) in the four-dose
+        group (risk difference 1.48%, 95% CI -7.55 to 10.52; p=0.75)
+  access:
+    value: 0.10
+    units: >
+      fraction-of-patients (receiving ivermectin, by any route, in a given year) —
+      a reasoned figure and the record's softest number. There was no dedicated
+      programme anywhere until the 2024 WHO guideline and there is still no
+      funded one at scale. What coverage exists is incidental: ivermectin handed
+      out for onchocerciasis and for lymphatic filariasis in Africa and the
+      Americas, which overlaps a real share of the African burden and almost none
+      of the South-East Asian burden, where DEC plus albendazole is the LF regimen
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: none
+  predictive: none
+  witness: >
+    DIAGNOSTIC is `objective` and the rating is nearly a lie told by an enum. The
+    tests are objective — larvae under a microscope, antibody in serum, DNA by
+    PCR — and the standard one does not work. Larval output in chronic infection
+    is low and intermittent, so a single stool examination misses most infections,
+    and the Baermann and agar-plate methods that do better are labour-intensive,
+    need fresh stool, and exist in research settings rather than in district
+    laboratories.
+    Serology is the sensitive test and carries three defects of its own: it cannot
+    separate current infection from one cleared years ago, it falls off in exactly
+    the immunocompromised patients who most need finding — the Argentina field
+    study reads 89.1% for a commercial ELISA on dried blood spots against 98.6%
+    for a chemiluminescent assay on a curated reference panel, and the gap between
+    those two numbers is the gap between a study and a clinic — and in a non-endemic
+    country it is a send-away test that takes days.
+    AND THE WHO THRESHOLD IS DEFINED IN TERMS OF THE TEST THAT MISSES THE CASES.
+    The 2024 guideline triggers mass drug administration at 5% prevalence
+    "measured either with Baermann or agar plate culture from stool specimens" —
+    stool methods, deliberately, because they measure live infection. The
+    consequence is that a district whose true prevalence is comfortably above the
+    threshold can measure below it, and the programme that would have been started
+    is not. This is the diagnostic blocker reaching all the way into policy.
+    PROGNOSTIC is `none`, and it is the most consequential `none` in this record.
+    Nothing distinguishes the carrier who will be mildly itchy for fifty years
+    from the carrier who will die of hyperinfection in nine days. The only known
+    predictor is not a property of the patient or the parasite at all — it is
+    whether somebody is about to prescribe immunosuppression — and that is
+    information the prescriber has and the laboratory does not.
+    PREDICTIVE is `none`, in the specific sense that there is no test of cure
+    inside a useful interval. Antibody titres take six to twelve months to fall,
+    so after treating a patient you cannot tell for most of a year whether the
+    worm is gone — which is precisely the year in which they may be started on
+    steroids. `predictive: n/a` was considered and rejected: there is a real
+    question here and nothing answers it.
+
+toll:
+  severity: none
+  permanent: false
+  what: >
+    A single oral tablet, generally well tolerated, with transient abdominal pain
+    and headache at the rate the moxidectin comparison trial reports for both arms
+    — about 9% and 8% respectively, mild and self-limiting. Nothing permanent.
+    This record is the cleanest `terms: clean` in the parasitic group and the
+    rating should be read as the indictment it is: six hundred million people
+    carry something that one safe cheap tablet ends.
+    ONE EXCEPTION IS NOT RATED HERE AND IS RECORDED AS A BLOCKER INSTEAD. In Loa
+    loa co-endemic districts of central Africa, ivermectin given to someone with
+    a heavy Loa microfilarial load can cause encephalopathy and death. That is a
+    catastrophic toll and it belongs to a co-infection with a parasite this
+    register has no row for — the same structural gap onchocerciasis names at
+    gaps.md #59. Rating this record's toll `catastrophic` to carry it would
+    derive `terms: harsh` for a single safe tablet and mislead every reader of
+    the index.
+  incidence:
+    value: 0.0
+    units: fraction-of-treated (permanent harm)
+    src: reasoning
+
+residue:
+  severity: minor
+  permanent: true
+  what: >
+    For the chronic carrier treated before anything goes wrong — which is nearly
+    everybody who is treated — the honest answer is that there is no residue, and
+    this block exists for the minority at the other end.
+    Survivors of hyperinfection and dissemination do not generally walk away
+    whole: larvae reach the meninges, the lungs and the skin, the accompanying
+    Gram-negative sepsis does its own damage, and neurological deficit and lung
+    injury can persist in those who live. Chronic infection in childhood is
+    associated with malnourishment, and whether clearing the worms fully reverses
+    it is the same unsettled question that `soil-transmitted-helminths` is built
+    around.
+    `minor` with a low incidence records the well-supported part and does not
+    smuggle the disputed part into a field that looks like an observation — the
+    reasoning is borrowed wholesale from FND-D-0029 and is cited rather than
+    re-argued.
+  incidence:
+    value: 0.02
+    units: >
+      fraction-of-cured (persistent deficit) — dominated by the small number who
+      survive hyperinfection; a reasoned figure with no study behind it
+    src: reasoning
+
+window:
+  what: >
+    THE WINDOW IN THIS RECORD DOES NOT CLOSE ON A DISEASE STAGE. IT CLOSES ON A
+    PRESCRIPTION.
+    Before immunosuppression: one dose of ivermectin, 86% cleared at a year, no
+    permanent cost, a few cents to a few dollars. After corticosteroids start, in
+    the fraction who go on to hyperinfect: a case fatality above sixty percent, in
+    an intensive care unit, with a drug that may not be absorbed because the bowel
+    has stopped working.
+    Same disease, same drug, same patient, a week apart. There are few starker
+    demonstrations in this register that capability is a function of timing, and
+    almost none where the closing event is an act of medicine rather than an act
+    of the disease.
+    AND THE CLOSE IS AVOIDABLE BY A TEST NOBODY ORDERS. Screening before planned
+    immunosuppression is the whole intervention — serology, in a patient who has
+    lived in or travelled to an endemic area, before the steroids, the transplant
+    or the chemotherapy. It is recommended in many places and done in few, and
+    the COVID-19 dexamethasone era ran the experiment at global scale.
+  closes_on: >
+    initiation of corticosteroids or other immunosuppression; HTLV-1 co-infection;
+    transplantation; haematological malignancy
+  caught_in_time:
+    value: 0.15
+    units: >
+      fraction-of-patients (infection identified before immunosuppression is
+      started) — reasoned, and deliberately pessimistic. Most carriers do not
+      know, most prescribers do not ask, and most of the world's steroid
+      prescriptions are written without a travel history
+    src: reasoning
+
+strata:
+  - name: chronic infection
+    fraction:
+      value: 0.995
+      units: fraction-of-infections
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.86
+      units: fraction-of-stratum (cleared at 12 months, single-dose ivermectin)
+      src: reasoning
+    toll: none
+    what: >
+      Nearly all of it. Asymptomatic or mildly so — intermittent abdominal pain,
+      diarrhoea, an itchy migrating rash called larva currens that is pathognomonic
+      and almost never recognised — persisting for decades because the worm
+      reinfects its own host. Australian and American veterans have been diagnosed
+      forty and fifty years after leaving the tropics. One tablet ends it.
+  - name: hyperinfection and disseminated disease
+    fraction:
+      value: 0.005
+      units: >
+        fraction-of-infections — a placeholder standing for "rare", not a measured
+        rate. Nobody knows the denominator, because nobody knows how many people
+        are infected, and nobody knows the numerator, because the deaths are
+        attributed to the bacteria that came through the bowel wall
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.35
+      units: >
+        fraction-of-stratum (survival) — the inverse of a case-fatality rate above
+        60%, and the capability band does not change, which is the point: the
+        intervention is still the same curative drug
+      src: reasoning
+    toll: none
+    what: >
+      Immunosuppression removes the brake on the autoinfective cycle. Larvae
+      multiply, penetrate the bowel wall in huge numbers, carry enteric bacteria
+      into the bloodstream, and seed the lungs, the liver and the meninges. More
+      than sixty percent of these patients die, and eosinophilia — the one cheap
+      clue — is typically ABSENT, because the steroids that caused the crisis also
+      suppressed the eosinophils.
+      THE STRATA DO NOT SPAN CAPABILITY AND THE RECORD CARRIES NO ⧉ FLAG, which is
+      correct and worth saying out loud: both strata are `curative`. What changes
+      between them is not what medicine can do, it is whether it arrives in time —
+      and that is what `window` is for. A register that moved this into the
+      capability column would be reporting lateness as ignorance.
+
+# NO `survival` BLOCK, deliberately. Mortality is not the question for the modal
+# patient — it is the question for one patient in a couple of hundred, and that
+# patient is in the second stratum with the number attached. A record-level
+# survival block here would have to pick a horizon that is either meaningless for
+# the 99.5% or invisible for the 0.5%. The >60% case fatality is the most
+# quotable number in this file and it belongs where it is true.
+
+witness:
+  mechanism: >
+    `established`, AND THIS IS THE RECORD'S CLOSEST RATING CALL — see `holes`.
+    What is established is unusually complete for a helminth. The life cycle is
+    fully described, including the feature that makes the disease what it is:
+    rhabditiform larvae can moult to the infective filariform stage inside the
+    host's own gut and reinvade through the bowel wall or the perianal skin,
+    without ever leaving the body. That is autoinfection, it is demonstrated, and
+    it explains lifelong persistence without any further assumption. The free-living
+    generation in soil — unique among human helminths — is likewise worked out.
+    The chain to the fatal outcome is also established and is not merely
+    associative. Th2 immunity restrains the autoinfective cycle; corticosteroids
+    suppress it; larval numbers rise without limit; the bowel wall is breached at
+    many points; enteric Gram-negative organisms enter the blood with the larvae,
+    which is why these patients present with polymicrobial sepsis and meningitis
+    rather than with a worm. The HTLV-1 association runs through the same
+    mechanism from the other side, by shifting the host response away from Th2.
+    THE NAMED HOLE, and the reason `partial` was argued for: the chain from
+    ordinary chronic low-burden infection to the growth failure, malnutrition and
+    chronic-disease associations attributed to it at population scale is NOT
+    established, and is the identical hole that makes `soil-transmitted-helminths`
+    read `partial`. The judgement made here is that a disease should be rated on
+    the chain that drives what medicine does about it, and what medicine does
+    about this one is driven entirely by the hyperinfection chain, which is solid.
+    A reader who thinks the register should instead rate the chain covering 99.5%
+    of cases has a good argument and this record will move.
+  intervention: >
+    `curative`, with the least ambiguity of any record in the parasitic group. A
+    single 200 ug/kg oral dose of ivermectin; Strong Treat 1 to 4 randomised 309
+    patients to one dose or four and found 86% versus 85% clearance at twelve
+    months, terminating early for futility, with more adverse events in the arm
+    that took more drug. The finite intervention ends the disease and the correct
+    amount of it is the smallest amount.
+    Moxidectin is non-inferior — 93.6% against ivermectin's 95.7% at 14-21 days in
+    726 adults in Laos and Cambodia — at a fixed dose and a lower cost, which
+    matters for mass administration, where weight-banding ivermectin is a real
+    logistical tax.
+    THE BENZIMIDAZOLES DO NOT DO THIS JOB, and the Gabon trial is the cleanest
+    recent demonstration: three days of albendazole reached a corrected cure rate
+    of 100% by microscopy and 68% by PCR in the same patients. The microscopy
+    figure is what a deworming programme would report. The PCR figure is what
+    happened. That single pair of numbers contains both of this record's blockers.
+  prevention: >
+    `risk-reduction`, and the same two-ministry problem as schistosomiasis and
+    soil-transmitted helminthiasis: the larvae penetrate bare skin from
+    faecally-contaminated soil, so latrines, safe water and footwear end the
+    disease permanently and sit in an infrastructure budget rather than a health
+    one.
+    What this record adds to that familiar entry is that a SECOND kind of
+    prevention exists here and has no home on this axis. Screening a patient
+    before immunosuppression prevents hyperinfection outright, in the person, by
+    an act of medicine — closer in shape to PKU's newborn screen than to a
+    sanitation programme. The axis offers `eradicated`, `prophylaxis`,
+    `risk-reduction` and `none`, and none of them describes "test first, then
+    treat, then give the steroids safely". It is recorded in `window` and as a
+    diagnosis blocker because there is nowhere else to put it.
+  ongoing: >
+    `low`. One dose. For an individual who leaves the endemic area, nothing at all
+    thereafter; for one who stays, reinfection is possible and periodic
+    retreatment is the realistic pattern, which is the same reasoning that put
+    `soil-transmitted-helminths` at `low` rather than `none`.
+
+holes:
+  - WHETHER `mechanism` SHOULD READ `established` OR `partial` — the record's
+    central rating call and Jeremy's to make. The hyperinfection chain is solid;
+    the chain from ordinary chronic infection to the morbidity attributed to it is
+    the same unresolved question that holds FND-D-0029 at `partial`. Rating this
+    one `established` and that one `partial` is defensible and is not obviously
+    right.
+  - `access: 0.10` is `src: reasoning` and is the softest load-bearing number in
+    the file. What would settle it is the fraction of the 613.9 million living in
+    districts receiving ivermectin-containing mass drug administration in a given
+    year, which is published in pieces by programme and country and has not been
+    assembled here.
+  - How many people die of this. There is no GBD cause, the deaths are coded to
+    the sepsis that followed, and until that changes every statement about this
+    disease's mortality is a case-series extrapolation.
+  - The denominator and the numerator for hyperinfection both. `strata[1].fraction`
+    is a placeholder and is marked as one.
+  - Whether the >60% case fatality is still true under modern intensive care and
+    early ivermectin, or whether it is a figure carried forward from series
+    assembled when the diagnosis was made at autopsy.
+  - Zoonotic transmission. Dogs carry S. stercoralis and whether they maintain
+    human infection is unsettled, which matters because a zoonotic reservoir would
+    make elimination by mass drug administration impossible and nobody has
+    designed the programme around that possibility.
+  - THE REGISTER CANNOT SAY "NOBODY HAS THIS NUMBER" BY OMISSION, and this record
+    omits `deaths`. A missing `deaths` field means "mortality is not the question"
+    on presbyopia and "mortality is the question and is uncounted" here, and
+    nothing distinguishes them. The alternative — a flagged placeholder, as
+    `msmds` and `noma` use — fails the opposite way by looking like data. The
+    schema wants a third thing: a field that is present, carries no value, and
+    says why.
+  - THE WINDOW/TOLL DERIVATION CANNOT SEE THIS RECORD. `check.py` flags records
+    where the toll is the price of having missed the window, because earlier
+    diagnosis then converts a mutilating cure into a clean one — the cheapest wins
+    in the register. Here the price of missing the window is a case fatality above
+    sixty percent, the toll is `none`, and the flag stays silent on the record
+    whose entire argument is that a serology test before steroids is the cheapest
+    win available. The derivation reads toll and should read toll OR survival.
+  - Written from a 2026-11-16 literature pass plus model recall. The five
+    citations are verified; the Loa loa interaction, the autoinfection mechanism,
+    the HTLV-1 association and the sanitation argument are recall.
+
+moved:
+  - date: 2019
+    axis: efficacy
+    from: 0.85
+    to: 0.85
+    why: >
+      **A NULL MOVE, AND THE TRIAL STOPPED EARLY TO REPORT IT.** Strong Treat 1 to
+      4 asked whether four doses of ivermectin beat one and found 85% against 86%
+      at twelve months, terminating for futility with more adverse events in the
+      heavier arm. Recorded because the register should be able to show that a
+      well-run trial changed clinical practice — a single dose is now preferred —
+      without moving any axis. What moved was certainty and the dose, and this
+      schema has a field for neither.
+    src:
+      id: 10.1016/S1473-3099(19)30289-0
+      retrieved: 2026-11-16
+      quote: >
+        Multiple doses of ivermectin did not show higher efficacy and was
+        tolerated less than a single dose. A single dose should therefore be
+        preferred for the treatment of non-disseminated strongyloidiasis.
+  - date: 2024
+    axis: efficacy
+    from: 0.85
+    to: 0.85
+    why: >
+      **A SECOND NULL MOVE: A NEW DRUG THAT IS NOT AN IMPROVEMENT, AND IS STILL
+      PROGRESS.** Moxidectin was non-inferior to ivermectin in 726 adults in Laos
+      and Cambodia. Efficacy does not move; what moves is that the drug is a
+      fixed dose rather than weight-banded and costs less, which is an argument
+      about mass administration, not about patients. The register has no axis for
+      *easier to give to a village*, and for a disease whose entire problem is
+      delivery that is a gap worth naming.
+    src:
+      id: 10.1016/S1473-3099(23)00507-8
+      retrieved: 2026-11-16
+      quote: >
+        Moxidectin was non-inferior to ivermectin in terms of efficacy in the
+        treatment of strongyloidiasis. Additionally, both drugs had a similar
+        safety profile. The fixed dose and lower cost of moxidectin compared with
+        ivermectin make it a valuable alternative for people with strongyloidiasis.
+  - date: 2024
+    axis: access
+    from: 0.10
+    to: 0.10
+    why: >
+      **THE THIRD NULL MOVE, AND THE ONE THAT SHOULD BE UNCOMFORTABLE.** WHO
+      published its first guideline on public health control of strongyloidiasis,
+      for a disease infecting six hundred million people, in 2024. It contains one
+      recommendation and the recommendation is conditional. `access` does not move
+      because a conditional recommendation is not a programme, is not a budget,
+      and is not a tablet in anybody's hand — and the register should hold that
+      line, because an axis that moves on the publication of a document is
+      measuring documents.
+      What it does establish is a threshold, a drug and a dose, which is what an
+      endemic country's health ministry needs in order to ask for money. The next
+      move on this axis, if it comes, will be a funded programme.
+    src:
+      id: 10.1016/S1473-3099(24)00595-4
+      retrieved: 2026-11-16
+      quote: >
+        In 2024, WHO published its first guideline on public health control of
+        strongyloidiasis with a single recommendation: in endemic settings with a
+        Strongyloides stercoralis infection prevalence of 5% or higher (measured
+        either with Baermann or agar plate culture from stool specimens), WHO
+        conditionally recommends mass drug administration with single-dose
+        ivermectin (200 ug/kg; oral therapy) in all age groups from 5 years and
+        older to reduce strongyloidiasis.
+
+blockers:
+  - kind: diagnosis
+    blocks: ivermectin (curative), and the screen that would prevent every death
+    obstacles: []
+    what: >
+      THE BINDING CONSTRAINT, AND IT BINDS AT THREE LEVELS AT ONCE, WHICH IS WHY
+      IT IS FIRST.
+      At the bedside: the fatal form is prevented by a serology test before
+      immunosuppression, in anyone who has lived in or visited an endemic area.
+      The test exists, it is cheap, and it is ordered rarely, because the
+      prescriber writing dexamethasone for a COPD exacerbation is not thinking
+      about a worm acquired in Guinea-Bissau forty years ago. Every hyperinfection
+      death in a hospital is a test that was not sent.
+      In the clinic: the standard stool examination misses most chronic
+      infections, so patients who ARE investigated are reassured falsely.
+      Serology is sensitive and loses sensitivity in exactly the immunocompromised
+      patients it most needs to find — the one group where a negative result is
+      least trustworthy is the group in whom a false negative kills.
+      In the programme: WHO's 5% threshold for mass drug administration is defined
+      on stool methods, so a district can measure below a threshold it is truly
+      above and receive nothing. The diagnostic failure propagates all the way up
+      into whether a programme happens.
+      Priced as development and deployment of a field-usable antigen or molecular
+      test plus the surveillance to use it, not as a test for every patient.
+    who_could: [health-system, academic, nonprofit, software]
+    scale: 1.0e8
+    standing: documented
+    src:
+      id: 10.1128/cmr.00033-23
+      retrieved: 2026-11-16
+      quote: >
+        Low larval output can limit the sensitivity of detection in stool, with
+        serology being effective but less sensitive in immunocompromise.
+
+  - kind: logistics
+    blocks: ivermectin (curative), at population scale
+    what: >
+      THE WRONG TABLET IN THE RIGHT VILLAGE, AND IT IS THE CLEAREST ORPHANED
+      CAPABILITY IN THE PARASITIC GROUP.
+      Mass deworming is one of the largest medical operations on Earth: hundreds
+      of millions of doses a year of albendazole or mebendazole, handed out in
+      schools, in districts where Strongyloides is endemic. Benzimidazoles do not
+      reliably clear Strongyloides — a Gabon trial of three days of albendazole
+      reports a corrected cure rate of 100% by microscopy and 68% by PCR in the
+      same patients, and the drug is not recommended first-line. The lymphatic
+      filariasis programme across most of Asia, which is where most of the burden
+      is, uses diethylcarbamazine plus albendazole and does not touch it either.
+      Where ivermectin IS distributed at scale — onchocerciasis across Africa, and
+      LF in Africa and the Americas — Strongyloides prevalence falls as an
+      unmeasured side effect, which is the proof that the operation works when the
+      right drug is in it.
+      So the blocker is not money, not a drug, not a trial and not a regulator. It
+      is that the distribution machinery already reaches these people and is
+      carrying something else, and switching or adding a drug means re-opening
+      programme design, co-administration safety, donation agreements and the Loa
+      loa problem below.
+    who_could: [health-system, nonprofit, government, manufacturer]
+    scale: 5.0e8
+    standing: documented
+    src:
+      id: 10.1007/s00436-025-08610-0
+      retrieved: 2026-11-16
+      quote: >
+        The microscopy- and PCR-based corrected CRs were 100% and 68% (95%CI:
+        53-81), respectively.
+
+  - kind: policy
+    blocks: any funded programme at all
+    what: >
+      No WHO guideline existed for this disease until 2024, and no large-scale
+      public health programme has ever been directed at it. For six hundred
+      million infections. The guideline that now exists carries one conditional
+      recommendation, which is the correct output of a weak evidence base and is
+      not a programme.
+      Recorded as `policy` rather than `cost` because the money is not the
+      obstacle — ivermectin is off-patent, donated at scale for two other
+      diseases, and the distribution channel already exists. What is missing is
+      the step by which a worm burden becomes a line in a national plan, and for
+      the past several decades the absence of a WHO recommendation was the reason
+      ministries were given for why it could not be. That reason has now been
+      removed and the programmes have not yet appeared, which makes the next few
+      years a genuine test of whether the refrain was the real constraint.
+      Note that this is the `standing` field doing the job it was built for: the
+      claim "the guidance is what was missing" has just become checkable.
+    who_could: [government, health-system, nonprofit, philanthropy]
+    scale: 1.0e9
+    standing: documented
+    src:
+      id: 10.1016/S1473-3099(24)00595-4
+      retrieved: 2026-11-16
+      quote: >
+        Despite the large global burden of strongyloidiasis, there have been no
+        large-scale public health programmes or WHO guidelines directed towards
+        its control and elimination.
+
+  - kind: regulatory
+    blocks: ivermectin in the patients most likely to die
+    what: >
+      THE DRUG IS ORAL AND THE DYING PATIENT'S BOWEL HAS STOPPED WORKING. In
+      hyperinfection the gut is oedematous, often obstructed, and absorption is
+      unreliable — in the one situation where the dose matters most, the only
+      licensed route is the one that may not deliver it. Subcutaneous ivermectin
+      is routine in veterinary medicine and is used in humans on a named-patient
+      or compassionate basis, unlicensed, case report by case report.
+      This is a small, well-defined regulatory gap with no commercial sponsor: the
+      population is tiny, desperately ill, and scattered across countries, which is
+      the shape that never produces a licensing application. It is also exactly the
+      shape a nonprofit or a regulator-led pathway could close, and the evidence
+      base to close it is being generated anyway, one case report at a time,
+      without anyone collecting it.
+    who_could: [regulator, nonprofit, manufacturer, academic]
+    scale: 2.0e7
+    standing: documented
+    src:
+      id: 10.4269/ajtmh.25-0146
+      retrieved: 2026-11-16
+      quote: >
+        Subcutaneous administration of ivermectin is widespread in veterinary
+        medicine, but it is not licensed for use in humans.
+
+  - kind: knowledge
+    blocks: ivermectin mass administration in central Africa
+    obstacles: [protective-immunity]
+    what: >
+      The Loa loa problem, inherited whole from onchocerciasis and recorded here
+      because it blocks a different disease's programme. In districts where Loa
+      loa is co-endemic, ivermectin given to someone carrying a heavy Loa
+      microfilarial load can cause encephalopathy, coma and death — so the one
+      drug that clears Strongyloides cannot be distributed at scale across a
+      substantial part of central Africa without a way to find those people first.
+      The register still has no row for Loa loa, so this record, like
+      onchocerciasis before it, can state the constraint and cannot point at the
+      entity causing it. See gaps.md #59.
+      A second knowledge item sits under the same heading and is separable: there
+      is no test of cure inside a useful interval, because antibody titres take
+      six to twelve months to fall. Treating a patient before immunosuppression and
+      not knowing for a year whether it worked is a research question with no
+      sponsor and a clear shape — an antigen or DNA assay that goes negative when
+      the worm does.
+      `scale: null` — neither has a priced path.
+    who_could: [academic, nonprofit, sponsor]
+    scale: null
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0168
+  rated: 2026-11-16
+  by: [claude, jeremy]

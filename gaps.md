@@ -15637,7 +15637,7 @@ somewhere to arrive.
 
 ---
 
-## 252. A target validated by human genetics, hit hard, with no benefit — twice in ten weeks · **open; nothing changed, two proposals and one rating question**
+## 252. A target validated by human genetics, hit hard, with no benefit — twice in ten weeks · **open; nothing changed, two proposals and one rating question** — AMENDED 2026-11-13: the genetics did not only validate the target, it SPECIFIED THE DOSE, and the specification was met
 *Forced by:* `Lp(a)HORIZON` and `CARDIO-TTRansform`, two phase 3 trials reported
 August and November 2026, read after Harry Ostrer's *When genetics gets the
 target right and the drug still fails* (harryo.substack.com, Nov 2026). Neither
@@ -15769,6 +15769,106 @@ No axis, no scalar, no field, no record, no obstacle. Nothing in `SCHEMA.md`,
 18 obstacles · 0 errors.** Two records queued and not written:
 `attr-cardiomyopathy` and `lipoprotein-a-elevation`, the second of which is a
 risk factor and would land on #219's "rateable only by naming the population".
+
+### AMENDMENT 2026-11-13 — the prediction had a number on it, and the number is checkable
+
+*Forced by:* a second reading of Lp(a)HORIZON (drglorioso.substack.com), which cites the
+Mendelian randomisation the trial was sized against. **This upgrades the finding from
+*a validated target did not work* to something much harder for the method to absorb.**
+
+**Burgess et al., *JAMA Cardiology* 2018** (10.1001/jamacardio.2018.1470), individual
+participant data from 5 studies, 20,793 CHD cases, validated against 48 more:
+
+> A 10-mg/dL lower genetically predicted Lp(a) concentration was associated with a
+> **5.8% lower CHD risk** (OR 0.942; 95% CI 0.933-0.951; **P = 3 × 10⁻³⁷**). [...] Thus,
+> a **101.5-mg/dL change (95% CI, 71.0-137.0)** in Lp(a) concentration had the same
+> association with CHD risk as a 38.67-mg/dL change in LDL-C level.
+
+**Read the paper's own opening sentence next to that, because it is the point:**
+
+> Human genetic studies have indicated that plasma lipoprotein(a) is causally associated
+> with the risk of coronary heart disease, but **randomized trials of several therapies
+> that reduce Lp(a) levels by 25% to 35% have not provided any evidence that lowering
+> Lp(a) level reduces CHD risk.**
+
+**So the paper exists BECAUSE lowering had already failed, and its answer was that the
+lowering was too small.** It then computed how big it would have to be. That is not a
+vague causal claim — it is a dose specification, published, with a confidence interval,
+at P = 3 × 10⁻³⁷.
+
+### What Lp(a)HORIZON did with it
+
+Pelacarsen lowered median Lp(a) from 236 to 64 nmol/L — on the order of **80 mg/dL**,
+against a specified requirement of 101.5 (CI 71-137). **The trial delivered a drop inside
+the predicted interval and got HR 1.02 (0.90-1.15)**, with the ≥90 mg/dL subgroup at
+exactly 1.00.
+
+**And the rescue closes from inside the trial.** The pre-specified escape — *lower it
+further* — was tested post hoc and points the wrong way: larger-than-median reductions
+gave **HR ~1.09** (0.92-1.29), and reaching below 69.5 nmol/L gave **HR ~1.10**
+(0.93-1.29). Neither is significant and neither is in the direction the genetics
+requires. There is no dose-response inside the range that was reached.
+
+### Why this is a different and worse finding than the one above
+
+The entry above says a validated target was hit hard with no benefit. Three things make
+this version harder to set aside:
+
+1. **The prediction was quantitative and prospective.** It was not *Lp(a) matters*; it
+   was *you need ~100 mg/dL and here is the interval*. The trial met the specification.
+2. **The failure mode was anticipated and specified away.** 25-35% lowering had already
+   failed; the method's answer was *not enough*; 78% also failed. **A rescue that is
+   named in advance and then fails is worth more than ten that are invented
+   afterwards.**
+3. **The confidence intervals do not overlap in the way the method needs.** MR put CHD
+   risk reduction at 5.8% per 10 mg/dL with a vanishingly small *P*. The trial's
+   interval excludes benefit above 10% for the whole composite.
+
+### The fair counter-reading, which this register should carry and not bury
+
+The blog's own thesis is **timing and trial design, not causality**: genetic variants act
+from conception, the drug acted for 4.7 years in people who already had established
+disease and a median LDL of 64.6 mg/dL on high-intensity statins. On that reading Lp(a)
+builds plaque early, and removing it late removes nothing that has not already happened.
+
+**That reading is defensible and it is not a rescue of the method.** It says the MR
+estimate was a *lifetime* quantity being used to size a *five-year* intervention, and
+that nothing in the MR warranted that translation. Which is the same finding wearing
+different clothes: **the number was right about aetiology and wrong about treatment, and
+nothing in the method distinguishes those two uses of it.**
+
+What the trial does NOT refute, and the register should say so plainly: that people born
+with high Lp(a) get more heart disease. That stands.
+
+### What follows for this register, concretely
+
+**1. A standing caution on `mechanism`, for any future record resting on MR.**
+`SCHEMA.md` defines `established` as *a causal chain from cause to phenotype that would
+survive a refutation attempt*. Mendelian randomisation is now the main instrument for
+asserting such a chain from genetics, and here it survived every observational
+refutation and did not survive an RCT. **A mechanism whose warrant is MR is `partial`
+until something intervenes on it** — which is what the register already does to
+`huntington` for different reasons, and the rule should be written down rather than
+re-derived per record.
+
+**2. `lipoprotein-a-elevation` should carry `harm_without_benefit`, and that is now its
+strongest argument for being written.** The derived flag fires when capability is
+`unsolved` and `terms` is not `clean`. Pelacarsen: flu-like reactions **31.9% vs 5.8%**,
+injection-site reactions **25.6% vs 2.9%**, **anaphylaxis in 19 against none**, and
+**about 35% discontinued against 18%**. A drug with no benefit and that adverse-event
+profile is not neutral. `records-queue.md` already lists this record and says the
+HR 1.02 result *"has no home"*; this gives it a second reason and a derived flag to land
+on.
+
+**3. The `efficacy` *on top of what* proposal above gains its sharpest instance.**
+Median LDL 64.6 mg/dL, 78% on high-intensity statins. Whatever pelacarsen was being asked
+to do, it was being asked on top of near-maximal background care — and the axis has no
+way to say so.
+
+### Not changed
+
+No axis, no enum, no field, no record. One citation added to this entry, the heading
+amended, and the rating question above still open.
 
 ---
 
@@ -16259,3 +16359,1198 @@ arguable.
 
 **161 records · 0 errors · 133 warnings. 19 obstacles · 0 errors. 293 `moved`
 entries, all classified, no drift.**
+
+## 258. The wound-response framing unifies three obstacles and the register has no relation that says so · **open; a holding spot, not a worked entry**
+*Forced by:* `keloid`, with `accessory-cell-sign` (FND-O-0026),
+`pancreatic-cancer` and `growth-control` as the supporting instances,
+2026-11-24. Prompted by a reading of Hanahan's *Hallmarks* and the question of
+whether cancer has been looked at as the body trying to heal.
+
+It has, since 1986, and it has a one-line name: **tumours are wounds that do not
+heal.** Dvorak's proposal was that a tumour co-opts the wound-healing response to
+build the stroma it needs, and the chain has since been filled in — VEGF raises
+vascular permeability, plasma and fibrinogen leak out, clotting fires outside the
+vessel, a fibrin gel forms as a provisional matrix for migration, angiogenesis
+follows, fibrin is replaced by granulation tissue and finally by dense
+collagenous stroma, **the end-product the cancer literature calls desmoplasia**.
+A wound-response signature derived from normal fibroblasts responding to serum
+predicts breast cancer survival independently of the established molecular
+subtypes, so the framing has made a human prediction and had it confirmed.
+
+### What it does to this register, which is the part worth filing
+
+**It argues that three obstacles are one question asked in three tissues.**
+`growth-control` (FND-O-0015) asks what stops a tissue growing — the missing
+termination step *is* that question. `accessory-cell-sign` (FND-O-0026) asks what
+the recruited cells are doing — they are the wound-healing cells, brought in by
+the wound-healing signals. `tissue-repair` (FND-O-0002) is the same programme
+asked to run where it will not. **Engpass can say that an obstacle blocks a
+disease and cannot say that two obstacles are the same question.**
+
+**And the strongest constraint on the hypothesis is a benign record that does not
+know it is load-bearing.** `keloid` runs the entire wound programme past its
+termination step for years — recruited fibroblasts, matrix deposition, growth
+beyond the original margin — and never becomes cancer. No metastasis, no
+drivers, no immune evasion. **So unterminated wound healing is not sufficient for
+cancer**: the framing supplies the stroma, the recruitment and the growth, and
+something else supplies the malignancy. That makes `keloid` the register's only
+available negative control for FND-O-0026, and **`claims` take
+`unblocks: <disease>`, so there is no field for it.** The register has a relation
+for *this obstacle would help this disease* and none for *this disease
+constrains this obstacle*.
+
+**The framing's most actionable inference was tested and was wrong**, which is
+the third thing this entry exists to keep. If the tumour needs the wound stroma,
+removing it should help; saridegib's phase 2 was halted for worse survival than
+placebo in 122 patients, after two mouse studies found depletion *accelerated*
+the disease. A productive framework with a harmful prediction is a shape neither
+register records.
+
+### The second instance of a kind of progress nothing here can hold
+
+Dvorak discovered nothing. He described an existing problem in terms that made
+the connections obvious. `road-injuries` says the same of the Haddon matrix in
+its 1970 `moved` entry — *"nothing was discovered … a problem was described in
+the right terms and the interventions became obvious"* — and notes that
+**Nordstern's `moved` axes and Engpass's `kinds` both assume progress comes from
+finding something out.** Two instances now, in records written four days apart,
+and the Haddon reframing is plausibly responsible for more lives saved than any
+drug in the corpus.
+
+### Minimal moves, none taken
+
+1. **A `same_question_as:` or `unifies:` relation in Engpass**, listing obstacle
+   slugs rather than disease slugs, so a reframing that collapses three records
+   into one is expressible without deprecating any of them.
+2. **A `constrains:` counterpart to `claims`**, naming a record that bounds the
+   answer rather than benefiting from it. `keloid` is the forcing case and
+   negative controls are likely to recur — the question *what is the benign
+   version of this* has an answer more often than the register can record.
+3. **A `kind` or an axis value for progress by reframing**, or an explicit
+   decision that both registers measure discovery only and that reframings are
+   recorded in prose. Either is fine; the present silence is not.
+
+### Not changed
+
+Nothing. This is a holding spot: the framing is filed, the keloid link is written
+into both prose sides, and no schema was touched. **175 records · 0 errors · 141
+warnings. 26 obstacles · 0 errors · 11 warnings.**
+
+## 259. `crud.md`'s unclassified 78 are not a residue, they are a second level, and neither register records which level a block sits on · **open; the reading is new, the measurement was already in the repo**
+*Forced by:* reading Polanyi's *Life's Irreducible Structure* (Science, 1968)
+against `Engpass/crud.md`, which had already sorted the register and had already
+had to invent two categories to finish its own table.
+
+### The measurement came first, and it is generated rather than argued
+
+`crud.md` reports **96 record-citations pointing at CRUD-shaped obstacles and 78
+pointing at obstacles the framing cannot touch.** The two labels it invented for
+the overflow are both explicitly not operations:
+
+- `cell-targeting` → **ADDRESS** — *"not an operation — the precondition all four
+  need"*
+- `growth-control` → **CONSTRAINT** — *"not an operation — how many cells there
+  should be, which CREATE and DELETE both enforce"*
+
+**A document whose thesis is that medicine reduces to four operations could not
+finish its table without two non-operations**, and both of them are statements
+about what bounds an operation rather than about what the operation does. The
+framing's own numbers say that 78 of 174 citations are the part it cannot reach.
+That is not noise in a framing. **It is the framing running out of level.**
+
+### What the reading adds to a number that was already there
+
+Polanyi's claim is that the structure of a living thing is a set of **boundary
+conditions**, extraneous to the physics and chemistry it harnesses, and that the
+higher level governs the lower by fixing what the lower leaves open — his term is
+**marginal control**. The consequence that matters for a disease register is an
+asymmetry: **a machine can fail and physics cannot.** Malfunction is only
+describable where there are operational principles to violate, so *disease* is a
+concept that lives at the constraint level and not at the molecular one. **That
+is a candidate explanation for a shape this register already produces — a record
+holding a complete, `established` mechanism and still rating `unsolved`.**
+
+### The half a bottom-up description loses
+
+**The arrow is usually drawn one way, and the default is rarely argued for.** DNA
+makes protein, protein makes cell, cell makes tissue, and an organism is what
+falls out at the end. **The position this entry records is that it runs both
+ways, and that the organism pushes goals down onto its parts.** Not a second kind
+of force and not a vital one — the same chemistry, performed under a constraint
+the chemistry did not choose.
+
+**A workforce makes it concrete.** A freelancer and an employee can do identical
+work: same skills, same output, same desk. What differs is who sets the
+constraints, and whether the constraints survive the worker leaving. The entity
+exerts pressure downward, and that pressure appears nowhere in any single
+worker's account of their own task. **A description of a company that listed only
+what each person did would be complete and would still miss the firm.** What goes
+missing in a bottom-up description is not a part. It is what the parts are for.
+
+**The modern formalisation says it more carefully** — Montévil & Mossio, *closure
+of constraints*, 2015: an organism is a closed network of constraints, each
+maintained by the others, which is why the organisation persists while every
+component turns over. **"Emergent" names the fact and not the relation;
+"constraint" names the relation; "closure" says why it lasts.**
+
+### The one analogy that kept minutes, and why every artificial one fails identically
+
+**There is no man-made system of this kind, so every analogy breaks — but they do
+not all break in the same place, and where they break is informative.**
+
+**HTTP is the instance where the downward arrow is fully documented and dated.**
+The protocol is the lower level; what people sent over it is the higher one; and
+the higher one rewrote the lower one repeatedly, in public, with a change log.
+HTTP/1.1 grew **chunked transfer encoding** because generated content does not
+know its own length. It grew **byte-range requests** because people wanted to
+resume and to seek. It grew **persistent connections** because a page stopped
+being one document. And it grew a mandatory **`Host` header** because of shared
+hosting — many sites behind one address, which is a commercial arrangement at the
+higher level reaching down and adding a field to a wire format. HTTP/2
+multiplexed because the content layer turned a page into hundreds of small assets
+and thereby *created* head-of-line blocking as a problem that had not previously
+existed. **HTTP/3 then went further than its own layer and replaced TCP**, which
+from HTTP's position was physics.
+
+**Nothing in any of that violated anything.** Packet switching did not change.
+What changed were the boundary conditions, which is the claim at the top of this
+entry, demonstrated in a system whose minutes survive.
+
+**It also contains a null, and this register should want nulls.** HTTP/2 server
+push was specified under exactly that downward pressure, and the higher layer
+then declined it — the browser vendor that proposed it later removed support. **A
+constraint was offered and refused.** `moved[]` has a vocabulary for that shape
+and the corpus has no row of it at this level.
+
+**Machines fail as analogies, and the usual reason given is the wrong one.** It is
+not that a machine is static; reconfigurable hardware is not. A field-programmable
+gate array holds logic that can be rewritten while the device runs, and the
+nearest real case of a substrate being used in a way nobody specified is the
+evolved tone-discriminator circuit of the late 1990s, which exploited analogue
+properties of one particular chip and would not port to another. **The failure is
+narrower and it is the same failure in all of them: the purpose arrives from
+outside.** A self-hosting compiler still has an editor. A self-reconfiguring array
+still has a fitness function. Somebody is grading. **Closure of constraints is
+precisely the claim that the grading is internal**, which is why no artefact can
+model it: an artefact that graded itself would have to be the thing under
+discussion rather than an analogy for it.
+
+### Where the door is, and the cells that do not have one
+
+**A downward arrow needs a channel, and in every artificial case the channel was
+installed by a designer.** HTTP's channel is a standards process — humans reading
+what the content layer needs and editing the protocol. A gate array's channel is
+a configuration port. **So the question this entry has to answer is where the
+corresponding channel is in an organism, given that there is no committee and no
+loader.**
+
+**The formulation this entry adopts: the channel is division.** A cell is not the
+chip. **A cell is the fabricator** — it builds the next unit, writes that unit's
+configuration, and the write is inherited. The daughter can then rewrite itself
+and its own descendants. There is no master copy held outside the system and no
+external loader, because every unit is its own loader. The bitstream is the
+chromatin state: methylation, histone modification, the set of genes left
+reachable. **Adaptation in the parent, expressed in the spawn — that is the door,
+and it is the only place in the architecture where a change to the substrate
+persists past the lifetime of the thing that made it.**
+
+**AND IT HAS A PROPERTY NO FABRICATOR HAS: THE WRITE IS MOSTLY SUBTRACTIVE.** A
+fab makes units of equal capability. Differentiation closes options — the
+lineage is a tree of progressive restriction, and most of its leaves cannot
+divide again. **Which means the door closes as it is used.** A neuron, a
+cardiomyocyte, a cochlear hair cell and a lens fibre have no descendant to write
+to. They are, in this account, the parts over which the whole has lost its
+channel.
+
+**THAT YIELDS A PREDICTION ABOUT THIS REGISTER, AND IT HAS NOT BEEN TESTED.** If
+the downward channel is division, then the tissues without it should be the
+tissues where this register fails — and the shape of the corpus is at least
+consistent with that. The curable records cluster in tissues that divide: gut
+epithelium, skin, blood, cervix. The `suppressive`, `symptomatic` and
+`mechanism: partial` records cluster in tissues that do not: motor neurons,
+substantia nigra, myocardium, hair cells, photoreceptors, beta cells. **Stated as
+a slogan it is too neat — cancer is a disease of dividing tissue and is where the
+register's cures are, so the correlation may be running through proliferation
+rather than through any arrow.** The point of filing it is that it is *checkable*
+against data already in the repo, and that nobody has checked.
+
+**AND THE GERMLINE IS THE DELIBERATE EXCEPTION, WHICH IS THE INTERESTING PART.**
+One lineage does not accumulate the writes: the germline is sequestered and its
+methylation is largely erased and rebuilt, which is an architecture that **refuses
+downward writes on purpose.** `testicular-cancer` (FND-D-0182) is the tumour of
+exactly that lineage, and its defining property is that it keeps the whole
+embryonic programme — pluripotency factors retained, capable of making any of the
+three germ layers. **It is the one cancer whose cells still have every door open,
+and it is the one cancer this register rates cured in the presence of
+metastases.** That record's first blocker asks why it dies to cisplatin and
+whether the property can be induced elsewhere; the account there is a
+hypersensitive apoptotic response retained from the embryo. Read through this
+entry it says something sharper: **a unit with maximum write capability has to
+carry a minimum threshold for being deleted, or the whole cannot control it.**
+Full configurability and willingness to die are the same setting. That is a
+dual-control statement, it is not established, and it is now written down next to
+the record that provoked it.
+
+### Where the downward arrow is already in this corpus
+
+Three instances, none of them written with this question in mind.
+
+1. **`who-progresses` (FND-O-0001) is the observation stated as an obstacle.**
+   *A shared insult and a divergent outcome* is precisely what a strictly
+   bottom-up account forbids: identical lower-level input, different outcome.
+   The register's largest question is, read one way, evidence that something
+   above the insult is deciding. **Read the other way it is hidden variables at
+   the same level, and the register cannot distinguish the two readings.** That
+   is the arrow question made concrete, in the record with the most citations.
+2. **`strombild bone` already models downward pressure and does not call it
+   that.** The mechanostat — *"formation switches on above ~1500 µε"* — makes
+   tissue composition a function of the load the organism puts through it. The
+   behaviour of the whole sets the material of the part, in a `hill`, in a
+   shipped file.
+3. **The #241 table reads as a list of constraint-level blocks.** *"why the set
+   point defends itself"* (`obesity`), *"how to protect a protein for eighty
+   years in a cell with no turnover"* (`cataract`). Neither is waiting on a
+   molecule nobody has found; both are waiting on an account of a constraint.
+
+### The relation is semantic, not mechanical, and that is a bigger claim
+
+**The passage this entry was opened on is about mechanics. There is a second one
+in the same paper that is about meaning, and it is the stronger of the two.**
+Polanyi, *Life's Irreducible Structure*, Science, 1968:
+
+> Thus a boundary condition which harnesses the principles of a lower level in
+> the service of a new, higher level establishes a semantic relation between the
+> two levels. The higher comprehends the workings of the lower and thus forms the
+> meaning of the lower.
+
+**The escalation is a change of category.** The boundary-conditions argument says
+the higher level imposes conditions that the lower level's laws do not fix. This
+says the higher level **is what the lower level means** — that the relation
+between the levels is reference rather than force.
+
+**IT IS ALSO THE PRECISE REASON "EMERGENT" IS THE WRONG WORD RATHER THAN MERELY A
+WEAK ONE.** Emergence is a causal and structural term; meaning is neither. The
+protocol instance in the section above makes it concrete: a piece of content is
+not *caused by* its transport and is not *emergent from* it. The transport is a
+vehicle and the content is what it means on that occasion. **A description can be
+exhaustive about the vehicle and silent about the content, and still feel
+complete** — which is the failure mode this whole entry is about.
+
+**AND IT IS A BETTER ACCOUNT OF THIS REGISTER'S SIGNATURE SHAPE THAN THE ONE
+FILED ABOVE.** A record holding a complete `established` mechanism and still
+rating `unsolved` was described earlier in this entry as a block sitting at the
+constraint level. The semantic reading is sharper: **it is a complete chain with
+no meaning attached.** The ink fully specified and the sentence absent. Nothing
+in the chain carries what the chain is for, because by this account the chain
+cannot — that information lives one level up, in the thing doing the harnessing.
+
+**THE WORD `comprehends` IS CARRYING TWO SENSES AND THIS ENTRY SHOULD NOT INHERIT
+BOTH.** It means *encompass* and it means *understand*. The argument is entitled
+to the first and trades on the second, and the second is not a claim about nature
+but about a describer. **The defensible restatement is narrow: the higher level
+selects among the lower level's possibilities, and the selection is not derivable
+from the lower level's laws.** Everything beyond that is interpretation. The
+guard already written at the foot of this entry — against a `witness` that says
+"emergent" and means "not looked into" — extends verbatim: **a `witness` that says
+"semantic" and means "we do not know what this is for" is the same defect with a
+better vocabulary**, and it is the likelier of the two now that the vocabulary
+exists.
+
+### The homonym class, which is the part the corpus can actually be tested on
+
+**If the relation is semantic, identical lower-level states should carry different
+higher-level meanings, and the corpus already holds instances that were filed
+separately and never as a class.**
+
+1. **`senescent-cell`** (Glossary) — *"Not necessarily harmful. It is a tumour
+   suppressor first."* One arrested state; opposite meanings depending on tissue
+   and age. The card holds both and the register has no field that says they are
+   the same state.
+2. **`cancer-associated fibroblast`** (Glossary, with FND-O-0026) — the same
+   activated fibroblast programme is repair in a wound and desmoplasia in a
+   tumour, and **the register holds the price of eliding it**: depletion made
+   mouse pancreatic tumours more aggressive and a Hedgehog inhibitor was halted
+   for worse survival than placebo in 122 patients. A trial averaged over two
+   meanings of one population.
+3. **`strombild bone`** — the cleanest case, because it is in a shipped file.
+   `examples/bone.strombild` sets the mechanostat setpoint at roughly 1500 µε.
+   **Microstrain is a deformation and carries no content; "build" is the meaning
+   the organism assigns to it.** The file names the assigning thing and models
+   the assignment as a threshold.
+
+**WHAT THE REGISTER CANNOT CURRENTLY SAY.** There is no relation for *this state
+means one thing here and another thing there*, which is distinct from every
+relation already wanted in #258 and #259: not `same_question_as`, not
+`constrains`, not `level:`. It is a statement that two records or two cards share
+a substrate and disagree about its significance. **Three instances is the
+threshold this register uses elsewhere for taking a pattern seriously.**
+
+**AND THE CONSEQUENCE FOR INTERVENTION IS THE USABLE HALF.** If meaning is
+assigned above the level a drug acts on, then an on-target failure is not a
+failure of the molecule: **the molecule did what it was designed to do and the
+organism assigned the action a meaning other than the intended one.** The
+Hedgehog trial is that, exactly. Read this way the distance between
+`mechanism: established` and `capability: unsolved` is a **translation** distance
+rather than a knowledge distance — which is a claim about where to look, not a
+consolation, and it is checkable against the records that carry both ratings.
+
+### This is the fourth direction arriving at the same pending decision
+
+The `mechanism-unknown` / `no-candidate` split is now wanted by: Engpass's
+untagged pile, `coccidioidomycosis` (a vaccine blocked by money rather than
+ignorance), #241's eight age-related records, and now `crud.md`'s residue.
+**One arrival is a tidiness question. Four is a schema problem**, and that is the
+main reason this is filed separately rather than appended to #241 — the count of
+independent arrivals is itself the finding.
+
+### Minimal moves, none taken
+
+1. **A `level:` on a blocker or an obstacle** — operation, constraint, address —
+   so the distinction lives in a field that can be queried and counted instead of
+   in a generated document. The cost is a third taxonomy beside `kind` and
+   `BLOCKER_KINDS`, and three taxonomies on one object is usually a sign that one
+   of them is wrong.
+2. **Decide what `crud.md` is allowed to invent.** It is generated, so ADDRESS and
+   CONSTRAINT exist only in output: they cannot be queried, counted over time, or
+   checked. Either they become fields or the document stops presenting them as a
+   taxonomy.
+3. **Run the #241 move on this question.** Does any record's `witness.mechanism`
+   name an organism-level constraint *as* the mechanism, rather than as context?
+   If none does, the silence is the finding, the same way *"not one names aging as
+   the thing that is blocked"* was.
+4. **Or decide the register measures operations only**, and that the level
+   distinction is prose. That is a defensible answer. The present position —
+   two non-operation categories invented inside a generated file — is not a
+   decision, it is an unrecorded one.
+5. **Run the door audit, because it is the one claim here that the repo can
+   settle.** Partition every record by whether its target tissue retains a
+   dividing compartment, then compare the distributions of `axes.mechanism`,
+   `capability` and `reach` across the two groups. **If the doorless tissues are
+   where this register fails, that is a structural finding about medicine and not
+   a metaphor; if the effect disappears once cancer records are set aside, the
+   analogy in this entry is decorative and should be demoted to prose.** Either
+   result is worth having and the second is the more likely.
+6. **Decide whether the homonym class gets a relation.** Three instances are
+   listed above — `senescent-cell`, `cancer-associated fibroblast`,
+   `strombild bone` — of one lower-level state carrying two higher-level
+   meanings. A relation for it would be the fourth asked for across #258 and
+   #259 and is the only one of the four that is **not** a link between questions:
+   it links a shared substrate to a disagreement about its significance.
+   **The cheap version is a Glossary convention rather than a register field**,
+   since two of the three instances are cards and the third is a model, and the
+   expensive version is a cross-register relation that nothing currently
+   justifies. **The decision to avoid is adding a fourth relation because three
+   were already wanted.**
+
+### What this does not license
+
+**Nothing here supports vitalism, and the argument it rests on is contested.** In
+physics, boundary conditions are part of the description — laws *plus*
+conditions — so "extraneous to the laws of physics and chemistry" is partly a
+definitional move rather than a discovery. The usable claim is narrow: **a block
+can sit at the level of what constrains an operation rather than at the level of
+the operation**, and this register currently has no way to say which. **The
+failure mode to guard against is a `witness` that says "emergent" and means "not
+looked into."**
+
+### Not changed
+
+Nothing but this entry. No schema, no record, no obstacle — and deliberately not
+a sixth Engpass obstacle in five days. `crud.md`'s 96/78 split is computed from
+the built artifact, which is stale: it predates FND-O-0025, FND-O-0026 and
+FND-O-0027, so the numbers will move on the next `--build` and the three new
+obstacles are unclassified by the framing. **175 records · 0 errors · 141
+warnings. 27 obstacles · 0 errors · 12 warnings · 59 untagged knowledge
+blockers.**
+
+## 260. Nine records rate `mechanism: established` on a chain that runs through a step nobody can compute · **open; the count is generated, the reading is new**
+
+*Forced by:* asking what the state of knowledge on transcription factors actually
+is, and finding that the answer undermines an axis this register uses 121 times.
+
+### The measurement, which is arithmetic and not an argument
+
+Counted over `entities/` on 2026-11-28, by reading `witness.mechanism` for every
+record:
+
+- **121 records** rate `axes.mechanism: established`.
+- **19 records** state a mechanism whose chain runs through transcriptional
+  control — a transcription factor, a promoter or enhancer, gene expression,
+  chromatin or methylation.
+- **9 of those 19 rate `established`**: `colorectal-cancer`, `ewing-sarcoma`,
+  `genital-herpes`, `liver-cancer`, `neonatal-diabetes`,
+  `non-hodgkin-lymphoma`, `prion-disease`, `spinal-muscular-atrophy`,
+  `thyroid-cancer`. The other ten rate `partial`.
+
+### What makes that a gap rather than a tidiness complaint
+
+**Nothing can compute the expression state of a cell.** There are 1626
+catalogued human transcription factors; a preregistered 2026 benchmark found
+that in-silico deletion of one met its predefined criterion in **none of 81
+tests**, and that within a species the learned embeddings did not beat principal
+components. The canonical textbook account of a combinatorial fate decision —
+GATA1 against PU.1 — was refuted by continuous imaging after twenty years, with
+the refutation naming the cause as *"RNA expression data from snapshot and/or
+population-averaged analyses."* Engpass FND-O-0028 holds the full case and
+Werdenfaltung's `problem.md` takes it apart.
+
+**So `established` is being used in two senses and the register does not
+distinguish them.**
+
+| reading | what it would mean | consequence |
+|---|---|---|
+| **the chain can be run** | given the lesion, the outcome follows | **nine records are over-rated**, and `ewing-sarcoma` most clearly: a fusion transcription factor whose record also says thirty years of effort produced nothing |
+| **the parts are named** | the actors are identified and the direction is known | the axis is sound and **means considerably less than most readers will assume** |
+
+**The second reading is the honest one and is probably what every rating
+intended.** SCHEMA.md does not say which, and that is the gap.
+
+### `ewing-sarcoma` is the instance to read, because it argues against itself
+
+That record rates `mechanism: established`, states the chain as EWSR1::FLI1
+acting on GGAA microsatellites, and simultaneously carries the argument that the
+disease is blocked precisely because the driver is a transcription factor rather
+than a kinase. **A record cannot coherently claim both that the mechanism is
+established and that the mechanism's class is the reason nothing works** —
+unless `established` means the weaker thing. It does, and the file should say so.
+
+`gist` is the control and it survives the test: a kinase, a pocket, a drug, and
+an outcome that followed from the chain. **That is `established` in the strong
+sense, and it is the only one of the sarcoma set that earns it.**
+
+### Where this lands relative to #259
+
+#259 argues the register has no way to record **which level** a block sits on.
+This is the same defect found from the other end: **nine records assert
+mechanistic completeness at the molecular level for diseases whose behaviour is
+set one level up**, in the combinatorial state, and the axis cannot express the
+difference. **Second arrival of the level problem, in a field that can be
+counted.**
+
+### Minimal moves, none taken
+
+1. **Say in SCHEMA.md which `established` means.** One sentence, no new field,
+   and it is the whole fix if the weak reading is accepted.
+2. **Or split the axis** into *actors identified* and *outcome derivable*. A
+   second enum on the register's most-used axis, which is a real cost and would
+   make `gist` and `ewing-sarcoma` stop reading alike.
+3. **Or leave it and tag the nine**, letting FND-O-0028 carry the caveat
+   per-record once any of them cites it. Cheapest, and it hides the finding in
+   the obstacle rather than in the axis.
+4. **Re-run the count when the next cancer record lands.** The query is five
+   lines and the proportion is the thing to watch: if `established`-on-expression
+   keeps growing, the weak reading becomes the register's dominant meaning by
+   accident.
+
+### What this does not license
+
+**It does not license downgrading nine records.** The ratings were made honestly
+under the weak reading, and `axes.mechanism` is a `judged` field. **The defect is
+in the schema's silence, not in the nine judgements**, and the fix is a sentence
+of definition rather than nine amendments. Nothing here is changed.
+
+### Not changed
+
+Nothing. No record edited, no axis value altered, no rating reviewed. The count
+is reproducible from `entities/` and `check.py`'s own loader.
+
+## 261. A tombstone can be disputed, and the first one written is · **open; the field was added because the first entry forced it, which is the right reason and an uncomfortable one**
+
+Written 2026-12-01, with the `closed` block, after reading another project's
+graveyard (`pequalnp.com/graveyard`, "Every approach that died, and why") and
+taking its three-field schema: **what it claimed · what ended it · what it left
+behind.**
+
+**The third field is the one worth stealing** and the one I would not have
+thought of. An avenue that left behind a method, a cohort or an endpoint is not
+the same loss as one that left nothing, and a reader deciding where to spend
+needs the difference. `left:` is therefore required and may be the single word
+`nothing`.
+
+### The finding is what happened on the way to the first entry
+
+The first `closed` entry was meant to be mechanical. The exenatide failure is
+narrated **three times** in `parkinsons.yaml` already — in `window`, in
+`witness.intervention`, and inside the knowledge blocker — so converting prose
+the record already contained into a structured field should have changed nothing.
+
+**It changed two things, and both are the argument for the block.**
+
+**1. The prose closes more than the evidence does.** The record says GLP-1
+repurposing was "the field's best hope" and "read out negative". Read at speed
+that retires the class. It does not: lixisenatide's phase 2 in early Parkinson's
+was **positive** — 3.08 points on MDS-UPDRS part III, 95% CI 0.86 to 5.30,
+p=0.007 — and oral semaglutide is in phase 2. One negative phase 3 of one
+molecule at one formulation closed a **candidate**. Nothing in the register could
+say that, because prose has no width field. Hence `scope: candidate | class |
+approach`, which is the only non-prose field in the block.
+
+**2. The paper that closed it is under investigation.** `check.py` has no
+retraction check — the discipline lives in the session, not the code — and the
+mandatory sweep found that Exenatide-PD3
+(`10.1016/s0140-6736(24)02808-3`) carries a Lancet **Expression of Concern**
+(`10.1016/S0140-6736(26)01241-9`, 2026 Jun 27). **The register was one step from
+filing an avenue as dead on the authority of a paper under investigation, and
+would have had no field to say so.**
+
+So `standing` is the blockers' own enum, reused rather than reinvented, and the
+reuse paid for itself on the first entry: `disputed` means *the evidence that
+killed this is itself in question*. It also hands the block a `refuted` value for
+free, which means *this was thought dead and that was wrong* — the resurrection
+slot, which the graveyard that inspired this does not appear to have.
+
+### What is NOT known, and is a hole in the entry
+
+**What the Expression of Concern is about.** Its existence is confirmed through
+Europe PMC's linked records; **its text could not be read** — the Lancet returned
+403 and PubMed a cookie gate on 2026-12-01. Secondary reporting says the journal
+was notified on 2026-05-18 of a regulatory inspection at one of the six sites, by
+the trial's own corresponding author, and has asked that author's institution to
+investigate; **that was not read directly and is not the entry's `src`.**
+
+**And the direction does not follow.** A conduct problem at one of six sites is
+not evidence the drug works. `disputed` records that the tombstone is contested,
+not that the avenue is open.
+
+### The general shape
+
+Every `closed` entry rests on a citation, and **a citation's standing can change
+after the entry is written.** Blockers have the same exposure and it has never
+mattered, because a blocker is a reason to act and acting is self-correcting. A
+closed entry is a reason to **stop**, and nothing corrects a stop. There is no
+mechanism in this repo that would re-check the 825 blockers' citations, let alone
+the graveyard's, and `standing: disputed` only helps if somebody looks.
+
+### Minimal moves, none taken
+
+1. **Store the retraction check.** A `checked:` date beside any `src` that is a
+   citation, so staleness is visible. Cheap, and it makes the sweep auditable
+   instead of conversational.
+2. **A `--closed` view** in `check.py --markdown`, listing every entry by scope,
+   so a `class` closure cannot hide in one record.
+3. **Nothing derived, ever** — pinned as `TestClosed.test_nothing_is_derived_from_closed`,
+   which the next person wanting a "dead avenues cleared" number must delete first.
+
+### Not changed
+
+No rating altered, no axis touched, no blocker edited. `parkinsons.yaml` gained a
+`closed` block and three holes; `check.py` gained `CLOSED_SCOPES` and a
+validation loop; `SCHEMA.md` gained the section and the boundary rule against a
+`refuted` blocker. 186 records · 0 errors · 149 warnings, unchanged.
+
+## 262. A hundred and four of `test_check.py`'s tests do not run when the file is run as a file · **open; found while adding tests, fixed nowhere**
+
+`test_check.py` has `if __name__ == "__main__": unittest.main()` at **line 531**,
+roughly a third of the way in. Everything defined after it is never collected
+when the file is executed directly:
+
+```
+python3 test_check.py            →  Ran 45 tests
+python3 -m unittest test_check   →  Ran 149 tests
+```
+
+The module docstring documents the second form, so the suite is not broken — it
+is **silently partial under the obvious invocation**. `TestSnapshot`,
+`TestProvenance`, `TestTiers`, `TestMovedSourcing`, `TestSurvival`,
+`TestMondoIdentifiers`, `TestBuckets`, `TestSolved` and the rest sit below the
+line, which includes every test that guards a generated artifact.
+
+**How it was found**: appending `TestClosed` to the end of the file and getting
+"Ran 45 tests" twice with no new test names. The tests were fine; the file never
+looked at them.
+
+**Why it matters more than it looks.** Four tests currently fail, all of them
+staleness guards on generated artifacts — `index.md`'s blocker census (says 207
+knowledge, records say 237), the snapshot on disk (175 records against 186), the
+quadrant map, and the Mondo id check. **Three of those four live below line 531**,
+so a run as a script reports two failures where the documented run reports four.
+The guards built to catch drift are themselves hidden by it.
+
+### The fix, not applied
+
+Move the two lines to the end of the file. It is a two-line edit and it will turn
+a passing-looking script run into a failing one, which is the point, so it is
+left for the owner rather than slipped in beside a schema change.
+
+### Not changed
+
+Nothing. The 45-vs-149 split is reproducible with the two commands above.
+
+---
+
+## 263. The HSV-1/Alzheimer's meta-analysis searched to February 2024; the trial that tested its hypothesis finished in September 2024 · **open; a worked example, no axis moves**
+
+*Forced by:* an article-of-the-day read on 2026-12-04 —
+`sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds`
+— and the question of whether a viral mechanism can be asserted for a disease
+whose mechanism the register rates `partial`. It can be asserted. This entry
+records what happens when it is.
+
+**This changes no rating and proposes no field.** It is kept because
+`../framing.org` argues that biology calls a retrospectively-consistent
+narrative a mechanism, and that argument had no worked example attached. This
+is one, end to end, with every element verified.
+
+### What the papers say, as against what the press layer says
+
+**The meta-analysis** — `10.1093/ofid/ofag707`, *Open Forum Infectious
+Diseases* 2026. **Corrections check: clean, no flags.**
+
+- 11 studies included out of 2,178 screened.
+- **OR 1.48 (95% CI 1.16–1.89)** — for developing **"either dementia or
+  Alzheimer's"**, a *combined* endpoint. That is the headline's 48%.
+- The 44% in the headline is Alzheimer's alone; per the secondary coverage,
+  **dementia alone was not statistically significant**.
+- Results held when stratified by adjusted covariates (age, apolipoprotein E,
+  cardiovascular disease), study type and study quality.
+- Its own conclusion: *"Further prospective epidemiological and intervention
+  studies are needed to clarify that relationship."*
+
+**And its own first sentence is the design problem:** *"Herpes simplex virus-1
+infects approximately two-thirds of the global population under the age of 50
+years."* If two-thirds are infected, a contrast between "HSV-1 infection" and
+"no HSV-1 infection" is largely a contrast between **people whose infection was
+detected and recorded** and people who have it and were never tested. Detection
+tracks healthcare contact, and healthcare contact predicts receiving an
+Alzheimer's diagnosis. **Whether exposure was serology or a diagnosis code
+across the 11 studies decides whether the OR means anything, and it is not
+resolvable from the abstract** — see honest limits.
+
+### The interventional test exists, and it is not null
+
+**VALAD** — `10.1001/jama.2025.21738`, *JAMA* 2026 (flags: `Comment in`).
+Valacyclovir 4 g/day vs matching placebo, n = 60 each, all with early
+symptomatic AD **and HSV-1 or HSV-2 seropositivity**. Primary outcome, LSM
+change in 11-item ADAS-Cog at 78 weeks:
+
+> valacyclovir **10.86** (95% CI 8.80 to 12.91) vs placebo **6.92** (4.88 to
+> 8.97) — between-group difference **3.93 (95% CI 1.03 to 6.83), P = .01**,
+> *"indicating greater cognitive worsening with valacyclovir than placebo."*
+
+**The treatment arm did significantly worse on the primary outcome.** The
+secondary coverage rendered this as antivirals having *"so far not shown a
+benefit."*
+
+**The fair reading of the harm signal, which must be stated.** 4 g/day is a
+high dose, valacyclovir has recognised neurotoxicity in older patients with any
+degree of renal impairment, and the mean age was 71.4. **So this is plausibly
+drug toxicity rather than evidence against the viral hypothesis.** It is one
+trial of 120 people. What it is not is a null result.
+
+### The timing is the finding
+
+The meta-analysis searched the literature **to February 2024**. VALAD's last
+follow-up was **September 2024**. So the association paper could not physically
+have included the trial that tested its own hypothesis, and it closes by asking
+for intervention studies that had already been completed.
+
+**That is not misconduct and no individual did anything wrong.** It is a field
+in which the correlational literature and the interventional literature are not
+in contact with one another. The register has no way to notice this, because it
+holds records per disease and this is a property of a *relation between two
+papers*.
+
+### And the mechanistic bridge borrows from a retracted keystone
+
+The press framing's mechanism is that HSV-1 "hides within" amyloid plaques, with
+the authors' own quoted inference that *"its presence can cause increased immune
+activity and Aβ proliferation."* That reasoning runs through the
+amyloid-oligomer literature, whose foundational paper — Lesné et al., *A
+specific amyloid-β protein assembly in the brain impairs memory*, **Nature**
+2006 — **was retracted in 2024** (`10.1038/s41586-024-07691-8`, verified in
+session, flagged `Retraction of`).
+
+**This is the clearest justification the mandatory retraction check has yet
+produced in this register.** The chain is: a correlation, given a mechanistic
+gloss, drawing authority from a literature with a withdrawn keystone, in a
+disease whose interventional test of that same mechanism showed harm. Every
+link is individually defensible and the chain is not.
+
+### What the register already says, which is enough
+
+`Alzheimer's disease` (**FND-D-0078**): `mechanism: partial`,
+`intervention: disease-modifying`, `access: 0.08`,
+**`knowledge_gap: 900,000`** deaths a year that perfect delivery could not
+touch. `blocker_kinds` already include `evidence-incomplete` and `knowledge`.
+And the `efficacy` field carries its own warning rather than a number alone:
+
+> **THIS NUMBER IS THE WRONG SHAPE AND THE RECORD SAYS SO.** Anti-amyloid
+> antibodies slow decline by roughly 27–35% over eighteen months in early
+> disease …
+
+**A record that rates the best available drug class at 0.25, says the number is
+the wrong shape, and prices access at 8% is not a record that would be
+surprised by any of this. No axis moves.**
+
+### The one thing that is arguably a `closed` candidate, and why it is not filed
+
+Entry 261 added the `closed` block for avenues that are dead. A negative
+interventional test of a proposed mechanism looks like exactly that, and VALAD
+looks like the tombstone. **It is not, and the distinction matters:**
+
+- **What VALAD tested** is valacyclovir, at 4 g/day, as *treatment of already
+  symptomatic* Alzheimer's disease.
+- **What the viral hypothesis claims** is contribution to *aetiology*, over
+  decades, long before symptoms.
+
+Those are different claims, and a failed treatment trial in established disease
+does not close an aetiological one. A `closed` entry here would be honest only
+at **`scope: candidate`** — valacyclovir-in-symptomatic-AD — with `left`
+recording that the aetiological question is untouched and that earlier or
+preventive timing has not been tested. **Writing it at `class` or `approach`
+would be precisely the error the scope field was added to prevent**, and it is
+the error the press layer makes in the opposite direction. Filing it is
+Jeremy's call; it is not filed here.
+
+### Three minimal moves not taken
+
+1. **A `closed` entry at `scope: candidate`** as described above, on
+   `alzheimers.yaml`, with VALAD as `ended_by` and the aetiology question in
+   `left`.
+2. **A `checked:` date beside every citation `src`** — still the outstanding
+   suggestion from entry 261, and this entry is a second argument for it: the
+   retraction that mattered here was eighteen years downstream of the paper.
+3. **Nothing structural about paper-to-paper relations.** The observation that a
+   meta-analysis and its own intervention trial can pass in the night is real
+   and the register is the wrong instrument for it. Recorded, not built.
+
+### Honest limits
+
+- **The full text of the meta-analysis was not read.** nature.com-style gating
+  did not apply, but only the abstract was retrieved; the 11 included studies,
+  their designs, and above all **whether HSV-1 exposure was serology or a
+  diagnosis code**, are unknown here. That is the decisive methodological
+  question and it is unresolved.
+- **VALAD's secondary outcomes were truncated** in the retrieved abstract. The
+  amyloid and tau PET results are not recorded here.
+- **The association may well be real.** OR 1.48, holding across stratification
+  by age, APOE and cardiovascular disease, is not nothing. What is unsupported
+  is the step from that to a causal mechanism, and the trial makes the simple
+  causal story harder rather than easier.
+- **No independent commentary was located** on either paper beyond VALAD's
+  `Comment in` flag, which was not retrieved.
+
+## 264. Ten eye records and not one inflammatory eye disease · **open; one overstated claim found, one candidate record proposed, no axis moves**
+
+*Forced by:* a public account, on 2026-12-04, of a disease the register was
+asked to look up and does not hold. Bill Hader, on *Late Night with Seth
+Meyers*, explaining why he missed the 2025 Golden Globes (reported by Hilary
+Lewis, *The Hollywood Reporter*, 2026-08-06, syndicated at
+`yahoo.com/entertainment/articles/bill-hader-reveals-anxiety-kept-154210314.html`):
+
+> "I have vasculitis in the retina in my eye and I lost vision in my eye and I
+> had to get a shot in my eye."
+
+**No clinical inference is drawn about him here and none should be.** His own
+words are quoted because they are the provenance of the lookup, and because
+*what the sentence names* is the finding. No source located names which eye, or
+says whether the vision returned. The register was then searched for the entity
+he named. It has nothing.
+
+### Finding 1 — the register holds ten eye-affecting records and no inflammatory one
+
+`cataract`, `glaucoma`, `macular-degeneration`, `presbyopia`,
+`refractive-error`, `retinopathy-of-prematurity`, `trachoma`, `uveal-melanoma`,
+`usher-syndrome`, `onchocerciasis`. Degenerative, mechanical, refractive,
+neoplastic, congenital, and two infectious. **Nothing immune-mediated.**
+
+Uveitis is not absent from the text. It appears **six times across five
+records** — and every single time as a complication of an infection the
+register already holds:
+
+| record | line | what it says |
+|---|---|---|
+| `ebola` | 188 | "THE EYE. Uveitis is common and can destroy vision." |
+| `marburg` | 182 | "inflammation including uveitis, hepatitis" |
+| `toxoplasmosis` | 172, 458 | "the leading infectious cause of posterior uveitis worldwide" |
+| `varicella-zoster` | 215 | "Ophthalmic zoster causes corneal scarring, uveitis and permanent visual loss" |
+| `syphilis` | 236 | "takes sight through uveitis and…" |
+
+So the register can see uveitis **only as a downstream consequence of something
+it is already tracking.** The non-infectious form — which one 2026 cohort study
+opens by calling *"a leading cause of preventable blindness in working-age
+adults"* (`10.1038/s41598-026-51328-x`, *Scientific Reports*; corrections
+check clean) — has no record, no id, and no axis ratings.
+
+This is the same shape as the four records that started `records-queue.md`: a
+thing that disables working-age people without killing them, and is therefore
+invisible to a register built to see what kills.
+
+### Finding 2 — "retinal vasculitis" *is* in the register. As a drug harm.
+
+One occurrence, in `macular-degeneration`'s `toll`:
+
+> "**Inflammation.** Intraocular inflammation and, rarely, retinal vasculitis
+> with occlusion, which is sight-threatening and has been reported with
+> pegcetacoplan."
+
+The exact phrase a patient used for his diagnosis exists in this corpus **only
+as an adverse event of the treatment for a different eye disease.** Worth
+recording for its own sake: the register's vocabulary for iatrogenic harm is
+ahead of its vocabulary for primary disease, because harms arrive attached to a
+record that already exists and primary diseases have to be let in the door.
+
+### Finding 3 — an overstated claim in `thoracic-aortic-aneurysm` · **the one actionable item**
+
+That record's inflammatory/infectious stratum reads:
+
+> "Takayasu arteritis, giant cell arteritis, IgG4-related aortitis,
+> **syphilitic aortitis**, and mycotic aneurysm from bacterial seeding.
+> Here the aneurysm is a complication of a disease the register already
+> holds, and treating that disease — immunosuppression, penicillin,
+> antibiotics with or without resection — can arrest the dilatation without
+> reversing it."
+
+**Of the five causes it names, the register holds two.** `syphilis` is there,
+and `sepsis` covers bacterial seeding. **Takayasu arteritis, giant cell
+arteritis and IgG4-related aortitis have no records** — "arteritis" occurs
+exactly once in all 186 files, and it is this line. The sentence then prescribes
+immunosuppression, which is the treatment for precisely the three that are
+missing.
+
+Read charitably the claim is generic — *the aneurysm is a complication of
+whichever disease the register holds* — but it is immediately followed by a
+treatment list covering all five, so it reads as a claim about all five. It is
+**overstated rather than false**, and it is the sort of thing that is only
+findable by asking the register for something it does not have. The same record
+already ends by noting, of syphilis, that "the register has no link between
+them" — careful about the one entity it holds, in a sentence naming three it
+does not.
+
+Fixing the prose is a one-line edit. **Whether to fix it, and whether the three
+vasculitides get records, is Jeremy's call.** Not done here.
+
+### Finding 4 — what the diagnosis actually names, which is not a mechanism
+
+"Vasculitis in the retina" is a description of what the vessels look like. It
+names a compartment and an appearance and states no cause. This is the
+`morphology` card's rule from the Glossary — **NOT A MECHANISM** — turning up in
+a patient's own account of his own illness, and it is not his imprecision. It is
+the state of the entity:
+
+> "retinal vasculitis in adults tends to be idiopathic; this is less likely in
+> children"
+> — *Pediatric Retinal Vasculitis: Major Review*, *Seminars in Ophthalmology*
+> 2026, `10.1080/08820538.2026.2680203`; corrections check clean
+
+A thirty-year single-centre cohort (`10.4103/ijo.ijo_977_26`, *Indian Journal of
+Ophthalmology* 2026, open access, corrections check clean) followed 37 patients
+for a mean of 34.3 years: mean age **31.05 ± 15.6** at presentation, **97%
+male**, **54% bilateral**, five who presented unilaterally later developed the
+other eye, and presumed tuberculosis in five. Working-age, mostly one sex,
+frequently both eyes, usually no named cause.
+
+**So the honest record carries `residual: true`** — the flag for an
+idiopathic/non-specific bucket, currently set on five records
+(`idiopathic-pulmonary-fibrosis`, `low-back-pain`, `mcas`,
+`peripheral-nerve-injury`, `non-hodgkin-lymphoma`). It would be the sixth, and
+the first in the eye.
+
+### The candidate record · **proposed, not written**
+
+`non-infectious-uveitis`, `kind: disease`, `residual: true`, with retinal
+vasculitis as a sign inside it rather than as its own record — because a finding
+is not an entity, and the register has no field that would make it one.
+
+What is **sourceable now**:
+
+- `toll` / `residue` — the Liverpool tertiary cohort, `10.7759/cureus.102183`
+  (*Cureus* 2026, open access, corrections check clean): of 442 patients (mean
+  age 52, 51.6% female), **148 (33.5%) had visual loss in at least one eye**,
+  including **71 (16.1%) severely sight-impaired**. Cystoid macular oedema
+  (33.1%) and cataract or aphakia (24.3%) together caused **57.4%** of the
+  visual loss. Posterior uveitis 53.1% vs anterior 19.6% (*p* < 0.001);
+  bilateral 41.3% vs unilateral 26.9% (*p* = 0.002). **Tertiary referral
+  population — not a population rate, and it must not be filed as one.**
+- `axes.intervention` — corticosteroids as mainstay, steroid-sparing
+  immunosuppression, then anti-TNF-α for refractory disease, adalimumab first
+  approved; `10.4103/ijo.ijo_3239_25` (*Indian Journal of Ophthalmology* 2026,
+  open access, corrections check clean).
+- `axes.mechanism` — the defensible rating is `partial` at best and arguably
+  `correlates`, on the idiopathic majority above.
+
+What is **not sourceable from recall and must stay absent**:
+
+- `burden.prevalence`, `burden.incidence`, `burden.ylds`. No global figure was
+  located. The register's own standing rule applies — *a recalled YLD is two
+  guesses multiplied* — and the same holds for a recalled prevalence.
+- `axes.efficacy` and `axes.access`. The 59 existing `src=recall` efficacy
+  values are already a standing warning; this record should not add to them.
+
+Which means **the record cannot be completed today**, and that is the finding,
+not an obstacle to route around. It is blocked on the same sourcing pass
+`records-queue.md` names first.
+
+### Finding 5 — four records, one person, no link
+
+Hader's public account, by his own words across the same interview, names
+**anxiety** (`anxiety-disorders`), **migraine with aura** (`migraine-with-aura`),
+**shingles** (`varicella-zoster`), and **retinal vasculitis** (no record). Three
+files and a hole.
+
+**No causal claim is made here, in either direction.** The point is about the
+register's unit, not about anybody's body: Nordstern rates one entity per file,
+so a person carrying four of them is not in it. There is no field for
+co-occurrence, no field for sequence, and no way to ask whether the four are one
+thing. `../framing.org` argues that nobody owns the coupling. This is what that
+looks like from inside the data structure: the coupling has no address.
+
+The register is not obviously the right instrument for it either — `Fallakte`
+exists for per-disease case files, and a per-*person* view would be a fourth
+thing nobody has designed. **Recorded, not built.**
+
+One adjacency, flagged as a question and not a finding: the register's own
+`varicella-zoster` record already states that ophthalmic zoster causes uveitis
+and permanent visual loss, and the HPV cohort above reports that in patients
+with **both** HPV and herpes zoster the uveitis hazard was **2.98-fold** higher
+than controls (95% CI 1.66–5.35). Two of the four items on that list already
+have a documented ocular path between them. Nothing here establishes that it
+applies to any individual case, and this entry does not suggest it does.
+
+### A second worked example of entry 263's pattern, found by accident
+
+The HPV paper is `#263` again in miniature, and it indicts itself more honestly
+than the press layer usually allows. Exposure and outcome are both **ICD-10-CM
+codes**; one outcome subtype is literally *"unspecified chorioretinal
+inflammation"* (HR 1.49, 95% CI 1.06–2.09) — an association measured against a
+residual bucket. The authors' own closing sentence:
+
+> "given the reliance on administrative coding, potential diagnostic
+> heterogeneity, and residual confounding, these findings should be interpreted
+> cautiously. Further prospective studies with clinically validated uveitis
+> phenotypes are needed"
+
+Association from billing codes, no mechanism, outcome partly undefined, stated
+plainly by the authors. Kept as a second instance, not re-argued.
+
+### Minimal moves not taken
+
+1. **The `non-infectious-uveitis` record.** Blocked on burden sourcing, as above.
+2. **Records for `giant-cell-arteritis`, `takayasu-arteritis`,
+   `igg4-related-disease`.** GCA is the one where the register's existing
+   categories bite hardest — sudden irreversible monocular blindness with a
+   treatment window measured in hours — which makes it a candidate on the
+   mechanism *and* access axes, not just a gap. Not drafted; no burden figures
+   sourced; **Jeremy's call.**
+3. **The `thoracic-aortic-aneurysm` prose fix.** One line. Flagged above.
+4. **A co-occurrence or per-person field.** Named and declined in Finding 5.
+
+### Honest limits
+
+- **No source names which eye, and none says whether the vision returned.** The
+  prompt that started this lookup said left eye; nothing located supports or
+  contradicts that, and the entry does not assert it.
+- **Three of the four press sources were gated** (hollywoodreporter.com and
+  rollingstone.com both 307 to a `tollbit.` paywall gateway, mensjournal.com
+  403). The quote above is from the Yahoo syndication of the Hollywood Reporter
+  story and was confirmed word for word there. **The primary source — the
+  broadcast interview itself — was not seen**, and no air date was found in any
+  coverage.
+- **"Adult retinal vasculitis tends to be idiopathic" is a review's framing
+  sentence in a *paediatric* review**, not a primary epidemiological result. It
+  is the cleanest statement of the point that was located, and it is weaker
+  evidence than a prevalence study would be. Do not cite it as settled.
+- **The Liverpool and Indian cohorts are both single tertiary centres.** 442 and
+  37 patients. They describe who arrives at a specialist eye unit, which is a
+  biased sample of the disease by construction.
+- **No global burden figure for non-infectious uveitis was located at all.**
+  That is the gap inside the gap, and it is why the record is not written.
+- **`axes` were not computed for anything here.** Register unchanged at
+  **186 records · 0 errors · 149 warnings.**
+
+## 265. The register holds no vasculitis at all, and the family it is missing contains a retracted pivotal trial · **open; one retraction caught before it was cited, no axis moves**
+
+*Forced by:* entry 264, and then by the obvious next question — if the register
+has no inflammatory eye disease, does it have the vessel disease the eye finding
+belongs to? It does not. **Not one record in the family, anywhere in 186 files.**
+
+### The count
+
+Every group in the Chapel Hill 2012 nomenclature, checked against `entities/`:
+
+| group | member | in the register |
+|---|---|---|
+| large vessel | giant cell arteritis, Takayasu arteritis | **no** — names appear once, in `thoracic-aortic-aneurysm` |
+| medium vessel | polyarteritis nodosa, Kawasaki disease | **no** |
+| ANCA-associated | GPA (Wegener), MPA, eosinophilic GPA | **no** — and the string "ANCA" occurs **nowhere in the corpus** |
+| immune-complex | cryoglobulinaemic, IgA (Henoch–Schönlein), anti-GBM | **no** |
+| variable vessel | Behçet, Cogan | **no** |
+| single organ | primary CNS vasculitis, isolated aortitis, IgG4 | **no** |
+| systemic-disease-associated | sarcoidosis | **no** |
+
+**Zero files carry a vasculitis in `slug:` or `name:`.** The whole trace of the
+family in this corpus is three names in the one overstated line entry 264 found.
+
+**And the pattern is 264's pattern exactly.** The register *does* hold five
+diseases that cause vasculitis — `hepatitis-b`, `hepatitis-c`, `syphilis`,
+`lupus`, `rheumatoid-arthritis` — so the family is visible only as a
+complication of something already tracked. Twice now, for two different organ
+systems, the same structural finding: **a cause gets in the door and the
+inflammatory disease it causes does not.** Entry 264 called it a vocabulary
+asymmetry for iatrogenic harm. This is the general form, and it is about what
+counts as an entity.
+
+### What the family would bring that the register does not have
+
+Not drafted. Named, with what is sourced and what is not, so the next pass
+starts from something.
+
+**Giant cell arteritis** — `10.1002/acr2.90169`, *ACR Open Rheumatology* 2026
+(open access; **corrections check clean**). 54 population-based studies from 23
+countries, 5,465 records screened: pooled crude annual incidence **10.59 per
+100,000 persons ≥50** (95% CI 7.69–13.48) and pooled prevalence **67.68 per
+100,000 persons ≥50** (95% CI 34.15–101.20). Incidence rises with absolute
+latitude and is **about two-fold higher in women**. Heterogeneity is extreme
+(I² = 99.89% for incidence), which the authors attribute to diagnostic criteria
+and geography — *so these are the best pooled figures available and they are not
+precise ones.* Its own first sentence is the axis claim: GCA *"can lead to
+irreversible complications, if not promptly recognized and treated."*
+Independently corroborated at the low end by the Bradford primary-care cohort
+cited below — **1.07 per 10,000 person-years** in patients ≥50, i.e. 10.7 per
+100,000, against the pooled 10.59.
+
+**Kawasaki disease** — *"the leading cause of acquired heart disease in
+children, and coronary artery aneurysm remains its most serious complication"*
+(`10.3389/fped.2026.1915826`, *Frontiers in Pediatrics* 2026; **clean**).
+Register-relevant because the toll is a **permanent structural lesion in a
+child**, which is a shape the corpus has in `rheumatic-heart-disease` and
+`congenital-heart-disease` and nowhere else from an acute inflammatory cause.
+Contemporary cohorts exist at scale — 42,350 children in the 26th/27th Japanese
+nationwide surveys 2019–2022 (`10.1161/jaha.126.050238`, *JAHA* 2026;
+**clean**), 52,247 in Korean national claims 2010–2023 (`10.3390/jcm15228864`,
+**clean**) — so burden here is **sourceable**, unlike the uveitis figures that
+blocked 264's candidate record.
+
+**ANCA-associated vasculitis** — the one in the family with a real
+mechanism-to-medicine chain, which makes it the most valuable record here and
+the one that just produced this entry's actual finding.
+
+### The finding: the family's cleanest success story rests on a retracted paper
+
+Had a record been drafted from recall, it would have said something like
+*avacopan, an oral C5a receptor antagonist, was superior to a prednisone taper
+for sustained remission at 52 weeks.* That sentence is now **a citation to a
+retracted publication for a claim its own re-analysis does not support.**
+
+- **ADVOCATE**, Jayne et al., *NEJM* 2021;384:599–609,
+  `10.1056/nejmoa2023386`. Flags now: `Erratum in`, **`Retraction in`**, and
+  eight `Comment in`.
+- **The retraction notice** — *NEJM* 2026, `10.1056/nejme2608684`, PMID
+  42377355, carrying `Retraction of` → 33596356.
+- **KDIGO issued a formal response** to it: `10.1016/j.kint.2026.08.012`,
+  *Kidney International* 2026 — a guideline body reacting to the withdrawal of
+  the trial behind its own recommendation.
+- **An independent blinded readjudication** was run in 2026 by the Duke
+  Clinical Research Institute Clinical Events Classification group, after
+  *"[C]oncerns raised regarding the 2019 primary endpoint adjudication process"*
+  (`10.64898/2026.08.13.26360315`).
+
+**What the readjudication did and did not overturn**, stated fairly because the
+distinction is the whole point:
+
+| endpoint | 2019 adjudication | 2026 readjudication |
+|---|---|---|
+| remission, week 26 | 72.3% vs 70.1%; diff **3.4%** (95% CI −6.0, 12.8) | 68.1% vs 67.1%; diff **2.2%** (95% CI −7.5, 11.9) |
+| sustained remission, week 52 | 65.7% vs 54.9%; diff **12.5%** (95% CI **2.6, 22.3**) | 61.4% vs 52.4%; diff **9.8%** (95% CI **−0.3, 19.9**) |
+
+Concordance between the two adjudications was **95.2%** for remission and
+**93.6%** for sustained remission. **Non-inferiority survives at both weeks.
+Superiority at week 52 does not** — the 2019 interval excluded zero, the 2026
+interval includes it, by three tenths of a percentage point. The readjudication
+reports a **median 81% reduction in glucocorticoid exposure** against the
+prednisone taper, and concludes that it *"further supports the efficacy of
+avacopan."*
+
+So the honest reading is narrower than either headline: **the steroid-sparing
+effect is large and intact; the superiority claim that made the drug remarkable
+is gone.** For this register that is a difference in kind, not degree — it moves
+the drug from an efficacy story to a `toll`/`residue` story, which is where
+glucocorticoid harm belongs anyway. `10.1093/rap/rkag123` (*Rheumatology
+Advances in Practice* 2026, **clean**) is the companion fact, from 700 GCA and
+4,105 polymyalgia rheumatica patients in Connected Bradford: **more than a third
+of the cohort were still being prescribed glucocorticoids two years after
+diagnosis**, with a median QRISK3 cardiovascular score of **29.5%**, and 25.3%
+already carrying cardiovascular or cerebrovascular disease at entry. That paper
+measures co-occurrence, not causation — but a third of patients still on steroids
+at two years is what "steroid-sparing" is competing against.
+
+**Two things this is not.** It is not evidence the drug does not work — an
+independent readjudication confirmed non-inferiority with a large steroid
+reduction. And a publication retraction is **not** a withdrawal of regulatory
+approval; **no regulatory status was checked here and none should be inferred.**
+
+**It is the third entry in a row arguing for `checked:` dates beside citation
+`src`** — #261 proposed it, #263 found a retraction eighteen years downstream of
+publication, and this one found a retraction **five years** downstream of a
+pivotal trial that is still the standard citation for its drug. The register's
+standing rule to re-check every citation on every run is what caught it. Nothing
+else would have.
+
+### Why the gap is not a cherry-pick
+
+Worth stating plainly, because every gap entry is a complaint and this family
+would not only be one. **Admitting the vasculitides would probably raise the
+register's ratings in places.** ANCA-associated vasculitis went from reliably
+fatal to a managed disease on an explicitly mechanistic basis — autoantibody
+identified, B-cell depletion tested head-to-head against what the trial calls a
+forty-year cornerstone and found non-inferior — **64% vs 53%** reaching the
+primary endpoint in 197 patients (*P* < 0.001 for non-inferiority), and
+*superior* in the relapsing subgroup, **67% (34/51) vs 42% (21/50)**, *P* = 0.01
+(RAVE, `10.1056/nejmoa0909905`, *NEJM* 2010; **clean**). And GCA has a
+cytokine-targeted drug with an effect size most of this register would envy: in
+GiACTA (`10.1056/nejmoa1613849`, *NEJM* 2017; **clean**) sustained remission at
+week 52 reached **56%** on weekly tocilizumab and 53% every other week, against
+**14%** and 18% on placebo with a prednisone taper (*P* < 0.001), while
+cumulative median prednisone fell from 3,296 mg and 3,818 mg to **1,862 mg**.
+Those are the
+`mechanism: established` → `intervention` chains `../framing.org` says biology
+rarely delivers, and here biology delivered them.
+
+The gap is therefore **not** "the register is missing more unsolved disease." It
+is "the register is missing a family, and the family contains both a genuine
+mechanistic success and a retracted pivotal trial." A register that holds only
+the cases that flatter its thesis is not measuring anything.
+
+### Minimal moves not taken
+
+1. **Records for `giant-cell-arteritis`, `anca-associated-vasculitis`,
+   `kawasaki-disease`.** These three are the defensible shortlist: GCA for
+   irreversible sensory loss on a short recognition window, AAV for the
+   mechanism chain, Kawasaki for a permanent paediatric structural lesion with
+   burden that is genuinely sourceable. **Jeremy's call**, and axes are not
+   drafted here.
+2. **A parent entity for the family.** Declined as a suggestion — "vasculitis"
+   is a histological pattern across at least seven unlike diseases, so a single
+   record would be a `residual: true` bucket averaging over an unnamed set,
+   which `check.py` already warns about on `mcas`.
+3. **The `thoracic-aortic-aneurysm` prose fix** from #264, which this entry
+   makes more pointed: the record prescribes immunosuppression for three
+   diseases the register has now been confirmed not to hold.
+4. **A `retracted:` or `checked:` field.** Named for the third time. Not built.
+
+### Honest limits
+
+- **No record was drafted and no axis was rated.** Register unchanged at
+  **186 records · 0 errors · 149 warnings.**
+- **The readjudication is a preprint** — `10.64898/2026.08.13.26360315`, no
+  PMID, not peer-reviewed. Its corrections flags are clean, which for a preprint
+  means very little. **The retraction itself is not in doubt**; the re-analysis
+  that softens it is the less solid of the two documents, which cuts against the
+  drug rather than for it.
+- **The retraction notice's stated reasons were not read.** Only its existence,
+  its target, and the readjudication's description of *"[C]oncerns raised
+  regarding the 2019 primary endpoint adjudication process"* were retrieved. **What the
+  concerns actually were is not recorded here, and should be before any record
+  cites this.**
+- **The KDIGO response was not read** — title and clean flags only. A guideline
+  body's reaction is the thing that would say what the retraction costs in
+  practice, and it is unread.
+- **The GCA pooled estimates have I² ≈ 99.9%.** They are the best available and
+  they are not precise. A record should quote the interval, never the point.
+- **"Treatment is started on clinical suspicion before biopsy" is not sourced
+  here.** It is the structural feature that would make GCA interesting on the
+  access axis, and it is asserted nowhere in this entry for that reason.
+- **No burden figures at all were located for Behçet, Takayasu, polyarteritis
+  nodosa, the IgA and cryoglobulinaemic vasculitides, or sarcoidosis.** Seven of
+  the family's members remain unmeasured here, which is why only three are
+  shortlisted.

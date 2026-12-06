@@ -1,0 +1,764 @@
+slug: burns
+id: FND-D-0151
+name: burn injury
+also: [burn, burns, thermal injury, scald, scalds, flame burn, burn wound, burn trauma]
+kind: disease
+common: burns
+mondo: MONDO:0043519
+residual: false
+contested: false
+
+# THE REGISTER'S FIRST REAL INJURY, AND IT WAS CHOSEN TO BREAK THINGS RATHER THAN
+# TO ADD BURDEN.
+#
+# 1. **OF 151 RECORDS, THE ONLY OTHER INJURY IS `snakebite`.** One of the three
+#    top-level cause groups in global burden accounting has been absent from this
+#    register since it started. `records-queue.md` opened the injury path on
+#    2026-11-07 with one rule — **write one record and read what it breaks** —
+#    and `burns` was picked over `road-injury` because it is the sharper test of
+#    the thesis rather than the larger number.
+#
+# 2. **EVERY OTHER RECORD HERE DESCRIBES A COURSE. AN INJURY IS AN EVENT.** It is
+#    over in seconds. What remains is not a disease progressing but a person in a
+#    permanently altered state — and the state closes off the means of leaving it.
+#    A hand contracted into a claw cannot do the work that fed the household; a
+#    burned face is excluded from the market, the school and the marriage. **The
+#    `residue` field is not a footnote on this record. It is the record**, and
+#    gaps.md #60 said `residue` has no capability of its own long before anything
+#    forced the limiting case.
+#
+# 3. **THE WORDS IN THE SCHEMA STILL FIT AND THEY HAVE STOPPED MEANING WHAT THEY
+#    MEAN ELSEWHERE.** `mechanism: established` is true and the mechanism is
+#    thermodynamics. `prevention: risk-reduction` is true and the interventions are
+#    a thermostat setting, a building code and a stove. `kind` has no value for an
+#    injury at all — see `holes`, and gaps.md #159, which has been waiting for a
+#    third record whose `kind` the enum cannot express.
+#
+# 4. AND IT IS THE REGISTER'S FIRST RECORD WHOSE SEX GRADIENT IS BUILT BY SOCIAL
+#    ARRANGEMENT RATHER THAN BIOLOGY. `obstetric-fistula`, `endometriosis` and
+#    `uterine-fibroids` are female because of anatomy. **Here 84,600 of 163,000
+#    deaths are female, and in the WHO South-East Asia Region females are about
+#    seventy percent of them** — because of who cooks, over what, and because of
+#    intentional burning. Nothing in this schema can hold that, and the record
+#    does not pretend otherwise.
+
+burden:
+  prevalence:
+    value: 1.5e7
+    units: >
+      incident burns/year requiring medical attention — **and `prevalence` is the
+      wrong field for an injury, which is the first thing this record breaks.**
+      An injury has an incidence, not a prevalence; what persists is the
+      `residue`, and the register has no field for *people living with the
+      consequences*. GBD 2021 puts incident burn cases at about **15.35 million
+      (95% UI 13.17-17.51 million)**. The same dataset reports prevalence of about
+      13.0 million severe and **235 million mild** burns, which is a twenty-fold
+      swing produced entirely by a case definition
+    src: reasoning
+  deaths:
+    value: 1.63e5
+    units: >
+      deaths/year from fire, heat and hot substances — WHO Global Health Estimates
+      for 2023, read 2026-11-07 from the WHO burns fact sheet dated 21 October
+      2026. **About two thirds are in two regions**: the African Region about
+      52,100 and the South-East Asia Region about 56,300. **Children under fifteen
+      are about 35,600 of them, twenty-two percent.** WHO notes the category does
+      not capture every kind of burn injury.
+      **And GBD 2021 says 117,406, which is a forty percent disagreement between
+      the two authorities that count this** (gaps.md #141). The register carries
+      the WHO figure because it is the one with the regional and age breakdown
+      attached, and records the disagreement rather than averaging it
+    src: reasoning
+  dalys:
+    value: 8.5e6
+    units: >
+      DALY/year — GBD 2021, roughly 8.47 million, falling since 1990 in both count
+      and age-standardised rate
+    src: reasoning
+  note: >
+    **THE BURDEN IS CONCENTRATED WHERE THE TREATMENT IS NOT, AND THE RATIO IS THE
+    RECORD.** Two thirds of the deaths are in the African and South-East Asia
+    Regions. A burn unit is an intensive care bed, a theatre, a surgeon trained in
+    excision and grafting, blood, nutrition support, infection control, physiology
+    and years of rehabilitation. **The deaths are where that does not exist**, and
+    a burn that is routinely survived in one country is routinely fatal in
+    another at the same percentage of body surface.
+    WHO's risk factors are the record's causes and almost none of them is medical:
+    **poverty, overcrowded housing, open cooking fires, unstable stoves, hazardous
+    fuels, unsafe gas and electrical installations, absent fire protection**, work
+    involving flame or chemicals, and intentional burning.
+
+survival:
+  horizon: discharge from acute care
+  untreated:
+    value: 0.55
+    units: >
+      fraction alive — **and the number is nearly meaningless at record level,
+      because survival is a function of two variables the field cannot hold.**
+      A small superficial burn is survived with no treatment at all; a 40% burn
+      without fluid resuscitation is close to uniformly fatal. The figure is a
+      reasoned blend over an incidence distribution dominated by minor burns
+    src: reasoning
+  treated:
+    value: 0.92
+    units: >
+      fraction alive — in a burn centre, for the burns that reach one. **Mortality
+      is predicted by age plus percentage of body surface burned plus seventeen
+      points for inhalation injury** — the revised Baux score — and the LD50 now
+      exceeds 100 at most burn centres, against a score of around 80 a few decades
+      ago. One institution reports an LD50 of 128. **A number that moved because
+      the treatment improved, in a record where nothing was discovered**
+    src: reasoning
+
+axes:
+  mechanism: established
+  intervention: curative
+  prevention: risk-reduction
+  ongoing: moderate
+  efficacy:
+    value: 0.70
+    units: >
+      fraction-of-patients (surviving and returning to their previous work and
+      social life) — **bounded by percentage of body surface and by age, not by
+      geography, which `access` carries.** Under about ten percent body surface
+      almost everyone is restored; above forty percent, survival is increasingly
+      bought at the price of contracture, amputation and disfigurement; above a
+      revised Baux score of roughly 140 there is little to no hope and some
+      patients decline treatment. The blend is weighted by an incidence
+      distribution dominated by minor burns
+    src: reasoning
+  access:
+    value: 0.20
+    units: >
+      fraction-of-patients (reaching burn care capable of treating their burn) —
+      **this is `maternal-haemorrhage`'s argument in a second record: a burn unit
+      is a hospital-grade capability, not a product.** It cannot be donated,
+      stockpiled or improvised, and two thirds of the deaths are in regions where
+      it is largely absent
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: good
+  predictive: none
+  witness: >
+    **DIAGNOSTIC IS `objective` FOR THE VARIABLE THAT PREDICTS DEATH AND
+    SUBJECTIVE FOR THE ONE THAT DECIDES THE OPERATION.**
+    Percentage of total body surface area is estimated by the rule of nines or a
+    Lund-Browder chart, is reproducible enough, and is the number that drives
+    fluid resuscitation and prognosis. **Depth is the other half and it is judged
+    by eye** — colour, blanching, capillary refill, sensation — by a clinician
+    deciding whether a wound will heal on its own or must be excised and grafted.
+    That judgement is operator-dependent, is wrong often enough to matter in both
+    directions, and **it is the measurement that decides whether somebody has an
+    operation.** Laser Doppler imaging measures perfusion and predicts healing
+    better than inspection; it is available in a small number of centres and is
+    not standard anywhere. **A cheap reliable depth assessment is the single
+    tooling gap in this record**, and it is the same complaint `osteoarthritis`
+    makes about joint space width: the instrument that decides the intervention
+    is the weakest one in the pathway.
+    **PROGNOSTIC IS `good`, AND IT IS AN ADDITION.** Age plus percentage body
+    surface, plus seventeen for inhalation injury, predicts mortality well enough
+    to be used in triage, in counselling families and in deciding when treatment
+    is futile. It was described anecdotally in 1961 and revised against a national
+    registry. **It is arithmetic on two numbers anybody can obtain at the
+    bedside**, which is worth stating in a register where most good prognostic
+    information requires a laboratory.
+    **PREDICTIVE IS `none`, AND EVERY QUESTION IT CANNOT ANSWER IS ABOUT THE REST
+    OF THE PATIENT'S LIFE.** Nothing predicts who will form hypertrophic scar and
+    who will heal flat; who will contract across a joint despite splinting; who
+    will develop post-traumatic stress, depression or chronic neuropathic itch;
+    who will return to work. **Survival is predicted well and the outcome that
+    the `residue` field is about is not predicted at all**, which is the inverse
+    of the usual complaint here and is arguably worse: the register's instruments
+    are sharpest about the question this record answers best.
+
+strata:
+  - name: minor burn, managed without admission
+    fraction:
+      value: 0.80
+      units: fraction-of-burns-needing-medical-attention
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.95
+      units: fraction-of-stratum (healed with no lasting functional loss)
+      src: reasoning
+    toll: none
+    what: >
+      **FOUR IN FIVE BURNS ARE A SCALD ON A FOREARM OR A HAND, AND THEY GET
+      BETTER.** Superficial and superficial-partial thickness, under about ten
+      percent of body surface, dressed and reviewed. Cooling with running water
+      for twenty minutes immediately after the injury measurably reduces depth and
+      is free, which is the cheapest intervention in this record and is routinely
+      not done because nobody knows it.
+      **This stratum is why the record-level numbers read optimistically.** It
+      carries most of the incidence, almost none of the deaths and almost none of
+      the disability, and it drags `efficacy` and `survival` upward away from the
+      stratum that matters.
+
+  - name: major burn reaching a burn centre
+    fraction:
+      value: 0.07
+      units: fraction-of-burns-needing-medical-attention
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.70
+      units: >
+        fraction-of-stratum (surviving and returning to their previous work and
+        social life) — survival alone is far higher
+      src: reasoning
+    toll: major
+    what: >
+      **THE STRATUM THE SPECIALTY WAS BUILT FOR, AND THE ONE WHERE MEDICINE IS
+      GENUINELY VERY GOOD.** Fluid resuscitation to a urine-output target, early
+      excision of the burn and grafting, airway management for inhalation injury,
+      escharotomy where compartment pressure threatens a limb or the chest,
+      nutrition against a hypermetabolic state that can double resting energy
+      expenditure for months, infection control, then years of splinting,
+      pressure garments, scar management and serial reconstruction.
+      **The survival figures here are among the best improvements in modern
+      medicine and they are not what the patient asks about.** They ask whether
+      they will use their hand.
+
+  - name: major burn where no burn centre exists
+    fraction:
+      value: 0.11
+      units: fraction-of-burns-needing-medical-attention
+      src: reasoning
+    intervention: symptomatic
+    efficacy:
+      value: 0.15
+      units: fraction-of-stratum (surviving with usable function)
+      src: reasoning
+    toll: major
+    what: >
+      **THIS ROW CARRIES ALMOST ALL OF THE 163,000 DEATHS AND IT IS RATED
+      `symptomatic` WHILE THE ROW ABOVE IS RATED `curative` FOR THE SAME INJURY.**
+      Dressings, analgesia where opioids are available, fluids by whatever route
+      exists, and no realistic prospect of excision and grafting at scale. Sepsis
+      from an unexcised burn is the usual cause of death, days to weeks after an
+      injury that was survivable on the day it happened.
+      **The thing that separates this row from the one above is a building with
+      people in it**, not a drug, a device or a discovery — so the whole gap sits
+      in `access` and in the `logistics` blocker, and the register's capability
+      ladder reads the record as `curable` on the strength of a stratum containing
+      seven percent of the patients (gaps.md #34).
+
+  - name: intentional burn — self-harm, assault, and burning as violence
+    fraction:
+      value: 0.02
+      units: >
+        fraction-of-burns-needing-medical-attention — **a reasoned figure and
+        certainly wrong in both directions**: under-reported where it is a crime
+        or a shame, and concentrated to several times this rate in parts of South
+        Asia and the Middle East
+      src: reasoning
+    intervention: symptomatic
+    efficacy:
+      value: 0.20
+      units: fraction-of-stratum (surviving with usable function)
+      src: reasoning
+    toll: catastrophic
+    what: >
+      **SELF-IMMOLATION, ACID AND BURNING AS DOMESTIC VIOLENCE, AND IT IS THE ROW
+      THAT EXPLAINS THE SEX GRADIENT.** WHO names intentional burns among this
+      record's risk factors, and in the South-East Asia Region about seventy
+      percent of burn deaths are female. Intentional burns are deeper, larger and
+      more often facial than accidental ones, so they are the worst burns in the
+      worst circumstances in the places with the least burn care.
+      **Everything that would prevent this row is outside medicine and outside the
+      other three rows' prevention entirely** — means restriction, acid sale
+      regulation, domestic violence law and enforcement, and whatever sits
+      upstream of those. The record keeps the row separate because averaging it
+      into the others would hide both the burden and the fact that **no health
+      ministry owns any lever on it.**
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **THE TREATMENT TAKES SKIN FROM SOMEWHERE THAT WAS NOT BURNED, AND THAT SCAR
+    IS PERMANENT.** A split-thickness graft needs a donor site; the donor site
+    heals as a scar, is painful for weeks, and in a large burn there is not enough
+    unburned skin, so sites are harvested repeatedly as they heal. **A patient can
+    end up with more scar than the burn made.**
+    **AND THE DRESSING CHANGES ARE AMONG THE MOST PAINFUL PROCEDURES IN MEDICINE**,
+    repeated daily or on alternate days for weeks, in a conscious patient, which
+    is why burn care is one of the heaviest opioid exposures in any specialty —
+    with the dependency risk that implies, and `opioid-use-disorder` is queued and
+    not yet a record. Repeated general anaesthesia, transfusion, line infections,
+    and the metabolic cost of a hypermetabolic state maintained for months.
+    **This is the register's clearest case of `toll` and `residue` being genuinely
+    hard to separate**, because the treatment and the injury both produce scar in
+    the same patient at the same time. The split taken here: **scar where the burn
+    was is `residue`; scar where the surgeon harvested is `toll`.**
+  incidence:
+    value: 0.40
+    units: >
+      fraction-of-treated (permanent harm from the treatment itself — chiefly
+      donor-site scarring in anyone grafted) — a reasoned estimate
+    src: reasoning
+
+residue:
+  severity: catastrophic
+  permanent: true
+  what: >
+    **THIS FIELD IS THE RECORD. THE INJURY LASTS SECONDS AND THE RESIDUE LASTS THE
+    REST OF THE PATIENT'S LIFE, AND IT IS THE ONLY RECORD HERE WHERE THAT RATIO IS
+    THE WHOLE STORY.**
+    **Contracture.** Scar shortens as it matures and pulls across whatever joint
+    it crosses. A hand becomes a claw, an elbow will not straighten, a neck will
+    not extend, an eyelid will not close and the eye is lost to exposure. This is
+    the mechanism behind the sentence this record was written to hold: **you are
+    burned, and then you cannot get out.** The contracture takes the hand that did
+    the work, and the work was subsistence.
+    **Disfigurement, and it is a social injury rather than a cosmetic one.** A
+    burned face in most of the world means exclusion from school, from the labour
+    market and from marriage, and for women it compounds with the circumstances
+    that caused the burn. `obstetric-fistula` is this register's existing record
+    of social death and it is the right comparison: the lesion is repairable in
+    principle and the life is not restored by repairing it.
+    **Amputation**, where the burn was circumferential or electrical.
+    **Heat intolerance** that is permanent and invisible, because grafted and
+    scarred skin has no sweat glands, so a survivor of a large burn can no longer
+    thermoregulate — in the climates where most burns happen.
+    **Chronic pain and neuropathic itch**, which patients in long follow-up rank
+    among their worst symptoms and which has almost no effective treatment.
+    **And the psychiatric residue is not a complication, it is the modal
+    outcome**: post-traumatic stress, depression, body-image disturbance, and in
+    children a developmental interruption measured in years of missed schooling.
+    **Rated `catastrophic`, which eleven records now use on `residue`** — and the
+    company it keeps is the argument. `noma`, `obstetric-fistula`,
+    `disorders-of-consciousness`, `stroke`, `glaucoma`: every one is a person
+    permanently and visibly unmade by something that is over. **This record is the
+    only one of the eleven where the causative event lasted seconds**, and that is
+    what it was written to put in the register.
+  incidence:
+    value: 0.55
+    units: >
+      fraction-of-affected (permanent scarring, contracture, disfigurement,
+      amputation, thermoregulatory loss or psychiatric sequelae persisting after
+      the wound has closed) — a reasoned estimate over burns needing medical
+      attention, and far higher among those admitted
+    src: reasoning
+
+window:
+  what: >
+    **THREE WINDOWS AT THREE TIMESCALES, AND NO OTHER RECORD IN THIS REGISTER HAS
+    MORE THAN ONE.**
+    **Hours — fluid.** A large burn leaks plasma out of the circulation and the
+    patient dies of hypovolaemic shock. Resuscitation calculated from body weight
+    and percentage burned, titrated to urine output, starting within the first
+    hours and running through the first twenty-four, is the difference between
+    survival and death and requires nothing but intravenous fluid, a cannula and
+    arithmetic. **The cheapest life-saving intervention in this record, and the
+    window closes the same day.** Escharotomy, where a circumferential burn is
+    strangling a limb or the chest, closes in hours too.
+    **Days — excision.** The burn must be cut out and the wound closed before it
+    becomes the source of the sepsis that kills. This is the window the 1970 move
+    opened, and **it is the window that does not transfer** — see `moved`.
+    **Months — contracture.** While scar is immature it can be stretched, and
+    splinting, positioning and pressure during that period prevent the contracture
+    forming. Once the scar matures contracted, the window is shut and the only
+    remaining option is reconstructive surgery that most of the world's burn
+    survivors will never be offered. **This is the window that decides whether the
+    patient works again, it is open for months, it needs a physiotherapist and a
+    pressure garment rather than a surgeon, and it is the one that is almost
+    universally missed.**
+  closes_on: >
+    three separate things — hypovolaemic shock within the first day, burn-wound
+    sepsis within the first weeks, and the maturation of scar into fixed
+    contracture over the following months; the schema has one field and this
+    record needs three
+  caught_in_time:
+    value: 0.25
+    units: >
+      fraction-of-cases (reaching treatment in time for all three windows) — a
+      reasoned estimate, and it is dominated by the third, because fluid and
+      excision are at least attempted wherever there is a hospital and
+      rehabilitation is not
+    src: reasoning
+
+moved:
+  - date: 1968
+    axis: efficacy
+    from: 0.20
+    to: 0.45
+    why: >
+      **BURN SHOCK STOPPED BEING FATAL, AND THE INTERVENTION WAS SALT WATER AND
+      ARITHMETIC.** Baxter and Shires established the volume of fluid a burned
+      patient needs as a function of body weight and percentage burned, and
+      formalised it into a formula anybody can apply at a bedside. Before it,
+      patients with survivable burns died in the first day of hypovolaemic shock.
+      **This is `cholera`'s oral rehydration entry in a different tissue**: the
+      physiology was worked out, the answer was a fluid, and the effect on
+      mortality was enormous. It costs almost nothing, needs no burn unit, and is
+      the one part of modern burn care that genuinely has reached most of the
+      world. Dated to the publication; the practice spread over the following
+      decade.
+    src: recall
+
+  - date: 1970
+    axis: intervention
+    from: symptomatic
+    to: curative
+    why: >
+      **EARLY TANGENTIAL EXCISION, AND THE RUNG CHANGED BECAUSE SOMEBODY DECIDED
+      TO CUT THE BURN OUT INSTEAD OF WAITING FOR IT TO SEPARATE.** Zora
+      Janzekovic, working in Slovenia from 1960, developed shaving the burn down
+      to viable tissue and grafting it in the same operation, and published it in
+      1970. Before it, deep burns were dressed for weeks while eschar separated
+      and the patient was colonised, became septic and died. **The register should
+      note where this came from**: a surgeon in a small hospital behind the Iron
+      Curtain, working on a problem the well-resourced centres were managing
+      rather than solving.
+      **By the ladder's own definition this is `curative` — a finite intervention
+      ends it — and nothing is cured.** The wound is closed and the body is
+      permanently altered, which is `osteoarthritis`'s arthroplasty problem
+      exactly and gaps.md #202: the register sorts by whether the intervention is
+      finite, so excising and grafting a burn and replacing a hip both come out
+      `curative` while the patient is not restored in either case.
+    src: recall
+
+  - date: 2015
+    axis: access
+    from: 0.20
+    to: 0.20
+    why: >
+      **A NON-MOVE, AND IT IS THE MOST IMPORTANT ENTRY IN THIS RECORD: THE CENTRAL
+      ADVANCE OF BURN SURGERY, APPLIED WHERE MOST BURNS HAPPEN, WAS ASSOCIATED
+      WITH TRIPLE THE MORTALITY.**
+      At Kamuzu Central Hospital in Lilongwe, Malawi, 905 burn patients were
+      admitted over three years and 275 were operated on. **Excision within five
+      days: mortality 25.3%. Excision after five days: 9.2% (p = 0.001)**, and
+      after adjustment for percentage body surface and age the predicted
+      mortalities were 0.256 against 0.107. The authors concluded that early
+      excision in that setting, though feasible, is associated with significantly
+      higher mortality, and suggested delaying past day five may confer a survival
+      advantage (Gallaher et al., *Burns* 2015;41(6):1353-9, PMID 26088149).
+      **The study is retrospective and the authors hedge accordingly**, naming
+      resuscitation status, anaemia and anaesthetic care as the things to examine.
+      **That hedge is the finding.** Early excision is a major operation with large
+      blood loss in a patient in shock, and it works when there is blood, an
+      anaesthetist, an intensive care bed and nutrition behind it. **Remove the
+      building and the same operation kills people.** A meta-analysis found the
+      mortality benefit only in patients without inhalation injury, and a
+      nationwide Japanese study found no difference at all — so the evidence is
+      genuinely mixed even where the infrastructure exists.
+      **`access` does not move because the number was never about this**, and the
+      entry exists because the register would otherwise record a 1970 advance as
+      though it were available to everybody at a price. This is
+      `cerebral-palsy`'s therapeutic hypothermia entry — *and then it did not
+      transfer, which is the more important half* — and it is the second instance.
+      **It also means `access: 0.20` is not a measure of how many people can get
+      early excision. It is a measure of how many people can survive it.**
+    src: recall
+
+witness:
+  mechanism: >
+    `established`, **and this record is where that rating stops meaning what it
+    means everywhere else in the register.**
+    The injury is thermodynamic: energy delivered to tissue denatures protein, and
+    depth is a function of temperature and contact time. Sixty degrees for five
+    seconds and fifty for five minutes do comparable damage, which is the entire
+    scientific basis of the single most effective prevention measure in this
+    record — turning a water heater down.
+    **The pathophysiology that follows is genuinely well described**: capillary
+    leak and plasma loss driving burn shock in the first day; a systemic
+    inflammatory response; a hypermetabolic, catabolic state that can double
+    resting energy expenditure and persist for months; immune suppression; the
+    burn wound as a culture medium; and scar formation in which fibroblasts and
+    myofibroblasts lay down collagen that contracts as it matures.
+    **What `established` buys here is almost nothing, and that is the point.**
+    Elsewhere in this register an established mechanism is the thing a drug could
+    act on. Here the mechanism is a fire and a cooking pot, and the actionable
+    science is **a thermostat setting, a stove design and a building code.** The
+    axis was built to ask whether we understand the disease process; for an injury
+    the answer is yes and the question is wrong (see `holes`).
+    **The one genuinely open biological question is scar.** Nobody can make a
+    healing deep burn produce flat, pliable, pigmented skin with sweat glands and
+    hair instead of contracting collagen. Cultured skin substitutes and dermal
+    scaffolds have been pursued for forty years and none restores an appendage-
+    bearing dermis. That is Engpass's `tissue-repair` question in a tissue nobody
+    files under it.
+  intervention: >
+    `curative`, by the ladder's definition, and the word is doing damage.
+    **What works, and it works well.** Fluid resuscitation; early excision and
+    autografting; airway control and ventilation for inhalation injury;
+    escharotomy; enteral nutrition at twice maintenance; infection control without
+    prophylactic systemic antibiotics; and then rehabilitation — splinting,
+    positioning, pressure garments, silicone, scar massage, and serial
+    reconstructive surgery over years. **A patient who reaches a burn centre with
+    a survivable burn will very probably live.**
+    **What `curative` cannot say is that nobody is cured.** The wound is closed
+    with the patient's own skin from somewhere else, and the result is scar. There
+    is no treatment that restores burned skin, and `residue` is rated
+    `catastrophic` for that reason. **The ladder sorts by whether the intervention
+    is finite and this register has been accumulating cases where that is the
+    wrong question** — the intraocular lens in `cataract`, the prosthesis in
+    `osteoarthritis`, the conduit in `congenital-heart-disease`, and now a graft
+    (gaps.md #202).
+    **And one of the most effective things available is free and not done.**
+    Twenty minutes of cool running water immediately after the burn reduces its
+    depth and therefore whether it needs an operation at all. It requires a tap
+    and the knowledge, and the knowledge is absent nearly everywhere.
+  prevention: >
+    `risk-reduction`, and **this axis is where an injury record departs from
+    medicine entirely.**
+    The measures that work are engineering and law: **water heater thermostats at
+    a temperature that cannot scald, smoke alarms, cookstove and fuel design,
+    regulation of kerosene and of acid sale, building and electrical codes,
+    child-resistant lighters, flame-retardant children's nightwear, pool and
+    stove guards, and means restriction for self-immolation.** They are cheap,
+    passive, permanent and delivered by legislators, manufacturers, housing
+    authorities and fire services. **Not one of them is prescribed.**
+    `osteoarthritis` records neuromuscular training as prevention delivered by
+    sports coaches that no health ministry commissions, and calls it the
+    exception. **Here it is the whole axis**, and the actors list on the `policy`
+    blocker below is the honest statement of who could clear this record: a
+    legislator and a manufacturer, not a researcher.
+    **The evidence is weaker than the plausibility, and WHO says so.** A 2024
+    systematic review found reductions in childhood burn rates in some studies,
+    most consistently where programmes combined active and passive measures, and
+    WHO's own assessment judges the evidence limited. **A thermostat setting that
+    obviously works is not the same as a programme shown to work**, and the
+    register should not conflate them — which is why this is `risk-reduction` and
+    not `prophylaxis`.
+  ongoing: >
+    `moderate`, and the shape is bimodal rather than moderate.
+    **For four in five burns: nothing.** The wound heals, the dressing stops, and
+    there is no follow-up worth the name.
+    **For a survivor of a major burn: years.** Pressure garments worn almost
+    continuously for a year or more; splinting; daily scar massage; range-of-motion
+    exercise against a scar actively trying to shorten; repeated reconstructive
+    operations as a growing child outgrows their grafts; psychological care; and
+    for the largest burns, permanent heat intolerance that constrains where and
+    how the person can live and work.
+    **The rating is an average over a bimodal population and gaps.md #171 is the
+    reason it misleads**: `ongoing` measures how much the treatment demands and not
+    what kind of demand it is. A year in a pressure garment is not the same kind of
+    burden as a daily tablet, and the axis cannot tell them apart.
+  efficacy: >
+    `0.70`, and **the figure is honest only because `access` is carrying the part
+    that would make it dishonest.**
+    Inside a burn centre the treatment is extremely effective at the thing it is
+    measured on. The revised Baux LD50 now exceeds 100 at most centres against
+    roughly 80 a few decades ago, which means a patient of a given age survives a
+    substantially larger burn than they would have — **and that improvement came
+    from fluid, timing, nutrition, infection control and intensive care rather
+    than from any discovery.** It is `childhood-all`'s iteration story in a
+    surgical specialty.
+    **What the number cannot express is that survival and function diverge as the
+    burn gets bigger.** The patients the specialty is proudest of saving are the
+    ones with the worst `residue`, so the same advance that moved `survival`
+    upward moved the population of severely disabled survivors upward with it.
+    Nothing in this schema can state that trade, and it is the central fact of
+    modern burn care.
+  access: >
+    `0.20`, and the gradient is not about price.
+    **A burn unit is a building with people in it.** Intensive care capable of
+    ventilating a patient for weeks; a theatre and a surgeon trained in excision
+    and grafting; blood, because excision bleeds; an anaesthetist who can keep a
+    shocked, hypermetabolic patient alive through repeated operations; nutrition
+    support; microbiology and infection control strict enough that an open wound
+    does not become a resistant infection; physiotherapy and occupational therapy
+    for a year; pressure garments; and a reconstructive service for the decade
+    afterwards. **Remove any one and the outcome degrades. Remove several and
+    early excision becomes more dangerous than waiting** — which is exactly what
+    the 2015 entry in `moved` measured.
+    **Two thirds of the deaths are in the two WHO regions where this is largely
+    absent**, and the implication is uncomfortable and should be stated: the
+    correct advice in a hospital without blood and intensive care is **not** the
+    advice in a burn centre, and the literature that would establish what the
+    correct advice actually is barely exists. `maternal-haemorrhage` records that a
+    donated implant with no theatre behind it is worse than nothing; this record
+    says the same about a technique.
+
+holes:
+  - >
+    **`kind` HAS NO VALUE FOR AN INJURY AND THIS RECORD IS FILED AS A `disease`.**
+    The enum is `disease | syndrome | complaint`. A burn is none of the three: it
+    is an event with a consequence, and the consequence is what the record
+    describes. **This is the third forcing case gaps.md #159 said it was waiting
+    for** — it named `road-injury`, `opioid-use-disorder` and a maternal record as
+    the watch list, and the first injury to actually be written arrived before any
+    of them. Filing it as `disease` is the least wrong option available and it is
+    wrong.
+  - >
+    **`prevalence` IS THE WRONG FIELD AND THE RIGHT ONE DOES NOT EXIST.** An
+    injury has an incidence; what persists is the residue. The field here holds an
+    annual incidence with the units saying so, and **there is nowhere to record
+    the number this record is actually about: people alive now living with burn
+    contractures and disfigurement.** GBD's answer — 13.0 million severe and 235
+    million mild — is a twenty-fold range created by a case definition, which is
+    why the figure is not carried.
+  - >
+    **`window` HOLDS ONE THING AND THIS RECORD HAS THREE**, at hours, days and
+    months, with different interventions, different actors and different failure
+    modes. `closes_on` is prose naming all three because the field cannot
+    structure them, and `caught_in_time: 0.25` is a single number over three
+    independent gates — so it is neither the product of them nor any one of them.
+  - >
+    **`toll` AND `residue` ARE NOT CLEANLY SEPARABLE HERE AND THE SPLIT IS A
+    CONVENTION.** Scar where the burn was is residue; scar where the surgeon
+    harvested is toll. Both are permanent scar in the same patient from the same
+    episode, and a reader summing the two incidence figures would be
+    double-counting a person.
+  - >
+    **THE SEX GRADIENT IS SOCIAL AND NO FIELD HOLDS IT.** About 84,600 of 163,000
+    deaths are female, and in the WHO South-East Asia Region females are about
+    seventy percent — produced by who cooks over what, and by intentional burning.
+    Every other female-weighted record here is female by anatomy. `strata` carries
+    the intentional-burn row and cannot say that the row and the cooking row have
+    the same cause upstream.
+  - >
+    **`mechanism: established` IS TRUE AND BUYS NOTHING**, because the mechanism
+    is thermodynamics and a cooking fire. The axis asks whether the disease process
+    is understood, which for an injury is the wrong question — and there is no axis
+    asking the question that matters, which is whether the *exposure* is
+    controllable. For this record it emphatically is, by a legislator.
+  - >
+    Every scalar is `reasoning`. Three quantities are cited — the WHO 2023
+    mortality figures with their regional and age breakdown, the GBD 2021 incidence
+    and DALY figures, and the Malawi excision-timing mortality — and all were read
+    on 2026-11-07 from the WHO fact sheet and from PubMed abstracts, **not from the
+    GBD results tool or the full texts.** The two authorities on mortality
+    disagree by about forty percent and the record states both.
+
+blockers:
+  - kind: logistics
+    blocks: burn care capable of treating a major burn, for most of the world
+    obstacles: []
+    what: >
+      **A BURN UNIT CANNOT BE DONATED, STOCKPILED OR IMPROVISED, AND THAT IS WHY
+      TWO THIRDS OF THE DEATHS ARE IN TWO REGIONS.** It requires prolonged
+      intensive care, a theatre, a surgeon trained specifically in excision and
+      grafting, an anaesthetist who can carry a shocked hypermetabolic patient
+      through repeated operations, **blood** — because excision bleeds and blood
+      is the one thing that cannot be manufactured (gaps.md #128, and
+      `maternal-haemorrhage` is its flagship) — nutrition support, microbiology,
+      and a year of rehabilitation afterwards.
+      **And this blocker has a property almost nothing else in the register has:
+      partial capability is actively dangerous.** The 2015 Malawi cohort in
+      `moved` measured it — early excision without the infrastructure behind it
+      was associated with triple the mortality of waiting. **Most blockers mean a
+      treatment does not arrive. This one means the technique arrives and kills
+      people**, which is gaps.md #108's threshold problem with the sign reversed.
+      What would move it is not a product. It is intensive care capacity, a
+      surgical workforce, blood services and rehabilitation — built slowly, in
+      place, and used for everything else as well.
+    who_could: [health-system, government, nonprofit, payer, academic]
+    scale: 2.0e10
+    standing: documented
+    src: recall
+
+  - kind: policy
+    blocks: preventing the injury, by people who do not work in health
+    obstacles: []
+    what: >
+      **EVERY EFFECTIVE PREVENTION MEASURE IN THIS RECORD IS A LAW, A CODE OR A
+      PRODUCT SPECIFICATION, AND NO HEALTH MINISTRY HOLDS ANY OF THEM.**
+      Water heaters that cannot deliver scalding water. Smoke alarms, required and
+      maintained. Cookstoves that do not tip and fuels that do not flare —
+      kerosene, in particular, which is both the fuel and the method in a large
+      share of intentional burns. Electrical and building codes with
+      enforcement. Child-resistant lighters. Flame-retardant children's nightwear.
+      Regulation of concentrated acid sale. Means restriction and domestic
+      violence enforcement for the intentional stratum.
+      **They are cheap, passive, permanent and unprescribable.** The actors are
+      legislators, manufacturers, housing authorities and fire services, and the
+      benefit lands decades later in a health budget nobody is comparing against
+      the cost. This is gaps.md #87's allocation problem and `osteoarthritis`'s
+      neuromuscular-training blocker, with the difference that **here it is not a
+      corner of the record, it is the entire prevention axis.**
+      **The honest weakness, and WHO states it.** A 2024 systematic review found
+      reductions in childhood burn rates in some studies, most consistently for
+      programmes combining active and passive measures, and the evidence overall
+      is judged limited. **A measure that obviously works is not a programme shown
+      to work**, and the gap between those two is why ministries are not moving.
+    who_could: [legislator, government, manufacturer, nonprofit, health-system]
+    scale: 5.0e9
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    blocks: skin, as opposed to a wound that is closed
+    obstacles: [tissue-repair]
+    what: >
+      **NOBODY CAN MAKE A DEEP BURN HEAL AS SKIN.** Autografting moves skin from
+      one part of the patient to another; it does not create any. What grows where
+      a deep burn was is scar: no sweat glands, no hair follicles, no normal
+      dermal architecture, contracting as it matures, and permanently unable to
+      thermoregulate. **Every item in `residue` follows from this one fact.**
+      Cultured epithelial autografts, dermal scaffolds and skin substitutes have
+      been pursued for forty years. They are useful where donor sites have run out
+      and **none of them restores an appendage-bearing dermis.** The scarless
+      healing of fetal skin is documented and not reproducible after birth.
+      **This is Engpass's `tissue-repair` (FND-O-0002) in a tissue its question
+      does not name.** That obstacle lists myocardium, brain, alveolus, bowel and
+      striatum; skin appears in its `why_hard` only as an example of a tissue that
+      *does* regenerate, which is true of epidermis and false of dermis. **The
+      obstacle's own framing has the counterexample inside it.**
+      `scale: null` — nobody can price this.
+    who_could: [academic, sponsor, philanthropy, manufacturer]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: tooling
+    blocks: knowing which burn needs an operation
+    obstacles: []
+    what: >
+      **THE MEASUREMENT THAT DECIDES WHETHER SOMEBODY HAS SURGERY IS A CLINICIAN
+      LOOKING AT A WOUND.** Depth determines whether a burn will heal on its own
+      or must be excised and grafted, and it is judged by colour, blanching,
+      capillary refill and sensation. The judgement is operator-dependent and
+      wrong often enough to matter in both directions: an unnecessary operation
+      creates a donor site, and a missed deep burn becomes a contracture.
+      Laser Doppler imaging measures perfusion and predicts healing better than
+      inspection. It exists, it is validated, it is in a small number of centres,
+      and it is standard nowhere. **A cheap, reliable, operator-independent depth
+      assessment is the single cheapest thing that would change this record's
+      `residue`**, and it is a measurement problem rather than a biological one —
+      which is the same sentence `osteoarthritis` writes about joint space width.
+      **It matters most exactly where it is least available.** A surgeon deciding
+      whether to excise, in a hospital where excision is dangerous, is making the
+      highest-stakes version of this judgement with the least support.
+    who_could: [academic, manufacturer, health-system, software, nonprofit]
+    scale: 3.0e8
+    standing: documented
+    src: recall
+
+  - kind: logistics
+    blocks: the rehabilitation that decides whether the survivor works again
+    obstacles: []
+    what: >
+      **THE WINDOW THAT DECIDES THE OUTCOME NEEDS A PHYSIOTHERAPIST AND A PRESSURE
+      GARMENT FOR A YEAR, AND IT IS THE PART THAT IS ALWAYS CUT.**
+      While scar is immature it can be stretched. Splinting, positioning,
+      range-of-motion work and continuous pressure during the months of scar
+      maturation prevent the contracture forming. Once it has matured contracted,
+      only reconstructive surgery will open the joint, and most of the world's
+      burn survivors will never be offered it.
+      **This is filed separately from the burn-unit blocker on purpose**, because
+      it is radically cheaper and is failed even where acute care succeeds. It
+      needs a trained therapist, a garment, and a patient who can attend for a
+      year — no theatre, no blood, no intensive care. **A survivor whose acute
+      care was excellent and whose rehabilitation was absent ends up with the hand
+      of a survivor who had neither**, and that is the commonest avoidable bad
+      outcome in this record.
+      Acute care is a crisis and attracts money; rehabilitation is a year of
+      unglamorous attendance and does not. gaps.md #60 — `residue` has no
+      capability of its own — is exactly this, and **this record is the case that
+      should close it.**
+    who_could: [health-system, government, nonprofit, payer, patient-org]
+    scale: 2.0e9
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0152
+  rated: 2026-11-07
+  by: [claude]

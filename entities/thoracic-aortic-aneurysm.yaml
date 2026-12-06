@@ -1,0 +1,681 @@
+slug: thoracic-aortic-aneurysm
+id: FND-D-0158
+name: thoracic aortic aneurysm
+also: [TAA, thoracic aortic aneurysm and dissection, TAAD, ascending aortic aneurysm, aortic root aneurysm, aortic dissection, familial thoracic aortic aneurysm and dissection]
+common: a bulge in the aorta in the chest
+mondo: MONDO:0005396
+kind: disease
+residual: false
+contested: false
+
+# WRITTEN AS THE PAIR OF `abdominal-aortic-aneurysm` (FND-D-0157), AND THE PAIR
+# IS THE POINT.
+#
+# Same organ, same shape of lesion, same cardiovascular risk factors, same
+# operation in outline — and the two records disagree on nearly every field that
+# matters. Filing one `aortic aneurysm` record would have averaged them into
+# something true of neither.
+#
+#   | | abdominal | thoracic |
+#   |---|---|---|
+#   | a drug that works | **none, ever** | **yes — beta blocker, then ARB** |
+#   | mechanism at residue resolution | no | **yes, in ~1 in 5** |
+#   | a genotype that predicts drug response | no | **yes** |
+#   | the catastrophe | rupture | **dissection**, which is a different failure |
+#   | what the repair leaves | nothing | **the rest of the dissection** |
+#
+# THE SHARPEST SINGLE FACT IN EITHER RECORD IS HERE, AND IT IS ABOUT
+# MEASUREMENT RATHER THAN TREATMENT. The threshold that governs all prophylactic
+# aortic surgery misses the majority of the catastrophes it exists to prevent:
+# of 591 type A dissections in IRAD, **59% had an aortic diameter below 5.5 cm**
+# and 40% below 5.0 cm. See `measurement` and `moved` 2007.
+#
+# It is also the record where human genetics did the thing the register is
+# usually sceptical about, and then paid out somewhere nobody was looking: the
+# genes named a pathway whose causal role is still disputed, and the drug that
+# works through that pathway works BEST IN THE PEOPLE WITH THE PATHOGENIC
+# VARIANT. The win was patient selection, not target identification. gaps.md
+# #252's complaint, with the sign reversed.
+
+burden:
+  prevalence:
+    value: 1.0e7
+    units: >
+      people, order of magnitude and worse-founded than the abdominal figure.
+      Thoracic aneurysms are much less often screened for, so prevalence is
+      inferred from incidence series of roughly 5-10 per 100,000 per year plus
+      incidental detection on chest imaging
+    src: reasoning
+  deaths:
+    value: 5.7e4
+    units: >
+      deaths/year, **apportioned, not measured** — one third of GBD 2019's
+      172,427 deaths for *aortic aneurysm*, which is thoracic and abdominal as
+      a single cause. The split is this register's reasoning and the two records
+      sum to the published total by construction
+    src: reasoning
+  note: >
+    **THE ATTRIBUTION IS WORSE HERE THAN THE SPLIT SUGGESTS.** An acute type A
+    dissection in a 55-year-old who dies at home is certified as a myocardial
+    infarction or as sudden cardiac death unless somebody opens the chest at
+    autopsy, and autopsy rates have collapsed everywhere. `syphilis`'s `holes`
+    makes the same complaint from the other direction — *"an aortic aneurysm
+    rupturing three decades after an unnoticed infection is not certified as
+    syphilis"* — and these are the same deaths being lost twice, once from the
+    cause that produced the aorta and once from the aorta itself.
+    So the figure above is a third of a lumped estimate of a systematically
+    under-certified cause. It is in the `sourceable` tier and nothing in that
+    tier can fix it.
+
+axes:
+  mechanism: partial
+  intervention: curative
+  prevention: risk-reduction
+  ongoing: low
+  efficacy:
+    value: 0.80
+    units: >
+      fraction-of-patients in whom the combination of medical therapy and
+      prophylactic repair at the right moment prevents an aortic death.
+      Conditional on being known to have the disease — which, as `measurement`
+      says, is where most of it is lost
+    src: reasoning
+  access:
+    value: 0.25
+    units: >
+      fraction-of-patients with reach to the whole package: cross-sectional
+      aortic imaging, a cardiac surgical programme with cardiopulmonary bypass
+      and (for the arch) circulatory arrest, lifelong surveillance, and in the
+      heritable stratum clinical genetics. Lower than the abdominal record
+      because none of it substitutes for the others
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: partial
+  witness: >
+    **`diagnostic: objective`, and the rating is about the test rather than
+    about what happens to patients.** CT angiography, MR angiography and
+    transoesophageal echocardiography identify a thoracic aneurysm or a
+    dissection flap definitively. The acute event is nonetheless misdiagnosed
+    often enough to be a recognised clinical hazard: the textbook tearing pain
+    radiating to the back is present in a minority, the presentation imitates
+    myocardial infarction, stroke, pulmonary embolism and acute abdomen, and
+    patients have been thrombolysed for an infarct they did not have. **That is
+    a `diagnosis` blocker — the test is not ordered — and not a measurement
+    rating, and keeping those apart is what the three-way split is for.**
+    **`prognostic: partial`, and the evidence for the `partial` is the hardest
+    number in either aneurysm record.** Diameter is the variable every guideline
+    threshold is written in, and the International Registry of Acute Aortic
+    Dissection examined 591 type A dissections: mean maximum diameter 5.3 cm,
+    **349 (59%) below 5.5 cm and 229 (40%) below 5.0 cm.** The registry's own
+    conclusion is that the majority of these patients *"do not fall within
+    current guidelines for elective aneurysm surgery"*. Mortality was unrelated
+    to aortic size.
+    **Read that carefully, because the obvious reading is wrong.** It does not
+    show that diameter carries no information — larger aortas dissect at higher
+    rates. It shows that the operating point is set where most of the events are
+    not, because small aortas vastly outnumber large ones. A marker can be
+    genuinely informative and still miss most of what it is used to catch. The
+    rating stays `partial` for that reason, and the derived *overtreatment risk*
+    flag therefore does not fire on a record where prophylactic surgery is
+    performed on asymptomatic people at a threshold that misses three fifths of
+    the catastrophes. gaps.md #254.
+    Marfan patients were an exception — more likely to dissect at LARGER
+    diameters (OR 14.3) — which is why their threshold is lower and why
+    stratifying the threshold by cause is the only improvement anyone has
+    actually made to it.
+    **`predictive: partial`, and it is the one axis in these two records that is
+    improving.** The Marfan Treatment Trialists' individual-patient-data
+    meta-analysis found that the effect of an angiotensin receptor blocker on
+    aortic root growth was **particularly large in patients with a pathogenic
+    FBN1 variant** compared with those without (heterogeneity p=0.0050). A
+    genotype that predicts who responds to a drug is what this axis was built to
+    record, and in this register it is rare.
+
+strata:
+  - name: degenerative / non-syndromic
+    fraction:
+      value: 0.72
+      units: fraction-of-patients
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.90
+      units: fraction-of-stratum (elective repair, free of later aortic death)
+      src: reasoning
+    toll: major
+    what: >
+      The large majority: older, hypertensive, often with a **bicuspid aortic
+      valve** — present in 1-2% of the population and strongly associated with
+      ascending dilatation. Medial degeneration without a named genetic cause.
+      **Replacing the ascending aorta here is near enough an ending**, which is
+      what holds the record-level `intervention` at `curative`: one segment, one
+      operation, lifelong surveillance of the rest but usually no further
+      surgery.
+      Note the awkward fact underneath: the mechanism in this stratum is
+      `partial` at best, and it is the stratum where the treatment is most
+      nearly curative. The heritable stratum is the reverse.
+
+  - name: heritable — syndromic and familial
+    fraction:
+      value: 0.20
+      units: fraction-of-patients
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.70
+      units: >
+        fraction-of-stratum reaching normal lifespan on medical therapy plus
+        staged repair
+      src: reasoning
+    toll: major
+    what: >
+      **Marfan syndrome (FBN1), Loeys-Dietz (TGFBR1/2, SMAD3), vascular
+      Ehlers-Danlos (COL3A1), and non-syndromic familial TAAD (ACTA2, MYH11,
+      LOX, PRKG1, MFAP5).** Roughly a fifth of thoracic aneurysm patients have a
+      family history.
+      **`suppressive`, not `curative`, and the distinction is the reason this
+      stratum exists.** The disease is the connective tissue of the whole
+      aorta, not a segment of it. Root replacement handles the root; the arch
+      and the descending aorta go on dilating; reoperation is expected; and the
+      patient takes a beta blocker or an ARB for life, is imaged for life, and
+      is told not to lift heavy things for life. Nobody finishes.
+      **This is the stratum where the mechanism is understood at residue
+      resolution** — `msmds` is the register's existing record of ACTA2 R179,
+      and notes that *other* ACTA2 variants cause familial thoracic aneurysm
+      without the rest of that syndrome. Best-understood mechanism, least
+      curative treatment, in the same fifth of patients.
+
+  - name: inflammatory and infective
+    fraction:
+      value: 0.08
+      units: fraction-of-patients
+      src: reasoning
+    intervention: disease-modifying
+    efficacy:
+      value: 0.50
+      units: fraction-of-stratum (dilatation arrested on treatment of the cause)
+      src: reasoning
+    toll: major
+    what: >
+      Takayasu arteritis, giant cell arteritis, IgG4-related aortitis,
+      **syphilitic aortitis**, and mycotic aneurysm from bacterial seeding.
+      Here the aneurysm is a complication of a disease the register already
+      holds, and treating that disease — immunosuppression, penicillin,
+      antibiotics with or without resection — can arrest the dilatation without
+      reversing it.
+      **`syphilis`'s `residue` field is this stratum seen from the other
+      record**: *"penicillin kills a spirochaete and does not rebuild an
+      aorta."* Two records describing the same aorta, one as residue and one as
+      a stratum, is worth noting — the register has no link between them.
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **The highest-stakes toll in these two records, because of where the
+    operation is.** A root or ascending replacement means sternotomy and
+    cardiopulmonary bypass. A **Bentall** composite graft puts in a prosthetic
+    valve, and with a mechanical valve that is lifelong anticoagulation with
+    everything that follows from it; **valve-sparing reimplantation (David,
+    1992)** avoids it and is not always technically possible. Arch work needs
+    circulatory arrest, with a real stroke risk. Descending and thoracoabdominal
+    repair risks **paraplegia from spinal cord ischaemia** — the aorta supplies
+    the cord, and the operation can take that supply away permanently.
+    Renal failure, vocal cord palsy from recurrent laryngeal nerve injury, and
+    reoperation on a previously operated chest all follow.
+    **And in the heritable stratum the toll is serial.** A root at thirty, an
+    arch at forty-five, a descending aorta at sixty — each a full operation,
+    each on scarred tissue, each with its own version of the list above.
+  incidence:
+    value: 0.20
+    units: >
+      fraction-of-treated left with something permanent — a prosthetic valve and
+      anticoagulation, stroke, paraplegia, renal impairment, nerve injury, or a
+      planned reoperation
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **A REPAIRED TYPE A DISSECTION LEAVES THE REST OF THE DISSECTION.** The
+    operation replaces the segment that tore, because that is the segment that
+    is killing the patient. The flap continues down the arch and the descending
+    aorta, the false lumen stays patent in a large share of survivors and
+    dilates over the following years, and a substantial fraction come back for
+    further operations on an aorta they were told had been fixed.
+    Alongside that: the stroke, the paraplegia, the renal failure and the
+    mesenteric ischaemia that happened in the hours *before* the surgeon got
+    there — the dissection's own damage, done while the diagnosis was being
+    mistaken for a heart attack.
+    **This is `residue` in its purest form: the cure arrives and is too late for
+    part of what the disease already did**, and an electively repaired aneurysm
+    in the same person would have left almost none of it.
+  incidence:
+    value: 0.35
+    units: >
+      fraction-of-cured with a persistent dissected or dilating residual aorta,
+      a neurological deficit, or dialysis dependence. Concentrated almost
+      entirely in dissection survivors rather than elective repairs
+    src: reasoning
+
+window:
+  what: >
+    **DECADES, SILENT, AND THEN MINUTES — and unlike the abdominal record, the
+    minutes are survivable.** An untreated type A dissection kills on the order
+    of one to two per cent of patients per hour in the first day or two; a
+    rupture does not wait at all. But a dissection that reaches an operating
+    theatre is usually survived, which is why this record's `survival` gain is
+    large and the abdominal record's is not.
+    **The wide half of the window is where the one genuinely effective
+    screening act in these two records lives, and it is targeted rather than
+    population-wide.** First-degree relatives of anyone with a thoracic aortic
+    aneurysm or dissection should be imaged, and in the heritable stratum
+    sequencing names exactly who. The yield is high, the population is small and
+    identifiable, and it is still not reliably done.
+  closes_on: dissection or rupture
+  caught_in_time:
+    value: 0.35
+    units: >
+      fraction-of-patients known to have a thoracic aortic aneurysm before the
+      acute event. Soft. Incidental detection on chest CT is now a large and
+      unmeasured contributor, and family screening a small one
+    src: reasoning
+
+survival:
+  horizon: 30 days from acute type A dissection
+  untreated:
+    value: 0.10
+    units: >
+      fraction alive. Historical series before surgical repair put mortality at
+      roughly 1-2% per hour over the first 48 hours and the large majority dead
+      within a month
+    src: recall
+  treated:
+    value: 0.73
+    units: >
+      fraction alive. IRAD recorded 27% mortality across 591 type A dissections
+      — **among patients who reached a registry hospital**, which excludes
+      everyone who died first
+    src:
+      id: 10.1161/circulationaha.107.702720
+      retrieved: 2026-11-10
+      quote: >
+        We examined 591 type A dissection patients enrolled in the International
+        Registry of Acute Aortic Dissection between 1996 and 2005 (mean age,
+        60.8 years). Mortality (27% of patients) was not related to aortic size.
+  witness: >
+    **A GAIN OF +0.63, WHICH IS AMONG THE LARGEST IN THE REGISTER, AND THE
+    DENOMINATOR IS WRONG IN A WAY NOBODY CAN FIX.** IRAD counts people who
+    arrived at a hospital that participates in IRAD. The people who died in an
+    ambulance, at home, or in an emergency department that diagnosed a
+    myocardial infarction are not in it. The true 30-day survival of *all* acute
+    type A dissections is unknown and is certainly worse, and the unknown is a
+    property of how the disease kills rather than of anybody's record-keeping.
+    **This is `burden-unknown` (FND-O-0001) wearing a different hat**: not a
+    neglected tropical disease nobody counts, but a cardiovascular emergency in
+    rich countries whose fatal cases are invisible because they are fast and
+    look like something commoner.
+    The horizon is the dissection rather than the aneurysm for the same reason
+    as in the abdominal record: an intact thoracic aneurysm does not shorten any
+    horizon a number can express. The difference is that here the acute event
+    *is* treatable, and the two records' gains — +0.20 and +0.63 — say which of
+    the two catastrophes medicine has actually learned to survive.
+
+moved:
+  - date: 1968
+    axis: intervention
+    from: none
+    to: curative
+    why: >
+      **Bentall and De Bono replaced the aortic root with a composite graft — a
+      tube with a prosthetic valve sewn into it — and reimplanted the
+      coronaries.** Before it, an aneurysm of the root with aortic regurgitation
+      was untreatable: you could replace the valve or the aorta and not the
+      junction, which is where the disease is.
+      Filed `hardware` — a prosthetic valve, a woven graft and cardiopulmonary
+      bypass — consistent with `burns|1970|intervention` and
+      `cataract|1949|efficacy`.
+    src: recall
+
+  - date: 1992
+    axis: ongoing
+    from: high
+    to: low
+    why: >
+      **Tirone David's valve-sparing root replacement removed the lifelong
+      anticoagulation from the operation.** A composite graft means a mechanical
+      valve means warfarin for life, in patients who are frequently in their
+      twenties and thirties when they have the operation — the Marfan stratum.
+      Reimplanting the patient's own valve inside the graft, where the valve
+      itself is competent, ends the operation when the chest closes.
+      **This is a rare instance of `ongoing` moving**, which only two other
+      records record — and it moved because of a change in surgical technique
+      rather than a change in drug. Filed `hardware`.
+    src: recall
+
+  - date: 1994
+    axis: efficacy
+    from: 0.60
+    to: 0.70
+    why: >
+      **THE FIRST AND STILL ALMOST THE ONLY DRUG THAT SLOWS AN ANEURYSM, IN
+      EITHER RECORD.** Shores and colleagues randomised 70 patients with classic
+      Marfan's syndrome to propranolol or no treatment and followed them for
+      about a decade. The rate of aortic root dilatation was **0.023 per year on
+      treatment against 0.084 untreated (P<0.001)**, with fewer clinical
+      endpoints (5 vs 9).
+      **Set this beside `abdominal-aortic-aneurysm|2020|efficacy`, where
+      doxycycline did nothing on the best mechanistic rationale that disease
+      has.** Same organ, same lesion, same decade's worth of effort — a drug
+      works in one and has never worked in the other. That asymmetry is the
+      strongest single argument for two records rather than one, and it is
+      almost certainly because the thoracic aorta's disease is a problem of the
+      matrix's *construction* while the abdominal aorta's is a problem of its
+      *destruction*.
+    src:
+      id: 10.1056/nejm199405123301902
+      retrieved: 2026-11-10
+      quote: >
+        The mean slope of the regression line for the aortic-root dimensions,
+        which reflect the rate of dilatation, was significantly lower in the
+        treatment group than in the control group (0.023 vs. 0.084 per year,
+        P < 0.001).
+
+  - date: 2007
+    axis: measurement
+    from: good
+    to: partial
+    why: >
+      **A DOWNWARD MOVE ON A MEASUREMENT RATING, CAUSED BY A REGISTRY COUNTING
+      WHAT EVERYONE HAD ASSUMED.** The threshold for prophylactic aortic surgery
+      is written in diameter, and diameter was taken to be an adequate
+      predictor. IRAD examined 591 type A dissections and found **349 (59%)
+      below 5.5 cm and 229 (40%) below 5.0 cm**, with mortality unrelated to
+      size, and concluded that *"methods other than size measurement of the
+      ascending aorta are needed to identify patients at risk for
+      dissection."*
+      **Nineteen years later nothing has replaced it.** The thresholds moved
+      downward for Marfan and Loeys-Dietz, which is stratifying the same
+      variable rather than finding a new one. Height- and body-surface-indexed
+      ratios, growth rate, and cross-sectional-area-to-height are refinements of
+      diameter. Filed `measurement` — a registry did the work, which the gloss
+      names explicitly.
+    src:
+      id: 10.1161/circulationaha.107.702720
+      retrieved: 2026-11-10
+      quote: >
+        Maximum aortic diameters averaged 5.3 cm; 349 (59%) patients had aortic
+        diameters <5.5 cm and 229 (40%) patients had aortic diameters <5.0 cm.
+        [...] The majority of patients with acute type A acute aortic dissection
+        present with aortic diameters <5.5 cm and thus do not fall within
+        current guidelines for elective aneurysm surgery.
+
+  - date: 2022
+    axis: efficacy
+    from: 0.70
+    to: 0.80
+    why: >
+      **AN INDIVIDUAL-PATIENT-DATA META-ANALYSIS SETTLED A QUESTION SEVEN
+      TRIALS HAD LEFT OPEN, AND FOUND A GENOTYPE THAT PREDICTS RESPONSE.** The
+      Marfan Treatment Trialists' Collaboration pooled patient-level data from
+      seven randomised trials, 1442 patients, protocol published before any
+      analysis. Angiotensin receptor blockade roughly halved the annual increase
+      in aortic root Z score — 0.07 against 0.13 on control — and did so **on
+      top of** beta blockade; ARB and beta blocker were similar head to head
+      (0.08 vs 0.11, p=0.48).
+      **And the effect was larger in patients with a pathogenic FBN1 variant
+      (heterogeneity p=0.0050).**
+      **This is the entry to read against gaps.md #252.** There the pattern was:
+      human genetics validates a target, the drug hits it hard, the patient gets
+      nothing. Here the genetics named TGF-β signalling, the causal role of that
+      signalling is *still disputed* — see `witness.mechanism` — and the drug
+      aimed at it works anyway, with the genotype earning its keep as a
+      **predictor of response** rather than as a target. The same instrument,
+      paying out in the other half of the clinic.
+      Filed `iteration` — the gloss's "combined, re-trialled" is exactly what an
+      IPD meta-analysis is, and no new molecule or device appeared.
+    src:
+      id: 10.1016/S0140-6736(22)01534-3
+      retrieved: 2026-11-10
+      quote: >
+        Over a median follow-up of 3 years, ARB allocation roughly halved the
+        yearly change in the aortic root Z score (mean annual increase of 0.07
+        on ARB versus 0.13 on control). [...] The effects of ARB were
+        particularly large in those with pathogenic variants in fibrillin-1,
+        compared with those without such variants (heterogeneity p=0·0050).
+
+witness:
+  mechanism: >
+    `partial`, and it is `partial` for an unusual reason: **the hole is not
+    missing information, it is a contested interpretation of information
+    everybody has.**
+    What is established, and to a resolution almost nothing else in this
+    register matches: a named gene for each of a dozen heritable forms, with the
+    phenotype tracking the position within the gene. **FBN1** (fibrillin-1,
+    Marfan), **TGFBR1/TGFBR2** and **SMAD3** (Loeys-Dietz), **COL3A1**
+    (vascular Ehlers-Danlos), **ACTA2**, **MYH11**, **LOX**, **PRKG1**,
+    **MFAP5** (non-syndromic familial TAAD). The register already holds one of
+    these at residue resolution: `msmds` rates ACTA2 R179
+    `mechanism: established` and notes that other ACTA2 variants produce
+    thoracic aneurysm and dissection without the syndrome. The common thread is
+    the smooth muscle cell's contractile apparatus and its connection to the
+    elastic matrix — the aorta fails where the cell cannot sense or bear load.
+    **THE NAMED HOLE IS THE TGF-β PARADOX, AND IT IS WORTH STATING PRECISELY
+    BECAUSE IT IS THE KIND OF THING THIS REGISTER EXISTS TO MARK.** Fibrillin-1
+    sequesters latent TGF-β in the matrix; losing it was shown to increase
+    TGF-β signalling; so excess TGF-β signalling was proposed as the driver, and
+    angiotensin receptor blockade — which reduces it — was predicted to help,
+    and does (`moved` 2022). But direct TGF-β blockade in animals has produced
+    *worse* aortas in some settings, and the increased signalling seen in
+    diseased aorta may be a compensatory response to a failing wall rather than
+    its cause. **A drug that works is not evidence that the story behind it is
+    true**, and that is why this record is not `established`.
+    The degenerative stratium — nearly three quarters of patients — has no chain
+    at all beyond age, hypertension, and the bicuspid valve association. Why a
+    bicuspid valve dilates the aorta above it is unsettled between a shared
+    developmental origin of the valve and the aortic media and a purely
+    haemodynamic explanation.
+  intervention: >
+    **`curative` at the record level, carried by the degenerative stratum, and
+    the rating is a judgement rather than a reading.** Replacing the ascending
+    aorta in a 70-year-old with a degenerative aneurysm ends that disease: one
+    finite operation, the segment gone, surveillance of the remainder but
+    usually nothing more. That is the modal patient and the register's axes
+    describe the modal patient.
+    **It is not true of the heritable fifth, where the correct rung is
+    `suppressive`** — a drug for life, imaging for life, activity restriction
+    for life, and the aorta replaced in stages as each segment declares itself.
+    The strata carry that and `holes` flags the alternative record-level rating.
+    **What the drug does, and what it does not.** Beta blockade (1994) and
+    angiotensin receptor blockade (2022) each roughly halve the rate of root
+    dilatation, and ARB adds to beta blockade. That is a real
+    `disease-modifying` effect inside a `curative` record — it buys years, it
+    postpones or avoids an operation, and it does not stop the process. **No
+    drug is approved anywhere for an aortic indication**; losartan in Marfan is
+    off-label use supported by better evidence than many approved indications
+    have.
+    `ongoing: low` is rated on the modal degenerative patient. For the heritable
+    stratum it is `moderate` at least, and the strata cannot override `ongoing`.
+
+holes:
+  - >
+    **WHETHER THE RECORD-LEVEL `intervention` SHOULD BE `suppressive` RATHER
+    THAN `curative` IS A LIVE JUDGEMENT AND IT CHANGES THE DERIVED
+    CAPABILITY.** The case for `suppressive`: the entity is a diseased aorta and
+    the operation replaces a segment of one; every repair is followed by
+    lifelong surveillance; the heritable stratum takes a drug indefinitely and
+    comes back for more surgery; and in the stratum where the mechanism is
+    actually understood, nobody is cured. The case for `curative`, taken here:
+    the modal patient has one segment replaced once and dies of something else
+    thirty years later, which is what `curative` means everywhere else in this
+    register. **Flagged rather than settled**, as in `sarcopenia`.
+  - >
+    **The same `sourceable`-tier problem as the abdominal record, and it is the
+    cost of a decision this register made.** GBD publishes one *aortic aneurysm*
+    cause; the 1/3 share used here is `reasoning`; the two records sum to the
+    published total by construction. gaps.md #255.
+  - >
+    **The derived `overtreatment risk` flag does not fire on the record that
+    contains the single best demonstration of overtreatment risk in the
+    corpus.** 59% of type A dissections occur below the threshold at which
+    prophylactic surgery is offered — so the operations being done at the
+    threshold are, by arithmetic, being done substantially on aortas that were
+    not going to be the ones that tore. The flag needs `prognostic: none` and
+    the honest rating is `partial`. gaps.md #254.
+  - >
+    **Prevention by not transmitting has nowhere to go, and this is the second
+    instance of a complaint `cystic-fibrosis` already filed.** For a family with
+    a known FBN1 or TGFBR2 variant, preimplantation genetic testing prevents the
+    disease outright and completely. `prevention: risk-reduction` is the field
+    that holds it, the same field that holds advice about blood pressure. #159's
+    shape, noted at `cystic-fibrosis` as *"prevention of a birth rather than of
+    a disease"*, arriving in an adult-onset cardiovascular record.
+  - >
+    **The true 30-day survival of all acute type A dissections is unknown**,
+    because the registry denominators begin at the hospital door and an unknown
+    share of these deaths are certified as myocardial infarction. The `survival`
+    block states the registry figure and says so. Nothing in the register can
+    hold *"this is the best available number and it is biased in a known
+    direction by a known amount nobody has measured."*
+  - >
+    **THE BORROWED IDENTIFIER IS RIGHT AND THE DEFINITION ATTACHED TO IT IS
+    WRONG, WHICH IS A FAILURE MODE THE POLICY DID NOT ANTICIPATE.**
+    `MONDO:0005396` is the correct term for this entity by label, and Mondo
+    defines it as *"An aneurysm formed in the wall of the proximal portion of
+    the descending aorta proceeding from the arch of the aorta"* — which is a
+    **descending** thoracic aneurysm, not the entity, and excludes the root and
+    ascending aorta where most of this record's disease and all of its surgery
+    live. The parent term `MONDO:0005160` *aortic aneurysm* carries the same
+    sentence with the word *"ruptured"* added, so the ontology's general term
+    for aortic aneurysm is defined as a ruptured descending thoracic one.
+    Checked 2026-11-10 against the snapshot `mondo_sync.py` stores.
+    `SCHEMA.md` says identifiers are borrowed because a parallel namespace would
+    buy nothing but a mapping burden, and `resolve_mondo.py` prints Mondo's own
+    definition beside every proposal **so that review is verification rather
+    than trust**. That guard works for the wrong-term case. It has no answer for
+    a right term whose definition is wrong, because the register stores the id
+    and not the definition — so nothing downstream can ever notice.
+  - >
+    **Neither aneurysm record's Mondo term carries an `ICD10WHO` xref.**
+    `MONDO:0005350` and `MONDO:0005396` map to DOID, EFO, MeSH, SCTID, UMLS and
+    an ICD-11 foundation entity, and not to the one flavour `icd-coverage.md`
+    identifies as joining to the WHO Mortality Database. So these two records
+    sit in the 19-record group with no usable mortality join key, which is the
+    mechanical half of the apportionment problem above.
+  - >
+    **The stratum fractions are reasoning.** The heritable share is usually
+    given as roughly a fifth on family history, which undercounts — sequencing
+    finds pathogenic variants in people with no known family history, and the
+    fraction has risen every time somebody sequenced a larger cohort. If it is
+    really a third, the record's `intervention` should probably move.
+
+blockers:
+  - kind: knowledge
+    blocks: correct timing of prophylactic repair
+    what: >
+      **THE THRESHOLD MISSES THREE FIFTHS OF THE EVENTS AND NINETEEN YEARS OF
+      WORK HAS NOT REPLACED IT.** IRAD said in 2007 that methods other than
+      size measurement are needed. What has arrived since is better ways of
+      expressing size: indexing diameter to height or body surface area,
+      cross-sectional area to height ratios, growth rate over serial scans, and
+      lower thresholds for named genotypes.
+      What has not arrived is a measurement of the thing that actually fails —
+      **the strength of the wall.** Candidates exist: 4D flow MRI for wall
+      shear stress, elastography, patient-specific finite element modelling,
+      circulating matrix turnover markers. None is in a guideline.
+      **This is `in-silico-physiology` (FND-O-0008) as a surgical decision**,
+      and it is the identical bottleneck the abdominal record files — the two
+      records name the same obstacle from opposite ends of the same vessel.
+    who_could: [academic, software, sponsor]
+    scale: null
+    standing: documented
+    src: reasoning
+    obstacles: [who-progresses, in-silico-physiology]
+
+  - kind: knowledge
+    blocks: a drug that stops dilatation rather than halving it
+    what: >
+      **Two drug classes each roughly halve the rate of root growth and neither
+      stops it**, so the heritable patient's trajectory is delayed rather than
+      altered in kind. Underneath is the TGF-β paradox described in
+      `witness.mechanism`: the pathway that the genetics implicated, that the
+      working drug acts on, and whose causal role is still argued about.
+      Until that is settled the field is iterating on a mechanism it cannot
+      state. **A working drug has made the mechanism question less urgent and no
+      less open**, which is a specific way for progress to stall.
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src: reasoning
+
+  - kind: diagnosis
+    blocks: everything — elective repair, medical therapy, family screening
+    what: >
+      **Two separate failures, and they need different fixes.**
+      *The silent aneurysm.* There is no population screening for the thoracic
+      aorta anywhere and probably should not be — the prevalence is too low for
+      an ultrasound-at-65 programme and chest CT is not a screening test. But
+      **first-degree relatives of anyone with a thoracic aneurysm or dissection
+      are a small, named, high-yield population**, imaging them is recommended
+      in guidelines, and it is not reliably done. In the heritable stratum
+      sequencing identifies exactly whom to image.
+      *The missed dissection.* The acute event imitates myocardial infarction,
+      stroke and acute abdomen; the classic pain pattern is present in a
+      minority; D-dimer and ECG do not settle it; and patients have received
+      thrombolysis for a dissection. The fix is a decision rule and a CT, not a
+      new test.
+      `alleged` because the register has not measured family-screening uptake or
+      initial-misdiagnosis rates against a source.
+    who_could: [health-system, academic, patient-org, software]
+    scale: 1e8
+    standing: alleged
+    src: reasoning
+
+  - kind: logistics
+    blocks: repair of any kind across most of the world
+    what: >
+      An ascending or root replacement needs a cardiac surgical programme:
+      cardiopulmonary bypass, a perfusionist, cardiac anaesthesia, intensive
+      care, and for arch work deep hypothermic circulatory arrest. An acute type
+      A dissection needs all of that **tonight**, which means a unit on call
+      within transfer distance.
+      This is a harder floor than the abdominal record's. An endograft can be
+      placed in a well-equipped angiography suite; a Bentall cannot be done
+      anywhere without a heart surgery programme, and most of the world's
+      population does not live within reach of one.
+      `alleged` because the register has not counted cardiac surgical capacity
+      per population.
+    who_could: [health-system, government, nonprofit]
+    scale: 1e10
+    standing: alleged
+    src: reasoning
+
+  - kind: no-sponsor
+    blocks: approval of a drug for an aortic indication
+    what: >
+      **The best medical therapy in this record is used off-label and always has
+      been.** Propranolol (1994) and losartan (2022, on seven trials and 1442
+      patients of individual-patient data) are generic, so nobody will carry a
+      registration. The endpoint a regulator would want — dissection or death —
+      needs a very large trial in a rare population over many years; the
+      endpoint the trials used is a root diameter Z score, which is a surrogate.
+      **So a treatment with better randomised evidence than many approved drugs
+      have is not an approved treatment for anything**, and no label, guideline
+      strength or reimbursement follows from it.
+      `alleged` on the claim that no agent is approved for an aortic indication
+      in any jurisdiction — the register has not checked every regulator, and
+      the claim is the kind that `standing` exists to stop being repeated
+      unchecked.
+    who_could: [sponsor, regulator, nonprofit, philanthropy]
+    scale: 1e8
+    standing: alleged
+    src: reasoning
+
+assertion:
+  id: FND-A-0159
+  rated: 2026-11-10
+  by: [claude, jeremy]

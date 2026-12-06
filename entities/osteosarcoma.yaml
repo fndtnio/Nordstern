@@ -1,0 +1,609 @@
+slug: osteosarcoma
+id: FND-D-0178
+name: osteosarcoma
+also: [osteogenic sarcoma, conventional high-grade osteosarcoma, osteoblastic osteosarcoma]
+kind: disease
+residual: false
+contested: false
+
+# **THE OPPOSITE GENOME FROM `ewing-sarcoma`, AND THE SAME FLAT LINE.**
+#
+# Ewing sarcoma has one translocation, a near-silent genome, and a target nobody
+# can drug. Osteosarcoma is the other extreme: **no single driver at all.**
+# Chromothripsis in more than seventy percent of tumours, large-scale structural
+# rearrangement rather than point mutation, *TP53* and *RB1* broken by several
+# different routes. Two adolescent bone cancers at opposite ends of every
+# genomic axis.
+#
+# **AND THEY HAVE THE SAME CLINICAL HISTORY: ONE ENORMOUS GAIN IN THE LATE
+# 1970s AND EARLY 1980s, THEN NOTHING.** Before adjuvant chemotherapy,
+# amputation cured roughly one patient in five; multi-agent chemotherapy took
+# that to about two in three; and the SEER analysis of 5,016 patients across
+# four decades reports survival *"relatively unchanged over recent decades."*
+# Every trial since has been an attempt to improve on methotrexate, doxorubicin
+# and cisplatin — three drugs chosen before 1985 — and the register should read
+# the result as a null era rather than a series of individual nulls.
+#
+# SO THE PAIR IS THE POINT. **Knowing the driver exactly and not knowing it at
+# all have produced the same plateau**, which is an argument that the binding
+# constraint in both diseases is neither the genome nor the target. It is that
+# the only tools that work are cytotoxics, and cytotoxics were already at their
+# tolerable ceiling forty years ago. See the first hole, and `ewing-sarcoma`.
+
+burden:
+  incidence:
+    value: 3.5e-6
+    units: >
+      cases per person-year, all ages, high-income settings — **recalled, not
+      sourced.** The distribution is bimodal and that matters more than the
+      rate: a sharp adolescent peak during the growth spurt, and a second
+      smaller peak after 60 arising in Paget's disease or in previously
+      irradiated bone
+    src: recall
+  deaths:
+    value: 2.0e3
+    units: >
+      deaths/year worldwide — **order of magnitude only and mine.** Built from
+      a recalled incidence rate and a recalled mortality fraction, both from
+      high-income data; under-ascertainment outside registries and much worse
+      survival without specialist surgery both push the true number up. See the
+      third hole
+    src: reasoning
+  note: >
+    **THE COMMONEST PRIMARY BONE CANCER, AND STILL A RARE DISEASE.** Osteosarcoma
+    outnumbers Ewing sarcoma roughly two to one in most series and remains rare
+    enough that no single centre accumulates experience quickly, which is why
+    every advance in it has come from international cooperative groups and why
+    the trials take a decade each.
+    The second age peak is a different disease in practice: osteosarcoma arising
+    in Paget's disease or in a previously irradiated field, in people in their
+    seventies, who tolerate the chemotherapy badly and do far worse. SEER
+    reports worse survival in older patients, in axial tumours, and in
+    second osteosarcomas — the three features that travel together in that
+    group.
+
+axes:
+  mechanism: partial
+  intervention: curative
+  prevention: none
+  ongoing: moderate
+  efficacy:
+    value: 0.65
+    units: >
+      fraction-of-patients (alive at 5 years, all stages, high-income
+      settings) — **recalled.** Roughly 70% for localised extremity disease
+      treated with chemotherapy and complete resection; 20% to 30% for
+      metastatic disease at presentation; worse again for axial primaries and
+      for the elderly second peak
+    src: recall
+  access:
+    value: 0.35
+    units: >
+      fraction-of-patients (receiving the full protocol — six to ten months of
+      three-drug chemotherapy including high-dose methotrexate with leucovorin
+      rescue and serum-level monitoring, plus complete resection by an
+      orthopaedic oncology surgeon with reconstruction). **High-dose
+      methotrexate is the access-limiting step**: it requires drug-level assays,
+      alkalinisation, and a unit that can manage delayed clearance, which is
+      scarcer than the drugs themselves
+    src: reasoning
+
+survival:
+  horizon: 5 years from diagnosis, localised extremity disease
+  untreated:
+    value: 0.20
+    units: >
+      fraction alive after surgery alone. **The historical control, not a
+      randomised arm**: before adjuvant chemotherapy, amputation was followed by
+      pulmonary metastases and death in roughly four patients in five, which is
+      the observation that established the disease as systemic at diagnosis even
+      when imaging is clean
+    src: recall
+  treated:
+    value: 0.70
+    units: >
+      fraction alive with neoadjuvant chemotherapy, complete resection and
+      adjuvant chemotherapy. **The entire gain was made between about 1975 and
+      1985 and has not moved since**
+    src: recall
+  witness: >
+    **THIS BLOCK IS THE RECORD.** A 20% to 70% change in survival, achieved in a
+    decade, by adding drugs to an operation — and then forty years in which the
+    number did not move despite larger and better-designed trials than the ones
+    that produced it.
+    The register should be careful about the untreated figure: there was no
+    randomised comparison of amputation against amputation-plus-chemotherapy at
+    the time, the historical controls were contested, and the argument was
+    settled by a small randomised trial and by the sheer size of the before-and-
+    after difference. **It is the right number and it is not trial-grade
+    evidence**, which is worth stating in a register that demands sourcing from
+    everybody else.
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: none
+  witness: >
+    **DIAGNOSTIC is `objective` but, unlike `ewing-sarcoma`, there is no
+    molecular test.** Characteristic imaging — an aggressive metaphyseal lesion
+    with periosteal reaction and a soft-tissue mass — then biopsy showing
+    malignant cells producing osteoid. The diagnosis is histological and
+    morphological, which means it depends on a bone pathologist, and the
+    differential includes benign lesions and osteomyelitis.
+    **PROGNOSTIC is `partial`, AND THE REGISTER SHOULD NOTICE WHAT KIND OF
+    PARTIAL.** Stage dominates. After that the strongest single predictor is
+    **histological response to neoadjuvant chemotherapy** — the percentage of
+    tumour necrosis in the resected specimen — which separates good from poor
+    outcomes reliably and is measured in every patient.
+    **IT IS A PROGNOSTIC MARKER THAT NOBODY HAS BEEN ABLE TO ACT ON.** The
+    obvious intervention is to intensify treatment in poor responders, and the
+    large cooperative-group attempt to do exactly that did not improve
+    event-free survival. So the disease offers an excellent mid-treatment
+    prediction of who will die and no way to use it. That is a distinct failure
+    shape and the register has no field for it: `prognostic: partial` reads as a
+    partial success, where the truth is a complete measurement attached to an
+    empty action.
+    **PREDICTIVE is `none`.** There is no marker that selects a therapy, because
+    there is no therapy to select. Everybody receives the same three drugs at
+    the same doses, and no genomic finding in forty years has changed a
+    prescription in this disease.
+
+window:
+  what: >
+    Roughly a fifth of patients have detectable metastases at diagnosis, almost
+    always in the lung, and their prognosis is a third of the localised figure.
+    The symptom is bone pain around the knee in a growing adolescent, which is
+    also what a sports injury and a growing pain feel like, so delays of months
+    are common and are described in every series.
+    **But the window here is weaker than it looks and the record should say so.**
+    The historical evidence that surgery alone fails in four patients out of
+    five means the disease is already systemic in most people whose scans are
+    clean. So earlier diagnosis moves patients from *visibly* metastatic to
+    *invisibly* metastatic, and the benefit is real but smaller than the stage
+    difference suggests. `caught_in_time` is rated on what is observable and
+    the hole about it is in `ewing-sarcoma`, which has the same problem.
+  closes_on: >
+    pulmonary metastasis becoming detectable — and, invisibly, long before
+    that, micrometastatic seeding that no imaging will show
+  caught_in_time:
+    value: 0.80
+    units: >
+      fraction-of-cases (no detectable metastases at diagnosis) — the complement
+      of the metastatic fraction in high-income series, and an overestimate of
+      the fraction genuinely caught in time for the reason stated above
+    src: reasoning
+
+strata:
+  - name: localised extremity, chemotherapy-responsive
+    fraction:
+      value: 0.45
+      units: >
+        fraction-of-cases — localised disease that shows good histological
+        necrosis after neoadjuvant chemotherapy. The split between this stratum
+        and the next is **not knowable at diagnosis**, which is the whole
+        problem: it is revealed by the resection specimen months in
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.85
+      units: fraction-of-stratum (alive at 5 years)
+      src: recall
+    toll: major
+    what: >
+      The good outcome in this disease, and it is genuinely good. Chemotherapy,
+      limb-salvage resection with endoprosthesis or allograft, more
+      chemotherapy, and most of these patients are cured. **They then carry the
+      cisplatin, the doxorubicin and the reconstruction for sixty years.**
+  - name: localised, poor histological response
+    fraction:
+      value: 0.35
+      units: fraction-of-cases
+      src: reasoning
+    intervention: curative
+    efficacy:
+      value: 0.55
+      units: fraction-of-stratum (alive at 5 years)
+      src: recall
+    toll: major
+    what: >
+      **A STRATUM DEFINED BY A TEST RESULT THAT CHANGES NOTHING.** Less than
+      about 90% tumour necrosis in the resected specimen identifies a group with
+      substantially worse survival, reliably, in every series for forty years.
+      Intensifying postoperative chemotherapy for these patients was the obvious
+      move, was tested in a large randomised cooperative-group trial, and did
+      not improve event-free survival. They receive the same treatment as the
+      stratum above, knowing the answer in advance.
+  - name: metastatic at diagnosis, or axial, or arising in Paget's or irradiated bone
+    fraction:
+      value: 0.20
+      units: >
+        fraction-of-cases — three groups pooled because they share an outcome
+        and the register's strata are not nested. Lumping them is a compromise
+        and it hides that the elderly secondary group fails for a different
+        reason: they cannot tolerate the regimen
+      src: reasoning
+    intervention: disease-modifying
+    efficacy:
+      value: 0.25
+      units: fraction-of-stratum (alive at 5 years)
+      src: recall
+    toll: major
+    what: >
+      Metastasectomy for lung deposits is standard and can be curative in
+      oligometastatic disease, which is unusual among cancers and is the one
+      genuinely distinctive therapeutic fact in this stratum. Axial primaries —
+      pelvis, spine, skull — cannot be resected completely, and local control
+      there is the limiting problem rather than systemic disease. Osteosarcoma
+      in Paget's disease or in a previously irradiated field occurs in people
+      whose organs will not take high-dose methotrexate and cisplatin.
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **CISPLATIN, DOXORUBICIN AND HIGH-DOSE METHOTREXATE, GIVEN TO FIFTEEN-YEAR-
+    OLDS FOR THE BEST PART OF A YEAR.**
+    **Cisplatin causes permanent sensorineural hearing loss**, high-frequency
+    first, in a large fraction of children treated at these doses — and this
+    register holds `hearing-loss` as a disease in its own right while treating
+    its iatrogenic cause as a line in a toll block. It also causes peripheral
+    neuropathy and renal impairment. Doxorubicin is cardiotoxic with a
+    cumulative ceiling and causes late cardiomyopathy. High-dose methotrexate
+    requires leucovorin rescue and serum-level monitoring because delayed
+    clearance causes renal failure, mucositis and death; nephrotoxicity from
+    cisplatin makes methotrexate clearance worse, so the two drugs in the
+    regimen interact against the kidney.
+    Then the operation. Limb salvage means a resected segment of bone replaced
+    by metal or allograft, in a skeleton that has not finished growing:
+    limb-length discrepancy, expandable prostheses requiring repeated
+    lengthening procedures, prosthetic loosening and infection, and a lifetime
+    of revision surgery. Amputation and rotationplasty remain necessary for some
+    tumours. **Function after limb salvage is better than after amputation on
+    average and the revision burden is higher**, which is a real trade-off
+    presented to a teenager and their parents in a week.
+  incidence:
+    value: 0.85
+    units: >
+      fraction-of-survivors carrying at least one permanent consequence —
+      hearing loss, cardiac dysfunction, renal impairment, infertility,
+      skeletal deformity or limb loss. **Higher than `ewing-sarcoma`'s 0.80
+      because of cisplatin ototoxicity**, which is near-universal at these
+      cumulative doses if audiometry is done properly. Reasoned, and the number
+      most worth sourcing in this record
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    What the tumour itself destroys: a segment of bone, usually at the knee —
+    distal femur or proximal tibia — gone before any surgeon arrives. Roughly a
+    tenth of patients present with a pathological fracture through the lesion,
+    which complicates limb salvage and historically forced amputation.
+    The structural defect is the reason local control in this disease is an
+    operation. **It is also the clearest case in the register of `residue` and
+    `toll` being physically the same hole in the same bone**, one part made by
+    the disease and the other by the resection margin, with no way to separate
+    them in a living patient.
+  incidence:
+    value: 0.35
+    units: >
+      fraction-of-patients (permanent structural or functional deficit at the
+      primary site attributable to the tumour rather than its treatment) — a
+      reasoned estimate carrying the attribution problem described above
+    src: reasoning
+
+moved:
+  - date: 1982
+    axis: intervention
+    from: symptomatic
+    to: curative
+    why: >
+      **THE LARGEST SINGLE MOVE ANY ONCOLOGY RECORD IN THIS REGISTER HAS MADE,
+      AND IT WAS MADE WITH THREE DRUGS AND NO MECHANISM.** Through the 1970s,
+      amputation alone was followed by pulmonary metastases and death in roughly
+      four patients in five. Adjuvant and then neoadjuvant multi-agent
+      chemotherapy — methotrexate, doxorubicin, cisplatin — took five-year
+      survival in localised disease to around 70%, and neoadjuvant delivery made
+      limb salvage possible by shrinking tumours before resection.
+      **Nobody knew why it worked and nobody knows now.** There was no target,
+      no biomarker and no molecular rationale; the drugs were selected
+      empirically from single-agent activity. The register's `mechanism` axis
+      rates this disease `partial` and its `intervention` axis rates it
+      `curative`, which is the right way round and is uncomfortable: **the cure
+      arrived forty years before the mechanism, and the mechanism has still not
+      arrived.**
+    src: recall
+  - date: 2022
+    axis: efficacy
+    from: 0.65
+    to: 0.65
+    why: >
+      **FOUR DECADES OF REGISTRY DATA SAYING NOTHING HAPPENED.** A SEER analysis
+      of 5,016 patients diagnosed between 1975 and 2017 reported survival
+      unchanged over recent decades, with the familiar gradients — worse in
+      males, in older patients, in axial tumours, in metastatic disease, and in
+      second osteosarcomas.
+      This entry exists because the register's `moved` list is the only place
+      that can record an era in which large, well-run, internationally
+      coordinated trials produced no change in outcome. **The null is not a
+      failure of effort.** It is the strongest available evidence that the
+      limiting factor is not trial design.
+    src:
+      id: 10.1002/cncr.34163
+      retrieved: 2026-11-25
+      quote: >
+        Overall, survival rates for all cases have remained relatively unchanged
+        over recent decades, with worse survival observed in males, American
+        Indian/Alaska Native cases, older patients, metastatic disease, axial
+        tumors, and subsequent osteosarcoma cases.
+  - date: 2026
+    axis: mechanism
+    from: partial
+    to: partial
+    why: >
+      **THE GENOME WAS READ AND IT EXPLAINED WHY THERE IS NO TARGET.**
+      Osteosarcoma is driven by large-scale structural variation rather than by
+      a single oncogenic driver, with chromothripsis — catastrophic chromosome
+      shattering and misrepair — in more than seventy percent of tumours.
+      Sequencing of a large cohort puts *TP53* alteration around 55% and *RB1*
+      around 22%, with *MDM2* amplification mutually exclusive of *TP53*
+      inactivation and *CDK4* amplification mutually exclusive of *RB1* loss:
+      **several different routes into the same two broken pathways**, which is
+      the `stuck-at fault` pattern written in structural variants.
+      The axis does not move because knowing the genome is chaotic is not a
+      mechanism of transformation. It is an explanation of why the search for a
+      driver failed, and it predicts that the targeted-therapy strategy that
+      worked in `cml` and in gastrointestinal stromal tumours cannot work here.
+    src:
+      id: 10.1016/j.bonr.2026.101930
+      retrieved: 2026-11-25
+      quote: >
+        Genomic profiling reveals that OTS is driven by large-scale structural
+        variations rather than single oncogenic drivers, with chromothripsis
+        occurring in over 70% of cases.
+
+witness:
+  mechanism: >
+    `partial`, and the contrast with `ewing-sarcoma` is the reason to rate it
+    that way. **There is no osteosarcoma driver.** The chain that is established
+    runs: a cell of the osteoblastic lineage, in a metaphysis during rapid
+    growth, sustains catastrophic genomic damage — **chromothripsis in over 70%
+    of tumours** — producing massive structural rearrangement rather than a
+    clean oncogenic lesion; *TP53* and *RB1* are inactivated, by mutation or by
+    amplification of their negative regulators; the cell proliferates, makes
+    disorganised osteoid, destroys the bone around it, and seeds the lung early.
+    **What is established beyond that is the germline evidence, and it is the
+    strongest mechanistic hold anyone has.** Li-Fraumeni syndrome (*TP53*) and
+    hereditary retinoblastoma (*RB1*) both carry substantially elevated
+    osteosarcoma risk, which makes those two pathways causal rather than
+    correlative. Radiation exposure and Paget's disease of bone are the two
+    acquired causes, and both fit the same picture: a bone with high turnover or
+    accumulated damage.
+    **WHAT IS MISSING IS EVERY STEP THAT WOULD BE ACTIONABLE.** Which cell,
+    what initiates the chromothripsis, why the metaphysis, why the growth spurt,
+    why the lung, and why four decades of chemotherapy intensification has not
+    helped. A disease defined by genomic chaos offers no recurrent target by
+    construction, and that is a mechanistic statement with a therapeutic
+    consequence, which is why this record is `partial` rather than `none`.
+  intervention: >
+    `curative` for most localised disease, by a regimen that is older than the
+    patients receiving it. **Neoadjuvant methotrexate, doxorubicin and cisplatin;
+    complete surgical resection with negative margins; the same chemotherapy
+    afterwards.** Surgery and chemotherapy are both necessary and neither is
+    sufficient: resection alone fails in four patients out of five, and
+    chemotherapy without complete resection does not cure.
+    **EVERY ATTEMPT TO IMPROVE ON IT HAS FAILED, AND THE LIST IS LONG.**
+    Intensifying therapy for poor histological responders: no event-free
+    survival benefit in a large randomised trial. Immune checkpoint inhibitors:
+    inactive, consistent with a genome that has few point mutations to generate
+    neoantigens despite being structurally chaotic. Targeted agents against
+    receptor tyrosine kinases: activity in relapse, no change in cure rate.
+    Mifamurtide, a macrophage activator, is **approved in Europe and not in the
+    United States on the same trial data**, which is one of the register's
+    cleanest instances of two regulators reading one result differently.
+    Pulmonary metastasectomy remains genuinely curative in some patients and is
+    the exception to everything above.
+  prevention: >
+    `none`. There is no modifiable risk factor for the adolescent peak, no
+    screening test that could work at three per million, and no plausible
+    intervention on a growth spurt.
+    Two preventable fractions exist and both are small: **osteosarcoma arising
+    in a previously irradiated field** — a late consequence of curing another
+    cancer, which makes it partly iatrogenic and relevant to
+    `ewing-sarcoma`'s and `childhood-all`'s own tolls — and **osteosarcoma
+    complicating Paget's disease**, where treating the Paget's has not been
+    shown to reduce it. Surveillance in Li-Fraumeni families is the only
+    targeted activity and it finds tumours earlier without yet showing that
+    earlier detection changes osteosarcoma mortality.
+  ongoing: >
+    `moderate`. Cooperative-group trials continue, the genomics is now
+    thoroughly described, and there is substantial work on immunotherapy, on
+    local drug delivery, and on the biology of pulmonary colonisation.
+    **The honest summary is that the field is active and has produced no
+    change in outcome in forty years.** It is `moderate` rather than `high`
+    because the activity is real and sustained, and not `high` because the
+    direction has not changed: the trials still test additions to a 1980s
+    cytotoxic backbone, and the thing that would change the disease — a target
+    in a tumour that has no recurrent driver — is not on the horizon.
+
+holes:
+  - >
+    **THE PAIR OF RECORDS SAYS SOMETHING NEITHER SAYS ALONE AND THE REGISTER
+    CANNOT STATE IT.** `ewing-sarcoma` has one driver, a quiet genome and an
+    undruggable target. This record has no driver, a shattered genome and no
+    target to look for. **Both plateaued at the same time, in the same
+    patients, treated by the same cooperative groups, with the same class of
+    drug.** That convergence is an argument that neither the genome nor the
+    target is the binding constraint — and Engpass has no relation for *these
+    two records make one argument*, which is gaps.md #258's missing
+    `same_question_as` arriving from a second direction.
+  - >
+    **`prognostic: partial` MISDESCRIBES THE SITUATION AND I COULD NOT FIX IT
+    IN THE SCHEMA.** Histological necrosis after neoadjuvant chemotherapy
+    predicts death well, is measured in every patient, and cannot be acted
+    on — intensifying therapy for poor responders was tested and did not work.
+    The enum has `good`, `partial` and `none`, all of which read as degrees of
+    success. **There is no value for "the measurement works and the action does
+    not exist",** which is also `ischaemic-heart-disease`'s situation with
+    coronary calcium and `cellulitis`'s with recurrence risk. Three records now.
+  - >
+    **ALMOST EVERY NUMBER IN THIS RECORD IS `recall` AND THE TWO CITED FACTS ARE
+    BOTH NEGATIVE.** Incidence, the survival figures, the stage split, the
+    stratum fractions and the toll incidence are all recalled from clinical
+    knowledge; what is cited is the SEER statement that nothing changed and the
+    genomic statement that there is no driver. **A record whose sourced content
+    is entirely about absence should be read with that in mind**, and the
+    deaths figure is arithmetic on two recalled inputs.
+  - >
+    **THE SEER ABSTRACT APPEARS TO CONTRADICT ITSELF AND I DID NOT RESOLVE IT.**
+    The same abstract contains a clause reading that five-year relative survival
+    *"has steadily increased over time"* and the sentence quoted in the 2022
+    `moved` entry saying survival has *"remained relatively unchanged over
+    recent decades."* The first is probably about a longer window or a
+    particular age group and the second about recent decades, but the full text
+    was not read. **The quoted sentence is verbatim and the interpretation
+    around it may be wrong.**
+  - >
+    **CISPLATIN OTOTOXICITY IS A DISEASE IN THIS REGISTER AND A FOOTNOTE IN
+    THIS RECORD.** `hearing-loss` is rated separately, carries its own blockers,
+    and is one of the register's clearest `tissue-repair` instances. Here its
+    commonest childhood iatrogenic cause is one clause inside a `toll` block.
+    **The register has no relation for "the treatment for this record causes
+    that record"**, and the gene-editing pass, `childhood-all` and
+    `ewing-sarcoma` all have the same problem with secondary malignancy. This is
+    the fourth instance and it is the one with a named, counted, preventable
+    mechanism — sodium thiosulfate reduces it and is not universally used.
+  - >
+    **THE THIRD STRATUM POOLS THREE POPULATIONS THAT FAIL FOR DIFFERENT
+    REASONS**: metastatic disease (biology), axial primaries (surgical
+    impossibility), and the elderly secondary peak (cannot tolerate the
+    regimen). They were lumped because the register's strata are a flat
+    partition and splitting them would have produced three strata of a few
+    percent each. **The elderly Paget's and post-radiation group is arguably a
+    different disease and might deserve its own record.**
+
+blockers:
+  - kind: knowledge
+    obstacles: []
+    blocks: finding anything to target in a tumour with no recurrent driver
+    what: >
+      **THE PROBLEM IS NOT THAT THE TARGET IS UNDRUGGABLE. IT IS THAT THERE IS
+      NO TARGET.** Chromothripsis in over 70% of tumours, structural variation
+      rather than point mutation, *TP53* and *RB1* broken by several
+      interchangeable routes, and no recurrently activated oncogene to inhibit.
+      The precision-oncology strategy that transformed `cml` and
+      gastrointestinal stromal tumours requires a recurrent dominant lesion, and
+      this disease does not have one.
+      **This is the clean complement of `ewing-sarcoma`'s blocker** — there, a
+      perfect target that cannot be drugged; here, excellent drugs and nothing
+      to aim them at. The live ideas are consequently indirect: exploiting the
+      replication stress and genomic instability themselves, attacking
+      pulmonary colonisation rather than the tumour, and immune approaches that
+      do not depend on neoantigen load.
+      `scale: null` — large sums have been applied to this and the obstacle is
+      not financial.
+    who_could: [academic, sponsor, manufacturer, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    obstacles: [who-progresses]
+    blocks: using the one prognostic marker the disease provides
+    what: >
+      Histological response to neoadjuvant chemotherapy — tumour necrosis in the
+      resected specimen — identifies the patients who will relapse, reliably,
+      and has done for forty years. **Intensifying postoperative chemotherapy in
+      poor responders was the obvious response, was tested in a large
+      randomised cooperative-group trial, and did not improve event-free
+      survival.**
+      So the question is not *who will progress* — this disease answers that
+      better than most — but *what to do about it*, and that is a different
+      question from the one `who-progresses` asks. The tag is kept because the
+      obstacle's own framing is *a shared insult and a divergent outcome*, and
+      here the divergence is measured and unexplained: nobody can say what makes
+      one adolescent's tumour melt under methotrexate and the next one's
+      ignore it.
+      `scale: null` — the specimens and the trial data already exist.
+    who_could: [academic, sponsor, health-system]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    obstacles: []
+    blocks: curing the lung
+    what: >
+      **OSTEOSARCOMA KILLS BY PULMONARY METASTASIS AND ALMOST NOTHING IS KNOWN
+      ABOUT WHY THE LUNG.** The primary tumour is curable by resection; the
+      disease is lethal because it has already seeded, usually only to lung, in
+      most patients whose scans are clean at diagnosis. Metastasectomy is
+      curative in some — which is itself remarkable and underexplained — and the
+      rest recur and die.
+      The questions are concrete: what makes osteosarcoma cells colonise lung
+      specifically, what state they sit in between diagnosis and relapse, and
+      whether that state is targetable. **This is `dormancy` and the
+      metastatic-cascade model's wake-up edge, in a disease where the primary is
+      already solved** — which makes osteosarcoma an unusually clean system for
+      the general question, since the local tumour can be removed completely and
+      the remaining disease is what kills.
+      `scale: null` — a biology question with assembled cohorts and no purchase
+      that answers it.
+    who_could: [academic, sponsor, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    obstacles: []
+    blocks: a cure that leaves a teenager's hearing, heart and kidneys intact
+    what: >
+      **CISPLATIN DEAFENS A LARGE FRACTION OF THE CHILDREN IT CURES.**
+      Doxorubicin takes some of their cardiac reserve permanently and
+      high-dose methotrexate threatens their kidneys. These are not unavoidable
+      facts about cancer; they are facts about three drugs chosen in the 1970s
+      and never successfully replaced.
+      Two routes out, and both are blocked by the same thing. **De-escalation**
+      requires knowing who could receive less, and the only marker the disease
+      offers is revealed months into treatment and has already failed as a
+      guide to changing therapy. **Otoprotection** is further along — sodium
+      thiosulfate reduces cisplatin ototoxicity and is approved for some
+      paediatric indications — and its uptake is incomplete, partly over a
+      residual concern about whether protecting the ear might protect the
+      tumour.
+      **The price is real: this is a trial design, not a discovery.** An
+      otoprotection and de-escalation programme in a disease with three cases
+      per million needs international coordination, which is why it costs what
+      it costs.
+    who_could: [academic, sponsor, health-system, regulator, philanthropy]
+    scale: 1.5e8
+    standing: documented
+    src: recall
+
+  - kind: regulatory
+    obstacles: []
+    blocks: one drug, two regulators, opposite answers
+    what: >
+      **MIFAMURTIDE IS APPROVED FOR OSTEOSARCOMA IN EUROPE AND WAS NOT APPROVED
+      IN THE UNITED STATES, ON THE SAME TRIAL.** The pivotal study had a
+      factorial design whose interpretation is genuinely contested: a survival
+      benefit appeared in the combined analysis, and the question of whether the
+      factorial interaction permits that reading was answered differently on the
+      two sides of the Atlantic.
+      It is in this record as `regulatory` rather than as a complaint, because
+      **the register exists partly to test the claim that regulators are the
+      obstacle**, and this is a case where the honest answer is that the trial
+      was ambiguous and two competent agencies disagreed about an ambiguous
+      trial. The consequence is nonetheless real: children with the same disease
+      receive a different standard of care depending on the continent, and
+      **nobody has run the trial that would settle it** in twenty years.
+    who_could: [regulator, sponsor, academic, government]
+    scale: 5.0e7
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0179
+  rated: 2026-11-25
+  by: [claude, jeremy]

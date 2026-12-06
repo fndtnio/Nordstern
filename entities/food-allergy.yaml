@@ -1,0 +1,457 @@
+slug: food-allergy
+id: FND-D-0148
+name: IgE-mediated food allergy
+also: [food allergy, peanut allergy, tree nut allergy, cow's milk allergy, egg allergy, shellfish allergy, food anaphylaxis]
+common: food allergy
+mondo: MONDO:0700226
+kind: disease
+residual: false
+contested: false
+
+# THE DISEASE IS THE VIGILANCE, AND THE SCHEMA HAS NO AXIS FOR IT.
+#
+# For most people with a food allergy nothing is happening most of the time,
+# and the medicine on offer is a rule — do not eat it — plus a rescue drug for
+# the day the rule fails. The rule works, and it works by moving the entire
+# burden of the disease onto the patient: every label, every restaurant, every
+# birthday party, every flight, for life, with a small but real chance that one
+# mistake is fatal and NO TEST THAT SAYS WHICH MISTAKE. **A stray peanut is, for
+# some, a stray bullet, and the register cannot see the fear or the hours.**
+# `asthma` brushed this (reliever overuse as a toll with no word for it); this
+# record meets it head on and should land in gaps.md.
+#
+# WHAT HAS MOVED IS PREVENTION, AND IT MOVED BY REVERSING THE ADVICE. Until 2015
+# guidelines told parents of high-risk infants to AVOID peanut; the LEAP trial
+# showed that early introduction cut peanut allergy by roughly four fifths, and
+# the guidance flipped. That is a `moved:` entry on the prevention axis with a
+# direction almost nothing else in the register has: the intervention was
+# already universally available, and the thing that changed was the sentence.
+#
+# STRATA BY ALLERGEN, because the allergen decides the course: milk and egg are
+# mostly outgrown and can be hurried; peanut and tree nut mostly persist and can
+# be desensitised but not cured; the adult-onset group gets avoidance and a pen.
+
+burden:
+  prevalence:
+    value: 2.2e8
+    units: >
+      people, approximately — **and the number is soft by a factor of three or
+      four depending on how you ask.** Self-reported food allergy runs at
+      roughly 10% of adults and children in high-income countries; challenge-
+      proven allergy runs at 2–5% of adults and 5–8% of young children. The
+      figure here leans toward the proven end and extrapolates from countries
+      with data to the world, where prevalence appears to be rising in
+      urbanising populations and is barely measured
+    src: recall
+  deaths:
+    value: 1.0e3
+    units: >
+      deaths/year, ORDER OF MAGNITUDE ONLY — fatal food anaphylaxis is rare
+      against the prevalence (national series: roughly ten a year in the UK,
+      perhaps 150–200 in the US, with wide uncertainty), and there is no global
+      count. **Nearly every fatal case in every series involves delayed or
+      absent epinephrine**, adolescents and young adults are over-represented,
+      and peanut and tree nut account for most. The deaths are few and the
+      dread is not, which is the whole problem with reading this record by its
+      body count
+    src: reasoning
+  note: >
+    **THE REGISTER'S FIRST RECORD WHERE THE BURDEN IS ALMOST ENTIRELY THE
+    POSSIBILITY OF THE EVENT RATHER THAN THE EVENT.** Measured as deaths it is
+    negligible; measured as years lived with disability it barely registers,
+    because the disability instruments do not score vigilance; measured as
+    quality of life it is consistently worse than several chronic diseases with
+    body counts, in studies of both patients and parents. None of the burden
+    fields here can hold that, and the record says so rather than inflating a
+    number to make it visible.
+
+axes:
+  mechanism: partial
+  intervention: symptomatic
+  prevention: risk-reduction
+  ongoing: high
+  efficacy:
+    value: 0.60
+    units: >
+      fraction-of-patients (no severe reaction over a year on strict avoidance
+      with an autoinjector carried) — avoidance is a rule the world keeps
+      breaking: accidental reactions run at roughly one in ten peanut-allergic
+      children a year, most mild, and the drug that stops a severe one works
+      when it is given in time. The modal intervention is the rule and the pen,
+      which is what this number rates; desensitisation is rated in `strata`
+    src: reasoning
+  access:
+    value: 0.50
+    units: >
+      fraction-of-patients (diagnosed by someone able to do it properly, with an
+      autoinjector in reach and allergen labelling they can read) — well under
+      half of diagnosed patients in high-income countries carry their pen at the
+      moment they need it; outside them diagnosis itself is scarce, autoinjectors
+      cost tens to hundreds of dollars and expire yearly, and precautionary
+      labelling is unregulated
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: none
+  witness: >
+    **DIAGNOSTIC IS `objective` WITH `asthma`'S CAVEAT INVERTED: THE TEST FINDS
+    TOO MANY PEOPLE.** Skin-prick testing and specific IgE measure
+    SENSITISATION, and sensitisation is not allergy — a large fraction of people
+    with a positive test eat the food without incident. The gold standard is the
+    supervised oral food challenge, which is expensive, slow, frightening and
+    frequently unavailable, so diagnosis in practice rests on the test that
+    overcalls. **The consequence is documented: children on needless exclusion
+    diets, with the whole vigilance burden of the disease, for a food they could
+    eat.** Component-resolved diagnostics (Ara h 2 for peanut, for instance)
+    narrow the gap considerably and are not everywhere.
+    PROGNOSTIC is `partial`. Which childhood allergies resolve is partly
+    predictable: milk and egg usually do, peanut and tree nut usually do not,
+    and falling specific IgE and tolerance of baked forms are decent markers of
+    resolution on the way.
+    PREDICTIVE is `none`, and it is the sentence this record exists for. **No
+    test predicts the severity of the next reaction.** Specific IgE level does
+    not. Skin-test size does not. A history of mild reactions does not rule out a
+    fatal one, and most fatal reactions follow previous reactions that were not.
+    Everything the patient is told to do — carry the pen, avoid everything,
+    treat every exposure as potentially the one — follows from this single
+    missing measurement, and so does most of the fear.
+
+toll:
+  severity: minor
+  permanent: false
+  what: >
+    **THE PHARMACOLOGICAL TOLL IS SMALL AND THE TOLL THE SCHEMA CANNOT SEE IS
+    THE DISEASE.** Epinephrine's side effects are trivial against what it
+    treats. Oral immunotherapy carries real costs: reactions during up-dosing
+    are common, a meta-analysis found it INCREASES allergic and anaphylactic
+    reactions in the first year relative to avoidance even as it raises the
+    threshold, and eosinophilic oesophagitis appears in a few percent, usually
+    reversing on stopping. Omalizumab is well tolerated and expensive.
+    What does not fit in this block: the restricted diet, the nutritional
+    consequences of multi-food avoidance in children, the social isolation, the
+    parental anxiety that is measurably higher than in several life-threatening
+    chronic diseases, and the hours. **This is a toll that is not caused by the
+    treatment, is not a residue of the disease, and is not a symptom** — it is
+    the cost of the only strategy that works — and `asthma` already found the
+    schema has no word for a toll of that shape (its reliever-overuse note).
+    Candidate for gaps.md: a burden of self-management, or of risk itself.
+  incidence:
+    value: 0.03
+    units: >
+      fraction-of-treated (eosinophilic oesophagitis or a treatment-limiting
+      reaction on oral immunotherapy; essentially nil for avoidance and rescue)
+      — a reasoned estimate over the treated population as a whole
+    src: reasoning
+
+window:
+  recurs: true
+  what: >
+    **TWO WINDOWS: MINUTES, AND THE FIRST YEAR OF LIFE.**
+    **The acute window is minutes to an hour.** Anaphylaxis is reversed by
+    intramuscular epinephrine given early; every fatal series finds the same
+    failures — no pen carried, pen carried and not used, antihistamine given
+    instead, ambulance called before the injection, a second dose needed and not
+    available. The drug has existed for a century and costs almost nothing to
+    make; the window is closed by a device, a habit and a bystander, not by a
+    discovery.
+    **The prevention window is infancy.** The LEAP trial introduced peanut to
+    high-risk infants between four and eleven months and followed them to age
+    five; the window for the effect is the first year, after which sensitisation
+    has largely happened or not. This is the only window in the register that is
+    closed by FEEDING SOMETHING TO A BABY, and the advice to do the opposite
+    stood for fifteen years.
+  closes_on: >
+    airway obstruction or cardiovascular collapse in anaphylaxis — within an
+    hour, often faster; and, separately, the first year of life for primary
+    prevention of peanut (and probably egg) allergy by early introduction
+  caught_in_time:
+    value: 0.70
+    units: >
+      fraction-of-cases (severe reactions receiving epinephrine promptly; infants
+      at risk receiving early introduction) — a reasoned estimate averaging good
+      figures in systems with pens and plans against poor ones everywhere else
+    src: reasoning
+
+strata:
+  - name: cow's milk and hen's egg allergy, mostly in young children
+    fraction:
+      value: 0.45
+      units: fraction-of-people-with-IgE-food-allergy
+      src: reasoning
+    intervention: disease-modifying
+    efficacy:
+      value: 0.75
+      units: fraction-of-stratum (tolerant by school age, hastened by graded baked-food introduction)
+      src: recall
+    toll: minor
+    what: >
+      **The stratum where the natural history is on the patient's side.** Most
+      milk and egg allergy resolves in childhood, and the baked-milk and
+      baked-egg "ladders" — introducing the allergen extensively heated, then
+      less so — appear to speed that resolution. Rated `disease-modifying`
+      rather than `curative` because the ladder accelerates a course the
+      immune system was already on, and nobody can yet say for which child it
+      did the work.
+
+  - name: peanut and tree nut allergy
+    fraction:
+      value: 0.35
+      units: fraction-of-people-with-IgE-food-allergy
+      src: reasoning
+    intervention: suppressive
+    efficacy:
+      value: 0.65
+      units: fraction-of-stratum (desensitised to a protective threshold on oral immunotherapy or omalizumab, while treatment continues)
+      src: recall
+    toll: minor
+    what: >
+      **The stratum with the deaths, the persistence, and the first approved
+      treatments.** Peanut allergy resolves in only about one child in five.
+      Oral immunotherapy — daily measured doses of the allergen — raises the
+      threshold at which a reaction occurs in most who complete it; a
+      standardised peanut product was approved in 2020 for children aged four to
+      seventeen, and omalizumab was approved for IgE food allergy in early 2024.
+      Both are **suppressive in this register's sense: protection lasts while
+      the treatment does**, sustained unresponsiveness after stopping is the
+      exception, and the aim is to survive a mistake rather than to eat freely.
+      Most patients in this stratum are not on either and never will be: cost,
+      availability, the up-dosing burden, and a first-year increase in
+      reactions that many families reasonably decline.
+
+  - name: other and adult-onset food allergy (shellfish, fish, wheat, sesame, fruit)
+    fraction:
+      value: 0.20
+      units: fraction-of-people-with-IgE-food-allergy
+      src: reasoning
+    intervention: symptomatic
+    efficacy:
+      value: 0.55
+      units: fraction-of-stratum (no severe reaction over a year on avoidance with a pen carried)
+      src: reasoning
+    toll: none
+    what: >
+      Avoidance and rescue, for life. Shellfish allergy is the commonest adult
+      food allergy and almost never resolves; nothing approved desensitises
+      it. This stratum is the modal adult patient and the reason the
+      record-level intervention reads `symptomatic`.
+
+moved:
+  - date: 2015
+    axis: prevention
+    from: none
+    to: risk-reduction
+    src: recall
+    why: >
+      **THE ADVICE WAS BACKWARDS, A TRIAL SAID SO, AND THE GUIDELINES REVERSED.**
+      Through the 2000s, guidance in several countries recommended that infants
+      at high risk of allergy avoid peanut in the first years of life. The LEAP
+      trial (Learning Early About Peanut Allergy) randomised 640 high-risk
+      infants to early regular peanut consumption or avoidance, and found
+      peanut allergy at age five in roughly 17% of the avoiders against roughly
+      3% of the consumers — a relative reduction of about four fifths, with the
+      effect holding after a year off peanut (LEAP-On). Guidelines in the US,
+      UK, Europe and Australia moved to recommend early introduction over the
+      following two years. The intervention cost nothing and was always
+      available; what moved was the sentence doctors said. Uptake remains
+      incomplete and is a blocker below.
+
+  - date: 2020
+    axis: intervention
+    from: symptomatic
+    to: suppressive
+    src: recall
+    why: >
+      **FOR THE PEANUT STRATUM ONLY — the record-level rating stays
+      `symptomatic` because the modal patient is still on avoidance.** The first
+      standardised oral immunotherapy product for peanut allergy was approved in
+      the US in January 2020 (and in Europe later that year) for children aged
+      four to seventeen, on the strength of a trial in which two thirds of
+      treated children tolerated a dose that would have caused a reaction before.
+      Omalizumab followed in February 2024 as the first drug approved to reduce
+      reactions across multiple food allergens, raising the threshold without
+      feeding the allergen at all. Neither cures; both hold the line while
+      taken, which is what `suppressive` means here, and both reach a small
+      fraction of the stratum.
+
+blockers:
+  - kind: knowledge
+    blocks: predicting who will react severely, and so who needs what
+    what: >
+      No biomarker, test or history predicts the severity of the next reaction.
+      Until one exists every patient is managed as though the next exposure
+      could be fatal, which is the correct policy and the source of most of the
+      burden. Threshold-dose studies and basophil activation tests are the
+      current candidates; none is ready for the clinic.
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: diagnosis
+    blocks: telling allergy from sensitisation without an oral food challenge
+    what: >
+      Skin-prick and specific IgE overcall; the challenge that settles it is
+      slow, costly and scarce; so children are put on exclusion diets they do not
+      need and adults carry a label for decades. Component-resolved testing
+      helps and is unevenly available. A fast, safe, affordable confirmatory
+      test would remove a large share of the disease by removing the
+      misdiagnosed from it.
+    who_could: [academic, health-system, manufacturer]
+    scale: 2e8
+    standing: documented
+    src: recall
+
+  - kind: logistics
+    blocks: epinephrine in the hand at the moment of the reaction
+    what: >
+      The drug is a century old and cheap to make; the autoinjector is not, it
+      expires every year or so, it must be carried everywhere by someone who is
+      usually well, and it must be used by whoever is nearby. Supply
+      interruptions have been repeated, prices in some markets reached several
+      hundred dollars a pair, and most fatal cases involve a pen that was not
+      there or not used. Needle-free and longer-shelf-life devices are arriving
+      slowly.
+    who_could: [manufacturer, payer, government, patient-org]
+    scale: 1e8
+    standing: documented
+    src: recall
+
+  - kind: policy
+    blocks: labelling that says what is actually in the food
+    what: >
+      Mandatory allergen labelling exists in many countries for packaged food
+      and barely at all for restaurants and takeaway; precautionary "may contain"
+      labels are voluntary, unregulated and so widespread that they carry almost
+      no information, which forces either over-restriction or risk-taking.
+      Threshold-based labelling, grounded in population dose-response data, has
+      been proposed for years and adopted almost nowhere.
+    who_could: [legislator, regulator, manufacturer]
+    scale: 1e8
+    standing: documented
+    src: recall
+
+  - kind: adherence
+    blocks: early introduction actually happening in the first year of life
+    what: >
+      The reversal of 2015–2017 reaches infants only if parents and
+      paediatricians act on it, and surveys since find that a large share of
+      high-risk infants still do not get peanut in the window — fear left over
+      from the previous advice, lack of guidance at the four-month visit, and
+      the screening step some guidelines inserted first. A prevention that is
+      free and unused is a delivery failure.
+    who_could: [health-system, patient-org, government]
+    scale: 5e7
+    standing: documented
+    src: recall
+
+  - kind: evidence-incomplete
+    blocks: knowing what oral immunotherapy buys over a lifetime
+    what: >
+      Desensitisation is demonstrated; sustained unresponsiveness after stopping
+      is uncommon and poorly characterised; a meta-analysis found more
+      reactions, not fewer, in the first year on therapy; quality-of-life gains
+      are reported and contested. Whether to desensitise a child is a decision
+      families make without the numbers that would settle it, which is why uptake
+      is low even where it is funded.
+    who_could: [academic, sponsor]
+    scale: 2e8
+    standing: documented
+    src: recall
+
+  - kind: cost
+    blocks: omalizumab, and immunotherapy delivered in clinics, for the many
+    what: >
+      A biologic priced for severe asthma, given indefinitely to people who are
+      well, is unaffordable at the scale of food allergy in any health system.
+      Oral immunotherapy is cheap in drug cost and expensive in clinic time.
+      Both are reaching a small, insured fraction of one stratum.
+    who_could: [payer, manufacturer]
+    scale: 1e9
+    standing: documented
+    src: recall
+
+witness:
+  mechanism: >
+    `partial`, and the split is clean. **The effector chain is established and
+    directly demonstrable**: allergen crosses the gut or oral mucosa, binds
+    allergen-specific IgE already sitting on mast cells and basophils,
+    cross-links the receptors, and the cells degranulate — histamine,
+    tryptase, leukotrienes, platelet-activating factor — producing urticaria,
+    angioedema, bronchospasm, hypotension and, in anaphylaxis, collapse. This is
+    `mcas`'s effector chain with a known trigger, and every rescue drug acts on
+    it.
+    **What is partial is why a given person made that IgE in the first place.**
+    The leading account — the dual-allergen-exposure hypothesis — holds that
+    allergen met through inflamed or barrier-deficient skin (eczema, filaggrin
+    loss-of-function) sensitises, while early allergen met through the gut
+    tolerises; LEAP is its strongest support, and the rise of food allergy with
+    urbanisation, antibiotic exposure, microbiome change and reduced early
+    diversity of diet is consistent with it without being explained by it. Why
+    peanut and tree nut persist while milk and egg resolve is described and not
+    understood. Why one sensitised person reacts to a crumb and another eats the
+    food is the open question the measurement block pays for.
+  intervention: >
+    `symptomatic` for the modal patient, and the word is doing honest work: the
+    rule-plus-pen regimen does not alter sensitisation, it manages exposures and
+    reverses reactions. The strata carry the exceptions — a natural resolution
+    that can be hurried in milk and egg, and a desensitisation that holds while
+    continued in peanut and tree nut — and the ⧉ flag is the correct answer to
+    "is food allergy treatable": it depends on the food, and the register will
+    not average that.
+    **The thing to read carefully is the efficacy figure, because the
+    intervention works by transferring the labour.** Avoidance is effective
+    exactly to the degree that the patient, and everyone who feeds them, never
+    makes a mistake. That is not a property of a drug; it is a property of a
+    life, and the register has no axis for the cost of a life organised around
+    a risk. See `toll`.
+  prevention: >
+    `risk-reduction`, and it was `none` until 2015. Early introduction of
+    peanut (and, on weaker evidence, egg) in infancy prevents most peanut
+    allergy that would otherwise develop in high-risk children. It is rated
+    short of `prophylaxis` because it is one allergen, one window, a relative
+    rather than absolute reduction, and dependent on an advice pathway that
+    still fails many infants — the adherence blocker above. A case can be made
+    for `prophylaxis` on the size of the LEAP effect alone; the rating is a
+    judgement and the holes say so.
+  ongoing: >
+    `high`. Daily, lifelong, and borne by the patient and family rather than
+    by a clinic: label reading, food preparation, carrying and replacing the
+    pen, briefing schools, restaurants and hosts, and the background knowledge
+    that none of it is a guarantee. For those on oral immunotherapy, a daily
+    dose with activity and illness restrictions around it, indefinitely.
+
+holes:
+  - `survival` is deliberately NOT rated. Rated, the axis would read "99.95% at
+    ten years — alive and still dying of it", because `survival_outcome()` reads
+    a rated survival on a `symptomatic` rung as `delayed`, and that sentence is
+    false for a disease almost nobody dies of. This record forced buckets.yaml
+    v6: a `window` that `recurs`, held shut by the patient, is the state *you
+    survive, and you are never safe*. Log beside gaps.md #221.
+  - Every scalar is `recall` or `reasoning`. Prevalence should be anchored to
+    a systematic review distinguishing self-reported from challenge-proven
+    allergy; deaths to national fatal-anaphylaxis registries (the UK series is
+    the best); none of this was checked.
+  - The LEAP figures (640 infants, ~17% versus ~3% peanut allergy at age five),
+    the 2020 approval of the first peanut oral immunotherapy product, and the
+    February 2024 approval of omalizumab for food allergy are from memory and
+    should be cited before anything here is quoted.
+  - `prevention: risk-reduction` versus `prophylaxis` is a judgement call made
+    here against the size of the LEAP effect; the rating is the register's to
+    revisit.
+  - The stratum fractions (0.45 / 0.35 / 0.20) are reasoned from the age
+    distribution of food allergy and should be checked against a population
+    study; they will differ by country.
+  - The record's central claim — that the burden is the vigilance and the
+    schema cannot hold it — is an argument about the schema, not a fact about
+    the disease. It belongs in gaps.md as a candidate for a self-management or
+    risk-bearing burden field, alongside `asthma`'s reliever note.
+  - No `residue` block: food allergy that resolves or is desensitised leaves
+    no lasting damage that I know of, but the childhood nutritional effects of
+    long multi-food avoidance may qualify and were not assessed.
+
+assertion:
+  id: FND-A-0149
+  rated: 2026-10-30
+  by: [claude]

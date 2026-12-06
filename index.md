@@ -67,6 +67,7 @@
 | non-hodgkin-lymphoma ⚑ ⧉ | established | obje·part·part | curative | **curable** | **costly** | 0.22 | barely |
 | mycoplasma-genitalium ⚑ | partial | obje·none·good | curative | **curable** | clean | 0.21 | barely |
 | taeniasis-cysticercosis ⚑ | established | obje·none·none | curative | **curable** | **costly** | 0.21 | barely |
+| road-injuries ⚑ ⧗ | established | obje·part·none | curative | **curable** | clean | 0.2 | barely |
 | thoracic-aortic-aneurysm ⧗ ⧉ | partial | obje·part·part | curative | **curable** | **costly** | 0.2 | barely |
 | head-neck-cancer ⚑ ⧗ ⧉ | established | obje·good·part | curative | **curable** | **harsh** | 0.1925 | barely |
 | hepatitis-c ⚑ | established | obje·part·n/a | curative | **curable** | clean | 0.19 | barely |
@@ -83,6 +84,7 @@
 | noma ⚑ ⧗ | partial | clin·none·n/a | curative | **curable** | **costly** | 0.09 | barely |
 | liver-cancer ⚑ ⧗ ⧉ | established | obje·part·none | curative | **curable** | **costly** | 0.09 | barely |
 | lung-cancer ⚑ ⧗ ⧉ | established | obje·part·good | curative | **curable** | **costly** | 0.0875 | barely |
+| strongyloidiasis ⚑ ⧗ | established | obje·none·none | curative | **curable** | clean | 0.085 | barely |
 | pancreatic-cancer ⚑ ⧗ ⧉ | established | obje·part·part | curative | **curable** | **costly** | 0.066 | barely |
 | type-2-diabetes ⚑ ⧗ ⧉ | established | obje·part·part | curative | **curable** | **costly** | 0.035 | undelivered |
 | chagas ⚑ ⧗ ⧉ | partial | obje·none·none | curative | **curable** | clean | 0.03 | undelivered |
@@ -92,6 +94,7 @@
 | onchocerciasis ⧗ | established | obje·none·part | suppressive | **managed** | clean | 0.675 | mostly |
 | pku ⧗ | established | obje·good·good | suppressive | **managed** | clean | 0.665 | mostly |
 | cholera ⚑ ⧗ | established | clin·good·n/a | disease-modifying | **partial** | clean | 0.539 | partly |
+| presbyopia ⚑ | established | obje·good·n/a | suppressive | **managed** | clean | 0.5225 | partly |
 | genital-herpes ⚑ | established | obje·part·part | suppressive | **managed** | clean | 0.45 | partly |
 | cml ⚑ ⧗ ⧉ | established | obje·good·good | suppressive | **managed** | clean | 0.405 | partly |
 | hpv-infection ⚑ | established | obje·part·n/a | symptomatic | **preventable** | clean | 0.3575 | — |
@@ -122,8 +125,10 @@
 | neonatal-diabetes ⚑ ⧗ | established | obje·good·good | suppressive | **managed** | **costly** | 0.21 | barely |
 | pots ⚑ | partial | obje·part·none | suppressive | **managed** | clean | 0.2 | barely |
 | rheumatic-heart-disease ⚑ ⧗ | partial | obje·none·part | disease-modifying | **partial** | **costly** | 0.2 | barely |
+| multiple-symmetric-lipomatosis ⧗ | correlates | obje·none·none | symptomatic | **unsolved** | clean | 0.195 | — |
 | glaucoma ⚑ ⧗ | partial | obje·part·none | suppressive | **managed** | clean | 0.1875 | barely |
 | varicella-zoster ⚑ | established | clin·part·none | symptomatic | **preventable** | clean | 0.18 | — |
+| usher-syndrome ⧗ | partial | obje·part·n/a | symptomatic | **unsolved** | clean | 0.175 | — |
 | bipolar ⚑ | correlates | clin·none·none | suppressive | **managed** | **costly** | 0.165 | barely |
 | copd ⧗ | established | obje·part·part | symptomatic | **unsolved** | **costly** | 0.165 | — |
 | endometriosis ⚑ ⧗ | partial | clin·none·none | suppressive | **managed** | **costly** | 0.165 | barely |
@@ -135,23 +140,31 @@
 | marburg ⧗ | established | obje·part·n/a | symptomatic | **unsolved** | clean | 0.15 | — |
 | duchenne ⚑ ⧗ | established | obje·part·part | disease-modifying | **partial** | **costly** | 0.14 | barely |
 | spinal-muscular-atrophy ⚑ ⧗ | established | obje·good·part | suppressive | **managed** | **costly** | 0.14 | barely |
+| peripheral-nerve-injury ⚑ ⧗ ⧉ | established | obje·part·none | disease-modifying | **partial** | clean | 0.135 | barely |
+| dental-caries ⚑ ⧗ | established | obje·part·none | suppressive | **managed** | clean | 0.1275 | barely |
 | narcolepsy-type-1 ⚑ ⧗ | established | obje·part·part | suppressive | **managed** | clean | 0.1275 | barely |
+| al-amyloidosis ⚑ ⧗ ⧉ | established | obje·good·part | disease-modifying | **partial** | **costly** | 0.125 | barely |
 | migraine ⚑ ⧗ | partial | clin·part·none | suppressive | **managed** | **costly** | 0.125 | barely |
 | multiple-system-atrophy | partial | clin·part·none | symptomatic | **unsolved** | clean | 0.125 | — |
 | stroke ⚑ ⧗ ⧉ | established | obje·part·part | disease-modifying | **partial** | **costly** | 0.125 | barely |
+| msl-partial-lipodystrophy | partial | obje·none·part | symptomatic | **unsolved** | clean | 0.1225 | — |
 | cryptosporidiosis ⧉ | established | obje·part·none | symptomatic | **unsolved** | clean | 0.1125 | — |
 | cerebral-palsy ⧗ | established | clin·good·none | symptomatic | **unsolved** | **costly** | 0.11 | — |
 | idiopathic-pulmonary-fibrosis ⚑ ⧗ ⧉ | partial | obje·part·none | disease-modifying | **partial** | clean | 0.105 | barely |
 | influenza ⚑ ⧗ | established | obje·part·part | symptomatic | **preventable** | clean | 0.105 | — |
 | sarcopenia ⚑ ⧗ | partial | obje·part·none | disease-modifying | **partial** | clean | 0.105 | barely |
 | acute-myeloid-leukaemia ⚑ ⧗ ⧉ | partial | obje·good·part | disease-modifying | **partial** | **costly** | 0.09 | barely |
+| patau-syndrome ⧗ | partial | obje·part·none | symptomatic | **unsolved** | **costly** | 0.0875 | — |
 | familial-hypercholesterolaemia ⚑ ⧗ | established | obje·part·part | suppressive | **managed** | clean | 0.085 | barely |
 | hepatitis-b ⚑ ⧗ ⧉ | established | obje·part·part | suppressive | **managed** | clean | 0.076 | barely |
 | osteoporosis ⚑ ⧗ | established | obje·good·none | suppressive | **managed** | **costly** | 0.075 | barely |
+| eosinophilic-oesophagitis ⚑ ⧗ | partial | obje·part·none | suppressive | **managed** | clean | 0.072 | barely |
 | als ⚑ ⧗ ⧉ | partial | clin·part·part | disease-modifying | **partial** | clean | 0.07 | barely |
 | glioblastoma ⚑ ⧉ | partial | obje·good·part | disease-modifying | **partial** | **costly** | 0.06 | barely |
 | mesothelioma ⚑ ⧗ ⧉ | established | obje·good·none | disease-modifying | **partial** | **costly** | 0.06 | barely |
 | obesity ⚑ ⧗ ⧉ | established | obje·part·part | suppressive | **managed** | **costly** | 0.06 | barely |
+| periodontitis ⚑ ⧗ ⧉ | partial | obje·part·none | suppressive | **managed** | clean | 0.056 | barely |
+| anxiety-disorders ⚑ | correlates | clin·none·none | suppressive | **managed** | clean | 0.055 | barely |
 | tay-sachs | established | obje·good·none | symptomatic | **unsolved** | clean | 0.03 | — |
 | disorders-of-consciousness ⧗ | partial | clin·part·none | symptomatic | **unsolved** | clean | 0.0225 | — |
 | alzheimers ⚑ ⧗ ⧉ | partial | obje·part·part | disease-modifying | **partial** | **costly** | 0.02 | undelivered |
@@ -208,8 +221,8 @@
   - mesothelioma (toll major, predictive none)
   - dipg (toll major, predictive none)
 
-150/162 records carry a prognostic or predictive gap.
-predictive question with no answer needed: pleomorphic-adenoma, botulism, genital-chlamydia, syphilis, schistosomiasis, buruli-ulcer, yaws, hepatitis-c, noma, cholera
+162/175 records carry a prognostic or predictive gap.
+predictive question with no answer needed: pleomorphic-adenoma, botulism, genital-chlamydia, syphilis, schistosomiasis, buruli-ulcer, yaws, hepatitis-c, noma, cholera, presbyopia
   three different reasons, indistinguishable in the schema: abolished by a
   good-enough treatment, nothing course-altering to predict, or only one
   drug in existence. schistosomiasis is the third and reads like the first.
@@ -281,6 +294,7 @@ predictive question with no answer needed: pleomorphic-adenoma, botulism, genita
 - **cmv-infection** — partial, **costly** · major, 0.3 of treated · fraction-of-treated with significant haematological or renal toxicity — reasoned, and high because the standard agents are half a century old
 - **duchenne** — partial, **costly** · major, 0.3 of treated · fraction-of-treated (permanent harm — chiefly steroid-induced growth suppression, osteoporosis with vertebral fracture, and cataract) — a reasoned estimate, and high because these are expected consequences of long-term treatment rather than rare events
 - **spinal-muscular-atrophy** — managed, **costly** · major, 0.02 of treated · fraction-of-treated (permanent harm — chiefly severe hepatotoxicity after gene therapy) — a reasoned estimate, and it excludes the irreversibility itself, which the schema has no field for
+- **al-amyloidosis** — partial, **costly** · major, 0.2 of treated · fraction-of-treated (permanent harm attributable to therapy — neuropathy, infertility, secondary myeloid neoplasm, transplant-related organ injury)
 - **migraine** — managed, **costly** · major, 0.1 of treated · fraction-of-treated experiencing medication overuse headache or a treatment-limiting adverse effect — a reasoned estimate; medication overuse alone affects on the order of one to two per cent of the general population, which is a large share of everyone being treated
 - **stroke** — partial, **costly** · major, 0.05 of treated · fraction-of-actively-treated (permanent harm attributable to treatment — symptomatic haemorrhage after thrombolysis, procedural complications of thrombectomy, anticoagulant-related bleeding) — a reasoned estimate
 - **acute-myeloid-leukaemia** — partial, **costly** · major, 0.85 of treated · fraction-of-treated (severe treatment toxicity — prolonged aplasia, documented infection, or transfusion dependence during therapy) — close to universal among those given any active regimen, intensive or low intensity
@@ -297,6 +311,7 @@ predictive question with no answer needed: pleomorphic-adenoma, botulism, genita
 |---|---|---|---|---|
 | **abdominal-aortic-aneurysm** | `both` | costly | major | 0.05 |
 | **acute-myeloid-leukaemia** | `both` | costly | major | 0.05 |
+| **al-amyloidosis** | `both` | costly | major | 0.6 |
 | **alzheimers** | `cure-costs` | costly | — | — |
 | **amr-infection** | `disease-residue` | clean | major | 0.25 |
 | **anaemia** | `disease-residue` | clean | major | 0.1 |
@@ -329,6 +344,7 @@ predictive question with no answer needed: pleomorphic-adenoma, botulism, genita
 | **cryptococcal-meningitis** | `both` | costly | major | 0.15 |
 | **cryptosporidiosis** | `n/a` | clean | major | 0.2 |
 | **cystic-fibrosis** | `disease-residue` | clean | major | 0.3 |
+| **dental-caries** | `disease-residue` | clean | major | 0.9 |
 | **diarrhoeal-disease** | `disease-residue` | clean | major | 0.05 |
 | **dipg** | `cure-costs` | costly | — | — |
 | **disorders-of-consciousness** | `n/a` | clean | catastrophic | 0.9 |
@@ -338,6 +354,7 @@ predictive question with no answer needed: pleomorphic-adenoma, botulism, genita
 | **ebv-infection** | `n/a` | costly | major | 0.1 |
 | **echinococcosis** | `cure-costs` | costly | — | — |
 | **endometriosis** | `both` | costly | major | 0.3 |
+| **eosinophilic-oesophagitis** | `disease-residue` | clean | major | 0.35 |
 | **epilepsy** | `cure-costs` | costly | — | — |
 | **familial-hypercholesterolaemia** | `disease-residue` | clean | major | 0.4 |
 | **gastric-cancer** | `cure-costs` | costly | — | — |
@@ -383,6 +400,8 @@ predictive question with no answer needed: pleomorphic-adenoma, botulism, genita
 | **osteoporosis** | `both` | costly | major | 0.25 |
 | **pancreatic-cancer** | `cure-costs` | costly | — | — |
 | **penile-cancer** | `both` | harsh | major | 0.1 |
+| **periodontitis** | `disease-residue` | clean | major | 0.7 |
+| **peripheral-nerve-injury** | `disease-residue` | clean | major | 0.55 |
 | **pleomorphic-adenoma** | `cure-costs` | costly | — | — |
 | **polycythaemia-vera** | `disease-residue` | clean | major | 0.15 |
 | **prostate-cancer** | `cure-costs` | costly | — | — |
@@ -391,6 +410,7 @@ predictive question with no answer needed: pleomorphic-adenoma, botulism, genita
 | **retinopathy-of-prematurity** | `both` | costly | catastrophic | 0.05 |
 | **rheumatic-heart-disease** | `cure-costs` | costly | — | — |
 | **rheumatoid-arthritis** | `both` | costly | major | 0.25 |
+| **road-injuries** | `disease-residue` | clean | major | 0.3 |
 | **sarcopenia** | `disease-residue` | clean | major | 0.2 |
 | **schistosomiasis** | `disease-residue` | clean | major | 0.1 |
 | **schizophrenia** | `cure-costs` | costly | — | — |
@@ -409,6 +429,7 @@ predictive question with no answer needed: pleomorphic-adenoma, botulism, genita
 | **tuberculosis** | `disease-residue` | clean | major | 0.3 |
 | **type-1-diabetes** | `cure-costs` | costly | — | — |
 | **type-2-diabetes** | `both` | costly | major | 0.15 |
+| **usher-syndrome** | `n/a` | clean | major | 0.6 |
 | **uterine-cancer** | `cure-costs` | costly | — | — |
 | **uterine-fibroids** | `both` | costly | major | 0.3 |
 | **uveal-melanoma** | `cure-costs` | costly | — | — |
@@ -417,6 +438,7 @@ predictive question with no answer needed: pleomorphic-adenoma, botulism, genita
 | **vulvar-cancer** | `cure-costs` | costly | — | — |
 | **wilsons-disease** | `both` | costly | major | 0.4 |
 | **yaws** | `disease-residue` | clean | major | 0.02 |
+| **anxiety-disorders** | `restored` | clean | minor | 0.3 |
 | **botulism** | `restored` | clean | minor | 0.4 |
 | **clubfoot** | `restored` | clean | minor | 0.9 |
 | **h-pylori-infection** | `restored` | clean | minor | 0.3 |
@@ -426,8 +448,10 @@ predictive question with no answer needed: pleomorphic-adenoma, botulism, genita
 | **mycoplasma-genitalium** | `restored` | clean | minor | 0.02 |
 | **non-typhoidal-salmonellosis** | `restored` | clean | minor | 0.05 |
 | **pku** | `restored` | clean | minor | 0.5 |
+| **presbyopia** | `restored` | clean | minor | 1 |
 | **scabies** | `restored` | clean | minor | 0.1 |
 | **soil-transmitted-helminths** | `restored` | clean | minor | 0.05 |
+| **strongyloidiasis** | `restored` | clean | minor | 0.02 |
 | **trichomoniasis** | `restored` | clean | minor | 0.02 |
 | **visceral-leishmaniasis** | `restored` | clean | minor | 0.15 |
 
@@ -443,6 +467,7 @@ register has no axis that records it (gaps.md #98).
 - **low-back-pain** — major toll, course **unchanged** · fraction-of-treated (persistent iatrogenic harm)
 - **copd** — major toll, course **unchanged** · fraction-of-patients (permanent harm attributable to treatment — chiefly cumulative systemic corticosteroid effects across repeated exacerbation courses) — a reasoned estimate
 - **cerebral-palsy** — major toll, course **unchanged** · fraction-of-treated (permanent harm — chiefly worse function or late pain after irreversible neurosurgical or orthopaedic intervention, and pump complications) — a reasoned estimate
+- **patau-syndrome** — major toll, course **unchanged** · fraction-of-treated left with permanent surgical consequence or indwelling apparatus — a reasoned estimate over the intervened minority, not over all live births
 - **ebv-infection** — major toll, course **unchanged** · fraction-of-treated (permanent harm — graft loss, sustained hypogammaglobulinaemia) — reasoned, and low because almost nobody in this record is treated for anything
 - **heds** — major toll, course **unchanged** · fraction-of-patients (permanent harm from surgical or pharmacological management) — a reasoned estimate, not a measured figure; no denominator exists for how many are operated on
 - **me-cfs** — major toll, course **unchanged** · fraction-of-treated (no treatment currently offered)
@@ -457,6 +482,7 @@ describes no patient. Read the strata, not the row.
 - **non-hodgkin-lymphoma** — efficacy 0.55, capability **curable** · 6 strata spanning curable, managed, partial
 - **mcas** — efficacy 0.9, capability **managed** · **and no strata at all**, so nothing carries the real numbers
 - **low-back-pain** — efficacy 0.3, capability **unsolved** · **and no strata at all**, so nothing carries the real numbers
+- **peripheral-nerve-injury** — efficacy 0.45, capability **partial** · 3 strata spanning curable, partial
 - **idiopathic-pulmonary-fibrosis** — efficacy 0.35, capability **partial** · 3 strata spanning managed, partial, unsolved
 
 ## Spans the ladder ⧉ — one entity, more than one answer
@@ -679,6 +705,14 @@ describes no patient. Read the strata, not the row.
     - 75% adult-onset sensorineural loss → **managed**, toll minor, efficacy 0.8
     - 15% conductive loss → **curable**, toll minor, efficacy 0.85
     - 10% congenital and early childhood loss → **managed**, toll minor, efficacy 0.6
+- **peripheral-nerve-injury** — "is it solved" is malformed, not hard:
+    - 70% distal (wrist, forearm, hand — target within ~200 mm) → **curable**, toll minor, efficacy 0.6
+    - 22% proximal (plexus, upper arm — hand target 500–1000 mm away) → **partial**, toll major, efficacy 0.1
+    - 8% facial and other short multi-function nerves → **partial**, toll minor, efficacy 0.35
+- **al-amyloidosis** — "is it solved" is malformed, not hard:
+    - 45% no or early cardiac involvement (Mayo stage I-II) → **partial**, toll major, efficacy 0.7
+    - 30% advanced cardiac involvement (Mayo stage IIIa) → **partial**, toll major, efficacy 0.45
+    - 25% very advanced cardiac involvement (Mayo stage IIIb) → **unsolved**, toll major, efficacy 0.15
 - **stroke** — "is it solved" is malformed, not hard:
     - 65% ischaemic stroke → **partial**, toll major, efficacy 0.6
     - 27% intracerebral haemorrhage → **unsolved**, toll minor, efficacy 0.15
@@ -716,6 +750,10 @@ describes no patient. Read the strata, not the row.
     - 44% preclinical obesity → **unsolved**, toll minor, efficacy 0
     - 55% clinical obesity → **managed**, toll major, efficacy 0.8
     - 1% monogenic and syndromic obesity → **partial**, toll minor, efficacy 0.6
+- **periodontitis** — "is it solved" is malformed, not hard:
+    - 8% rapid progression → **managed**, toll minor, efficacy 0.4
+    - 81% moderate progression → **managed**, toll minor, efficacy 0.8
+    - 11% no progression beyond gingivitis → **unsolved**, toll none, efficacy 0
 - **alzheimers** — "is it solved" is malformed, not hard:
     - 25% mild cognitive impairment due to Alzheimer's → **partial**, toll major, efficacy 0.3
     - 30% mild Alzheimer's dementia → **partial**, toll major, efficacy 0.2
@@ -766,6 +804,7 @@ describes no patient. Read the strata, not the row.
 - **sepsis** — closes on progression of infection with organ dysfunction to refractory shock and multi-organ failure — hours; 0.5 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **clubfoot** — closes on progressive rigidity and bony remodelling of the untreated foot — a gradual closure over childhood rather than a date, after which correction requires bone surgery; 0.25 caught in time
 - **colorectal-cancer** — closes on progression of an adenoma to invasive carcinoma over roughly a decade, and then invasion through the bowel wall to nodes and to liver; 0.4 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
+- **road-injuries** — closes on the first minutes to the first hour after injury, during which airway obstruction, external and internal haemorrhage and tension pneumothorax kill people whose injuries are survivable — and after which the same injuries are unsurvivable; 0.25 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
 - **thoracic-aortic-aneurysm** — closes on dissection or rupture; 0.35 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **head-neck-cancer** — closes on progression from early-stage disease curable by one modality to locally advanced disease requiring surgery and chemoradiation together — months, in a cancer that is frequently visible throughout; and separately, HPV exposure in adolescence, after which the vaccine cannot help; 0.4 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **cervical-cancer** — closes on progression of a high-grade intraepithelial lesion to invasive carcinoma, typically fifteen to twenty years after the initiating infection; 0.35 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
@@ -781,6 +820,7 @@ describes no patient. Read the strata, not the row.
 - **noma** — closes on the transition from reversible oedema and gingival necrosis to gangrene of facial soft tissue and bone; 0.05 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **liver-cancer** — closes on growth beyond transplantable or resectable limits, vascular invasion, or decompensation of the underlying liver — whichever comes first, and the last of those is not about the tumour; 0.25 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **lung-cancer** — closes on local invasion and metastatic spread, which occur before any symptom in roughly half of cases; 0.2 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
+- **strongyloidiasis** — closes on initiation of corticosteroids or other immunosuppression; HTLV-1 co-infection; transplantation; haematological malignancy; 0.15 caught in time
 - **pancreatic-cancer** — closes on dissemination beyond the pancreas — **which may occur before the tumour is detectable**, and that is the open question rather than a stated fact; 0.2 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **type-2-diabetes** — closes on irreversible beta cell loss, and the accumulation of vascular complications — a few years from onset; 0.1 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **chagas** — closes on established cardiomyopathy or megaviscera — conduction tissue and enteric nerve loss, structural and irreversible; 0.1 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
@@ -810,7 +850,9 @@ describes no patient. Read the strata, not the row.
 - **hypertension** — closes on cumulative arterial and end-organ damage — decades, continuous, and with no symptom to mark any point on it; 0.3 caught in time
 - **neonatal-diabetes** — closes on duration of insulin treatment before genetic diagnosis; neurodevelopment in the severe KATP mutations; 0.35 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **rheumatic-heart-disease** — closes on valvular scarring, which is irreversible; 0.25 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
+- **multiple-symmetric-lipomatosis** — closes on extension into the upper mediastinum; tracheal effacement; obstructive sleep apnoea refractory to CPAP; 0.8 caught in time
 - **glaucoma** — closes on retinal ganglion cell and optic nerve axon loss — irreversible, cumulative, and asymptomatic until the field defect reaches the centre; 0.3 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
+- **usher-syndrome** — closes on **two things, and the field can hold one.** The critical period for language acquisition in early childhood — months to a few years, identical to `hearing-loss`. And photoreceptor survival in the outer nuclear layer — decades, and still open in most patients when the diagnosis is finally made, which is the only encouraging sentence in this record; 0.3 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
 - **copd** — closes on cumulative irreversible destruction of alveolar wall and small airway — continuous rather than sudden, which is why nobody arrives in time; 0.1 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **endometriosis** — closes on central sensitisation and progression to deep infiltrating disease — gradual, contested, and not demonstrated to be irreversible; 0.2 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **heart-failure** — closes on the progression from asymptomatic structural abnormality (Stage B) to symptomatic syndrome, over years and invisibly; and the weeks after a heart failure hospitalisation, during which therapy can be started in a patient who is present and willing; 0.3 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
@@ -819,7 +861,10 @@ describes no patient. Read the strata, not the row.
 - **marburg** — closes on progression to hypovolaemic shock, electrolyte derangement and multi-organ failure — days, and continuously worse rather than at a threshold; 0.25 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
 - **duchenne** — closes on progressive irreversible replacement of muscle by fat and fibrous tissue — continuous from birth, and well advanced by the usual age of diagnosis; 0.3 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **spinal-muscular-atrophy** — closes on irreversible loss of anterior horn cells, which is largely complete around the time symptoms appear — weeks to a few months in type 1; 0.25 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
+- **peripheral-nerve-injury** — closes on the target, at roughly 12–18 months from denervation — but for a proximal injury the window was already shut when the injury happened, because the distance exceeds what a millimetre a day can cover in that time; 0.6 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
+- **dental-caries** — closes on cavitation of the enamel surface — before it, the lesion can remineralise and the tooth returns to sound; after it, enamel has no cells capable of rebuilding the lost volume and every treatment is a replacement material; 0.25 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
 - **narcolepsy-type-1** — closes on completion of hypocretin neuron loss, weeks to months after onset; 0.02 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
+- **al-amyloidosis** — closes on cardiac amyloid deposition — rising NT-proBNP and troponin, Mayo stage IIIb; 0.45 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **migraine** — closes on established chronic migraine with medication overuse — reversible in a minority, and progressively less so the longer it has run; 0.2 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **stroke** — closes on completion of infarction through the ischaemic penumbra — patient-specific, determined by collateral circulation, and directly measurable on perfusion imaging rather than inferrable from the clock; 0.12 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **cerebral-palsy** — closes on the six hours after a hypoxic-ischaemic insult, and the hours of preterm labour, for prevention; and the first two years of peak neuroplasticity for building function afterwards — the lesion itself is finished before either; 0.25 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
@@ -827,12 +872,15 @@ describes no patient. Read the strata, not the row.
 - **influenza** — closes on completion of viral replication — about 48 hours from symptom onset, after which antivirals have no useful effect; 0.25 caught in time
 - **sarcopenia** — closes on cumulative motor unit loss; the fall and admission that usually prompt the diagnosis; 0.15 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
 - **acute-myeloid-leukaemia** — closes on presentation with established leukostasis, intracranial haemorrhage, or sepsis; in APL, the hours before ATRA is started; 0.8 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
+- **patau-syndrome** — closes on the decision taken in the first hours of life about resuscitation and escalation — a clinical act, not a disease stage — and then, for the cardiac lesion, the months before irreversible pulmonary vascular disease; 0.4 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **familial-hypercholesterolaemia** — closes on cumulative LDL exposure; operationally, the first coronary event, after which the same treatment continues with the damage already done; 0.1 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
 - **hepatitis-b** — closes on establishment of chronic infection in a perinatally exposed infant — about twenty-four hours; 0.45 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
 - **osteoporosis** — closes on the second fracture — the one-to-two-year period of imminent risk after a first fragility fracture, during which the patient is already in the health system and is discharged untreated; and, decades earlier, the attainment of peak bone mass in early adulthood; 0.2 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
+- **eosinophilic-oesophagitis** — closes on the transition from inflammation to fixed fibrostenotic stricture, which is gradual and measured in years of undiagnosed disease rather than in a stage; 0.6 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
 - **als** — closes on the loss of motor neurons, which is continuous and irreversible from before the first symptom — there is no threshold, only accumulating permanent deficit, and respiratory function is the practical deadline; 0.25 caught in time
 - **mesothelioma** — closes on nothing, for the patient — there is no detectable premalignant phase and no screening test worth offering. The window is entirely upstream: the exposure, twenty to fifty years earlier, and the regulatory decision that permitted it; 0 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **obesity** — closes on establishment of adipocyte number and of a defended higher set point in adolescence; and separately, the transition from preserved organ function to established damage; 0.15 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
+- **periodontitis** — closes on the loss of alveolar bone and periodontal attachment, which does not return — treatment arrests the destruction at the level it has reached, so the window closes continuously and never slams; 0.2 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
 - **disorders-of-consciousness** — closes on withdrawal of life-sustaining treatment, or discharge to long-term care without further specialist reassessment — after which the diagnosis, right or wrong, is rarely revisited; 0.2 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
 - **alzheimers** — closes on progression from mild cognitive impairment through mild dementia to moderate dementia, beyond which no disease-modifying therapy has shown benefit — a few years; 0.15 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **ebv-infection** — closes on established monomorphic lymphoproliferation, which behaves as an aggressive lymphoma rather than as a reversible overgrowth; 0.45 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
@@ -903,6 +951,7 @@ describes no patient. Read the strata, not the row.
 - **non-hodgkin-lymphoma** — curable, barely (reach 0.22) · blockers: cost,diagnosis,knowledge,logistics · from ~$2e+09 · academic, government, health-system, manufacturer, nonprofit, payer, philanthropy, regulator, software, sponsor
 - **mycoplasma-genitalium** — curable, barely (reach 0.21) · blockers: diagnosis,knowledge,no-sponsor,policy · from ~$2e+08 · academic, government, health-system, manufacturer, payer, philanthropy, regulator, sponsor
 - **taeniasis-cysticercosis** — curable, barely (reach 0.21) · blockers: diagnosis,knowledge,logistics,policy · from ~$1e+08 · academic, government, health-system, legislator, manufacturer, nonprofit, payer, philanthropy, regulator, sponsor
+- **road-injuries** — curable, barely (reach 0.2) · blockers: cost,knowledge,logistics,policy,regulatory · from ~$5e+10 · academic, government, health-system, legislator, manufacturer, nonprofit, payer, philanthropy, regulator, sponsor
 - **head-neck-cancer** — curable, barely (reach 0.193) · blockers: cost,diagnosis,knowledge,logistics,policy · from ~$1e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, patient-org, payer, philanthropy, regulator, sponsor
 - **hepatitis-c** — curable, barely (reach 0.19) · blockers: cost,diagnosis,logistics · from ~$1e+09 · government, health-system, manufacturer, nonprofit, payer
 - **cervical-cancer** — curable, barely (reach 0.18) · blockers: cost,knowledge,logistics,policy · from ~$1e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, patient-org, payer, philanthropy, sponsor
@@ -918,11 +967,13 @@ describes no patient. Read the strata, not the row.
 - **noma** — curable, barely (reach 0.09) · blockers: diagnosis,knowledge,logistics,policy · from ~$5e+07 · academic, government, health-system, legislator, nonprofit, philanthropy
 - **liver-cancer** — curable, barely (reach 0.09) · blockers: diagnosis,knowledge,logistics,policy · from ~$2e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, payer, philanthropy, regulator, software, sponsor
 - **lung-cancer** — curable, barely (reach 0.0875) · blockers: cost,diagnosis,knowledge,policy · from ~$4e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, payer, philanthropy, sponsor
+- **strongyloidiasis** — curable, barely (reach 0.085) · blockers: diagnosis,knowledge,logistics,policy,regulatory · from ~$2e+07 · academic, government, health-system, manufacturer, nonprofit, philanthropy, regulator, software, sponsor
 - **pancreatic-cancer** — curable, barely (reach 0.066) · blockers: diagnosis,knowledge,logistics,no-sponsor · from ~$1e+09 · academic, government, health-system, manufacturer, patient-org, payer, philanthropy, regulator, software, sponsor
 - **type-2-diabetes** — curable, undelivered (reach 0.035) · blockers: cost,diagnosis,knowledge,logistics,policy · from ~$5e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, payer, philanthropy, regulator, sponsor
 - **chagas** — curable, undelivered (reach 0.03) · blockers: diagnosis,knowledge,logistics,no-sponsor · from ~$5e+07 · academic, government, health-system, nonprofit, patient-org, philanthropy, sponsor
 - **sickle-cell** — curable, undelivered (reach 0.0009) · blockers: cost,knowledge,logistics · from ~$1e+08 · academic, government, health-system, manufacturer, nonprofit, payer, philanthropy, sponsor
 - **cholera** — partial, partly (reach 0.539) · blockers: knowledge,logistics,manufacturing,policy · from ~$1e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, philanthropy, regulator
+- **presbyopia** — managed, partly (reach 0.522) · blockers: candidate-untested,knowledge,logistics · from ~$1e+08 · academic, government, health-system, manufacturer, nonprofit, sponsor
 - **genital-herpes** — managed, partly (reach 0.45) · blockers: knowledge,policy · from ~$1e+08 · academic, government, health-system, manufacturer, nonprofit, patient-org, philanthropy, sponsor
 - **cml** — managed, partly (reach 0.405) · blockers: cost,knowledge,logistics,tooling · from ~$1e+09 · academic, government, health-system, manufacturer, nonprofit, payer, philanthropy, regulator, sponsor
 - **hpv-infection** — preventable, — (reach 0.358) · blockers: diagnosis,knowledge,policy · from ~$4e+08 · academic, government, health-system, manufacturer, nonprofit, payer, philanthropy, sponsor
@@ -957,7 +1008,10 @@ describes no patient. Read the strata, not the row.
 - **hearing-loss** — managed, barely (reach 0.15) · blockers: adherence,cost,knowledge,logistics,policy · from ~$1e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, patient-org, payer, philanthropy, regulator, sponsor
 - **duchenne** — partial, barely (reach 0.14) · blockers: cost,diagnosis,knowledge,logistics,regulatory · from ~$5e+08 · academic, government, health-system, legislator, manufacturer, nonprofit, patient-org, payer, philanthropy, regulator, sponsor
 - **spinal-muscular-atrophy** — managed, barely (reach 0.14) · blockers: cost,diagnosis,evidence-incomplete,knowledge,logistics · from ~$5e+08 · academic, government, health-system, manufacturer, nonprofit, patient-org, payer, philanthropy, regulator, sponsor
+- **peripheral-nerve-injury** — partial, barely (reach 0.135) · blockers: candidate-untested,diagnosis,knowledge,logistics · from ~$5e+07 · academic, government, health-system, manufacturer, patient-org, philanthropy, sponsor
+- **dental-caries** — managed, barely (reach 0.128) · blockers: adherence,cost,diagnosis,knowledge,policy · from ~$1e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, patient-org, payer, philanthropy, software, sponsor
 - **narcolepsy-type-1** — managed, barely (reach 0.128) · blockers: candidate-untested,diagnosis,knowledge,logistics,regulatory · from ~$1e+08 · academic, government, health-system, nonprofit, patient-org, payer, regulator, sponsor
+- **al-amyloidosis** — partial, barely (reach 0.125) · blockers: cost,diagnosis,evidence-incomplete,knowledge,logistics · from ~$1e+08 · academic, government, health-system, manufacturer, nonprofit, patient-org, payer, philanthropy, regulator, software, sponsor
 - **migraine** — managed, barely (reach 0.125) · blockers: cost,diagnosis,knowledge,policy · from ~$5e+08 · academic, government, health-system, manufacturer, nonprofit, patient-org, payer, philanthropy, sponsor
 - **stroke** — partial, barely (reach 0.125) · blockers: diagnosis,knowledge,logistics,policy · from ~$5e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, payer, philanthropy, sponsor
 - **idiopathic-pulmonary-fibrosis** — partial, barely (reach 0.105) · blockers: cost,diagnosis,evidence-incomplete,knowledge · from ~$5e+08 · academic, government, health-system, manufacturer, nonprofit, patient-org, payer, philanthropy, regulator, sponsor
@@ -967,10 +1021,13 @@ describes no patient. Read the strata, not the row.
 - **familial-hypercholesterolaemia** — managed, barely (reach 0.085) · blockers: cost,diagnosis,evidence-incomplete,policy · from ~$1e+07 · academic, government, health-system, legislator, manufacturer, nonprofit, patient-org, payer, philanthropy, software
 - **hepatitis-b** — managed, barely (reach 0.076) · blockers: diagnosis,knowledge,logistics,policy · from ~$2e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, payer, philanthropy, sponsor
 - **osteoporosis** — managed, barely (reach 0.075) · blockers: adherence,cost,diagnosis,knowledge,logistics · from ~$1e+09 · academic, government, health-system, manufacturer, nonprofit, patient-org, payer, philanthropy, regulator, sponsor
+- **eosinophilic-oesophagitis** — managed, barely (reach 0.072) · blockers: cost,diagnosis,evidence-incomplete,knowledge,logistics · from ~$2e+07 · academic, government, health-system, manufacturer, patient-org, payer, philanthropy, sponsor
 - **als** — partial, barely (reach 0.07) · blockers: diagnosis,evidence-incomplete,knowledge,logistics · from ~$3e+08 · academic, government, health-system, manufacturer, nonprofit, patient-org, payer, philanthropy, regulator, software, sponsor
-- **glioblastoma** — partial, barely (reach 0.06) · blockers: cost,evidence-incomplete,knowledge,logistics · from ~$2e+09 · academic, government, health-system, manufacturer, nonprofit, patient-org, payer, philanthropy, regulator, sponsor
+- **glioblastoma** — partial, barely (reach 0.06) · blockers: candidate-untested,cost,evidence-incomplete,knowledge,logistics · from ~$2e+08 · academic, government, health-system, manufacturer, nonprofit, patient-org, payer, philanthropy, regulator, sponsor
 - **mesothelioma** — partial, barely (reach 0.06) · blockers: diagnosis,evidence-incomplete,knowledge,policy · from ~$5e+08 · academic, government, health-system, legislator, manufacturer, nonprofit, patient-org, philanthropy, regulator, sponsor
 - **obesity** — managed, barely (reach 0.06) · blockers: cost,knowledge,logistics,policy · from ~$2e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, payer, philanthropy, regulator, sponsor
+- **periodontitis** — managed, barely (reach 0.056) · blockers: adherence,cost,diagnosis,knowledge,logistics,policy · from ~$1e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, patient-org, payer, philanthropy, software
+- **anxiety-disorders** — managed, barely (reach 0.055) · blockers: cost,diagnosis,knowledge,logistics,policy · from ~$5e+09 · academic, government, health-system, legislator, nonprofit, patient-org, payer, philanthropy, software, sponsor
 - **alzheimers** — partial, undelivered (reach 0.02) · blockers: cost,diagnosis,evidence-incomplete,knowledge,logistics · from ~$1e+09 · academic, government, health-system, manufacturer, payer, philanthropy, regulator, sponsor
 - **dipg** — partial, undelivered (reach 0.011) · blockers: knowledge,no-sponsor,tooling · from ~$3e+08 · academic, government, health-system, nonprofit, patient-org, philanthropy, sponsor
 - **dengue** — preventable, — (reach 0) · blockers: diagnosis,knowledge,logistics,policy · from ~$1e+08 · academic, government, health-system, legislator, manufacturer, nonprofit, patient-org, philanthropy, sponsor
@@ -980,28 +1037,28 @@ describes no patient. Read the strata, not the row.
 
 | mechanism | a treatment that works | alters the course | nothing yet |
 |---|---|---|---|
-| **known** | **known & treatable**<br>abdominal-aortic-aneurysm · amr-infection · anaemia · anal-cancer · anti-nmda-receptor-encephalitis · asthma · atrial-fibrillation · bacterial-meningitis · benign-prostatic-hyperplasia · bladder-cancer · botulism · breast-cancer · burns · buruli-ulcer · candidaemia · cataract · cervical-cancer · chagas · childhood-all · childhood-pneumonia · chronic-kidney-disease · cirrhosis · clubfoot · cml · coccidioidomycosis · colorectal-cancer · congenital-heart-disease · covid-19 · cre · crohns · cryptococcal-meningitis · cystic-fibrosis · dengue · diarrhoeal-disease · ebola · echinococcosis · endometriosis · epilepsy · familial-hypercholesterolaemia · gastric-cancer · genital-chlamydia · genital-herpes · glaucoma · gonorrhoea · h-pylori-infection · h-pylori-ulcer · hat · head-neck-cancer · hearing-loss · hepatitis-b · hepatitis-c · hiv · hpv-infection · hypertension · influenza · invasive-aspergillosis · leprosy · listeriosis · liver-cancer · lung-cancer · lupus · lymphatic-filariasis · malaria · maternal-haemorrhage · mcas · measles · melanoma · migraine · mrsa · multiple-sclerosis · mycetoma · mycoplasma-genitalium · narcolepsy-type-1 · nasopharyngeal-carcinoma · neonatal-conditions · neonatal-diabetes · noma · non-hodgkin-lymphoma · non-typhoidal-salmonellosis · obesity · obstetric-fistula · onchocerciasis · osteoarthritis · osteoporosis · pancreatic-cancer · penile-cancer · pku · pleomorphic-adenoma · polycythaemia-vera · pots · prostate-cancer · rabies · refractive-error · renal-cell-carcinoma · retinopathy-of-prematurity · rheumatoid-arthritis · scabies · schistosomiasis · schizophrenia · sepsis · sickle-cell · smallpox · snakebite · soil-transmitted-helminths · spinal-muscular-atrophy · syphilis · taeniasis-cysticercosis · thoracic-aortic-aneurysm · thyroid-cancer · trachoma · trichomoniasis · tuberculosis · type-1-diabetes · type-2-diabetes · typhoid · uterine-cancer · uterine-fibroids · uveal-melanoma · vaginal-cancer · varicella-zoster · visceral-leishmaniasis · vulvar-cancer · wilsons-disease · yaws | **known & modifiable**<br>acute-myeloid-leukaemia · als · alzheimers · cholera · cmv-infection · dipg · duchenne · glioblastoma · h5n1 · heart-failure · idiopathic-pulmonary-fibrosis · ischaemic-heart-disease · mesothelioma · rheumatic-heart-disease · sarcopenia · stroke · toxoplasmosis | **engineering problem**<br>acute-bronchitis · cerebral-palsy · copd · cryptosporidiosis · disorders-of-consciousness · dracunculiasis · ebv-infection · food-allergy · huntington · marburg · msmds · multiple-system-atrophy · parkinsons · prion-disease · tay-sachs |
-| **not known** | **empirical foothold**<br>— | **empirical luck**<br>bipolar | **frontier**<br>depression · heds · keloid · low-back-pain · me-cfs |
+| **known** | **known & treatable**<br>abdominal-aortic-aneurysm · amr-infection · anaemia · anal-cancer · anti-nmda-receptor-encephalitis · asthma · atrial-fibrillation · bacterial-meningitis · benign-prostatic-hyperplasia · bladder-cancer · botulism · breast-cancer · burns · buruli-ulcer · candidaemia · cataract · cervical-cancer · chagas · childhood-all · childhood-pneumonia · chronic-kidney-disease · cirrhosis · clubfoot · cml · coccidioidomycosis · colorectal-cancer · congenital-heart-disease · covid-19 · cre · crohns · cryptococcal-meningitis · cystic-fibrosis · dengue · dental-caries · diarrhoeal-disease · ebola · echinococcosis · endometriosis · eosinophilic-oesophagitis · epilepsy · familial-hypercholesterolaemia · gastric-cancer · genital-chlamydia · genital-herpes · glaucoma · gonorrhoea · h-pylori-infection · h-pylori-ulcer · hat · head-neck-cancer · hearing-loss · hepatitis-b · hepatitis-c · hiv · hpv-infection · hypertension · influenza · invasive-aspergillosis · leprosy · listeriosis · liver-cancer · lung-cancer · lupus · lymphatic-filariasis · malaria · maternal-haemorrhage · mcas · measles · melanoma · migraine · mrsa · multiple-sclerosis · mycetoma · mycoplasma-genitalium · narcolepsy-type-1 · nasopharyngeal-carcinoma · neonatal-conditions · neonatal-diabetes · noma · non-hodgkin-lymphoma · non-typhoidal-salmonellosis · obesity · obstetric-fistula · onchocerciasis · osteoarthritis · osteoporosis · pancreatic-cancer · penile-cancer · periodontitis · pku · pleomorphic-adenoma · polycythaemia-vera · pots · presbyopia · prostate-cancer · rabies · refractive-error · renal-cell-carcinoma · retinopathy-of-prematurity · rheumatoid-arthritis · road-injuries · scabies · schistosomiasis · schizophrenia · sepsis · sickle-cell · smallpox · snakebite · soil-transmitted-helminths · spinal-muscular-atrophy · strongyloidiasis · syphilis · taeniasis-cysticercosis · thoracic-aortic-aneurysm · thyroid-cancer · trachoma · trichomoniasis · tuberculosis · type-1-diabetes · type-2-diabetes · typhoid · uterine-cancer · uterine-fibroids · uveal-melanoma · vaginal-cancer · varicella-zoster · visceral-leishmaniasis · vulvar-cancer · wilsons-disease · yaws | **known & modifiable**<br>acute-myeloid-leukaemia · al-amyloidosis · als · alzheimers · cholera · cmv-infection · dipg · duchenne · glioblastoma · h5n1 · heart-failure · idiopathic-pulmonary-fibrosis · ischaemic-heart-disease · mesothelioma · peripheral-nerve-injury · rheumatic-heart-disease · sarcopenia · stroke · toxoplasmosis | **engineering problem**<br>acute-bronchitis · cerebral-palsy · copd · cryptosporidiosis · disorders-of-consciousness · dracunculiasis · ebv-infection · food-allergy · huntington · marburg · msl-partial-lipodystrophy · msmds · multiple-system-atrophy · parkinsons · patau-syndrome · prion-disease · tay-sachs · usher-syndrome |
+| **not known** | **empirical foothold**<br>— | **empirical luck**<br>anxiety-disorders · bipolar | **frontier**<br>depression · heds · keloid · low-back-pain · me-cfs · multiple-symmetric-lipomatosis |
 
 ## Blocker census
 
 | kind | n |
 |---|---|
-| knowledge | 192 |
-| logistics | 120 |
-| diagnosis | 113 |
-| policy | 92 |
-| cost | 63 |
-| evidence-incomplete | 42 |
-| no-sponsor | 32 |
+| knowledge | 207 |
+| logistics | 132 |
+| diagnosis | 123 |
+| policy | 99 |
+| cost | 69 |
+| evidence-incomplete | 46 |
+| no-sponsor | 33 |
+| adherence | 18 |
 | tooling | 17 |
-| adherence | 15 |
+| regulatory | 11 |
 | manufacturing | 10 |
-| regulatory | 8 |
-| candidate-untested | 5 |
+| candidate-untested | 9 |
 
-**709 across 162 records.**
+**774 across 175 records.**
 
-standing: alleged=33 · disputed=8 · documented=667 · refuted=1
+standing: alleged=36 · disputed=9 · documented=728 · refuted=1
 
 knowledge-blocked only (no delivery lever): huntington
