@@ -1,0 +1,183 @@
+slug: expression-state
+id: FND-O-0028
+name: Which genes are on in this cell?
+kind: tooling
+resolution: open
+
+# THE THIRD TOP-DOWN OBSTACLE, AND THE LARGEST.
+#
+# No Nordstern record cites this, so every consequence below is a `claim` with a
+# standing, and every standing is `alleged`. The same warning applies as on
+# `rna-folding` and `antimitotic-mechanism`: a top-down entry is a bet that the
+# register will come to need it, and it is cheap to write and expensive to trust.
+#
+# IT IS FILED AS `tooling` RATHER THAN `mechanism` ON PURPOSE. The question is
+# not what gene regulation is for — the parts are catalogued to a depth few
+# systems match. It is that **no instrument observes the thing and no formalism
+# represents it**, which is the definition of this kind. Two missing tools, one
+# question. Werdenfaltung's `problem.md` takes them apart; this file is the
+# altitude at which they touch diseases.
+
+question: >
+  A cell's state is which of its genes are expressed. Every cell carries the
+  same DNA; a neuron and an erythrocyte differ only in which combination is
+  running, and that combination is assembled division by division as signals
+  arrive and chromatin closes behind them. **Nothing can take a cell's history
+  and say which genes are on at the end of it, and nothing can say what happens
+  to the rest if one factor is removed.**
+  **THE SCALE IS WHY IT IS A TOOLING PROBLEM AND NOT A KNOWLEDGE ONE.** There
+  are 1626 catalogued human transcription factors. On and off alone gives more
+  states than there are atoms in the observable universe, while the realised set
+  is somewhere in the hundreds — and **nobody can count it even in one organ.**
+  A 2022 review asks *"How Many Cell Types Are in the Kidney and What Do They
+  Do?"* and answers *"at least 16 different highly specialized epithelial cell
+  types… might even be larger."*
+  So the question is not which parts exist. It is **what restricts the realised
+  combinations to a vanishing fraction of the possible ones**, and neither an
+  instrument nor a mathematics for asking that exists.
+  **THE TWO HALVES, STATED SEPARATELY BECAUSE THEY FAIL SEPARATELY.**
+  *The measurement.* Reading expression has almost always required destroying the
+  cell, so the field holds an enormous number of first frames and almost no
+  films. A non-destructive readout exists — Live-seq, which pulls RNA from a
+  living cell by fluidic force microscopy and leaves it viable — and it is a
+  demonstration rather than a practice.
+  *The formalism.* A transcription factor does not change the strength of an
+  interaction; it changes **what the other factors do**, by opening or closing
+  the regions they would act on. A graph whose edge semantics depend on node
+  state is not a graph with weights but **a function from state to graph**, and
+  nearly every method in use assumes a fixed topology with fitted parameters —
+  which assumes away the thing being asked.
+
+what_it_unblocks: >
+  **THE REGISTER'S OWN `mechanism: established` RATINGS, FIRST, AND THAT IS AN
+  UNCOMFORTABLE ANSWER.** 121 records rate mechanism `established`. Nineteen
+  state a chain that runs through transcriptional control, and **nine of those
+  nineteen rate `established`** while the step they depend on cannot be computed
+  for any cell. Nordstern gaps.md #260 holds the count and the argument. If
+  `established` is read as *the chain can be run*, nine records are
+  over-rated; if it is read as *the parts are named*, the axis means less than
+  readers assume. **Answering this question is what would let the register mean
+  the first thing.**
+  **THE UNDRUGGABLE-TARGET CLASS, WHICH IS THE REGISTER'S CLEAREST ARGUMENT
+  ABOUT WHY MONEY DOES NOT HELP.** Five sarcoma records were written as one
+  argument: when a driver is a kinase the disease is transformed, and when it is
+  a transcription factor nothing happens. That argument terminates in this
+  obstacle. A fusion transcription factor is undruggable because **nobody can say
+  what else changes if you interfere with it** — the pocket is a symptom, not the
+  cause, of the difficulty.
+  **AND ONE PROVEN THERAPY WHOSE MECHANISM IS EXACTLY THIS, FOUND BY ACCIDENT.**
+  Acute promyelocytic leukaemia is cured by forcing the cells to differentiate
+  rather than by killing them — retinoic acid plus arsenic, chemotherapy removed
+  from a curative regimen. **It is the only unambiguous instance in the register
+  of treating a cancer by changing which genes are on**, it was found
+  empirically, and it has never been generalised because nobody can compute
+  which programme to force in any other disease.
+  Downstream, and more speculative: every record whose blocker is *we cannot tell
+  which cells will progress* is partly a question about what state those cells
+  are in, which is `who-progresses` (FND-O-0001) read one level down.
+
+why_hard: >
+  **FOUR REASONS, AND ONLY THE FIRST IS ABOUT BIOLOGY.**
+  **ONE: THE OBSERVATION DESTROYS THE SUBJECT.** Expression has been read by
+  lysing cells, so every atlas is a snapshot of something dead, and the field has
+  learned the hard way what that costs. The canonical account of combinatorial
+  fate choice — GATA1 against PU.1, mutual repression plus self-activation, in
+  every textbook for twenty years — was refuted by continuous single-cell
+  imaging, and the refutation names the cause: the model was *"developed on the
+  basis of RNA expression data from snapshot and/or population-averaged
+  analyses."* **A measurement method produced a wrong model and held it for two
+  decades.** Live-seq shows the constraint is engineering rather than physics,
+  and nobody has industrialised it.
+  **TWO: THE OBSERVABLE IS NOT THE ACTOR.** mRNA is measured; protein acts —
+  modified, localised, in complexes, and often degraded on arrival. A 2026 study
+  maps degradation signals in all 1626 factors. A dataset built on mRNA alone may
+  not be able to settle the question at any size.
+  **THREE: THE GROUND TRUTH IS SINGLE PERTURBATIONS AND THE QUESTION IS
+  COMBINATORIAL.** Screens knock down one gene at a time in immortalised lines.
+  A preregistered 2026 benchmark tested nine foundation models plus network-based
+  methods against simple baselines *"under an analysis plan fixed before the new
+  results"* and found in-silico deletion **met its predefined criterion in none
+  of 81 tests**, with embeddings not exceeding principal components within a
+  species. They rank which knockdowns matter and do not predict what one does.
+  **The failure is not of effort; it is of training on singles and being asked
+  about combinations.**
+  **FOUR: AND THE HONEST VERSION OF THE DIFFICULTY IS THAT IT HAS BEEN SOLVED
+  ONCE.** The *lac* operon and lambda phage are complete, quantitative and
+  predictive — in bacteria, for a handful of genes, in organisms with no
+  chromatin. **The answer-shape is known and the method did not transfer.** That
+  is a sharper statement than "it is complicated" and it locates the difficulty
+  in the chromatin layer rather than in the regulation.
+  **WHAT WOULD NOT COUNT.** A model fitted until it reproduces an atlas. An
+  inferred network, because an inferred edge cannot be wrong in a checkable way.
+  A leaderboard score — the Virtual Cell Challenge's own metrics paper designs
+  against *"shortcut solutions that raise the score without predicting the
+  response"*, which is the field conceding the point.
+
+claims:
+  - unblocks: ewing-sarcoma
+    standing: alleged
+    why: >
+      **The register's clearest instance, and the reason this obstacle exists at
+      disease altitude.** Ewing sarcoma is driven by EWSR1::FLI1, a fusion
+      transcription factor, and the record rates `mechanism: established` while
+      recording that the target has resisted thirty years of effort. The usual
+      explanation is that transcription factors have no druggable pocket.
+      **The claim is that the pocket is downstream of the real problem**: even
+      with a molecule that bound it, nobody could say which programme would
+      change or what the cell would become, because the combinatorial state is
+      neither measurable nor computable. `alleged` because the counter-case is
+      real — degraders and GGAA-microsatellite approaches might work without any
+      of this being understood, exactly as retinoic acid did in APL.
+  - unblocks: rhabdomyosarcoma
+    standing: alleged
+    why: >
+      The same lesion in a second disease, which is what makes it a class rather
+      than an anecdote: PAX3/PAX7::FOXO1, fusion status having replaced histology
+      for risk assignment. **A fusion transcription factor is now a prognostic
+      instrument and not a therapeutic target**, and the gap between those two
+      facts is this obstacle. `alleged` on the same grounds as `ewing-sarcoma`.
+  - unblocks: acute-myeloid-leukaemia
+    standing: alleged
+    why: >
+      **The positive control, and the only one available.** Acute promyelocytic
+      leukaemia is cured by retinoic acid and arsenic trioxide — the cells are
+      made to differentiate rather than killed, and the record carries a `toll`
+      move from major to minor because chemotherapy was removed from a curative
+      regimen. **This is the register's single unambiguous case of treating a
+      cancer by changing which genes are on.**
+      It was found empirically, in one subtype, with a mechanism understood after
+      the fact. **The claim is that generalising it is blocked here**: to force a
+      differentiation programme in any other leukaemia, somebody has to know
+      which programme and what else moves. `alleged` because APL may be a
+      special case — a single fusion acting on a single pathway with a ligand
+      that happened to exist — and the register should not assume a sample of one
+      generalises.
+
+holes:
+  - >
+    **THIS IS TWO OBSTACLES IN ONE FILE AND THEY MAY HAVE TO SPLIT.** A missing
+    instrument and a missing mathematics fail independently, could be answered
+    by different actors, and have different prices. They are together because
+    neither is useful alone — a dataset with no formalism is an atlas, and a
+    formalism with no dataset cannot be checked. **If one of them moves, this
+    file should split.**
+  - >
+    **NO RECORD CITES IT, AND THE THREE CLAIMS ABOVE ARE ALL `alleged`.** By
+    Engpass's own threshold a top-down obstacle carrying only alleged claims is
+    the weakest kind of entry here. It is filed because the argument runs from
+    the register's own sarcoma set rather than from outside, but **it earns its
+    place only if a record eventually tags it, and that is Jeremy's call and not
+    this file's.**
+  - >
+    **THE `what_it_unblocks` CLAIM ABOUT THE REGISTER'S OWN RATINGS IS THE
+    STRONGEST AND THE MOST SELF-SERVING.** An obstacle that says *your axis means
+    less than you think* should be read sceptically, and gaps.md #260 states the
+    count so the argument can be checked rather than believed. Nine of nineteen.
+  - >
+    **THE PRICE IS NOT ESTIMATED.** Industrialising a non-destructive readout and
+    founding a combinatorial-perturbation benchmark are both capital projects and
+    neither is costed here. The Virtual Cell Challenge exists, which means part of
+    this may be an extension rather than a construction — and that would change
+    the number by an order of magnitude.
+
+asserted: 2026-11-28

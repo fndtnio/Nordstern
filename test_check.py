@@ -1951,3 +1951,175 @@ class TestSolved(unittest.TestCase):
         self.assertEqual(check.solved_step(recs["hiv"]), 0)            # managed, not ended
         self.assertEqual(check.solved_step(recs["hepatitis-c"]), 1)    # curable, barely delivered
         self.assertEqual(check.solved_step(recs["pleomorphic-adenoma"]), 2)   # delivered, costly
+
+
+class TestClosed(unittest.TestCase):
+    """The `closed` block — avenues that are dead.
+
+    Added with the first entry (`parkinsons`, exenatide). The block is optional
+    and NOTHING IS DERIVED FROM IT, so the only thing standing between a wrong
+    entry and the record is this validation — there is no downstream derivation
+    that would notice. Hence a test per rule.
+
+    The two rules worth the most are the ones about width and provenance. A
+    `candidate` closure misread as a `class` closure is how a field talks itself
+    out of a live avenue, and the first entry is exactly that case: exenatide's
+    phase 3 was negative while lixisenatide's phase 2 was positive in the same
+    disease.
+    """
+
+    CLOSED = {
+        "claim": "that a GLP-1 agonist would slow it",
+        "date": 2025,
+        "ended_by": "phase 3, 194 randomised, adjusted coefficient 0.92, p=0.47",
+        "scope": "candidate",
+        "standing": "disputed",
+        "left": "the class is still open; lixisenatide phase 2 was positive",
+        "src": {"id": "10.1016/s0140-6736(24)02808-3",
+                "retrieved": "2026-12-01", "quote": "a phase 3 trial"},
+    }
+
+    def check(self, **over):
+        c = dict(self.CLOSED)
+        for k, v in over.items():
+            if v is None:
+                c.pop(k, None)
+            else:
+                c[k] = v
+        r = rec(blockers=[{"kind": "knowledge", "blocks": "b", "what": "w",
+                           "who_could": ["academic"], "standing": "documented",
+                           "src": "recall"}],
+                closed=[c], assertion={"id": "FND-A-0001"})
+        errs, warns = check.check(r, "t.yaml")
+        return ([e for e in errs if "closed" in e],
+                [w for w in warns if "closed" in w])
+
+    def test_a_good_entry_passes_clean(self):
+        errs, warns = self.check()
+        self.assertEqual(errs, [])
+        self.assertEqual(warns, [])
+
+    def test_closed_is_optional(self):
+        # Most records have no dead avenues on file. Absence is not a hole.
+        r = rec(blockers=[{"kind": "knowledge", "blocks": "b", "what": "w",
+                           "who_could": ["academic"], "standing": "documented",
+                           "src": "recall"}],
+                assertion={"id": "FND-A-0001"})
+        self.assertEqual([e for e in check.check(r, "t.yaml")[0]
+                          if "closed" in e], [])
+
+    def test_every_field_is_required(self):
+        for field in ("claim", "date", "ended_by", "scope", "standing", "left"):
+            with self.subTest(field=field):
+                errs, _ = self.check(**{field: None})
+                self.assertTrue(any(f"missing {field}" in e for e in errs),
+                                f"a closed entry with no {field} passed")
+
+    def test_left_may_say_nothing_but_not_be_absent(self):
+        # THE POINT OF MAKING IT REQUIRED. An avenue that left a method or a
+        # cohort behind is not the same loss as one that left nothing, and an
+        # optional field would let the difference go unrecorded.
+        self.assertEqual(self.check(left="nothing")[0], [])
+        self.assertTrue(self.check(left=None)[0])
+
+    def test_scope_enum_is_closed(self):
+        for ok in check.CLOSED_SCOPES:
+            with self.subTest(scope=ok):
+                self.assertEqual(self.check(scope=ok)[0], [])
+        for bad in ("dead", "drug", "total", "Candidate", ""):
+            with self.subTest(scope=bad):
+                self.assertTrue(self.check(scope=bad)[0],
+                                f"scope={bad!r} was accepted")
+
+    def test_standing_reuses_the_blocker_enum(self):
+        # Reused rather than reinvented, which is what buys `disputed` (the
+        # evidence that killed it is under question) and `refuted` (it was
+        # thought dead and that was wrong — the resurrection slot).
+        for ok in sorted(check.STANDINGS):
+            with self.subTest(standing=ok):
+                self.assertEqual(self.check(standing=ok)[0], [])
+        self.assertTrue(self.check(standing="closed")[0])
+
+    def test_a_wide_closure_on_no_citation_warns(self):
+        # The only way this block could do real harm is by telling a field to
+        # stop work on the strength of `reasoning`.
+        for scope in ("class", "approach"):
+            for src in ("recall", "reasoning", "unknown"):
+                with self.subTest(scope=scope, src=src):
+                    _, warns = self.check(scope=scope, src=src)
+                    self.assertTrue(any("needs a citation" in w for w in warns),
+                                    f"{scope} on src={src} did not warn")
+
+    def test_a_wide_closure_WITH_a_citation_is_silent(self):
+        # The guard must not punish the well-sourced wide closure, which is the
+        # most valuable entry the block can hold — it clears a whole branch.
+        for scope in ("class", "approach"):
+            with self.subTest(scope=scope):
+                _, warns = self.check(scope=scope)
+                self.assertEqual([w for w in warns if "needs a citation" in w], [])
+
+    def test_a_narrow_closure_on_recall_does_not_warn(self):
+        # `candidate` says nothing about the neighbours, so it cannot mislead a
+        # field into stopping. Warning here would train people to ignore it.
+        _, warns = self.check(src="recall")
+        self.assertEqual([w for w in warns if "needs a citation" in w], [])
+
+    def test_alleged_death_warns(self):
+        _, warns = self.check(standing="alleged")
+        self.assertTrue(any("rumour of a death" in w for w in warns))
+
+    def test_nothing_is_derived_from_closed(self):
+        """A graveyard that fed a score becomes a place to park things.
+
+        Pinned as a test because the temptation is real and the next person to
+        add a "dead avenues cleared" number to the snapshot should have to
+        delete this to do it.
+        """
+        base = rec(blockers=[{"kind": "knowledge", "blocks": "b", "what": "w",
+                              "who_could": ["academic"], "standing": "documented",
+                              "src": "recall"}],
+                   assertion={"id": "FND-A-0001"})
+        with_closed = dict(base, closed=[dict(self.CLOSED)])
+        for fn in (check.capability, check.delivery, check.bucket, check.quadrant,
+                   check.reach, check.solved, check.solved_step,
+                   check.capability_tier, check.orphaned, check.status):
+            with self.subTest(fn=fn.__name__):
+                self.assertEqual(fn(base), fn(with_closed),
+                                 f"{fn.__name__}() changed when `closed` was added")
+
+
+class TestClosedCorpus(unittest.TestCase):
+    """The corpus-wide invariants for `closed`, as it grows past one entry."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.records = [check.load(f) for f in
+                       sorted(glob.glob(os.path.join(HERE, "entities", "*.yaml")))]
+        cls.entries = [(r["slug"], i, c)
+                       for r in cls.records
+                       for i, c in enumerate(r.get("closed") or [])]
+
+    def test_the_corpus_has_at_least_the_first_entry(self):
+        # Guards against the block being silently dropped from the one record
+        # that uses it, which no other test in this file would notice.
+        self.assertTrue(self.entries, "no `closed` entries in the corpus at all")
+        self.assertIn("parkinsons", {slug for slug, _, _ in self.entries})
+
+    def test_every_entry_validates(self):
+        for r in self.records:
+            if not r.get("closed"):
+                continue
+            errs = [e for e in check.check(r, r["slug"])[0] if "closed" in e]
+            with self.subTest(slug=r["slug"]):
+                self.assertEqual(errs, [], f"{r['slug']}: {errs}")
+
+    def test_no_entry_closes_a_class_or_approach_without_a_citation(self):
+        # The warning is a warning so a draft can exist; the corpus holds the
+        # harder line, because a published wide closure on `reasoning` is the
+        # one output of this register that could stop somebody's real work.
+        for slug, i, c in self.entries:
+            if c.get("scope") in ("class", "approach"):
+                with self.subTest(slug=slug, i=i):
+                    self.assertEqual(check.src_kind(c.get("src")), "cited",
+                                     f"{slug} closed[{i}] closes a whole "
+                                     f"{c['scope']} on src={c.get('src')!r}")

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nordstern — ask the register</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper:#f7f2e6; --paper-deep:#efe7d3; --card:#fbf8ef;
+    --ink:#22304a; --ink-soft:rgba(34,48,74,.55); --ink-faint:rgba(34,48,74,.16);
+    --vermilion:#c8451f; --teal:#1f7a6d; --water:#3d7fa6; --gold:#b98a1d;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body {
+    background:var(--paper);
+    background-image:
+      repeating-linear-gradient(0deg,transparent 0 23px,rgba(34,48,74,.045) 23px 24px),
+      repeating-linear-gradient(90deg,transparent 0 23px,rgba(34,48,74,.045) 23px 24px);
+    color:var(--ink); font-family:'IBM Plex Mono',monospace; font-size:13px;
+    padding:16px clamp(14px,4vw,44px) 60px; line-height:1.5;
+  }
+  .wrap { max-width:1000px; margin:0 auto; }
+  a { color:var(--water); }
+  code { background:rgba(34,48,74,.07); padding:0 3px; }
+
+  header { border-bottom:2px solid var(--ink); padding-bottom:9px; margin-bottom:14px;
+           display:flex; align-items:baseline; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+  h1 { font-family:Fraunces,serif; font-weight:600; font-style:italic; font-size:24px; }
+  h1 .fig { font-family:'IBM Plex Mono',monospace; font-style:normal; font-weight:500; font-size:11px;
+            letter-spacing:.2em; text-transform:uppercase; color:var(--vermilion); margin-right:10px; }
+  .sub { font-size:11.5px; color:var(--ink-soft); max-width:66ch; margin-top:3px; }
+  nav { display:flex; gap:7px; flex-wrap:wrap; }
+  .tool { font-size:11px; font-weight:500; border:2px solid var(--ink); padding:5px 10px; color:var(--ink);
+          text-decoration:none; box-shadow:3px 3px 0 var(--ink); background:var(--paper); white-space:nowrap; }
+  .tool:hover { background:var(--paper-deep); }
+
+  .prov { border:2px solid var(--vermilion); background:#fdf1ec; color:var(--vermilion);
+          padding:9px 14px; margin:0 0 18px; font-size:12px; line-height:1.5; }
+  .prov .big { font-family:Fraunces,serif; font-style:italic; font-size:17px; display:block; margin-bottom:3px; }
+  .prov b { font-weight:500; } .prov code { background:rgba(200,69,31,.11); }
+  .prov ul { margin:5px 0 0 16px; } .prov li { margin:2px 0; }
+
+  .statusbar { display:flex; gap:14px; flex-wrap:wrap; font-size:11px; color:var(--ink-soft);
+               border-bottom:1px solid var(--ink-faint); padding-bottom:8px; margin-bottom:14px; }
+  .statusbar b { font-weight:500; color:var(--ink); }
+  .statusbar .warnbit { color:var(--vermilion); }
+
+  form { display:flex; flex-direction:column; gap:8px; }
+  textarea { font-family:'IBM Plex Mono',monospace; font-size:14px; color:var(--ink);
+             background:var(--card); border:2px solid var(--ink); padding:11px 12px; resize:vertical;
+             min-height:76px; box-shadow:4px 4px 0 var(--ink-faint); width:100%; }
+  textarea:focus { outline:none; box-shadow:4px 4px 0 var(--ink); }
+  textarea:disabled { background:var(--paper-deep); color:var(--ink-soft); }
+  .formrow { display:flex; gap:9px; align-items:center; flex-wrap:wrap; }
+  button { font-family:'IBM Plex Mono',monospace; font-size:12px; font-weight:500; cursor:pointer;
+           border:2px solid var(--ink); background:var(--ink); color:var(--paper); padding:7px 15px;
+           box-shadow:3px 3px 0 var(--ink-faint); }
+  button:hover:not(:disabled) { box-shadow:3px 3px 0 var(--vermilion); }
+  button:disabled { cursor:not-allowed; opacity:.45; }
+  .hint { font-size:11px; color:var(--ink-soft); }
+
+  .egs { margin:12px 0 0; display:flex; gap:6px; flex-wrap:wrap; align-items:baseline; }
+  .egs .lab { font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-soft); }
+  .eg { font-size:11px; border:1px solid var(--ink-faint); background:var(--card); padding:4px 8px;
+        cursor:pointer; color:var(--ink); font-family:inherit; box-shadow:none; font-weight:400; }
+  .eg:hover { border-color:var(--ink); background:var(--paper-deep); }
+
+  .answer { margin-top:22px; border:2px solid var(--ink); background:var(--card);
+            box-shadow:5px 5px 0 var(--ink-faint); padding:16px 18px; }
+  .answer h2 { font-family:Fraunces,serif; font-style:italic; font-weight:600; font-size:15px;
+               margin-bottom:9px; color:var(--teal); }
+  .answer .body { font-size:13.5px; line-height:1.62; }
+  .answer .body p { margin:0 0 9px; }
+  .answer .body ul { margin:0 0 9px 18px; } .answer .body li { margin:2px 0; }
+  .answer .body strong { font-weight:500; background:rgba(185,138,29,.16); padding:0 2px; }
+
+  details.trace { margin-top:16px; border-top:1px solid var(--ink-faint); padding-top:11px; }
+  details.trace > summary { cursor:pointer; font-size:10.5px; letter-spacing:.14em;
+                            text-transform:uppercase; color:var(--ink-soft); }
+  details.trace > summary:hover { color:var(--ink); }
+  .call { margin:9px 0 0; padding-left:11px; border-left:2px solid var(--ink-faint); font-size:11.5px; }
+  .call .nm { font-weight:500; color:var(--teal); }
+  .call .args { color:var(--ink-soft); word-break:break-word; }
+  .call .got { color:var(--ink); }
+  .call .note { color:var(--gold); margin-top:2px; }
+  .call .ref { color:var(--vermilion); margin-top:2px; }
+  .call a { font-size:11px; }
+  .meter { margin-top:11px; font-size:10.5px; color:var(--ink-soft); }
+
+  .err { margin-top:20px; border:2px solid var(--vermilion); background:#fdf1ec; color:var(--vermilion);
+         padding:12px 14px; font-size:12px; }
+  .err b { font-weight:500; }
+  .spin { display:inline-block; margin-top:20px; font-size:12px; color:var(--ink-soft); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div>
+      <h1><span class="fig">figure 00</span>ask the register</h1>
+      <div class="sub">A question in English, answered only out of the register — by an agent that
+        can filter, group, read a field and search the prose, and can do nothing else.</div>
+    </div>
+    <nav>
+      <a class="tool" href="/web/index.html">the number →</a>
+      <a class="tool" href="/web/query.html">the query tool →</a>
+      <a class="tool" href="/web/engpass.html">what is in the way →</a>
+    </nav>
+  </header>
+
+  <div class="prov">
+    <span class="big">Every number here came from a query you can re-run.</span>
+    This is not a medical answering machine. It is a reader of one dataset, and it is told to
+    refuse rather than fill a gap:
+    <ul>
+      <li><b>No fact reaches you that no query returned.</b> The model knows a great deal of
+          medicine; it is instructed to answer about <i>this register</i> and nothing else.</li>
+      <li><b>A prose search is not a field.</b> Most interesting questions — <i>one mutation</i>,
+          <i>no animal model</i> — have no column. Those come back as a regex over the prose,
+          labelled as such, and counted as a <i>lower bound</i>.</li>
+      <li><b>A broken query returns nothing, not a plausible number.</b> The query language
+          answers a typo with a diagnostic; the agent is forbidden to report a count from it.</li>
+      <li><b>The ratings are judgements.</b> <code>efficacy</code> and <code>access</code> are
+          rated, not measured, and <code>reach</code> is their product. Read as a shape.</li>
+    </ul>
+  </div>
+
+  <div class="statusbar" id="statusbar">loading the register…</div>
+
+  <form id="form">
+    <textarea id="q" placeholder="How many diseases come down to a single mutation?" autofocus></textarea>
+    <div class="formrow">
+      <button id="go" type="submit">ask</button>
+      <span class="hint" id="hint">⌘/Ctrl + Enter</span>
+    </div>
+  </form>
+
+  <div class="egs" id="egs"><span class="lab">try</span></div>
+
+  <div id="out"></div>
+</div>
+
+<script>
+"use strict";
+
+const EXAMPLES = [
+  "How many diseases come down to a single mutation?",
+  "Which diseases are curable but barely delivered?",
+  "What is in the way most often — group the blockers by kind.",
+  "Which records carry the most deaths that perfect delivery would still not prevent?",
+  "Where does the register say it does not know who progresses?",
+  "Compare the cancers: capability and reach.",
+];
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" }[c]));
+
+/* A deliberately small renderer. The answer is prose with the odd `code`
+   span, **emphasis** and bullet list — anything more and the page would be
+   rendering untrusted markdown, which is a larger promise than it needs. */
+function render(md) {
+  const blocks = esc(md).split(/\n{2,}/).map(b => b.trim()).filter(Boolean);
+  return blocks.map(b => {
+    const lines = b.split("\n");
+    if (lines.every(l => /^\s*[-•*]\s+/.test(l))) {
+      return "<ul>" + lines.map(l => "<li>" + inline(l.replace(/^\s*[-•*]\s+/, "")) + "</li>").join("") + "</ul>";
+    }
+    return "<p>" + lines.map(inline).join("<br>") + "</p>";
+  }).join("");
+}
+function inline(s) {
+  return s.replace(/`([^`]+)`/g, (_, c) => "<code>" + c + "</code>")
+          .replace(/\*\*([^*]+)\*\*/g, (_, c) => "<strong>" + c + "</strong>");
+}
+
+let META = null;
+
+async function boot() {
+  try {
+    META = await (await fetch("/api/meta")).json();
+  } catch (e) {
+    $("statusbar").innerHTML = '<span class="warnbit">the server is not answering — is <code>node server.js</code> running?</span>';
+    return;
+  }
+  const bits = [];
+  bits.push(`<b>${META.records.all}</b> records`);
+  bits.push(META.fresh ? "read from <b>the YAML, just now</b>" : "read from <b>the built artifact</b>");
+  if (META.stale_artifact)
+    bits.push(`<span class="warnbit"><b>the static pages show ${META.artifact_count}</b> — run <code>check.py --build</code> to catch them up</span>`);
+  if (META.register_errors) bits.push(`<span class="warnbit"><b>${META.register_errors}</b> register errors</span>`);
+  bits.push(`model <b>${esc(META.model)}</b>`);
+  bits.push(`≤<b>${META.max_steps}</b> tool rounds`);
+  if (!META.api_key) bits.push('<span class="warnbit"><b>no API key</b> — the box below is disabled</span>');
+  $("statusbar").innerHTML = bits.join(" · ");
+
+  if (!META.api_key) {
+    $("q").disabled = true; $("go").disabled = true;
+    $("hint").innerHTML = 'put a key in <code>Nordstern/ask/.env</code> and restart the server';
+  }
+
+  const egs = $("egs");
+  for (const e of EXAMPLES) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "eg"; b.textContent = e;
+    b.onclick = () => { $("q").value = e; if (!$("q").disabled) $("form").requestSubmit(); };
+    egs.appendChild(b);
+  }
+}
+
+function traceHTML(trace) {
+  return trace.map(t => {
+    const parts = [`<span class="nm">${esc(t.tool)}</span> <span class="args">${esc(JSON.stringify(t.input))}</span>`];
+    if (t.count !== undefined && t.count !== null) parts.push(`<div class="got">→ ${t.count} record(s)</div>`);
+    if (t.refused) parts.push(`<div class="ref">→ refused: ${esc(typeof t.refused === "string" ? t.refused : JSON.stringify(t.refused))}</div>`);
+    for (const n of t.notes || []) parts.push(`<div class="note">⚠ ${esc(n)}</div>`);
+    if (t.replay) parts.push(`<div><a href="${esc(t.replay)}" target="_blank" rel="noopener">replay in the query tool →</a></div>`);
+    return `<div class="call">${parts.join("")}</div>`;
+  }).join("");
+}
+
+$("form").addEventListener("submit", async ev => {
+  ev.preventDefault();
+  const question = $("q").value.trim();
+  if (!question) return;
+  $("go").disabled = true;
+  const t0 = Date.now();
+  const tick = setInterval(() => {
+    $("out").innerHTML = `<div class="spin">asking… ${((Date.now() - t0) / 1000).toFixed(1)}s</div>`;
+  }, 100);
+
+  try {
+    const res = await fetch("/api/ask", {
+      method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ question }),
+    });
+    const d = await res.json();
+    clearInterval(tick);
+
+    if (!res.ok || d.error) {
+      $("out").innerHTML = `<div class="err"><b>${esc(d.kind || "error")}</b> — ${esc(d.error || res.statusText)}` +
+                           (d.hint ? `<br>${esc(d.hint)}` : "") + `</div>`;
+      return;
+    }
+    if (d.refusal) {
+      $("out").innerHTML = `<div class="err"><b>the model declined</b> — category <code>${esc(d.refusal.category || "unknown")}</code>` +
+                           (d.refusal.explanation ? `<br>${esc(d.refusal.explanation)}` : "") + `</div>`;
+      return;
+    }
+    if (!d.answer) {
+      $("out").innerHTML = `<div class="err"><b>no answer</b> — ${esc(d.error || "the loop ended without text")}</div>` +
+                           `<details class="trace" open><summary>what it did try</summary>${traceHTML(d.trace || [])}</details>`;
+      return;
+    }
+
+    const u = d.usage || {};
+    $("out").innerHTML =
+      `<div class="answer">
+         <h2>out of ${META.records.all} records</h2>
+         <div class="body">${render(d.answer)}</div>
+         <details class="trace" open>
+           <summary>how it got there — ${(d.trace || []).length} tool call(s), every one re-runnable</summary>
+           ${traceHTML(d.trace || [])}
+           <div class="meter">${d.steps} round(s) · ${((d.ms || 0) / 1000).toFixed(1)}s ·
+             ${u.input || 0} in / ${u.output || 0} out ·
+             cache ${u.cache_read || 0} read / ${u.cache_write || 0} written · ${esc(d.model || META.model)}</div>
+         </details>
+       </div>`;
+  } catch (e) {
+    clearInterval(tick);
+    $("out").innerHTML = `<div class="err"><b>could not reach the server</b> — ${esc(e.message)}</div>`;
+  } finally {
+    $("go").disabled = false;
+  }
+});
+
+$("q").addEventListener("keydown", e => {
+  if ((e.metaKey || e.ctrlKey) && e.key === "Enter") $("form").requestSubmit();
+});
+
+boot();
+</script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+slug: ki67-measures-what
+id: FND-O-0022
+name: What does Ki-67 measure?
+kind: measurement
+resolution: open
+
+# THE FIRST `measurement` OBSTACLE IN THIS REGISTER. Twenty-one records and the
+# kind had never been used, which is itself worth noticing: the register has
+# been collecting reasons a treatment does not reach a patient, and a bad
+# instrument is a different kind of obstacle from a missing one.
+#
+# IT IS ALSO THE SECOND HALF OF A PAIR WITH `antimitotic-mechanism` (FND-O-0021),
+# WRITTEN THE SAME DAY, AND THE PAIR IS THE POINT. One is a drug and one is a
+# test. Both are standard of care in oncology. Both work. **And in both cases
+# the reason they work is not the reason on the label**, which means the
+# decisions built on that label are built on something nobody has checked.
+#
+# Top-down, like `rna-folding` and `function-restoration`: no Nordstern record
+# cites it, and no Nordstern record mentions Ki-67 at all.
+
+question: >
+  Ki-67 is the proliferation marker of cancer pathology. The fraction of tumour
+  nuclei that stain for it — the Ki-67 index — grades neuroendocrine tumours,
+  feeds the risk score in mantle cell lymphoma, and in oestrogen-receptor
+  positive breast cancer contributes to the decision about whether a woman
+  receives chemotherapy. It is run in essentially every cancer pathology
+  laboratory in the world.
+  **Nobody knew what the protein did for about thirty years after it was named**,
+  and the current answer is not proliferation. Ki-67 turned out to be the
+  organiser of the **chromosome periphery** — a layer of protein and RNA coating
+  the outside of mitotic chromosomes, first described over 130 years ago and
+  described in 2017 as having a function that *remains mysterious*. The leading
+  account is mechanical rather than regulatory: a highly charged brush that
+  keeps separated chromosomes from clumping back together.
+  **And the decisive experiment points the wrong way.** In a 2026 in vivo CRISPR
+  screen, knocking Ki-67 out **did not reduce proliferation.** What it reduced
+  was the ability of tumour cells to intravasate and metastasise, through
+  cell-cell adhesion genes. The authors' own phrase is *decoupling it from its
+  role as a proliferation marker.*
+  So three separate things are open and they compound.
+  **One: what is the protein for?** If a cell divides normally without it, it is
+  not a component of division, and the staining intensity that pathologists
+  score is reporting the abundance of something whose job is unsettled.
+  **Two: what is the index correlated with?** It is a real prognostic marker —
+  that is not in doubt and is why it is used. The open question is whether it
+  tracks division rate, or something that co-varies with division rate, or —
+  after the 2026 result — something closer to metastatic competence. **These
+  have different consequences for how the number should be used**, and the
+  current use assumes the first.
+  **Three: can it be measured the same way twice?** A 2021 ring study across 199
+  participants found that at the clinically used 20% cutoff, agreement was
+  κ 0.52, and stated that no international consensus exists on scoring method
+  **or even on the definition of a Ki-67-positive cell.**
+
+what_it_unblocks: >
+  **IT WOULD TELL YOU WHETHER A WOMAN WITH EARLY BREAST CANCER SHOULD HAVE
+  CHEMOTHERAPY, OR AT LEAST WHETHER THIS IS THE RIGHT NUMBER TO ASK.**
+  That is the concrete payoff and it is a `measurement` payoff, which is a shape
+  this register has not held before. Nordstern's `measurement` axis splits into
+  three questions and names what each one's absence causes: **prognostic**
+  failure causes *overtreatment* — treating people who were never going to be
+  harmed — and **predictive** failure causes *futile treatment* — full toll, no
+  benefit, found out afterwards. The Ki-67 index is used for both, and
+  `breast-cancer` rates `partial` on each.
+  **The toll it is deciding is not small.** That record's own field lists
+  fertility through chemotherapy-induced premature ovarian insufficiency,
+  permanent taxane neuropathy, and anthracycline cardiotoxicity. A test with
+  κ 0.52 at its own cutoff is allocating those.
+  **Three distinguishable things would move if the question were answered.**
+  *Standardisation becomes possible rather than aspirational.* Attempts to
+  harmonise Ki-67 scoring have run for over a decade and keep failing at the
+  cutoff. A mechanistic account of what the stain reports would say whether
+  hotspot or whole-slide scoring is the correct question, instead of leaving it
+  a convention.
+  *The marker could be replaced rather than patched.* If the prognostic signal
+  is really about adhesion and metastatic competence, then the right measurement
+  is of that, and the proliferation framing is a thirty-year detour.
+  *And the chemotherapy rationale gets re-examined.* Cytotoxic chemotherapy is
+  given on the premise that it kills dividing cells, so a proliferation index
+  predicting benefit is a coherent story. **If the index is not a proliferation
+  index, the story stops being coherent** — and that is the same sentence as
+  FND-O-0021's, reached from the measurement side instead of the drug side.
+  **Honestly: no disease moves tomorrow.** Nobody is untreated because of this.
+  What is at stake is whether a large number of people are correctly sorted, and
+  the register has no field that counts that.
+
+why_hard: >
+  **BECAUSE THE TEST WORKS WELL ENOUGH THAT NOBODY HAS TO KNOW.**
+  Ki-67's clinical value was established the way most immunohistochemistry is
+  established — by correlating a stain with outcomes across cohorts — and that
+  method never required a mechanism and cannot produce one. There is no step in
+  the chain from discovery to guideline at which somebody is obliged to say what
+  the antigen does. The marker has been in routine use since the late 1980s and
+  the chromosome-periphery function was found in 2016.
+  **The reagent and the measurement are entangled.** "Ki-67" in the clinic means
+  an antibody, a protocol, a scoring convention and a cutoff, not a protein
+  concentration. A finding about the protein does not automatically say anything
+  about the index, and the 199-participant ring study shows the index is not a
+  fixed quantity even within one protocol.
+  **The strongest-looking anomaly has a boring explanation that is probably
+  right, and this record should say so.** A long-follow-up cohort found the risk
+  associated with Ki-67 to be time-dependent: high-index tumours recurred more
+  in the first years, and **after about 4.5 years the higher risk was in the low
+  index group.** That looks like a marker measuring the wrong thing. It is also
+  exactly what you would expect if fast tumours either recur early or are cured
+  and indolent ER-positive tumours recur late — a well-described biology, not a
+  measurement failure. **The anomaly is consistent with the obstacle and does
+  not evidence it**, and a register that counted it as evidence would be
+  campaigning.
+  **The functional result is one paper.** The CRISPR screen that decoupled Ki-67
+  from proliferation is recent, in mouse models of breast cancer, and has not
+  been replicated at the time of writing. The claim that deleting the marker
+  does not change what it marks is extraordinary and is carried here on a single
+  study, which is why `resolution` is `open` rather than `partly-answered`.
+  **And there is no commercial actor.** Ki-67 is an antibody, not a product with
+  an owner who benefits from the question being settled. The people who would
+  fund the answer are the ones who would then have to stop using the number.
+
+claims:
+  - unblocks: breast-cancer
+    standing: alleged
+    why: >
+      The main claim, and the only one where the measurement drives a decision
+      with a permanent price. In oestrogen-receptor positive, HER2-negative early
+      breast cancer the Ki-67 index contributes to whether adjuvant chemotherapy
+      is recommended, with a cutoff near 20%; a 2024 validation study concluded
+      that a 20% cutoff was the most appropriate and **also stated that "the
+      clinical validity of Ki-67 is questionable"**, and a 2025 review found that
+      despite its clinical importance **no consensus is reached on its validity
+      for chemotherapy decision**. **The claim is that knowing what the index
+      measures would either justify that use or replace it**, in a record whose
+      own toll field says that identifying who can safely skip chemotherapy is
+      where the real progress of the last twenty years has been. It is `alleged`
+      because the genomic assays have partly overtaken Ki-67 for this decision,
+      and if they displace it entirely the question becomes historical.
+  - unblocks: non-hodgkin-lymphoma
+    standing: alleged
+    why: >
+      Narrower and carried on less. Ki-67 is a routine input to risk
+      stratification in **mantle cell lymphoma** — a real-world cohort of 295
+      patients reports Ki-67 ≥ 30% in 53% alongside the MIPI score — which is one
+      subtype inside a record that holds many. **The claim is that the same
+      question applies**, and the honest weakness is that nobody has shown the
+      Ki-67 anomalies found in breast cancer transfer to a lymphoid malignancy,
+      where the proliferative fraction is genuinely high and the marker may be
+      doing exactly what it says.
+
+holes:
+  - >
+    **KI-67 APPEARS IN NO NORDSTERN RECORD, AND NEITHER DOES MITOTIC INDEX.**
+    The register has no field for *how fast is this tumour dividing* — the
+    quantity this obstacle and FND-O-0021 both turn on. That is probably a gap in
+    Nordstern rather than an accident: the schema rates what can be done about a
+    disease and has no vocabulary for the instruments used to decide it, beyond
+    three enum values on the `measurement` axis.
+  - >
+    **THE OBSTACLE'S REACH IS WIDER THAN ITS CLAIMS AND THE REGISTER CANNOT HOLD
+    THE DIFFERENCE.** Ki-67 now plays a central and decisional role in a new
+    IASLC grading classification for lung neuroendocrine tumours, and it grades
+    gastroenteropancreatic neuroendocrine neoplasms. **Nordstern has no
+    neuroendocrine tumour record**, and `lung-cancer`'s only neuroendocrine
+    content is small-cell. So the two claims below are the ones with somewhere to
+    point, not the ones where the marker matters most.
+  - >
+    **ONE PAPER CARRIES THE CENTRAL CLAIM.** The decoupling of Ki-67 from
+    proliferation rests on a single 2026 in vivo CRISPR screen in mouse breast
+    cancer models. If it does not replicate, this obstacle reduces to a
+    reproducibility complaint about a stain — real, and much smaller, and
+    probably not worth a record.
+  - >
+    **`resolution: open` may be wrong in the generous direction.** The
+    chromosome-periphery function is not a mystery any more; what is open is
+    whether it has anything to do with why the index predicts outcomes. That is a
+    different question from the one the record's name asks, and a sharper record
+    might split them — the same complaint `rna-folding` makes about its own three
+    gaps and `antimitotic-mechanism` about its two.
+  - >
+    **The payoff is correct sorting, and the register has no unit for it.**
+    `rna-folding`'s payoff is productivity across a modality;
+    `antimitotic-mechanism`'s is toll reduction; this one's is allocation. **That
+    is now three top-down records in a row whose value the derivation cannot
+    express**, which is enough instances to stop calling it a property of the
+    individual questions.
+
+asserted:
+  date: 2026-11-18
+  by: [claude, jeremy]

@@ -4,9 +4,9 @@
 identifier once; this checks that it is still true and reports what Mondo
 knows that the register does not. Re-run after a Mondo release.
 
-- Mondo release: **2026-11-03** · checked 2026-11-11
-- 136 identifiers checked
-- 0 dead · 2 scope warnings · 106 import proposals
+- Mondo release: **2026-11-03** · checked 2026-11-13
+- 137 identifiers checked
+- 0 dead · 2 scope warnings · 107 import proposals
 
 ## Dead join keys
 
@@ -101,6 +101,7 @@ reproducible in the first place.
 - **mycoplasma-genitalium** — Mondo exact synonyms not in `also`: `mycoplasmosis`
 - **narcolepsy-type-1** — Mondo exact synonyms not in `also`: `Gelineau syndrome`, `Gelineau's syndrome`, `Gélineau disease`
 - **nasopharyngeal-carcinoma** — Mondo exact synonyms not in `also`: `carcinoma of nasopharynx`, `carcinoma of the nasopharynx`, `nasopharynx carcinoma`, `squamous cell carcinoma of the nasopharynx`
+- **neonatal-diabetes** — Mondo exact synonyms not in `also`: `congenital diabetes mellitus`, `diabetes mellitus syndrome in newborn infant`
 - **non-hodgkin-lymphoma** — Mondo exact synonyms not in `also`: `non-Hodgkin's lymphoma (NHL)`, `non-Hodgkins lymphoma`
 - **onchocerciasis** — Mondo exact synonyms not in `also`: `infection by Onchocerca volvulus`
 - **osteoporosis** — Mondo exact synonyms not in `also`: `bone mineral density quantitative trait locus`, `osteoporosis, involutional`, `osteoporosis, postmenopausal`
@@ -172,30 +173,30 @@ is a join key into a dataset the register cannot currently reach.
 
 | source | records | what it unlocks |
 |---|---|---|
-| `MEDGEN` | 129/136 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
-| `UMLS` | 129/136 | concept mapping across vocabularies |
-| `DOID` | 116/136 | disease ontology |
-| `SCTID` | 115/136 | clinical coding (SNOMED CT) |
-| `NCIT` | 115/136 | cancer and biomedical terminology |
-| `MESH` | 109/136 | literature search |
-| `ICD9` | 99/136 | burden — historical coding, still the key for older series |
-| `icd11.foundation` | 83/136 | burden — current WHO classification |
-| `EFO` | 73/136 | experimental factor ontology — the key into GWAS and biobank data |
-| `ICD10CM` | 72/136 | burden — the route into GBD cause mappings |
-| `GARD` | 61/136 | rare disease information |
-| `Orphanet` | 61/136 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
-| `MedDRA` | 40/136 | adverse event and regulatory coding |
-| `ICD10WHO` | 32/136 | burden — the route into GBD cause mappings |
-| `NANDO` | 28/136 | Japanese intractable disease designations |
-| `OMIM` | 27/136 | genetic — gene and variant level |
-| `NORD` | 21/136 | rare disease information |
-| `HP` | 18/136 | — |
-| `ONCOTREE` | 10/136 | — |
-| `ICDO` | 7/136 | oncology morphology coding |
-| `birnlex` | 7/136 | neuroscience terminology |
-| `OMIMPS` | 5/136 | OMIM phenotypic series |
-| `CSP` | 3/136 | — |
-| `MFOMD` | 1/136 | mental functioning ontology |
+| `MEDGEN` | 130/137 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
+| `UMLS` | 130/137 | concept mapping across vocabularies |
+| `DOID` | 117/137 | disease ontology |
+| `SCTID` | 116/137 | clinical coding (SNOMED CT) |
+| `NCIT` | 116/137 | cancer and biomedical terminology |
+| `MESH` | 109/137 | literature search |
+| `ICD9` | 100/137 | burden — historical coding, still the key for older series |
+| `icd11.foundation` | 84/137 | burden — current WHO classification |
+| `EFO` | 73/137 | experimental factor ontology — the key into GWAS and biobank data |
+| `ICD10CM` | 73/137 | burden — the route into GBD cause mappings |
+| `GARD` | 62/137 | rare disease information |
+| `Orphanet` | 62/137 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
+| `MedDRA` | 41/137 | adverse event and regulatory coding |
+| `ICD10WHO` | 32/137 | burden — the route into GBD cause mappings |
+| `NANDO` | 29/137 | Japanese intractable disease designations |
+| `OMIM` | 27/137 | genetic — gene and variant level |
+| `NORD` | 21/137 | rare disease information |
+| `HP` | 18/137 | — |
+| `ONCOTREE` | 10/137 | — |
+| `ICDO` | 7/137 | oncology morphology coding |
+| `birnlex` | 7/137 | neuroscience terminology |
+| `OMIMPS` | 5/137 | OMIM phenotypic series |
+| `CSP` | 3/137 | — |
+| `MFOMD` | 1/137 | mental functioning ontology |
 
 Per record:
 
@@ -291,6 +292,7 @@ Per record:
 - **narcolepsy-type-1** — `GARD:0007162` · `ICD10CM:G47.4,G47.411` · `ICD9:347.0` · `MEDGEN:199638` · `MedDRA:10028713` · `Orphanet:2073` · `UMLS:C0751362` · `icd11.foundation:1851015159`
 - **nasopharyngeal-carcinoma** — `DOID:9261` · `GARD:0007163` · `ICD9:147,147.0,147.1,147.2,147.3` · `MEDGEN:419909` · `MESH:C538339,D00007727,D000077274` · `MedDRA:10028793` · `NCIT:C3871` · `ONCOTREE:NPC` · `Orphanet:150` · `SCTID:363398003` · `UMLS:C2931822` · `icd11.foundation:1883313543`
 - **neonatal-conditions** — `EFO:0010238` · `ICD10CM:P00-P96` · `MEDGEN:75717` · `UMLS:C0270075`
+- **neonatal-diabetes** — `DOID:11717` · `GARD:0018682` · `ICD10CM:P70.2` · `ICD9:775.1` · `MEDGEN:57645` · `MedDRA:10028933` · `NANDO:2200463` · `NCIT:C99248` · `Orphanet:224` · `SCTID:49817004` · `UMLS:C0158981` · `icd11.foundation:1217915084`
 - **noma** — `DOID:9672` · `EFO:1001063` · `GARD:0004001` · `ICD10CM:A69.0` · `ICD9:528.1` · `MEDGEN:10366` · `MESH:D009625` · `MedDRA:10029502` · `NCIT:C34852` · `Orphanet:2700` · `SCTID:18116006` · `UMLS:C0028271` · `icd11.foundation:340823130`
 - **non-hodgkin-lymphoma** — `DOID:0060060` · `EFO:0005952` · `ICDO:9591/3` · `MEDGEN:6160` · `MESH:D008228` · `MedDRA:10029547` · `NCIT:C3211` · `ONCOTREE:NHL` · `Orphanet:547` · `UMLS:C0024305`
 - **obesity** — `DOID:9970` · `EFO:0001073` · `HP:0001513` · `ICD9:278.0,278.00` · `MEDGEN:18127` · `NCIT:C3283` · `Orphanet:521399` · `SCTID:414916001` · `UMLS:C0028754`
@@ -504,6 +506,4 @@ which are one word and genuine — so it is left visible and named here.
 
 ## Changes since the last snapshot
 
-- `MONDO:0010200` **new** — first time this identifier has been snapshotted
-- `MONDO:0016158` **new** — first time this identifier has been snapshotted
-- `MONDO:0021081` **new** — first time this identifier has been snapshotted
+- `MONDO:0016391` **new** — first time this identifier has been snapshotted

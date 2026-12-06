@@ -206,6 +206,30 @@ ACTORS = {
 }
 STANDINGS = {"documented", "alleged", "disputed", "refuted"}
 
+# CLOSED — how wide a dead avenue's death is. The only field in the `closed`
+# block that is not prose, and the one the block exists for.
+#
+# A blocker says *this is in the way*. A `closed` entry says *this was tried and
+# it is over*, which is the opposite kind of fact and had no home until now: the
+# register could record that an obstacle's stated reason was `refuted` and had no
+# way at all to say **an avenue to the cure is dead, stop walking down it.**
+#
+# `scope` is the field that makes it useful rather than discouraging, because
+# the three widths license completely different conclusions:
+#
+#   candidate  this agent, at this dose, in this population. Says NOTHING about
+#              its relatives — and the first entry written proves why the field
+#              is needed, since exenatide's phase 3 was negative while
+#              lixisenatide's phase 2 was positive in the same disease.
+#   class      the mechanistic class is closed for this indication.
+#   approach   the strategy is closed whatever the molecule — the expensive kind
+#              of finding, and the one that actually clears a branch.
+#
+# A `candidate` closure read as a `class` closure is how a field talks itself out
+# of a live avenue; a `class` closure read as a `candidate` closure is how it
+# wastes a decade. The register's job is to say which one it has.
+CLOSED_SCOPES = ("candidate", "class", "approach")
+
 # --------------------------------------------------------------------------
 # PROVENANCE. `src` is either one of three words meaning "not a citation", or a
 # mapping that IS one.
@@ -1511,6 +1535,45 @@ def check(rec, path) -> tuple[list[str], list[str]]:
             warnings.append(f"{tag} is ALLEGED — convert to documented or refuted")
     if not rec.get("blockers"):
         errors.append(f"{here}: no blockers — every unsolved gap has a reason")
+
+    # CLOSED — optional, and nothing is derived from it, deliberately. A
+    # graveyard that fed a score would immediately become a place to park things
+    # to make a number look better; this one is a record and only a record.
+    #
+    # `standing` is the blockers' own enum, reused rather than reinvented, and
+    # the reuse pays for itself twice. `disputed` is the honest entry when the
+    # evidence that killed the avenue is itself under question — which the very
+    # first entry needed, because the trial that closed exenatide now carries a
+    # Lancet Expression of Concern. And `refuted` on a closed entry means *this
+    # was thought dead and that was wrong*, which is the resurrection slot a
+    # graveyard needs and usually does not have.
+    for i, c in enumerate(rec.get("closed") or []):
+        tag = f"{here}: closed[{i}]"
+        for field in ("claim", "date", "ended_by", "scope", "standing", "left"):
+            if c.get(field) in (None, ""):
+                errors.append(f"{tag} is missing {field}")
+        if c.get("scope") is not None and c["scope"] not in CLOSED_SCOPES:
+            errors.append(f"{tag} scope={c['scope']!r} not in "
+                          f"{list(CLOSED_SCOPES)}")
+        if c.get("standing") is not None and c["standing"] not in STANDINGS:
+            errors.append(f"{tag} standing={c['standing']!r} not in "
+                          f"{sorted(STANDINGS)}")
+        # `left:` IS REQUIRED AND MAY SAY `nothing`. The word is the point: an
+        # avenue that left a method or a cohort behind is not the same loss as
+        # one that left nothing, and a reader deciding where to spend needs the
+        # difference. An empty field would let the distinction go unrecorded.
+        #
+        # A WIDE CLOSURE ON NO CITATION IS THE DANGEROUS ENTRY. Telling a field
+        # to stop work on `reasoning` is the one thing this block could do real
+        # harm with, so it is warned every run.
+        if c.get("scope") in ("class", "approach") and \
+                src_kind(c.get("src")) in UNSOURCED:
+            warnings.append(f"{tag} closes a whole {c['scope']} on "
+                            f"src={c.get('src')!r} — a closure that wide needs "
+                            f"a citation, or it is just discouragement")
+        if c.get("standing") == "alleged":
+            warnings.append(f"{tag} is ALLEGED dead — nobody has checked; "
+                            f"that is a rumour of a death, not a death")
 
     if not (rec.get("assertion") or {}).get("id"):
         errors.append(f"{here}: no assertion id")

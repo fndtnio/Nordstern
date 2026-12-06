@@ -1,0 +1,224 @@
+slug: scar-reversal
+id: FND-O-0027
+name: Why does a scar regress in a liver and not in a lung?
+kind: capability
+resolution: partly-answered
+
+question: >
+  **THIS REGISTER ASSERTS BOTH ANSWERS, AS FACT, IN TWO FILES THAT DO NOT CITE
+  EACH OTHER.**
+  `cirrhosis`: *"The textbook position for a century was that cirrhosis is
+  irreversible. **It is not.** Cure hepatitis C and fibrosis regresses over
+  years"* — and that record rates `intervention: curative` **because** *"fibrosis
+  regresses when the insult stops."*
+  `idiopathic-pulmonary-fibrosis`: *"**fibrosis does not reverse**"*, and
+  therefore *"only continuous irreversible subtraction"*, with the survivors
+  being the people whose disease happens to move slowly.
+  **Same cell, same programme, same product, opposite outcomes.** A fibroblast is
+  activated, deposits collagen, and in one organ the tissue takes it back and in
+  another it does not. **Nobody can say why, and nobody can make a lung behave
+  like a liver.**
+  **THE QUESTION STATED AS A CAPABILITY: CAN A REPAIR PROGRAMME THAT WILL NOT
+  STOP BE SWITCHED OFF?** Wound healing has a termination step and the
+  termination is the fibroblasts dying — inflammation, proliferation, then
+  remodelling and resolution with apoptosis and the scar flattening. Where that
+  step runs, the scar matures. Where it does not, the tissue keeps building.
+  **`programme-restart` (FND-O-0019) IS THE MIRROR OF THIS RECORD AND THE
+  STRUCTURE IS IDENTICAL.** That obstacle asks whether a programme switched off
+  on schedule can be restarted, and is `partly-answered` because it has exactly
+  one proven instance — BCL11A disruption re-inducing fetal haemoglobin — and no
+  general method. **This asks whether a programme switched on can be made to
+  finish, and it is `partly-answered` for exactly the same reason: one organ
+  does it, and nothing transfers.** That record draws its own boundary against
+  `tissue-repair` as *"the distinction between a thing that broke and a thing
+  that was switched off."* This is the third member: **a thing that was switched
+  on and did not switch off.**
+  **NOT `accessory-cell-sign` (FND-O-0026), THOUGH THEY MEET IN A TUMOUR.** That
+  obstacle asks whether a recruited population helps or hinders — a question
+  about **sign**. This asks whether its activated state is **reversible** — a
+  question about direction of travel. They are independent: a population could be
+  unambiguously harmful and irreversible, or helpful and reversible, and the
+  stromal-depletion failures turn on the first while a normalisation strategy
+  turns on the second.
+  **AND NOT `tissue-repair` (FND-O-0002), WHICH IS ITS OPPOSITE.** That record
+  asks whether destroyed tissue can be rebuilt — repair that does not happen.
+  Here the repair happened, overshot, and will not clear. **One obstacle is about
+  too little and this one is about too much that will not leave.**
+
+what_it_unblocks: >
+  **FIBROSIS IS MENTIONED IN 43 OF THIS REGISTER'S 175 RECORDS AND IS THE FINAL
+  COMMON PATH OF MOST CHRONIC ORGAN FAILURE.** Lung, liver, kidney, heart, skin,
+  gut, bone marrow. This is not a question about one disease; it is a question
+  about the way organs end.
+  **AND THE PAYOFF IS ASYMMETRIC IN A WAY THAT MAKES IT UNUSUALLY WORTH
+  ANSWERING.** The liver has already shown that regression is possible, which
+  removes the hardest objection — that collagen once laid down is simply
+  permanent. **The question is therefore not whether scar can be reversed but
+  what the liver has that the lung does not**, and that is a comparison rather
+  than a discovery. Candidate answers exist: stellate-cell deactivation versus
+  apoptosis, matrix composition and crosslinking, the regenerative capacity of
+  the parenchyma around the scar, and whether the inciting insult can actually be
+  removed. **None has been decided, and the experiment is a comparison between
+  two organs rather than a screen.**
+  **IT ALSO UNBLOCKS A MODEL THIS FAMILY WANTS AND CANNOT HONESTLY WRITE.** A
+  Strombild file with a quiescent fibroblast stock, an activated one, a flow
+  between them and an apoptosis outflow would hold normal healing, `keloid` and
+  a desmoplastic tumour stroma as three settings of one graph, with the
+  termination step as an edge that can be deleted — the move
+  `metastatic-cascade` made with `pathway dormancy_held`. **It cannot be written
+  yet, because drawing the flow from activated back to quiescent asserts the
+  answer to this question.** The `fibroblast` and `cancer-associated fibroblast`
+  cards both say so, and the model is deliberately deferred.
+
+why_hard: >
+  **BECAUSE IT IS NOT CLEAR THAT "DEACTIVATION" AND "APOPTOSIS" ARE BEING TOLD
+  APART, AND THEY HAVE DIFFERENT CONSEQUENCES.** A scar can clear because the
+  activated cells died, or because they returned to quiescence and stopped
+  secreting. Those look similar in tissue and are completely different as drug
+  targets: one wants a death signal, the other wants an off switch, and a drug
+  for one does nothing for the other. **Lineage tracing distinguishes them and is
+  underused**, which is the same complaint `accessory-cell-sign` records about
+  recruitment versus reprogramming.
+  **BECAUSE THE CELL HAS NO DEFINITION TO TRACE.** There is no fibroblast marker
+  — vimentin, FSP1, PDGFRα, PDGFRβ, FAP and α-smooth-muscle actin are each
+  shared with other cells or absent from subsets — so "the activated fibroblasts
+  went away" is a statement about whichever marker was used. The `pericyte` card
+  records the published case where two laboratories reached opposite conclusions
+  about the same capillary bed because they defined the cell differently.
+  **That failure mode is available here and the stakes are larger.**
+  **BECAUSE THE LIVER'S SUCCESS MAY NOT BE ABOUT FIBROBLASTS AT ALL.** Curing
+  hepatitis C removes the insult. The liver then regenerates, and a regenerating
+  parenchyma may simply remodel the scar as a by-product of rebuilding itself.
+  **If that is the mechanism, the liver is not evidence that scar can be
+  reversed — it is evidence that scar is cleared by regeneration**, which a lung
+  cannot do, and this obstacle collapses into `tissue-repair`. Nothing available
+  distinguishes those readings, and it is the single most important thing to
+  establish against this record.
+  **BECAUSE THE INSULT USUALLY CANNOT BE REMOVED.** The liver case required a
+  curative antiviral. IPF has no identified insult to withdraw, keloid's insult
+  was a wound that already healed, and a tumour's stroma is driven by a tumour
+  that is still there. **Even a perfect deactivating drug has to work against a
+  stimulus that is still being applied**, and the liver experiment never tested
+  that.
+  **AND BECAUSE THE SCAR MAY BE LOAD-BEARING.** `pancreatic-cancer` records
+  attempts to strip the stroma that *"made outcomes worse"*, and `keloid` is
+  mechanically abnormal rather than merely excessive. A programme that stops too
+  early leaves a wound that fails, which is the other direction of the same
+  error. **The termination step exists because it is supposed to, and switching
+  it on at the wrong moment is a dehiscence.**
+
+claims:
+  - unblocks: idiopathic-pulmonary-fibrosis
+    standing: alleged
+    why: >
+      **THE RECORD IS THIS OBSTACLE WRITTEN AS A DISEASE.** Its own witness says
+      *"fibrosis does not reverse"* and therefore *"only continuous irreversible
+      subtraction"* — the two licensed drugs slow the rate of loss and nothing
+      recovers what is gone. **The amount of lung a patient has is the amount
+      they will ever have.**
+      So the payoff here is not incremental: an answer that transferred from the
+      liver would change this record's `intervention` rung rather than its
+      efficacy figure, which almost nothing in this register can claim.
+      `alleged`: the record does not cite this obstacle.
+  - unblocks: cirrhosis
+    standing: alleged
+    why: >
+      **THE POSITIVE CASE, AND IT IS WHY THE OBSTACLE IS `partly-answered`
+      RATHER THAN `open`.** That record overturns a century of teaching —
+      *"The textbook position for a century was that cirrhosis is irreversible.
+      It is not."* — and rates `intervention: curative` on the strength of
+      regression when the insult stops.
+      **The claim on this record is unusual: answering the obstacle would not
+      help these patients much.** It would explain why they were helped. What it
+      would buy is the transfer, and that is a claim about every other fibrotic
+      record rather than this one. **A claim whose payoff is epistemic rather
+      than clinical**, kept because the register has no other way to say that a
+      record is a worked example.
+  - unblocks: keloid
+    standing: alleged
+    why: >
+      The purest statement of the question in the corpus, in that record's own
+      words: *"this is repair, and it will not stop."* Wound healing with a
+      termination step that does not fire, *"a fibroblast population that behaves
+      abnormally in culture, resisting apoptosis"*, and growth past the margin of
+      the original wound into skin that was never injured.
+      **And it is this obstacle's control in the other direction** — benign,
+      non-metastatic, no driver mutations, which gaps.md #258 and
+      `accessory-cell-sign` both now lean on. **A disease that is nothing but the
+      missing stop signal.** `alleged`; the record cites `growth-control`.
+  - unblocks: pancreatic-cancer
+    standing: alleged
+    why: >
+      The desmoplastic stroma is *"most of its mass"* and is fibroblast product,
+      and the end-point of the chain Dvorak proposed for how a tumour builds it.
+      **The claim here is narrower than `accessory-cell-sign`'s and should not be
+      confused with it:** that obstacle asks whether the stroma helps or hinders;
+      this asks whether it could be made to resolve rather than removed.
+      **If deactivation were possible, the stromal question stops being a
+      depletion decision**, which is the whole lesson of the trial that was
+      halted for worse survival. `alleged`.
+  - unblocks: chronic-kidney-disease
+    standing: alleged
+    why: >
+      That record names *"glomerulosclerosis and tubulointerstitial fibrosis"* as
+      the downstream common path, which is what makes CKD progressive regardless
+      of the initiating cause — diabetes, hypertension, glomerulonephritis all
+      converge on it.
+      **The weakest claim of the five and kept for its scale.** The record says
+      almost nothing about fibroblasts and the fibrosis is one clause in a chain,
+      so this asserts that a final common path is worth attacking without
+      offering evidence that attacking it would work. **If the obstacle is ever
+      resolved negatively this is the claim to mark `refuted` first**, on the
+      same reasoning the `pancreatic-cancer` claim carries in FND-O-0026.
+
+holes:
+  - >
+    **THIS IS THE FIFTH OBSTACLE WRITTEN IN FOUR DAYS AND THE RATE SHOULD BE
+    SUSPECT.** `regeneration-rate`, `subclinical-reservoir`,
+    `nerve-tumour-crosstalk`, `accessory-cell-sign` and this. Four of the five
+    came from reading one review. **A register that acquires obstacles at the
+    speed its author reads is measuring the reading**, and the honest check is
+    whether any of them is cited by a disease record in six months.
+    This one has the best claim to independence: it is not a cancer question, its
+    footprint is 43 records, and **both of its key facts were already written in
+    the register by somebody who was not thinking about this obstacle.**
+  - >
+    **THE LIVER MAY BE EVIDENCE FOR A DIFFERENT OBSTACLE.** If cirrhosis
+    regresses because a regenerating parenchyma remodels the scar, rather than
+    because fibroblasts deactivate, then this record is `tissue-repair`
+    (FND-O-0002) wearing a new name and the lung's failure is a regeneration
+    failure. **That would not make the question less important and it would make
+    this file wrong**, and nothing available decides it. Stated in `why_hard`
+    and repeated here because it is the one objection that destroys the record
+    rather than weakening it.
+  - >
+    **`capability` MAY BE THE WRONG KIND.** Filed `capability` to mirror
+    `programme-restart`, whose structure it shares exactly — one proven instance,
+    no general method. But the question as named is *why* the two organs differ,
+    which is `mechanism`. **The two readings point at different work**: a
+    capability question wants a drug screen, a mechanism question wants a
+    comparison between two tissues. The second is cheaper and is what
+    `what_it_unblocks` actually argues for, which is mild evidence the kind is
+    wrong.
+  - >
+    **NO SOURCED EVIDENCE WAS ADDED BEYOND THE REGISTER'S OWN RECORDS.** Every
+    quotation here is from `cirrhosis`, `idiopathic-pulmonary-fibrosis`, `keloid`,
+    `pancreatic-cancer` or `chronic-kidney-disease`. The primary literature on
+    stellate-cell deactivation, on matrix crosslinking, and on whether lung
+    fibroblasts can be returned to quiescence **was not read**, and the candidate
+    mechanisms in `what_it_unblocks` are named from recall. **This record is a
+    marker for research that has not been done yet rather than a summary of
+    research that has** — which is what it was asked to be, and should not be
+    read as more.
+  - >
+    **AND THE MODEL IT BLOCKS IS DEFERRED BY DECISION, NOT BY DIFFICULTY.** The
+    two-state fibroblast file would take an afternoon. It is not written because
+    the flow from activated back to quiescent would assert this obstacle's answer,
+    and a model that hides an open question inside an arrow is the failure the
+    `pericyte` card refuses on the same grounds. **If this obstacle resolves, the
+    model is the first thing to build; if it resolves negatively, the model should
+    have the edge and a comment saying why it points one way.**
+
+asserted:
+  date: 2026-11-24
+  by: [claude, jeremy]

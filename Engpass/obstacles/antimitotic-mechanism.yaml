@@ -1,0 +1,213 @@
+slug: antimitotic-mechanism
+id: FND-O-0021
+name: What does an antimitotic drug actually do in a tumour?
+kind: mechanism
+resolution: partly-answered
+
+# THE SECOND TOP-DOWN RECORD, AND IT IS A DIFFERENT SHAPE FROM `rna-folding`.
+#
+# That one asks about a capability nobody has. This one asks about a drug that
+# has been given to tens of millions of people since 1992, works, and whose
+# textbook mechanism was measured in patients in 2014 and found to be absent.
+#
+# **THE QUESTION IS NOT WHETHER THE DRUG WORKS. IT IS WHAT IT IS DOING**, and
+# the distinction matters because the field spent two decades designing cleaner
+# drugs against the mechanism it believed in, and every one of those failed
+# while the dirty one kept working.
+#
+# No Nordstern record cites this, so every consequence below is a `claim` with a
+# standing, and every standing is `alleged`. Marburg's warning applies here as
+# everywhere: the reservoir was found and what followed was advice to miners.
+
+question: >
+  Paclitaxel and its relatives are a cornerstone of treatment for breast,
+  ovarian, lung, prostate, pancreatic and head and neck cancer. The mechanism in
+  every textbook is **mitotic arrest**: the drug stabilises microtubules, the
+  spindle assembly checkpoint cannot be satisfied, the cell is held in mitosis
+  and dies there. It is a clean story, it is what happens in cell culture, and
+  it is the reason the drug is called an antimitotic.
+  **IT IS NOT WHAT HAPPENS IN A PATIENT.** Paclitaxel concentrations measured in
+  primary human breast tumours are well below those needed to sustain mitotic
+  arrest. At the concentrations that are actually achieved, cells go through
+  mitosis more or less on time and divide their chromosomes **on multipolar
+  spindles**, missegregating badly enough to die. The 2014 paper that measured
+  this states the consequence flatly: mitotic arrest is dispensable for tumour
+  regression in patients.
+  So the drug works by a mechanism other than the one it is named for, and the
+  replacement mechanism is **supported but not settled**. A 2021 follow-up found
+  that early multipolarity does not predict patient response — what matters is
+  whether multipolarity is *maintained through* mitosis rather than refocused
+  into a bipolar spindle before division — and that pre-existing chromosomal
+  instability sensitises tumours to the drug and correlates with taxane response
+  in metastatic breast cancer.
+  **Three things are therefore open, in ascending order of difficulty.**
+  **One: is the multipolar-missegregation account right, and right outside
+  breast cancer?** It rests largely on one line of work in one disease, and the
+  drug is given in six.
+  **Two: why did every rationally designed antimitotic fail?** Aurora kinase,
+  PLK1 and Eg5/KSP inhibitors were built to do what taxanes were believed to do,
+  more selectively. No Eg5 inhibitor has reached approval. PLK1 inhibitors
+  reached only limited success in trials despite good pharmacokinetics, and the
+  usual explanation offered is on-target toxicity in normal proliferating
+  tissue. **A simpler explanation is available and is rarely stated: they
+  succeeded at doing the thing that was never the mechanism.**
+  **Three: what is the proliferation rate of a human tumour, and does it support
+  any antimitotic hypothesis at all?** Solid tumours have low mitotic indices.
+  Mouse xenografts do not. The gate every one of these drugs passed through was
+  a model dividing far faster than the disease.
+
+what_it_unblocks: >
+  **A PREDICTIVE BIOMARKER FOR THE MOST WIDELY GIVEN CYTOTOXIC DRUG CLASS IN
+  ONCOLOGY, WHICH IS TO SAY: PERMISSION FOR SOME PATIENTS NOT TO TAKE IT.**
+  This is a toll question before it is an efficacy question, and Nordstern says
+  so in its own words. `breast-cancer`'s toll field records **"peripheral
+  sensory nerves, through taxane neuropathy that frequently does not recover"**
+  in a list that also includes fertility and cardiac reserve, and then says the
+  thing that makes this obstacle worth writing:
+  *"much of modern breast cancer research is TOLL REDUCTION rather than
+  capability improvement — sentinel node biopsy instead of axillary clearance,
+  genomic assays to identify who can safely skip chemotherapy... That is real
+  progress and it does not move a single axis on this record."*
+  **A mechanism-based taxane biomarker is exactly that object.** The 2021 work
+  proposes one — baseline chromosomal instability — and it is not in clinical
+  use. If it held up prospectively, the people with low-CIN tumours who are
+  currently given a drug that will not work and will take their feet would be
+  identifiable before the first cycle.
+  **The register's `predictive` column is where this lands and that column is
+  nearly empty.** All four records that name a taxane rate `predictive: partial`
+  and all four carry a `major` or `catastrophic` toll. The derived
+  `futile treatment risk` flag — *"full toll, no benefit, discovered only in
+  retrospect"* — describes this situation precisely and does not fire on any of
+  them, because `partial` is enough to switch it off.
+  **And the second-order payoff is larger and less certain.** If the mechanism
+  is chromosome missegregation rather than mitotic arrest, then the target is
+  not mitosis at all — it is the tolerance of a tumour for aneuploidy, and the
+  rational next drug pushes missegregation past a threshold rather than stopping
+  division. That is a different research programme from the one that produced
+  three failed inhibitor classes.
+
+why_hard: >
+  **BECAUSE THE DECISIVE EXPERIMENT IS A MEASUREMENT INSIDE A HUMAN TUMOUR, AND
+  ALMOST NOTHING IN PRECLINICAL ONCOLOGY IS SET UP TO MAKE IT.**
+  The 2014 result required intratumoral drug concentrations from primary human
+  tumours and mitotic figures scored in treated patients' tissue. That is a
+  trial design, not an assay, and it needs patients willing to be biopsied
+  during treatment for no benefit to themselves.
+  **The cell-culture concentration is the whole problem and it is invisible.**
+  Every mechanistic study done at a concentration that arrests mitosis is
+  internally valid and about a drug exposure that does not occur. There is no
+  flag on a paper that says *this was done above the achievable dose*, and the
+  literature built on those concentrations is thirty years deep.
+  **The animal gate points the wrong way.** `animal-translation` (FND-O-0010)
+  holds the general complaint; the specific one here is that a xenograft
+  proliferates far faster than the human tumour it stands for, so any drug whose
+  effect scales with mitotic rate looks better in the model than in the disease
+  — which is the exact failure mode that would have let three inhibitor classes
+  through.
+  **The counter-arguments are real and are not dismissed.** Microtubules do many
+  things besides build spindles — intracellular transport, cell shape,
+  migration — so a microtubule drug has several candidate mechanisms and the
+  interphase ones are harder to rule out than mitosis was. Taxanes have
+  documented immunomodulatory and antiangiogenic effects at metronomic
+  schedules. And the neuropathy itself is almost certainly an interphase
+  axonal-transport effect in a non-dividing cell, which already proves the drug
+  acts outside mitosis somewhere.
+  **Finally, nobody is funded to find out.** Paclitaxel went off patent decades
+  ago. The question's answer would produce a test that reduces the use of a
+  generic, which is the shape of a question that has no commercial sponsor and
+  is too expensive for an investigator-initiated trial.
+
+claims:
+  - unblocks: breast-cancer
+    standing: alleged
+    why: >
+      The strongest claim, and the only one where the measurement has actually
+      been made. Both the 2014 refutation and the 2021 chromosomal-instability
+      biomarker are breast cancer work in breast cancer patients. **The claim is
+      that a validated baseline-CIN assay would let some women with early breast
+      cancer skip a taxane**, in a record whose own toll field says that
+      identifying who can safely skip chemotherapy is where the real progress of
+      the last twenty years has been. It is `alleged` because the correlation is
+      retrospective and in metastatic disease, and the population who would
+      benefit most is the early-stage one it was not measured in.
+  - unblocks: prostate-cancer
+    standing: alleged
+    why: >
+      Docetaxel and cabazitaxel are standard in metastatic disease, and this
+      record is the register's worked example of harm done to men who were never
+      going to die of the disease. **The claim is that the same biomarker
+      question applies here**, and the honest counterweight is that nobody has
+      measured intratumoral taxane concentration or mitotic index in prostate
+      tumours the way it was measured in breast. The mechanism is being carried
+      across on the assumption that a drug behaves the same way in a different
+      tissue, which is the assumption this whole obstacle exists to doubt.
+  - unblocks: pancreatic-cancer
+    standing: alleged
+    why: >
+      Gemcitabine with nab-paclitaxel is one of two first-line regimens, given
+      to patients the record describes as those "well enough to receive" it.
+      **The claim is sharper here and more likely to be wrong**: pancreatic
+      tumours are famously poorly perfused and densely stromal, so the
+      intratumoral-concentration argument that refuted mitotic arrest in breast
+      cancer should apply with more force — and nab-paclitaxel exists
+      specifically to change drug delivery into that stroma. Whether that raises
+      the achieved concentration into the arrest range is exactly the
+      measurement nobody has published.
+  - unblocks: head-neck-cancer
+    standing: alleged
+    why: >
+      Single-agent paclitaxel appears in this record as a later line, after
+      checkpoint inhibition, and the record carries a `catastrophic` toll — the
+      harshest in the four. **The claim is the weakest of the four and is listed
+      anyway**, because a drug given as a later line to a heavily pretreated
+      population is where a futility biomarker would spare the most and prove
+      the least: the counterfactual is not "no treatment", it is "a different
+      treatment that also does not work".
+
+holes:
+  - >
+    **NO NORDSTERN RECORD CITES THIS, AND THE REASON IS WORTH STATING.** It is
+    not that the register missed it. A blocker is written from the point of view
+    of *what is stopping this disease being treated*, and nothing is stopping
+    taxanes — they are cheap, generic, available and effective. **The obstacle is
+    invisible from inside every record it touches**, because the drug works. A
+    register organised around what fails will not find a question about why
+    something succeeds.
+  - >
+    **THE EVIDENCE BASE IS ONE LINE OF WORK IN ONE DISEASE.** The 2014 and 2021
+    papers come from the same group in the same tumour type. The refutation of
+    mitotic arrest is strong where it was measured and is being generalised here
+    to three other cancers on the strength of it being the same drug. If the
+    measurement were repeated in prostate or pancreatic tumours and arrest were
+    found, three of the four claims collapse.
+  - >
+    **`resolution: partly-answered` may be too generous, in the same way
+    `rna-folding`'s is.** What is answered is the negative: mitotic arrest is not
+    the mechanism in breast cancer at achievable doses. What is open is
+    everything positive. A single status for a settled refutation and an
+    unsettled replacement flattens them, which is the same complaint
+    `rna-folding` records about its own three gaps.
+  - >
+    **THE OBSTACLE MAY BE TWO OBSTACLES.** *What does the drug do* and *why did
+    every rationally designed antimitotic fail* are stated here as one question
+    because the second is the strongest evidence for the first. They have
+    different actors — the first needs a trial with biopsies, the second needs a
+    retrospective look at three inhibitor programmes — and if a second record is
+    ever warranted this is where it splits.
+  - >
+    **MITOTIC RATE IS ABSENT FROM NORDSTERN ENTIRELY.** Ki-67 — the most widely
+    used proliferation marker in cancer pathology, carrying prognostic and
+    predictive weight in breast carcinoma and neuroendocrine grading — appears in
+    no record. Neither does mitotic index. The register has no field for *how
+    fast is this tumour dividing*, which is the quantity on which every claim
+    here turns.
+  - >
+    **The register cannot weigh a toll reduction against a capability gain**, and
+    this obstacle's payoff is entirely the former. `rna-folding` recorded the
+    same problem for a productivity gain across a modality. That is now two
+    top-down records whose value the derivation cannot express, which is probably
+    a gap in Nordstern rather than a property of these questions.
+
+asserted:
+  date: 2026-11-18
+  by: [claude, jeremy]

@@ -1,0 +1,341 @@
+slug: microbiome-control
+id: FND-O-0018
+name: Can a microbial community in a person be deliberately and durably changed?
+kind: capability
+resolution: partly-answered
+
+question: >
+  A human carries microbial communities on skin, in the gut, in the airway, in
+  the vagina, in the mouth. They are implicated in Nordstern records across
+  almost every body system, and the implication is nearly always the same shape:
+  **a community differs between people who get the disease and people who do
+  not, and nobody can do anything about it.**
+  **Can a named microbial community be moved to a named state, and held there?**
+  Stated that way deliberately, because three separate things get conflated.
+  *Can you remove an organism* — yes, sometimes. *Can you add one* — yes, and it
+  mostly does not stay. **Can you change a community's composition on purpose,
+  predictably, and have it persist** — that is the question, and the answer is
+  very nearly no.
+  **It is `partly-answered` rather than `open` because two exceptions are real
+  and both are instructive.** Recurrent *Clostridioides difficile* infection is
+  cured by faecal microbiota transplantation at rates no drug matches, and it is
+  the only indication where that is true after fifteen years of trying
+  everywhere else. And nasal decolonisation with mupirocin and chlorhexidine
+  before surgery works routinely, which `mrsa` rates `prophylaxis` on. **Both
+  succeed by removing one organism from a shallow niche, or by replacing a
+  community that has already been destroyed by antibiotics.** Neither is
+  composition control in an intact community, which is what every other record
+  needs.
+
+what_it_unblocks: >
+  **THE LARGEST CLASS OF UNACTIONABLE MECHANISM IN NORDSTERN.** Twelve records
+  name the microbiome and **not one of them can act on it**, which is why this
+  question exists rather than a Nordstern record.
+  Concretely, and in descending order of how well the link is established:
+  **`cre`** — nothing clears carbapenem-resistant *Klebsiella* from a colonised
+  gut, the gut is the reservoir for the patient's own later infection and for the
+  next patient, and that record's own blocker says *"the underlying ignorance is
+  about the ecology rather than the organism."* **`crohns`** — the microbiome is
+  altered, FMT has been trialled in inflammatory bowel disease and has not
+  resolved into practice, and the record's `mechanism` is `partial` for want of
+  an initiating event. **`malaria`** — skin bacterial composition determines how
+  attractive a person is to *Anopheles*, which is the one place in the register
+  where changing a community would be **prevention of a different disease
+  entirely.** Then the records where the microbiome sits on a list of candidate
+  causes that nothing has resolved: `colorectal-cancer`, `obesity`,
+  `type-1-diabetes`, `food-allergy`, `gastric-cancer`, `cervical-cancer`,
+  `gonorrhoea`, `candidaemia`, `h-pylori-infection`.
+  **And one thing it would unblock that is not a disease**: mass *H. pylori*
+  eradication, mass azithromycin for trachoma, and every antibiotic-based public
+  health programme are all deliberate community-scale interventions on human
+  flora whose ecological cost nobody can predict. **The capability is already
+  being exercised at population scale without anybody being able to say what it
+  does.**
+
+  > **AMENDED 2026-11-24, AND THE AMENDMENT IS A CHANGE OF STANCE RATHER THAN A
+  > NEW FACT.** Everything above answers *what named disease does this unblock*,
+  > because that is the only payoff the register has been willing to count. The
+  > `holes` below still carry the reason for that caution and it is a good
+  > reason. Jeremy's decision is that it is the wrong bar **for this record**,
+  > and the argument is recorded here rather than in a commit message because
+  > it changes what the register is willing to assert:
+  >
+  > *"There will be general research that needs to happen that we have no clue
+  > how it will be used. This is how innovation works — somebody figures
+  > something out and then somebody later is like, oh, that would work for my
+  > problem. Bacteria are a huge part of that. They make up a major part of
+  > humans. If they all went away, we would probably die off. So general
+  > research, like can we remove one type, is good research — as in, it is
+  > related to also CRUD for regular cells."*
+
+  **SO THE PAYOFF THIS RECORD CLAIMS IS NOW PARTLY A CAPABILITY AND NOT A
+  DISEASE LIST, AND `crud.md` IS WHY THAT IS NOT HAND-WAVING.** That document
+  asks whether medicine reduces to four operations on a cell and reports that
+  four Engpass obstacles mapped onto them without having been written for the
+  framing. **This obstacle is the one that names an operation nothing in the
+  table covers: selective DELETE inside a population that must survive the
+  deletion.**
+  `pathogen-persistence` is DELETE of something you want wholly gone, and an
+  antibiotic is the tool. **Here the community is the patient's and most of it
+  has to stay**, so the operation is *remove this one member and leave the
+  neighbours*, which no available tool performs. That is a different capability,
+  it is strictly harder, and it is the precondition for every causal claim about
+  a microbiome rather than a consequence of one.
+  **And it does not stay in the microbial half.** Selectively deleting senescent
+  cells, an autoreactive lymphocyte clone, or a clonal haematopoietic lineage
+  without destroying the tissue around it is the same operation asked of human
+  cells — which is `cell-targeting` (FND-O-0008) stated as a verb rather than as
+  an address. **An answer here would be a method before it was a treatment**, and
+  the register has no way to say that about any other entry.
+
+why_hard: >
+  Because a community is not a target, and every tool available is addressed to
+  an organism.
+  **Removal is easy and unselective.** An antibiotic takes out what it covers and
+  everything else it covers, and the community that regrows is not the one that
+  was there. That is the mechanism behind *C. difficile* in the first place, so
+  **the one proven success of this capability exists to repair damage the same
+  capability caused.**
+  **Addition does not stick.** Introduced organisms are mostly cleared within
+  days to weeks, because an intact community occupies its niches and the
+  introduced strain has nowhere to live. Probiotics are the fifteen-year
+  demonstration of this, and the evidence base is thin in a way that is not for
+  want of trials.
+  **Composition is an ecological equilibrium, not a state you set.** What
+  determines whether a strain establishes, persists or is displaced depends on the
+  resident community, the host, the diet and the history — and no model predicts
+  it. `cre` says this exactly: the ignorance is about the ecology rather than the
+  organism.
+  **And the measurement does not settle causation.** Sequencing a community is
+  cheap and tells you what is there. Whether a difference between two communities
+  causes a disease, follows from it, or follows from the thing that caused it is
+  the question in nearly every record above, and association studies on
+  compositional data have produced a large literature and few settled answers.
+  **The honest comparison is with `tissue-repair` (FND-O-0002)**: a great deal is
+  known about why it does not work, and what does not exist is a way to make it
+  happen in a person.
+
+holes:
+  - >
+    **THIS IS ARGUABLY FIVE QUESTIONS WEARING ONE NAME** — gut, skin, airway,
+    vaginal and oral communities differ in stability, accessibility and what a
+    successful intervention would even mean. The gut is deep and resilient; skin
+    is superficial and continuously reseeded from the environment, which makes
+    it both easier to change and harder to keep changed. Whether a general answer
+    exists is unknown and this record does not assume one.
+  - >
+    **IT IS THE ENTRY MOST EXPOSED TO NORDSTERN gaps.md #101.** The claim that
+    answering this would unblock a great deal rests mostly on records where the
+    microbiome appears on a list of candidate causes — and **an item on a list of
+    unexplained risk factors is not a demonstrated blocker.** If the associations
+    in `obesity`, `colorectal-cancer` and `type-1-diabetes` turn out to be
+    downstream of diet and antibiotic exposure, this question's payoff collapses
+    to `cre`, `crohns` and the *C. difficile* case it already has.
+    **THIS HOLE IS KEPT VERBATIM AND THE 2026-11-24 AMENDMENT WAS MADE AGAINST
+    IT, NOT AFTER ANSWERING IT.** The amendment's position is that a general
+    capability is worth asserting even when the applications cannot be named,
+    which is not a rebuttal of #101 — it is a decision to accept #101's risk on
+    this record. **Both should be read together**, and if the disease-specific
+    claims here are later refuted while the capability argument still stands,
+    that outcome is the test of which of the two was right.
+    **AND AMENDED AGAIN THE SAME DAY, BECAUSE ONE OF THE THREE NAMED
+    ASSOCIATIONS HAS SINCE BEEN DEMONSTRATED.** The sentence above lists
+    `obesity`, `colorectal-cancer` and `type-1-diabetes` as associations that
+    could turn out to be downstream of diet and antibiotic exposure. **For
+    `colorectal-cancer` that is now the wrong description.** Colibactin-producing
+    pks+ *E. coli* leave a mutational signature that was reproduced in organoids
+    against an isogenic control and then found in 5,876 human cancer genomes —
+    which is not an item on a list of risk factors but a named organism with a
+    readable mechanism. The claim above carries it.
+    **THE HOLE SHRINKS AND DOES NOT CLOSE, AND THE REASON IS PRECISE.** #101's
+    warning was that answering a question can change nothing. What colibactin
+    establishes is that **there is something in the colon worth removing**; it
+    says nothing about whether it can be removed, and it moves the useful moment
+    decades before the disease into a healthy population. **So the payoff became
+    real and the capability did not.** `obesity` and `type-1-diabetes` remain
+    exactly as this hole describes them.
+  - >
+    **THE TWO SUCCESSES MAY NOT GENERALISE AT ALL, AND BOTH ARE SPECIAL.** FMT
+    for *C. difficile* replaces a community that antibiotics already destroyed —
+    an empty niche, not a competitive one. Nasal decolonisation removes one
+    organism from a surface you can reach with a cream. **Neither demonstrates
+    composition control in an intact community**, and reading them as proof of
+    principle is the optimistic error this record should not make.
+  - >
+    **`claims` CANNOT EXPRESS THE PAYOFF THIS RECORD NOW ASSERTS, AND THE
+    AMENDMENT IS IN PROSE BECAUSE OF IT.** Every claim takes `unblocks: <disease
+    slug>`, and the five standings — `alleged`, `documented`, `disputed`,
+    `refuted`, `derived` — all measure how well **a specific asserted payoff**
+    has stood up. **None of them can hold "the payoff is a method and we cannot
+    name what it will be used for", which is precisely the thing being claimed.**
+    So the strongest argument in this file is unstructured text that no
+    derivation reads, no table counts, and `check.py` cannot validate. Engpass
+    needs either a sixth standing or a `capability:` block beside `claims`, and
+    this record is the one that exposed the gap — the same way it exposed
+    `dissolved`'s inadequacy in `subclinical-reservoir`.
+  - >
+    Skin-microbiome-mediated mosquito attractiveness is held here as a claim on
+    `malaria` and **is deliberately not a Nordstern record** — it is a mechanism
+    inside that disease, not an entity. Noted because it is the kind of finding
+    that gets queued as a record by mistake.
+
+claims:
+  - unblocks: cre
+    standing: derived
+    why: >
+      That record's `knowledge` blocker — *"any way to make a carrier stop being
+      a carrier"* — states this question in its own words: **"the underlying
+      ignorance is about the ecology rather than the organism."** Selective
+      digestive decontamination applies more antibiotic pressure to the flora that
+      produced the problem; FMT has decolonised in small uncontrolled series and
+      is not established. `derived`, because the record cites this obstacle.
+  - unblocks: malaria
+    standing: derived
+    why: >
+      Skin bacterial composition determines how attractive a person is to
+      *Anopheles* — higher abundance and lower diversity in the attractive, with
+      *Staphylococcus* and *Variovorax* enriched and *Pseudomonas* and
+      Actinobacteria depleted. **It is the register's only case where changing a
+      human microbial community would prevent a different disease**, and it is
+      also the clearest demonstration of why this question is `partly-answered`
+      rather than usable: nobody can durably change skin flora, so the field went
+      the other way and used the odours as bait. `derived`, because the record
+      cites this obstacle.
+  - unblocks: colorectal-cancer
+    standing: alleged
+    why: >
+      **THE STRONGEST NON-DERIVED CLAIM IN THIS FILE, AND THE ONLY ONE THAT RESTS
+      ON AN INTERVENTIONAL EXPERIMENT RATHER THAN A MECHANISM INFERENCE.** It is
+      also the one that obliges the second hole below to be amended, because that
+      hole names `colorectal-cancer` as an association that might evaporate.
+      **A BACTERIUM WRITES A READABLE FINGERPRINT INTO THE HUMAN GENOME.** The
+      2020 organoid study states the field's gap in its own first lines — *"it has
+      not been demonstrated that bacteria have a direct role in the occurrence of
+      oncogenic mutations"* — and then closes it. Human intestinal organoids were
+      given repeated luminal injections of colibactin-producing pks+ *E. coli*
+      over five months, and *"whole-genome sequencing of clonal organoids before
+      and after this exposure revealed a distinct mutational signature that was
+      absent from organoids injected with isogenic pks-mutant bacteria."* The
+      isogenic control is what makes it. **And the signature was then found in
+      human disease:** *"the same mutational signature was detected in a subset of
+      5,876 human cancer genomes from two independent cohorts, predominantly in
+      colorectal cancer."*
+      **A second organism, with a weaker but interventional result.**
+      *Fusobacterium nucleatum* is maintained in distal metastases, carries
+      through successive xenograft passages, and *"treatment of mice bearing a
+      colon cancer xenograft with the antibiotic metronidazole reduced
+      Fusobacterium load, cancer cell proliferation, and overall tumor growth."*
+      **SO THE PAYOFF IS NO LONGER HYPOTHETICAL AND THE CAPABILITY IS UNTOUCHED,
+      WHICH IS EXACTLY THIS OBSTACLE'S SHAPE.** Colibactin names a target; it does
+      not show that the target can be removed from a human colon, or that removing
+      it helps anybody. **The experiment that identified the cause used a
+      bacterium-free organoid as its control, which is the opposite of the problem
+      this record is about.**
+      **AND IT MOVES THE LEVER DECADES UPSTREAM, WHICH MAKES IT HARDER RATHER
+      THAN EASIER.** A mutational signature records *past* exposure. By the time
+      the cancer exists the mutations are already written, so there is nothing to
+      undo — the intervention has to happen in a healthy gut, years or decades
+      before any disease, at population scale. **That is this obstacle at its most
+      demanding: durable composition control in an intact community, in well
+      people, for prevention.** The *C. difficile* success offers nothing here,
+      because it works by refilling a niche that antibiotics had already emptied.
+      `alleged` because the record does not cite this obstacle — **and it is worth
+      saying that `colorectal-cancer` mentions neither colibactin nor
+      *Fusobacterium***, naming the microbiome only three times and every time as
+      an item in a list of unexplained risk factors. The evidence above is four
+      and six years old. **That is a gap in the disease record, not in the
+      science.**
+  - unblocks: crohns
+    standing: alleged
+    why: >
+      The microbiome is altered, bacterial sensing and handling of intracellular
+      bacteria are implicated by *NOD2* and *ATG16L1*, and the record's
+      `mechanism` is `partial` for want of an initiating event. FMT has been
+      trialled in inflammatory bowel disease and has not resolved into practice.
+      **Recorded as `alleged` and not `derived` because that record does not cite
+      this obstacle**, and because the altered community may be downstream of the
+      inflammation rather than upstream of it — which is the failure mode in
+      `holes` above, in the record where it matters most.
+  - unblocks: botulism
+    standing: alleged
+    why: >
+      **THE ONLY PLACE IN EITHER REGISTER WHERE AN INTACT MICROBIOME IS THE
+      DEFENCE RATHER THAN THE PROBLEM.** Infant botulism exists because
+      *C. botulinum* spores can germinate and colonise a gut whose flora has not
+      yet closed the niche, and it stops existing at around twelve months
+      because an established adult community excludes them. The age limit is the
+      evidence, and it is unusually clean: the exposure (soil and dust spores) is
+      lifelong, the susceptibility is not.
+      **It inverts what answering this obstacle would be for.** Everywhere else
+      the goal is to change a community; here it is to establish one faster, or
+      to know what in it is doing the excluding. Nobody can name the organisms
+      responsible or the mechanism — simple niche competition, bile acid
+      metabolism and pH have all been proposed in the analogous *C. difficile*
+      case, where FMT works and nobody can say which component works.
+      `alleged`: that record does not cite this obstacle, and the colonisation-
+      resistance story is inferred from the epidemiology rather than demonstrated.
+  - unblocks: non-typhoidal-salmonellosis
+    standing: alleged
+    why: >
+      *Salmonella* does not merely survive the inflamed gut, **it farms it**: the
+      host's inflammatory response generates tetrathionate, which *Salmonella*
+      can respire and the resident anaerobes cannot, so the defence hands the
+      pathogen a growth advantage over the community that was suppressing it.
+      That is the mechanism of colonisation resistance being broken, stated
+      forwards, and it is the best-characterised instance of it.
+      **Why it matters for this obstacle rather than for that record:** it says
+      the community is a therapeutic target with a named chemistry rather than a
+      correlate, which is the distinction `holes` above says is missing almost
+      everywhere else. `alleged` because that record does not cite this obstacle
+      and because nothing has been built on it.
+  - unblocks: periodontitis
+    standing: alleged
+    why: >
+      **THE REGISTER'S BEST-CHARACTERISED DYSBIOSIS, AND ITS CENTRAL CLAIM HAS
+      NEVER BEEN TESTED THE WAY A CAUSAL CLAIM SHOULD BE.** The record's
+      `mechanism` witness states the problem in its own words: the current
+      account is polymicrobial synergy and dysbiosis, in which a keystone
+      species reorganises the community toward a pathogenic state while
+      remaining a small fraction of it — *"a framework with good supporting data
+      [that] has never been tested the way a causal claim should be, because
+      nobody can remove one species from a living community and watch what
+      happens."*
+      **This is the clearest instance of the selective-DELETE capability above**,
+      and it is better than the gut cases for one reason: the community is
+      accessible. A subgingival biofilm can be reached with a probe, an
+      instrument or a light source, and the readout — attachment level, probing
+      depth, bone on a radiograph — is a physical measurement rather than a
+      sequencing composition. **If single-species removal can be demonstrated
+      anywhere in a human, it is here.**
+      `alleged`, and the record was written the same day as this claim with
+      `obstacles: []` on every blocker but one. **Its own holes record that this
+      obstacle was a genuine fit and was left untagged deliberately**, so the
+      claim is an assertion about payoff and the link remains Jeremy's to make.
+  - unblocks: rheumatoid-arthritis
+    standing: alleged
+    why: >
+      **A TWENTY-YEAR-OLD HYPOTHESIS THAT IS STUCK FOR EXACTLY THIS REASON.**
+      That record names it as *"specific and testable: Porphyromonas gingivalis
+      is the only bacterium known to express a peptidylarginine deiminase, and
+      periodontitis is associated with rheumatoid arthritis"*, immediately adds
+      *"None of it is established"*, and under `prevention` says *"the direction
+      of the periodontal relationship is not settled."*
+      **Antibiotics cannot settle it and that is the whole point.** They remove
+      the community, so a null result cannot distinguish *the organism is not
+      causal* from *too little was removed* or *something else was removed too*,
+      and a positive result cannot be attributed to the species. **The
+      experiment requires subtracting one organism and nothing else** — which is
+      this obstacle — and the readout already exists, because
+      anti-citrullinated protein antibodies precede clinical arthritis by years.
+      **It is the best available illustration of the amendment above**: nobody
+      proposed this capability in order to answer a question about joints, and
+      the question about joints cannot be answered without it. `alleged` because
+      that record does not cite this obstacle and because the association may be
+      confounded by smoking, which is the dominant risk factor for both
+      diseases.
+
+
+asserted:
+  date: 2026-11-07
+  by: [claude, jeremy]
+  amended: 2026-11-24

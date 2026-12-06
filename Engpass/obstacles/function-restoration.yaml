@@ -1,0 +1,201 @@
+slug: function-restoration
+id: FND-O-0020
+name: Can a function that is gone be put back?
+kind: capability
+resolution: open
+
+question: >
+  **MEDICINE'S CHEMISTRY IS SUBTRACTIVE, AND THAT IS NOT A STYLISTIC
+  OBSERVATION — IT IS WHAT THE DRUG CLASSES ARE CALLED.** ACE *inhibitor*. Beta
+  *blocker*. Proton pump *inhibitor*. Checkpoint *inhibitor*. Kinase *inhibitor*.
+  Receptor *antagonist*. Aromatase *inhibitor*. A small molecule works by
+  occupying a site and preventing something, and essentially the whole
+  pharmacopoeia is built on that one move.
+  So the two ways a gene can fail are not equally treatable, and the inequality
+  is enormous.
+  **A GAIN-OF-FUNCTION LESION LEAVES A PHYSICAL OBJECT ON THE BENCH.** A
+  hyperactive protein is present, in excess, with a pocket. It can be bound,
+  blocked, degraded. One altered copy is enough to cause the disease and one
+  molecule is enough to oppose it.
+  **A LOSS-OF-FUNCTION LESION LEAVES AN ABSENCE.** There is nothing to bind. No
+  amount of chemistry acts on a protein that is not there, and a compound that
+  makes a cell *do* something it has stopped doing is a fundamentally different
+  act from one that stops it doing something.
+  **Can a lost function be restored in a living cell?**
+  The sharpest instance is `TP53`, the most frequently mutated gene in human
+  cancer — roughly half of all tumours — and after four decades there is
+  essentially no drug. Not because it is obscure: because losing it leaves
+  nothing to aim at. The register holds `TP53` in seventeen records and not one
+  of them can act on it.
+  The routes that genuinely restore a function exist, and **not one of them is a
+  drug**: supply the protein (enzyme replacement), supply the gene (gene
+  therapy), correct the gene (base and prime editing), read through the stop
+  codon, skip the exon, or supply the product the missing enzyme would have made.
+  All are large molecules or nucleic acids, which is why this obstacle hands
+  straight to `cell-targeting` the moment it is answered.
+  **NOT THE SAME QUESTION AS `tissue-repair` (FND-O-0002), AND THE BOUNDARY IS
+  THE CELL.** That record asks whether destroyed tissue can be rebuilt — the
+  myocardium, the alveolar wall, the striatal neurons. **This one asks about a
+  cell that is alive and has lost a capability.** The patient's cells are all
+  present and one of the things they used to do is not happening.
+
+what_it_unblocks: >
+  **THE HALF OF CANCER GENETICS THAT NOBODY HAS A MOVE AGAINST**, and the corpus
+  states the asymmetry without having been asked to.
+  `pancreatic-cancer` is the cleanest demonstration in the register, because it
+  contains both arms of the question in one tumour and a date. Its mechanism
+  witness names four driver genes: *"**KRAS** mutation in roughly ninety percent,
+  initiating pancreatic intraepithelial neoplasia, followed by loss of
+  **CDKN2A**, **TP53** and **SMAD4** as lesions advance."* **One oncogene and
+  three tumour suppressors.** That record also carries the sentence *"KRAS was
+  undruggable for forty years"* in the past tense, dated 26 August 2026, because
+  the oncogene finally yielded. **The three suppressors did not, and nothing in
+  the field suggests they are about to.** Four genes, one order, seen in tissue —
+  and the only one that became a target is the one that gained a function.
+  `cystic-fibrosis` runs the experiment inside a single disease, with a control
+  arm. Modulators reached roughly nine patients in ten, and the record says
+  exactly why the tenth gets nothing: *"nonsense and severe splice mutations
+  produce no protein for a modulator to act on and respond to nothing."*
+  **A protein that is present and broken is druggable. A protein that is absent
+  is not. Same gene, same disease, same clinic, opposite answers.**
+  Beyond cancer this is most of recessive monogenic disease, which is most of the
+  monogenic disease there is. And it is the mechanism behind a pattern Nordstern
+  has recorded repeatedly without naming the cause — that the order of gene
+  discovery is close to inverse to therapeutic success (gaps.md #193, #198).
+  `cell-targeting` offered one explanation: the genes found first belong to the
+  tissues hardest to reach. **This is the second: the genes found first mostly
+  failed by loss, and loss is the side of the asymmetry with no chemistry on it.**
+  It also sits directly against `growth-control` (FND-O-0019). A tumour
+  suppressor *is* a brake, and a brake removed is the loss-of-function case by
+  definition — so any account of cancer that treats it as a control problem
+  rather than an accelerator problem lands most of the disease on the
+  undruggable side of this record.
+
+why_hard: >
+  **BECAUSE OCCUPYING A SITE AND CREATING AN ACTIVITY ARE NOT THE SAME KIND OF
+  PROBLEM.** Binding is a matter of shape and affinity, and a century of medicinal
+  chemistry is good at it. Causing a function to appear requires either the
+  machine itself or the instructions for building it, and neither is a small
+  molecule.
+  **DOMINANT-NEGATIVE MAKES ABSENCE WORSE THAN ABSENCE.** p53 works as a
+  tetramer, so a mutant subunit assembles with the wild-type ones and poisons the
+  complex — which is why `TP53`'s mutations are overwhelmingly missense at a
+  handful of hotspot codons rather than scattered truncations, a pattern that
+  looks like an oncogene's. Restoring one good copy may therefore not be enough:
+  the bad copy is actively interfering, and the restoration has to out-compete it.
+  **AND RESTORATION IS A DOSAGE PROBLEM, NOT A PRESENCE PROBLEM.** Most of these
+  proteins are regulated tightly for a reason — p53 is held near zero by MDM2,
+  which p53 itself transcribes, and a cell with p53 constitutively on does not
+  live. *"Put it back"* means put back the right amount, in the right cells, under
+  the right control, which is a far higher bar than making a molecule that binds.
+  **THE SCREENS ARE ASYMMETRIC TOO, AND THIS MAY BE PART OF THE CAUSE RATHER
+  THAN A CONSEQUENCE.** Assaying a signal going down is easy and assaying a
+  function appearing is hard, so the industrial machinery of drug discovery has
+  been pointed at inhibition for decades because that is what it could measure.
+  How much of the asymmetry is physics and how much is sixty years of
+  instrumentation is genuinely unclear — see `holes`.
+  **THE COUNTER-EVIDENCE MATTERS, AND IT IS THE INTERESTING PART, BECAUSE
+  EVERYTHING THAT WORKS WORKS BY REFUSING THE PROBLEM.** Three patterns, and
+  there is no fourth:
+  **1. The protein is there, just broken.** CFTR modulators correct folding and
+  gating in a protein that reached the membrane or nearly did. There is something
+  to bind, so ordinary chemistry applies. This is not an exception to the rule —
+  it is the rule stated from the other side.
+  **2. Remove what accumulates instead of restoring what is missing.** PKU is
+  managed by taking phenylalanine out of the diet and Wilson's by chelating
+  copper. **Both are loss-of-function diseases treated subtractively**, by
+  attacking the consequence rather than the cause, and both work. Where a lost
+  enzyme produces a toxic build-up, the subtractive toolkit still applies — and
+  where it produces a simple absence of a product, it does not.
+  **3. Supply the protein from outside.** Enzyme replacement works in Gaucher,
+  Fabry and Pompe. It is lifelong, expensive, immunogenic, and does not cross the
+  blood-brain barrier, which is why the neuronopathic forms of those same
+  diseases remain untreated. It is the literal answer to this question and its
+  limits are `cell-targeting`'s limits.
+
+claims:
+  - unblocks: pancreatic-cancer
+    standing: alleged
+    why: >
+      Three of its four driver lesions are tumour-suppressor losses — CDKN2A,
+      TP53, SMAD4 — and the fourth, KRAS, took forty years and finally yielded.
+      **A way to restore suppressor function would be acting on three quarters of
+      the genetic progression that record describes.**
+      `alleged`, and the caution is real: that record names two other things that
+      defeat treatment — the desmoplastic stroma that is most of the tumour mass,
+      and diagnosis arriving late — and restoring p53 in a cell a drug cannot
+      reach through the stroma buys nothing. This claim asserts the genetics, not
+      the whole clinical problem.
+  - unblocks: cystic-fibrosis
+    standing: alleged
+    why: >
+      The roughly ten percent with nonsense and severe splice mutations *"produce
+      no protein for a modulator to act on"* — the record's own words. For them
+      the obstacle is not reaching the airway and is not understanding the gene;
+      it is that there is nothing present to correct.
+      `alleged` rather than claimed as settled because the field's answer for
+      that group is mRNA or editing delivered to airway epithelium, which makes
+      `cell-targeting` the binding constraint and this record the one behind it.
+      **Which of the two is actually binding for that stratum is the thing this
+      claim does not know.**
+  - unblocks: acute-myeloid-leukaemia
+    standing: alleged
+    why: >
+      TP53-mutated AML sits in the adverse-risk group that the record says does
+      *"far worse"*, and it is among the least treatable states in haematology
+      despite a blood cancer's unusual accessibility — the cells can be reached,
+      sampled and counted, so this is a rare case where **`cell-targeting` is not
+      the excuse.** If restoration were possible anywhere it should be possible
+      here.
+      `alleged` because it has not been shown that restoring p53 in an
+      established TP53-mutant clone changes its behaviour, and the reactivator
+      compounds that tested something close to that proposition largely failed.
+
+holes:
+  - >
+    **THIS MAY BE `cell-targeting` IN DIFFERENT CLOTHES, AND THE RECORD SHOULD
+    SAY SO BEFORE SOMEBODY ELSE DOES.** Every route that restores a function is a
+    large molecule or a nucleic acid, so delivery is the next obstacle in every
+    case — and an obstacle whose answer is always *"and then you hit FND-O-0008"*
+    is arguably not a separate obstacle.
+    **The test that separates them is TP53, and it separates them cleanly.**
+    Grant a perfect address: a carrier that reaches any cell you name, with no
+    toxicity and no immunogenicity. `cystic-fibrosis` is then solved, because the
+    cargo exists and is known. `pancreatic-cancer`'s suppressor losses are not,
+    because **there is no cargo.** Nobody has a thing to deliver. That is what
+    makes this a second obstacle rather than a restatement of the first.
+  - >
+    **THE ASYMMETRY MAY BE ABOUT TO INVERT, AND IF IT DOES THIS RECORD IS
+    `dissolved` RATHER THAN ANSWERED.** Chemistry is subtractive; genome editing
+    is not. If editing becomes reliable and deliverable, **loss of function
+    becomes the EASY case** — you write the normal sequence back — while
+    dominant gain-of-function becomes the harder one, because you must correct or
+    remove a specific allele in enough cells without touching the other. The
+    whole premise of this record is a property of small-molecule pharmacology,
+    not a law of biology, and the modality that replaces small molecules may
+    reverse its sign.
+  - >
+    **IS IT PHYSICS OR IS IT SIXTY YEARS OF ASSAY DESIGN?** Inhibition is what
+    high-throughput screening can measure, so inhibition is what has been
+    screened for. A fair test of the claim would need a comparable industrial
+    effort pointed at restoration, and there has not been one.
+  - >
+    **THE NEWEST MODALITIES ARE ALSO SUBTRACTIVE, WHICH CUTS BOTH WAYS.** Targeted
+    protein degraders and PROTACs are celebrated as expanding the druggable
+    proteome, and what they expand is the ability to *remove* proteins — a better
+    subtraction, not an addition. The genuinely additive chemistry is the
+    molecular glue that induces an interaction which did not previously exist,
+    and whether that generalises into a method for restoring lost functions is
+    the single most informative thing to watch against this record.
+  - >
+    **NO DISEASE RECORD CITES THIS OBSTACLE AND NONE SHOULD BE EDITED TO.** This
+    is a top-down record, like `rna-folding`, and its three claims are all
+    `alleged`. The disease list is derived from Nordstern and Nordstern is truth
+    for the link — so if this obstacle is right, it becomes visible when somebody
+    rating one of those records decides the blocker says so, and not before.
+    Tagging records to furnish this file with evidence would be writing its own
+    citation.
+
+asserted:
+  date: 2026-11-17
+  by: [claude, jeremy]
