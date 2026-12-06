@@ -1,0 +1,291 @@
+slug: graves-disease
+id: FND-D-0193
+name: Graves' disease
+also: [Graves disease, toxic diffuse goitre, Basedow's disease, autoimmune hyperthyroidism]
+mondo: MONDO:0005364
+kind: disease
+residual: false
+contested: false
+
+# **THE REGISTER'S ONLY DISEASE WHOSE CURE IS ANOTHER DISEASE IN THIS REGISTER.**
+#
+# Radioiodine or thyroidectomy ends Graves' disease definitively, by destroying the
+# organ the antibody is acting on. What the patient has afterwards is permanent
+# hypothyroidism, treated for life with levothyroxine — **which is
+# `hashimotos-thyroiditis`'s treatment, written the same day.** Two records, one
+# gland, and curing the first hands you the second's management problem forever.
+#
+# `restored` can say `cure-costs`. It cannot say *the cost is a named entity
+# elsewhere in this file system*, and that is the structural finding here.
+#
+# **AND THE MECHANISM WAS PROVED IN HUMANS WITHOUT ANYBODY RUNNING AN EXPERIMENT.**
+# The TSH receptor antibody is *stimulating* rather than blocking — it switches the
+# receptor on and the gland runs away. It crosses the placenta, and the babies of
+# affected mothers are born thyrotoxic and recover as the maternal antibody clears.
+# **That is passive transfer from man to man, occurring naturally, with a built-in
+# washout.** `myasthenia-gravis` needed mice in 1975 to establish the same class of
+# fact; here obstetrics supplied it.
+
+burden:
+  prevalence:
+    value: 1.72e-2
+    units: >
+      fraction-of-population with undiagnosed hyperthyroidism in Europe — **1.72%
+      (95% credibility interval 1.66-1.88)** — and the same two reasoning steps
+      apply as in `hashimotos-thyroiditis`. The figure is thyroid *dysfunction*,
+      not Graves' specifically, and it is the *undiagnosed* fraction.
+      **Graves' disease is the predominant cause of hyperthyroidism in
+      iodine-sufficient populations**, which is what makes the number usable; in
+      iodine-deficient regions toxic nodular goitre takes a much larger share and
+      this figure would overstate Graves'. Europe only
+    src:
+      id: 10.1210/jc.2013-2409
+      retrieved: 2026-12-06
+      quote: >
+        The prevalence of undiagnosed thyroid dysfunction was assessed in 7 studies
+        with a mean result of 6.71% (95% credibility interval, 6.49%-6.93%): 4.94%
+        (4.75%-5.13%) and 1.72% (1.66%-1.88%) for undiagnosed hypothyroidism and
+        hyperthyroidism, respectively.
+  note: >
+    **NO `deaths` FIELD, AND UNTREATED THYROID STORM IS THE REASON IT IS A HARDER
+    OMISSION THAN IN `hashimotos-thyroiditis`.** Untreated Graves' disease kills —
+    thyroid storm has a high case fatality, and chronic thyrotoxicosis causes
+    atrial fibrillation, heart failure and osteoporosis. Treated, mortality is
+    close to background. No sourced figure for either state was located, and the
+    modern number would describe a treated disease.
+    So the register can state that this disease was once lethal and is now not, and
+    cannot rank on it — the same hole `anca-associated-vasculitis` records, with
+    the same cause: the before-figure predates the cohorts.
+
+axes:
+  mechanism: established
+  intervention: curative
+  prevention: none
+  ongoing: low
+  efficacy:
+    value: 0.95
+    units: >
+      fraction-of-patients (hyperthyroidism permanently ended) — **and the rung
+      this sits on is the honest part.** Radioiodine or total thyroidectomy ends
+      the thyrotoxicosis in essentially everyone, at the price of lifelong
+      hypothyroidism. Antithyroid drugs are the alternative and are much weaker:
+      roughly half relapse within a year or two of stopping an 12-18 month course,
+      which is why the definitive options exist. The figure describes the
+      definitive route
+    src: reasoning
+  access:
+    value: 0.6
+    units: >
+      fraction-of-patients (diagnosed and receiving definitive or suppressive
+      treatment) — **thionamides are cheap and oral and available almost
+      everywhere**; radioiodine needs a licensed nuclear medicine facility and
+      thyroidectomy needs a surgeon who will not damage the recurrent laryngeal
+      nerve or the parathyroids. So the cheap route is accessible and relapses, and
+      the definitive route is where access actually binds
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: partial
+  witness: >
+    **DIAGNOSTIC IS `objective` AND THE TEST MEASURES THE CAUSE.** Suppressed TSH
+    with raised free T4, plus TSH receptor antibody — which is the pathogenic
+    molecule itself, not a correlate. Uptake scanning distinguishes Graves' from
+    toxic nodular disease and thyroiditis.
+    PROGNOSTIC is `partial` and it is the clinically live question: **who will
+    remit on antithyroid drugs and who will relapse.** TRAb titre, goitre size,
+    smoking and initial severity all predict relapse at group level, scores exist,
+    and none is good enough to make the decision for an individual. So the choice
+    between a drug course and destroying the gland is made on imperfect prediction,
+    repeatedly.
+    PREDICTIVE is `partial` and earned by the antibody: TRAb level informs relapse
+    risk and therefore the choice of route, and it predicts neonatal thyrotoxicosis
+    in pregnancy — a test that selects management for a second patient who does not
+    exist yet.
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **THE CURE'S PRICE IS AN ORGAN, AND THE REGISTER SHOULD SAY SO PLAINLY.**
+    Radioiodine and thyroidectomy both work by ablating the thyroid. **Permanent
+    hypothyroidism is not a complication of the definitive treatment, it is the
+    mechanism of the definitive treatment** — the expected, intended outcome in
+    essentially every patient, requiring levothyroxine for life.
+    Thyroidectomy adds surgical risk that is specific and permanent: recurrent
+    laryngeal nerve injury causing voice change, and hypoparathyroidism requiring
+    lifelong calcium and vitamin D, which is a considerably worse lifelong burden
+    than hypothyroidism.
+    Antithyroid drugs avoid all of that and carry their own: agranulocytosis, rare
+    and potentially fatal; hepatotoxicity; and for carbimazole/methimazole in early
+    pregnancy, a recognised embryopathy. Propylthiouracil's hepatotoxicity is worse
+    and it is used in the first trimester anyway, which is a trade made knowingly.
+    **And the toll is not in the gland at all for some patients.** Thyroid eye
+    disease is driven by the same TSH receptor antibody acting on orbital
+    fibroblasts, progresses independently of thyroid function, is made worse by
+    radioiodine, and causes proptosis, diplopia and occasionally sight loss.
+  incidence:
+    value: 0.9
+    units: >
+      fraction-of-treated (permanent consequence attributable to treatment) — **and
+      the number is near one by design, not by failure.** Nearly everyone who
+      receives definitive treatment becomes permanently hypothyroid, because that
+      is how the treatment works. Separating that from the surgical and drug harms,
+      which are uncommon, is something this single field cannot do
+    src: reasoning
+
+witness:
+  mechanism: >
+    `established`, and this record carries the register's most unusual kind of
+    proof.
+    **THE CHAIN.** Autoantibodies against the TSH receptor on thyroid follicular
+    cells bind and *activate* it, mimicking TSH and escaping the pituitary feedback
+    loop that would normally shut hormone production down. The gland hypertrophies
+    and pours out thyroid hormone continuously. Every feature of thyrotoxicosis —
+    tachycardia, weight loss, tremor, heat intolerance, atrial fibrillation —
+    follows from thyroid hormone excess, and the goitre follows from receptor
+    stimulation. Thyroid eye disease is the same antibody acting on TSH receptor
+    expressed by orbital fibroblasts, which is why it tracks the antibody rather
+    than the hormone level.
+    **AND THE CAUSAL PROOF IS OBSTETRIC.** TSH receptor antibody is IgG and crosses
+    the placenta. Infants of mothers with Graves' disease are born thyrotoxic, and
+    they recover spontaneously over weeks as the maternal antibody is cleared.
+    **The agent enters a new host, produces the disease, and the disease resolves
+    when the agent is gone** — the full Koch-style argument, run naturally, in
+    humans, with a washout. `myasthenia-gravis` needed an experiment in mice to
+    reach the same standard.
+    **A STIMULATING AUTOANTIBODY IS ALSO CONCEPTUALLY UNUSUAL.** Almost all
+    pathogenic autoantibodies block or destroy; this one switches a receptor on. It
+    is the clearest example in the register of autoimmunity producing a *gain* of
+    function, and it is why the disease is hyperfunction rather than failure.
+    The hole, as everywhere: **what starts the antibody response.** Smoking is a
+    robust risk factor, particularly for the eye disease; stress, iodine, and
+    postpartum immune rebound are associated. Nothing is a cause.
+  intervention: >
+    `curative`, and the rung is defensible and uncomfortable at once.
+    **THREE ROUTES, AND THEY ARE DIFFERENT KINDS OF ANSWER.** Thionamides block
+    hormone synthesis and are reversible, cheap and non-destructive — and roughly
+    half of patients relapse after a 12-18 month course, so for many this is a
+    holding measure. Radioiodine is swallowed, concentrates in the gland and
+    destroys it over weeks to months. Total thyroidectomy removes it.
+    **THE LAST TWO ARE CURATIVE IN THE SCHEMA'S OWN TERMS — A FINITE INTERVENTION
+    ENDS THE DISEASE — AND THEY END IT BY DELETING THE TARGET.** The antibody often
+    persists; it simply has nothing left to stimulate. That is a real cure of
+    Graves' disease and it should be recorded as one, with the organ cost in `toll`
+    where it belongs rather than hidden by downgrading the rung.
+    **AND THE THING WORTH NOTICING IS WHAT WAS NEVER ATTEMPTED.** The mechanism has
+    been understood for decades, the pathogenic molecule is identified, and there
+    is no approved therapy that targets the TSH receptor antibody or the B cells
+    making it. Destroying the gland is easier, cheaper and definitive. **A complete
+    mechanism produced no mechanism-directed drug, because a cruder answer was good
+    enough** — which is the same finding as `hashimotos-thyroiditis` from the
+    opposite direction, and both are awkward for `../framing.org`'s thesis.
+    The exception is the eye: **teprotumumab, an IGF-1 receptor antibody, is
+    approved for thyroid eye disease** and is the one mechanism-designed drug in
+    this record's neighbourhood. Its trial evidence was not read here and it is
+    named rather than rated.
+  prevention: >
+    `none`. Smoking cessation reduces the risk and severity of thyroid eye disease
+    and is the only modifiable factor with a robust association, which is
+    `risk-reduction` at best and is not claimed here. No screening, no vaccine, no
+    pre-clinical state with an intervention. TRAb can be measured in pregnancy to
+    anticipate neonatal disease, which is prediction rather than prevention.
+  ongoing: >
+    `low`, and only after the definitive step. On thionamides it is twice-daily or
+    daily tablets with blood counts and liver monitoring, and the relapse question
+    hanging over it. After radioiodine or surgery it collapses to
+    `hashimotos-thyroiditis`'s burden — one levothyroxine tablet daily and an
+    annual blood test — which is the schema's own benchmark for the bottom of this
+    axis.
+    **So the trajectory of this disease is from moderate ongoing burden to low, via
+    a permanent loss.** The axis records the destination and not the trade.
+
+holes:
+  - >
+    **THE PREVALENCE FIGURE IS NOT THIS DISEASE**, for the same two reasons as in
+    `hashimotos-thyroiditis`: it is undiagnosed thyroid dysfunction in Europe, and
+    the step to Graves' rests on iodine sufficiency. In iodine-deficient
+    populations it would badly overstate this record.
+  - >
+    **THE CURE'S COST IS A NAMED DISEASE AND THE SCHEMA CANNOT POINT AT IT.**
+    `toll` says *permanent hypothyroidism*; it cannot say *see
+    `hashimotos-thyroiditis` for what the rest of this patient's life looks like*.
+    The register has `deprecated.see` for superseded records and nothing for
+    *this record's treatment creates that record's patient*.
+  - >
+    **`toll.incidence: 0.9` IS A STRANGE NUMBER AND THE FIELD FORCED IT.**
+    Near-universal permanent hypothyroidism is the intended mechanism of cure, not
+    a complication rate, and averaging it with uncommon surgical and drug harms
+    produces a figure that is accurate and uninformative. The schema has one
+    incidence per record and this disease needs two.
+  - >
+    **NOTHING TARGETS THE ANTIBODY**, after decades of knowing exactly what it is.
+    No approved therapy depletes TRAb-producing B cells or blocks the receptor.
+    That is a live avenue nobody is walking down because gland ablation works, and
+    it is the clearest case in the register of a complete mechanism going
+    therapeutically unused.
+  - >
+    **THYROID EYE DISEASE IS A SEPARATE PROBLEM INSIDE THIS RECORD.** It tracks the
+    antibody rather than thyroid function, is worsened by radioiodine, can threaten
+    sight, and has its own approved drug. It arguably deserves its own record and
+    is held here because the antibody is the same.
+  - >
+    **WHETHER GRAVES' AND HASHIMOTO'S ARE TWO DISEASES IS NOT SETTLED** and the
+    register asserts that they are by holding two records. Patients occasionally
+    convert between them; both involve thyroid autoimmunity in the same gland with
+    overlapping genetics.
+
+blockers:
+  - kind: knowledge
+    blocks: any treatment that ends the disease without destroying the thyroid
+    obstacles: []
+    what: >
+      **EVERY DEFINITIVE OPTION IS ABLATIVE.** The pathogenic antibody has been
+      identified for decades and there is no approved therapy against it or against
+      the B cells producing it. The patient's choice is a drug course that relapses
+      about half the time, or the permanent loss of an organ.
+      What is blocked is not control of the disease — control is excellent — but
+      control *without* the trade. `scale: null`, because this is a research
+      question rather than a purchasable one.
+    who_could: [academic, sponsor, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    blocks: predicting who will remit on antithyroid drugs
+    obstacles: [who-progresses]
+    what: >
+      The decision between a reversible drug course and irreversible ablation turns
+      on relapse risk, and relapse risk cannot be predicted well enough for an
+      individual. **So a substantial number of patients take 18 months of a drug
+      with a small risk of agranulocytosis and then lose the gland anyway**, and an
+      unknown number lose the gland who would have remitted.
+      A test that settled it would not treat anybody and would change the decision
+      for every newly diagnosed patient.
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: logistics
+    blocks: radioiodine and safe thyroidectomy
+    obstacles: []
+    what: >
+      Radioiodine needs a licensed facility, dosimetry and radiation-protection
+      arrangements; thyroidectomy needs a surgeon experienced enough to spare the
+      recurrent laryngeal nerve and the parathyroids, because the complications of
+      an inexperienced thyroidectomy are permanent and worse than the disease.
+      **So the definitive treatments are infrastructure, and the cheap treatment is
+      the one that relapses** — which is the whole of this record's `access`
+      number.
+    who_could: [health-system, government, nonprofit]
+    scale: 1.0e9
+    standing: alleged
+    src: recall
+
+assertion:
+  id: FND-A-0194
+  rated: 2026-12-06
+  by: [claude, jeremy]

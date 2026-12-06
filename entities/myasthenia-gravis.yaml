@@ -1,0 +1,378 @@
+slug: myasthenia-gravis
+id: FND-D-0188
+name: myasthenia gravis
+also: [MG, generalised myasthenia gravis, gMG, acquired myasthenia gravis]
+mondo: MONDO:0009688
+kind: disease
+residual: false
+contested: false
+
+# **THE BEST-EVIDENCED MECHANISM IN THIS REGISTER, AND THE AXIS CANNOT SAY SO.**
+#
+# This record exists as a **calibration case**. `mechanism: established` is held by
+# 121 of 187 records, and almost all of them hold it on a chain that is consistent
+# with the outcome. Myasthenia gravis holds it on a chain that was **demonstrated by
+# transfer**, twice, in two papers four years apart:
+#
+# - **Patrick & Lindstrom 1973.** Purify the acetylcholine receptor from electric
+#   eel, inject it into rabbits, and the rabbits get the disease — *and an
+#   anticholinesterase reverses it.* Cause and symptomatic treatment in one
+#   experiment.
+# - **Toyka et al. 1975.** Take IgG from actual patients, inject it into mice, and
+#   the mice lose acetylcholine receptors at the neuromuscular junction. **The
+#   causal agent was moved from a human into an animal and it carried the disease
+#   with it.**
+#
+# That is Koch's postulates for an autoimmune disease. **Nothing else in this
+# register's autoimmune set can say it** — not `lupus`, not `rheumatoid-arthritis`,
+# not `multiple-sclerosis`, not `type-1-diabetes`, not `crohns`.
+#
+# **AND `established` IS THE CEILING, SO THIS RECORD READS IDENTICALLY TO THE
+# WEAKEST `established` IN THE CORPUS.** That is `colorectal-cancer`'s null `moved`
+# entry arriving from the opposite end: there the register could not record that a
+# first cause had been found, and here it cannot record that a cause was *proved*.
+# The axis grades whether a chain exists and never how it was established
+# (gaps.md #261's `checked:` argument, and the Craver support/completeness split in
+# `../Werdenfaltung/references.md`).
+#
+# **WHAT IT IS NOT IS SOLVED.** The effector is understood completely and the
+# aetiology is a blank: nobody knows what starts the antibody response, and nobody
+# knows why the thymus is involved in a disease of the neuromuscular junction.
+# **That is `hypertension` inverted** — there the consequences are understood and
+# the cause is not; here the mechanism of damage is understood and the initiating
+# event is not. Two records, one hole, opposite ends of the chain, and one axis
+# that cannot distinguish them.
+
+burden:
+  prevalence:
+    value: 1.4e6
+    units: >
+      people worldwide — **EXTRAPOLATED, NOT MEASURED.** The sourced quantity is a
+      rate: a mean prevalence of 173.3 per million (95% CI 129.7-215.5) pooled over
+      94 studies performed between 1952 and 2022. Multiplying by world population
+      gives roughly 1.4 million, and the studies are overwhelmingly from
+      high-income countries with serological testing, so the true figure where
+      testing is unavailable is unknown rather than lower
+    src:
+      id: 10.1159/000539577
+      retrieved: 2026-12-06
+      quote: >
+        Prevalence of MG ranged from 20 to 475 cases per million, with a mean
+        prevalence of 173.3 (95% confidence interval [CI]: 129.7-215.5) cases per
+        million and a median prevalence of 129.6 cases per million. Incidence rates
+        ranged from 2.3 to 61.3 cases per million person-years, with a mean
+        incidence of 15.7 (95% CI: 11.5-19.9) and a median of 13.3 cases.
+  deaths:
+    value: 1.1e4
+    units: >
+      deaths/year — extrapolated the same way, from a mean mortality of 1.4 per
+      million person-years, and it inherits the same bias: that rate is measured
+      where pyridostigmine, ventilators and immunosuppression exist. **Myasthenic
+      crisis kills by respiratory failure and is treatable**, so this figure
+      describes a disease that is being treated rather than one taking its course
+    src:
+      id: 10.1159/000539577
+      retrieved: 2026-12-06
+      quote: >
+        Mortality rates showed a mean of 1.4 (95% CI: 0.8-2.1) cases per million
+        person-years.
+  note: >
+    **THERE IS NO `survival` BLOCK AND THE OMISSION IS DELIBERATE.** Mortality is
+    now low and the question this disease poses is function, not survival — the
+    modal outcome is a working life on indefinite treatment. A sourced `untreated`
+    value could not be located: the natural history is a pre-1934 literature with
+    no comparable cohorts, and reconstructing a figure from it would be the
+    two-guesses multiplication gaps.md #221 refuses.
+    The subtype split, for the strata this record does not yet have: roughly 85%
+    carry anti-AChR antibodies, 7-8% anti-MuSK, 1-3% anti-LRP4, and about 6% are
+    seronegative on standard assays — a figure that moves when cell-based assays
+    are used, which makes the seronegative category partly an artefact of the test.
+    That split is `src: recall` and is not a field here.
+
+axes:
+  mechanism: established
+  intervention: suppressive
+  prevention: none
+  ongoing: moderate
+  efficacy:
+    value: 0.65
+    units: >
+      fraction-of-patients (clinically meaningful response on the MG-ADL scale to
+      the best demonstrated intervention) — anchored on ADAPT's responder rate for
+      efgartigimod, **68% against 30% on placebo**. Read it as the best case rather
+      than the modal one: that trial was 77% anti-AChR-antibody-positive, and the
+      number is a responder rate on a symptom scale, not a remission rate
+    src: reasoning
+  access:
+    value: 0.55
+    units: >
+      fraction-of-patients (able to obtain the treatment their subtype needs) —
+      and this scalar hides a tier. **Pyridostigmine is off-patent, oral and
+      pennies**; prednisone and azathioprine likewise. The FcRn antagonists and
+      complement inhibitors that produce the figure above are none of those things.
+      So access is high for the symptomatic rung and low for the rung the efficacy
+      number describes, which is the sickle-cell problem in a smaller population
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: partial
+  witness: >
+    **DIAGNOSTIC IS `objective`, AND UNUSUALLY SO: THE TEST IS THE MECHANISM.**
+    Anti-AChR, anti-MuSK and anti-LRP4 serology detects the pathogenic agent
+    itself, not a correlate of it — which is only possible because 1975 established
+    that the circulating antibody *is* the disease. Repetitive nerve stimulation
+    and single-fibre electromyography measure the consequence directly as
+    decremental response. Few records here have a test this close to the thing
+    being tested for.
+    PROGNOSTIC is `partial`. Ocular-onset disease generalises in a large minority
+    and nothing reliably says in whom; the risk of crisis is not predictable at the
+    individual level.
+    **PREDICTIVE IS `partial` AND IT IS EARNED BY THE MECHANISM, WHICH IS RARE
+    HERE.** Antibody class selects therapy on first principles: anti-AChR
+    antibodies are complement-fixing, so complement inhibition is a candidate;
+    **anti-MuSK antibodies are predominantly IgG4, which does not fix complement**,
+    so complement inhibition should not work in MuSK disease and the approvals
+    reflect it — the FcRn antagonists rozanolixizumab and nipocalimab carry MuSK
+    indications and the complement inhibitors do not. **A mechanism that predicts
+    which patients a drug will fail in is the thing this register keeps asking for
+    and almost never finds.**
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **THE TOLL BELONGS TO THE OLD DRUGS AND IT IS LARGE.**
+    The symptomatic rung is nearly free: pyridostigmine costs cramps and diarrhoea
+    and takes nothing permanent. What costs is the immunosuppression underneath it.
+    Long-course corticosteroids — still the backbone of treatment in most of the
+    world — produce osteoporosis, vertebral fracture, steroid-induced diabetes,
+    cataract, adrenal suppression and weight gain, and those do not reverse when
+    the prescription stops. Azathioprine and mycophenolate carry infection and
+    malignancy risk over decades.
+    The new drugs trade that for a different exposure rather than removing it.
+    **Complement inhibition removes a specific defence against encapsulated
+    organisms**, so meningococcal vaccination is mandatory before starting and the
+    risk persists while treated. FcRn antagonism lowers total IgG — the
+    non-pathogenic antibody falls with the pathogenic one — which is a
+    mechanistically predictable infection risk and is the price of the mechanism
+    working as designed.
+    Thymectomy is thoracic surgery in a patient with a neuromuscular disease.
+  incidence:
+    value: 0.25
+    units: >
+      fraction-of-treated (permanent harm attributable to treatment) — a reasoned
+      estimate dominated by cumulative corticosteroid exposure in a disease treated
+      for decades, and it would fall substantially in a population treated with the
+      newer agents from the start
+    src: reasoning
+
+witness:
+  mechanism: >
+    `established`, and this record is here to say what that word should mean.
+    **THE CHAIN.** Autoantibodies bind the acetylcholine receptor on the
+    postsynaptic membrane of the neuromuscular junction. They block the binding
+    site, cross-link and accelerate internalisation of the receptor, and — being
+    complement-fixing IgG1 and IgG3 — recruit complement to destroy the postsynaptic
+    folds. Fewer receptors and a flattened endplate mean the safety factor for
+    neuromuscular transmission is lost, so transmission fails on repeated use and
+    recovers with rest. **Every step of that is the clinical picture: fatigable
+    weakness.**
+    **AND IT WAS NOT INFERRED, IT WAS TRANSFERRED.** Patrick & Lindstrom
+    (`10.1126/science.180.4088.871`) immunised rabbits with receptor purified from
+    *Electrophorus electricus*:
+    *"the animals developed the flaccid paralysis and abnormal electromyographs
+    characteristic of neuromuscular blockade. Treatment with the anticholinesterases
+    edrophonium or neostigmine dramatically alleviated the paralysis and the fatigue
+    seen in electromyography."*
+    Then Toyka and colleagues (`10.1126/science.1179220`) took the next step, which
+    is the one that matters:
+    *"The mice showed reduced amplitudes of miniature endplate potentials and
+    reduced numbers of acetylcholine receptors at the neuromuscular junctions ...
+    This represents the first evidence of a circulating factor in the serum of
+    patients with myasthenia gravis which on passive transfer reproduces features of
+    the disease in experimental animals."*
+    **THE NAMED HOLES ARE BOTH UPSTREAM.** Why the immune system begins making the
+    antibody is unknown. Why the **thymus** is involved in a disease of the
+    neuromuscular junction is unknown — thymic hyperplasia and thymoma are
+    associated, thymectomy helps, and no account of why survives scrutiny. The
+    mechanism is complete from autoantibody to symptom and absent before the
+    autoantibody.
+  intervention: >
+    `suppressive`, and the rung is exactly right: treatment restores a near-normal
+    life and nobody is cured.
+    **FOUR RUNGS, AND THEY ARE DIFFERENT KINDS OF THING.** Acetylcholinesterase
+    inhibition (pyridostigmine) is symptomatic and leaves the antibody untouched.
+    Corticosteroids and antimetabolites suppress the immune system broadly.
+    Plasma exchange and IVIg remove or dilute the antibody acutely and are what
+    myasthenic crisis is treated with. And then two classes designed from the
+    mechanism.
+    **THE FcRn ANTAGONISTS ARE THE CLEANEST FORWARD-RUNNING DRUG DESIGN IN THIS
+    REGISTER.** FcRn is the receptor that recycles IgG and gives antibodies their
+    long half-life. Block it, total IgG falls, and the pathogenic autoantibody falls
+    with it. **The drug does not target the disease; it targets the half-life of the
+    molecule that causes it** — and that is only a thinkable design because 1975
+    established that a circulating IgG *is* the cause. ADAPT
+    (`10.1016/s1474-4422(21)00159-9`, 167 patients) is the pivotal evidence:
+    *"more of those in the efgartigimod group were MG-ADL responders (44 [68%] of
+    65) in cycle 1 than in the placebo group (19 [30%] of 64), with an odds ratio of
+    4·95 (95% CI 2·21-11·53"*.
+    **AND THE COMPLEMENT STORY IS NOT THE CLEAN ONE, WHICH THIS FILE WILL NOT
+    SMOOTH OVER.** REGAIN (`10.1016/s1474-4422(17)30369-1`, 125 patients) tested
+    eculizumab and **missed its primary endpoint**:
+    *"The primary analysis showed no significant difference between eculizumab and
+    placebo (least-squares mean rank 56·6 [SEM 4·5] vs 68·3 [4·5]; rank-based
+    treatment difference -11·7, 95% CI -24·3 to 0·96; p=0·0698)."*
+    Eculizumab is approved for generalised myasthenia gravis regardless, on
+    secondary endpoints and the open-label extension. Two further complement
+    inhibitors followed. **So a correct mechanism produced one drug class with a
+    convincing trial and one whose pivotal trial failed and was approved anyway**,
+    and the second half is the part a mechanism-first argument has to carry.
+  prevention: >
+    `none`, and there is nothing to argue about. There is no known exposure to
+    avoid, no vaccine, no screening, and no identified pre-clinical state to
+    intervene in. The antibody can be present before symptoms, but nobody is
+    screened for it because there is nothing to offer someone who tests positive —
+    the same structure as `parkinsons`' prodrome (gaps.md #185), arriving in a
+    disease where the marker is a specific pathogenic molecule rather than a
+    behaviour in sleep.
+  ongoing: >
+    `moderate`. Pyridostigmine is several doses a day, timed against meals and
+    activity. Immunosuppression means blood monitoring for years. The newer agents
+    are an infusion or injection every one to several weeks, indefinitely, with
+    vaccination requirements and an infection watch. It is not dialysis and it is
+    not a single daily tablet; it is a schedule that does not end.
+
+moved:
+  - date: 1975
+    axis: mechanism
+    from: correlates
+    to: established
+    why: >
+      **THE REGISTER'S ONLY `moved` ENTRY WHERE A CAUSE WAS PROVED BY TRANSFER
+      RATHER THAN ARGUED FROM CONSISTENCY.** Antibodies to the acetylcholine
+      receptor had been describable as an association; moving patient IgG into a
+      mouse and reproducing the endplate defect made it the cause. Two years
+      earlier the reverse experiment — immunise an animal with the purified
+      receptor and give it the disease — had closed the other direction.
+    src:
+      id: 10.1126/science.1179220
+      retrieved: 2026-12-06
+      quote: >
+        This represents the first evidence of a circulating factor in the serum of
+        patients with myasthenia gravis which on passive transfer reproduces
+        features of the disease in experimental animals.
+  - date: 2021
+    axis: efficacy
+    from: 0.4
+    to: 0.65
+    why: >
+      Efgartigimod, the first FcRn antagonist, on the strength of ADAPT. The date
+      marks the trial's publication and the approval that followed; the `from`
+      value is a reconstruction of where the axis stood on corticosteroids,
+      antimetabolites and acute plasma exchange, and is not itself sourced.
+    src:
+      id: 10.1016/s1474-4422(21)00159-9
+      retrieved: 2026-12-06
+      quote: >
+        more of those in the efgartigimod group were MG-ADL responders (44 [68%] of
+        65) in cycle 1 than in the placebo group (19 [30%] of 64), with an odds
+        ratio of 4·95 (95% CI 2·21-11·53
+
+holes:
+  - >
+    **WHY THE THYMUS.** Thymectomy benefits non-thymomatous AChR-positive
+    generalised myasthenia gravis — the MGTX randomised trial is the evidence, and
+    this file has read its correspondence rather than the trial (PMID 27959593
+    comments on PMID 27509100). **An operation adopted empirically in the 1930s was
+    validated by randomised trial in 2016 and still has no mechanism.** It is the
+    clearest instance in this record of a working intervention whose mechanism is
+    absent while the disease's own mechanism is complete.
+  - >
+    **WHAT STARTS IT.** No trigger, no exposure, no sequence of events. The
+    mechanism is complete downstream of the autoantibody and empty upstream of it.
+  - >
+    **REGAIN MISSED ITS PRIMARY ENDPOINT AND THE DRUG WAS APPROVED.** `p=0·0698`.
+    This record does not take a position on whether that approval was correct, and
+    it will not describe the complement class as mechanism-vindicated while its
+    first pivotal trial reads that way. The later complement inhibitors' trials
+    were not read here.
+  - >
+    **SERONEGATIVE MYASTHENIA GRAVIS IS PARTLY AN ARTEFACT OF THE ASSAY.** About 6%
+    are antibody-negative on standard testing and a substantial share of those are
+    positive on cell-based assays. So the category is a statement about the test as
+    much as about the patient, and `residual: false` is a judgement that the entity
+    is well defined even though a slice of it is defined by a negative result.
+  - >
+    **NO `strata`, AND THE RECORD WANTS THEM.** Capability genuinely differs by
+    antibody subtype — complement inhibition is not expected to work in MuSK
+    disease, on the mechanistic grounds in the `measurement` witness — and by
+    ocular versus generalised disease. The fractions exist in the literature
+    (~85/7-8/1-3/6) but as prevalence shares rather than fraction-of-diagnoses, and
+    the efficacy figures per stratum were not located. Inventing them to satisfy
+    the schema is the failure this register exists to refuse.
+  - >
+    **`efficacy` IS ONE TRIAL'S RESPONDER RATE STANDING IN FOR AN AXIS.** MG-ADL
+    response is a symptom-scale threshold, not remission, and ADAPT's population was
+    77% AChR-positive. The number is defensible as a best case and should not be
+    read as the fraction of all patients who do well.
+  - >
+    **THE AXIS CANNOT RECORD HOW THE MECHANISM WAS ESTABLISHED**, which is this
+    record's reason for existing and a complaint about the schema rather than about
+    the disease. See the header.
+
+blockers:
+  - kind: knowledge
+    blocks: anything that stops the autoantibody being made
+    obstacles: []
+    what: >
+      **EVERY TREATMENT HERE WORKS DOWNSTREAM OF THE CAUSE.** Pyridostigmine
+      compensates for lost receptors; steroids and antimetabolites suppress the
+      immune system indiscriminately; plasma exchange and FcRn antagonism remove
+      the antibody after it has been made; complement inhibition blocks its last
+      step. **Nothing addresses the B-cell clones producing it**, because nobody
+      knows why they started or what sustains them. That is why the ladder stops at
+      `suppressive`: the disease is interrupted continuously and never ended.
+      Antigen-specific approaches — CAAR-T cells directed at anti-AChR B cells among
+      them — are in early trials not read here.
+      `scale: null`, because this is not purchasable.
+    who_could: [academic, sponsor, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    blocks: understanding why thymectomy works
+    obstacles: []
+    what: >
+      A randomised trial says the operation helps and no account says why. Until
+      there is one, the thymus is a black box that is nonetheless cut out of
+      patients — and the mechanism that would explain it is probably the same
+      mechanism that would explain what starts the disease, which makes this the
+      more tractable half of the blocker above rather than a separate question.
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: cost
+    blocks: FcRn antagonists and complement inhibitors
+    obstacles: []
+    what: >
+      The drugs that produce this record's efficacy figure are recent biologics
+      given indefinitely; the drugs most patients actually receive are off-patent
+      and cost almost nothing. **The gap between those two facts is the whole of
+      this record's `access` number.** No price is asserted here — none was
+      verified — so `scale` is the order-of-magnitude cost of closing a
+      high-income-country access gap in a population of roughly 1.4 million, and it
+      is a placeholder rather than an estimate.
+    who_could: [payer, manufacturer, health-system, government]
+    scale: 1.0e10
+    standing: alleged
+    src: recall
+
+assertion:
+  id: FND-A-0189
+  rated: 2026-12-06
+  by: [claude, jeremy]

@@ -1,0 +1,359 @@
+slug: celiac-disease
+id: FND-D-0194
+name: coeliac disease
+also: [celiac disease, coeliac sprue, gluten-sensitive enteropathy, celiac sprue]
+mondo: MONDO:0005130
+kind: disease
+residual: false
+contested: false
+
+# **THE ONLY RECORD IN THE REGISTER WHOSE DEFINITIVE TREATMENT IS A BEHAVIOUR, AND
+# THE INTERVENTION LADDER HAS NO RUNG FOR IT.**
+#
+# Remove gluten completely and the disease stops: the mucosa heals, the antibodies
+# disappear, the symptoms resolve and the lymphoma risk falls. No drug, no surgery,
+# no immunosuppression, no toll. **Efficacy approaches the top of the scale and
+# nobody does it properly**, because the treatment is a permanent restriction on
+# what a person eats, in every meal, in every country, for life.
+#
+# So the schema's five rungs all misdescribe it. `curative` implies a finite
+# intervention — this one never ends. `suppressive` implies indefinite *treatment*,
+# which is right in structure and wrong in kind, because there is nothing being
+# administered. The register ends up filing a disease that can be switched off
+# completely in the same column as diseases that require a drug forever, and the
+# only field that can carry the difference is `toll`, which reads `none`.
+#
+# **AND THE MECHANISM IS AMONG THE BEST UNDERSTOOD IN AUTOIMMUNITY.** A known
+# dietary antigen, a known enzyme that modifies it, a known pair of HLA molecules
+# that present it, a known T-cell response, and a known lesion. It is more
+# completely specified than `myasthenia-gravis` in one respect: **the trigger is
+# identified.** This is the register's only autoimmune record where the answer to
+# *what starts it* is not blank.
+
+burden:
+  prevalence:
+    value: 8.0e-3
+    units: >
+      fraction-of-population, biopsy-confirmed — **0.8% (95% CI 0.6-1.0)** pooled
+      over 87 articles and 394,274 participants. Seroprevalence is roughly double
+      that at **1.5% (1.3-1.8)**, and the gap between the two is the diagnostic
+      problem in one number. Heterogeneity is extreme (I-squared 94.9% for
+      biopsy-confirmed, 97.1% for serology), prevalence is 50% higher in females
+      and nearly doubled in children, and high-income countries report the highest
+      rates — which may be ascertainment rather than biology
+    src:
+      id: 10.1053/j.gastro.2026.07.028
+      retrieved: 2026-12-06
+      quote: >
+        We included 87 articles, comprising 394,274 participants. Global
+        seroprevalence was 1.5% (95% CI, 1.3%-1.8%; I 2 = 97.1%) and
+        biopsy-confirmed prevalence of CeD was 0.8% (95% CI, 0.6%-1.0%; I 2 =
+        94.9%). Using multiple serologic tests increased seropositivity by 40%,
+        reaching 2.1%. ... Prevalence was 50% higher in females and nearly doubled
+        in children.
+  note: >
+    **NO `deaths` FIELD.** Coeliac disease kills rarely and indirectly — through
+    enteropathy-associated T-cell lymphoma, refractory disease, and in children
+    untreated malabsorption — and no sourced figure for any of those was located as
+    a global mortality estimate. The deaths that do occur are attributed to the
+    lymphoma or to malnutrition rather than to this record.
+    **The burden that matters has no field either**: decades of osteoporosis,
+    anaemia, infertility, short stature in children and fatigue, in people who are
+    either undiagnosed or diagnosed and not adhering. `knowledge_yld` would see it
+    and is rated for a handful of records.
+    **And the most striking number in the source is the ratio rather than either
+    figure.** Seroprevalence 1.5%, biopsy-confirmed 0.8% — and both far exceed the
+    fraction of people actually diagnosed in any health system, which is the
+    `diagnosis` blocker below.
+
+axes:
+  mechanism: established
+  intervention: suppressive
+  prevention: none
+  ongoing: high
+  efficacy:
+    value: 0.9
+    units: >
+      fraction-of-patients (mucosal healing and symptom resolution on a strictly
+      gluten-free diet) — **and this is the register's cleanest separation of
+      efficacy from delivery.** The diet works in nearly everyone who actually
+      follows it; mucosal recovery is slower in adults than children and a small
+      refractory group does not heal at all. What the number does *not* include is
+      whether anybody manages it, which is `access` and `ongoing`
+    src: reasoning
+  access:
+    value: 0.3
+    units: >
+      fraction-of-patients (diagnosed and achieving sustained strict gluten
+      exclusion) — **two multiplied failures.** Most people with coeliac disease
+      are undiagnosed, in every population studied. Of those diagnosed, sustained
+      strict adherence is substantially less than universal, and inadvertent
+      exposure is routine because gluten is in the food supply by default.
+      The figure is a reasoned product of two poorly measured fractions and is the
+      weakest scalar here
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: n/a
+  witness: >
+    **DIAGNOSTIC IS `objective` AND IT HAS AN UNUSUAL FAILURE MODE: THE TEST STOPS
+    WORKING IF THE PATIENT STARTS THE TREATMENT.** Anti-tissue transglutaminase IgA
+    serology is sensitive and specific, duodenal biopsy showing villous atrophy
+    with crypt hyperplasia is the reference standard, and HLA-DQ2/DQ8 typing
+    excludes the diagnosis when negative because the genotype is necessary.
+    **But all of it requires the patient to still be eating gluten.** Someone who
+    has already gone gluten-free — which is common, because the diet is freely
+    available and widely tried — must undergo a gluten challenge to be diagnosed,
+    which means deliberately making themselves ill for weeks. **The treatment being
+    non-prescription destroys the evidence for the diagnosis**, which is a hazard
+    no other record here has.
+    IgA deficiency is a second trap: it is commoner in coeliac disease than in the
+    general population and makes IgA-based serology falsely negative. The source
+    above quantifies the consequence — adding deamidated gliadin peptide IgG raised
+    seroprevalence by 120%.
+    PROGNOSTIC is `partial`: who develops refractory disease or lymphoma is not
+    predictable, and persistent villous atrophy on a declared gluten-free diet is
+    the main signal.
+    PREDICTIVE is `n/a`. There is one treatment and it works; there is nothing to
+    select between.
+
+toll:
+  severity: none
+  permanent: false
+  what: >
+    **THE TREATMENT TAKES NOTHING FROM THE BODY AND A GREAT DEAL FROM THE LIFE, AND
+    ONLY THE FIRST OF THOSE HAS A FIELD.**
+    A gluten-free diet has no pharmacology, no organ toxicity, no infection risk
+    and no second malignancy. `severity: none` is correct and it is also the point
+    at which this record exposes the schema: the burden of the treatment is social,
+    economic and continuous — every restaurant, every school lunch, every
+    aeroplane, every country with a different food culture, and a food bill that is
+    reliably higher. **That is `ongoing: high`, and `ongoing` is the only field that
+    can hold it.**
+    Nutritional deficiency on a poorly constructed gluten-free diet — fibre, B
+    vitamins, iron — is a real secondary harm and is a consequence of doing the
+    treatment badly rather than of the treatment.
+  incidence:
+    value: 0.0
+    units: >
+      fraction-of-treated (permanent harm attributable to treatment) — zero. The
+      second record today, with `hashimotos-thyroiditis`, to be able to say that
+    src: reasoning
+
+residue:
+  severity: minor
+  permanent: true
+  what: >
+    **WHAT THE DELAY LEAVES BEHIND, AND IT IS MOSTLY SKELETON.** Coeliac disease is
+    typically diagnosed years to decades after onset, and the malabsorption in the
+    interval costs bone. Reduced bone mineral density frequently does not fully
+    recover on a gluten-free diet in adults, leaving a permanent fracture risk.
+    Short stature from childhood-onset untreated disease does not reverse once
+    growth plates close.
+    And the risk of enteropathy-associated T-cell lymphoma falls on a strict diet
+    without returning to baseline — a permanent, small, consequential residue in
+    somebody whose disease is otherwise completely controlled.
+    `minor` is the honest grade on the *H. pylori* precedent in SCHEMA.md:
+    permanent, largely asymptomatic, consequential for a minority — and like that
+    record, it travels with `window`, because every one of these is a function of
+    how late the diagnosis was.
+  incidence:
+    value: 0.3
+    units: >
+      fraction-of-treated (permanent sequelae, dominated by incompletely recovered
+      bone mineral density) — a reasoned estimate over a population diagnosed
+      largely in adulthood after years of untreated disease
+    src: reasoning
+
+window:
+  what: >
+    **THE WINDOW IS MEASURED IN YEARS AND ALMOST NOBODY MAKES IT.** Diagnosed in
+    childhood and treated, growth resumes, bone accrues normally and the residue
+    above largely does not occur. Diagnosed at forty after fifteen years of iron
+    deficiency and tiredness, the mucosa still heals and the bone does not fully
+    recover.
+    What closes the window is not the disease becoming untreatable — it stays
+    completely treatable — but the accumulated consequences becoming permanent.
+    **That makes this a record where `window` and `residue` are the same fact seen
+    twice**, which SCHEMA.md names as the shape that argues for a `diagnosis`
+    blocker rather than for new therapeutics. It does here, unusually strongly:
+    there is nothing to invent, only people to find.
+  closes_on: >
+    closure of growth plates for stature, and accumulated years of malabsorption
+    for bone mineral density — neither of which a gluten-free diet reverses
+  caught_in_time:
+    value: 0.25
+    units: >
+      fraction-of-patients (diagnosed before permanent consequences accrue) — a
+      reasoned estimate and a pessimistic one, because the sourced seroprevalence
+      is roughly double the biopsy-confirmed prevalence and both exceed the
+      diagnosed fraction in every health system studied
+    src: reasoning
+
+witness:
+  mechanism: >
+    `established`, and this is the register's only autoimmune record where the
+    trigger is named.
+    **THE CHAIN, END TO END.** Dietary gluten is digested to gliadin peptides rich
+    in proline and glutamine that resist further breakdown. Tissue
+    transglutaminase 2 deamidates glutamine to glutamate, which sharply increases
+    the peptides' affinity for **HLA-DQ2 or HLA-DQ8** — and that genotype is
+    *necessary*: essentially nobody without it gets the disease. The modified
+    peptide is presented to CD4 T cells, which drive an inflammatory response and
+    a B-cell response producing the anti-transglutaminase antibodies used to
+    diagnose it. Intraepithelial lymphocytes kill enterocytes; the villi flatten,
+    the crypts lengthen, and absorptive surface is lost. **Malabsorption explains
+    the anaemia, the osteoporosis, the growth failure and the fatigue directly.**
+    **WHAT MAKES THIS DIFFERENT FROM EVERY OTHER AUTOIMMUNE RECORD HERE.** In
+    `myasthenia-gravis`, `graves-disease`, `hashimotos-thyroiditis`,
+    `anca-associated-vasculitis` and the rest, the chain is complete downstream of
+    the immune response and blank upstream of it — *what starts it* is the universal
+    hole. Here the answer is a protein in wheat. Remove it and the disease stops;
+    reintroduce it and the disease returns. **That is the only autoimmune disease in
+    this register with a demonstrated, removable, dose-dependent environmental
+    cause.**
+    The remaining hole is narrower and real: **most people with DQ2/DQ8 who eat
+    gluten never develop coeliac disease.** The genotype is necessary and nowhere
+    near sufficient, and what supplies the rest — infant feeding, viral infection,
+    microbiome, quantity and timing of exposure — is not established.
+  intervention: >
+    `suppressive`, and the rung is the least accurate in the record. See the header.
+    **THE TREATMENT IS COMPLETE REMOVAL OF THE ANTIGEN AND IT WORKS.** Strict
+    lifelong gluten exclusion heals the mucosa, clears the antibodies, resolves the
+    symptoms and reduces the lymphoma risk. There is no drug in routine use. There
+    is no immunosuppression. **Efficacy is limited by human behaviour and by the
+    food supply rather than by biology** — which makes this the purest separation of
+    `efficacy` from `access` anywhere in the register, and the clearest case that
+    the two axes had to be kept apart.
+    **WHY `suppressive` RATHER THAN `curative`.** A finite intervention does not end
+    this disease; the exclusion is permanent and the disease returns on
+    reintroduction. So it sits with HIV and type 1 diabetes structurally — treated
+    indefinitely, near-normal life — while being nothing like them in kind, because
+    nothing is administered and nothing is taken.
+    **DRUGS ARE IN DEVELOPMENT AND NONE IS APPROVED.** Transglutaminase inhibitors,
+    gluten-degrading enzymes, HLA-DQ2 blockers and antigen-specific tolerance
+    approaches have all been trialled. None was read here and none is rated. What
+    they are aiming at is not better efficacy — the diet already has that — but
+    **protection against inadvertent exposure**, which is a target defined by the
+    treatment's delivery problem rather than by its biology.
+  prevention: >
+    `none`, and this is a rating that changed in the literature and should be
+    recorded as having changed. Early feeding guidance once advised delaying gluten
+    introduction in at-risk infants; randomised trials subsequently found that
+    neither delaying nor early introduction altered eventual coeliac disease
+    incidence. **So an intervention that was recommended is now not**, and the
+    register holds the current state without a `moved` entry because no axis value
+    here was ever rated otherwise.
+    There is no vaccine, no exposure to avoid other than the one that is also the
+    treatment, and screening the general population is debated rather than done.
+  ongoing: >
+    `high`, and this is the field carrying what `toll` cannot.
+    Every meal, for life, in a food supply where wheat is a default ingredient.
+    Reading labels, interrogating restaurant staff, cross-contamination in shared
+    kitchens, travel to countries whose cuisine is built on bread or soy sauce,
+    school and hospital catering, and a persistently higher grocery bill. Plus
+    annual serology and periodic bone density.
+    **It is `high` on the same axis as thrice-weekly dialysis, and that comparison
+    is uncomfortable in both directions** — the coeliac patient is not having their
+    blood filtered, and the dialysis patient is not negotiating every social meal
+    for fifty years. gaps.md #171's complaint that `ongoing` conflates different
+    kinds of burden lands squarely on this record.
+
+holes:
+  - >
+    **THE LADDER HAS NO RUNG FOR AN AVOIDANCE TREATMENT.** `suppressive` is the
+    least wrong of five options and it is wrong: nothing is administered, the toll
+    is zero, the efficacy is near-total and the entire difficulty is behavioural
+    and economic. **This is the clearest argument in the corpus for a sixth
+    intervention value**, and the record does not propose one because that is a
+    schema decision.
+  - >
+    **`access: 0.3` IS TWO POORLY MEASURED FRACTIONS MULTIPLIED** — undiagnosed
+    proportion times non-adherent proportion — and it is the weakest number here.
+    Neither input has a sourced global value.
+  - >
+    **MOST PEOPLE WITH THE NECESSARY GENOTYPE WHO EAT GLUTEN DO NOT GET THE
+    DISEASE**, and what supplies the difference is unknown. This is the one
+    remaining mechanistic hole and it is the interesting one, because the trigger
+    being identified makes the question answerable in a way it is not for any other
+    autoimmune record here.
+  - >
+    **THE DIAGNOSTIC TEST IS DESTROYED BY THE FREELY AVAILABLE TREATMENT.** Someone
+    who tries a gluten-free diet before being tested must re-expose themselves for
+    weeks to be diagnosed. No other record in the register has a treatment that
+    patients can start without permission and that invalidates the diagnostic
+    pathway.
+  - >
+    **WHETHER TO SCREEN THE POPULATION IS UNRESOLVED AND THE RECORD DOES NOT TAKE A
+    SIDE.** Seroprevalence is roughly double confirmed prevalence and both exceed
+    the diagnosed fraction; the treatment is free of toll; and the argument against
+    screening rests on whether asymptomatic detected disease benefits from
+    lifelong dietary restriction. That is a real open question, not an oversight.
+  - >
+    **NON-COELIAC GLUTEN SENSITIVITY IS NOT THIS RECORD AND IS NOT A RECORD.** It
+    shares the treatment, has no established mechanism, no biomarker and a
+    contested existence, and it is a large fraction of the people following the
+    diet. Holding it would require `contested: true` and a different kind of file.
+
+blockers:
+  - kind: diagnosis
+    blocks: finding the people who have it
+    obstacles: []
+    what: >
+      **THE REGISTER'S LARGEST DIAGNOSTIC GAP RELATIVE TO AN AVAILABLE TREATMENT.**
+      Biopsy-confirmed prevalence is 0.8% of the population and the diagnosed
+      fraction is a small part of that in every health system studied. The
+      treatment costs nothing pharmacologically, harms nobody, and reverses the
+      disease. **So each undiagnosed person is a solved case that has not been
+      found**, and the cost of not finding them is bone and decades of symptoms.
+      The test is a cheap, widely available blood test. What is missing is the
+      decision to order it: the presentation is iron deficiency, tiredness,
+      bloating or nothing at all. Case-finding in iron-deficiency anaemia,
+      osteoporosis, type 1 diabetes and first-degree relatives is recommended and
+      inconsistently done.
+    who_could: [health-system, government, software, patient-org]
+    scale: 1.0e9
+    standing: documented
+    src: recall
+
+  - kind: adherence
+    blocks: sustained strict gluten exclusion
+    obstacles: []
+    what: >
+      **THE ONLY `adherence` BLOCKER IN THE REGISTER WHERE ADHERENCE *IS* THE
+      TREATMENT.** Elsewhere adherence means taking a drug as prescribed; here it
+      means restructuring eating for life in a food supply built on wheat.
+      Inadvertent exposure is routine even among the committed, and strict
+      adherence falls with time since diagnosis, adolescence, travel and poverty.
+      What would move it is not patient education, which has been tried
+      extensively, but **gluten-free food being cheaper and the default rather than
+      a premium alternative** — which is agriculture and food policy, and appears
+      in no `who_could` list this schema offers (gaps.md #87).
+    who_could: [health-system, patient-org, government, nonprofit]
+    scale: 1.0e10
+    standing: documented
+    src: recall
+
+  - kind: candidate-untested
+    blocks: protection against inadvertent gluten exposure
+    obstacles: []
+    what: >
+      Transglutaminase 2 inhibitors, gluten-degrading enzymes, HLA-DQ2 blocking
+      peptides and antigen-specific tolerance induction have all reached clinical
+      trials, and none is approved. **The target is unusual: not better efficacy —
+      the diet already achieves that — but a tolerance margin for the exposure
+      nobody can avoid.**
+      Filed `candidate-untested` rather than `evidence-incomplete` because no
+      agent has an adequate pivotal trial, and none of these programmes was read
+      here; they are named so the avenue is visible rather than rated.
+    who_could: [sponsor, academic, manufacturer]
+    scale: 1.0e9
+    standing: alleged
+    src: recall
+
+assertion:
+  id: FND-A-0195
+  rated: 2026-12-06
+  by: [claude, jeremy]

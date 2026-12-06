@@ -1,0 +1,417 @@
+slug: nmosd
+id: FND-D-0197
+name: neuromyelitis optica spectrum disorder
+also: [NMOSD, neuromyelitis optica, Devic's disease, AQP4 antibody disease]
+mondo: MONDO:0035663
+kind: disease
+residual: false
+contested: false
+
+# **THE DISEASE THAT WAS CARVED OUT OF ANOTHER RECORD BY A BLOOD TEST, AND THE
+# REGISTER HOLDS THE PARENT AND NOT THE CHILD UNTIL NOW.**
+#
+# For a century this was a severe variant of multiple sclerosis. Then the
+# aquaporin-4 autoantibody was identified and it turned out to be a different
+# disease with a different target — astrocytes rather than oligodendrocytes — a
+# different pathology, and critically a **different response to treatment: several
+# MS drugs make NMOSD worse.** Patients were being actively harmed by correct
+# treatment for the wrong diagnosis.
+#
+# **SO THIS RECORD IS THE REGISTER'S CLEANEST CASE OF A TEST CREATING A DISEASE.**
+# Not finding one, creating one: the entity did not exist as a separable thing
+# until the antibody did, and `multiple-sclerosis` silently contained it.
+#
+# **AND THE TREATMENT EFFECT IS THE LARGEST IN THE CORPUS.** PREVENT reported
+# relapses in 3 of 96 patients on eculizumab against 20 of 47 on placebo — a hazard
+# ratio of **0.06**. The register has nothing else like it. A disease whose cause
+# was identified in 2004 had three approved mechanism-designed drugs within fifteen
+# years, and `../framing.org`'s indictment does not reach any part of that story.
+
+burden:
+  prevalence:
+    value: 2.0e-5
+    units: >
+      fraction-of-population — roughly 1-5 per 100,000 depending on population,
+      with markedly higher prevalence in people of East Asian and African ancestry
+      than in those of European ancestry, which is the inverse of
+      `multiple-sclerosis`'s gradient and was one of the early clues that they were
+      different diseases. **`src: recall`: no pooled estimate was located, and the
+      figure is an order of magnitude**
+    src: recall
+  note: >
+    **NO `deaths` FIELD, AND THE PRE-TREATMENT HISTORY IS WHY THAT IS A REAL LOSS.**
+    Untreated NMOSD was a disease of accumulating attacks with substantial
+    mortality from brainstem and cervical cord involvement causing respiratory
+    failure, and blindness in a large fraction of survivors. Treated, mortality is
+    much reduced. No sourced figure for either state was located.
+    **The burden is disability per attack, and it arrives in discrete steps.** Each
+    relapse leaves a deficit — vision, cord function, or both — and the deficits
+    accumulate. That is why relapse prevention is the endpoint of every trial here
+    and why a hazard ratio on relapse is a statement about blindness and
+    wheelchairs rather than about a laboratory measure.
+
+survival:
+  course: chronic
+  horizon: 5 years from diagnosis
+  untreated:
+    value: 0.7
+    units: >
+      fraction alive — a reasoned reconstruction of the pre-antibody,
+      pre-immunosuppression natural history, in which relapses accumulated and
+      brainstem involvement caused respiratory failure. **This number is weak and
+      is included because omitting it would hide the size of what treatment did**
+    src: reasoning
+  treated:
+    value: 0.95
+    units: >
+      fraction alive on modern relapse prevention — a reasoned estimate
+    src: reasoning
+  witness: >
+    **THE SURVIVAL AXIS UNDERSTATES THIS DISEASE BADLY AND THE RECORD SAYS SO.**
+    NMOSD's cost is not primarily death, it is blindness and paraplegia arriving in
+    discrete attacks. A derived gain of about +0.25 is the largest among today's
+    records and still misses the point: the thing treatment prevents is the attack,
+    and what an attack takes is sight or walking.
+    Both figures are `reasoning` and the `untreated` value is a reconstruction of a
+    natural history that stopped being observable once the antibody test existed.
+    It is the least defensible number in this file and is kept because the
+    alternative — omitting `survival` — would make a disease that was once commonly
+    fatal look like one that never was.
+
+axes:
+  mechanism: established
+  intervention: suppressive
+  prevention: none
+  ongoing: moderate
+  efficacy:
+    value: 0.95
+    units: >
+      fraction-of-patients (free of relapse on a mechanism-targeted biologic) —
+      **PREVENT reported adjudicated relapses in 3 of 96 patients (3%) on
+      eculizumab against 20 of 47 (43%) on placebo, hazard ratio 0.06 (95% CI
+      0.02-0.20).** Satralizumab and inebilizumab are also approved on randomised
+      evidence not read here. The figure is relapse-free survival in trial
+      conditions and says nothing about recovering deficits already accrued
+    src:
+      id: 10.1056/nejmoa1900866
+      retrieved: 2026-12-06
+      quote: >
+        Adjudicated relapses occurred in 3 of 96 patients (3%) in the eculizumab
+        group and 20 of 47 (43%) in the placebo group (hazard ratio, 0.06; 95%
+        confidence interval [CI], 0.02 to 0.20
+  access:
+    value: 0.2
+    units: >
+      fraction-of-patients (diagnosed correctly and receiving an effective agent) —
+      **the worst access figure among today's records, and it fails at both ends.**
+      The AQP4 antibody test is not universally available, and the disease is
+      commonest in the populations with least access to it. Rituximab, azathioprine
+      and mycophenolate are used off-label where the approved biologics are
+      unaffordable, which is most of the world
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: good
+  witness: >
+    **DIAGNOSTIC IS `objective` AND THE TEST IS THE WHOLE REASON THIS RECORD
+    EXISTS.** Cell-based assay for aquaporin-4 IgG is sensitive and highly specific,
+    and MRI showing longitudinally extensive transverse myelitis spanning three or
+    more vertebral segments is characteristic and distinguishes it from the short
+    cord lesions of multiple sclerosis.
+    **AND THE ASSAY GENERATION MATTERS, WHICH IS UNUSUAL.** Older ELISA-based
+    testing missed cases that cell-based assays detect, so a negative result from
+    the wrong assay is not a negative result — the same trap `myasthenia-gravis`
+    records for seronegative disease, and here it determines whether a patient gets
+    a drug that works or a drug that harms them.
+    A seronegative group remains, and part of it is **MOG antibody disease** — a
+    separate entity with a separate antibody, a different course and a different
+    treatment response, which was in turn carved out of *this* record. The
+    carving-out has happened twice.
+    PROGNOSTIC is `partial`: antibody status predicts a relapsing course, and the
+    severity of any given attack is not predictable.
+    **PREDICTIVE IS `good`, WHICH IS RARE IN THIS REGISTER AND IS EARNED.** AQP4
+    antibody status does not merely select a drug, it determines whether several
+    multiple sclerosis therapies — interferon beta, natalizumab, fingolimod — will
+    make the patient *worse*. A test that identifies who must not receive an
+    otherwise standard treatment is the strongest form this axis takes, and
+    `hepatitis-c`'s abolished genotype question is the only comparable entry.
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **COMPLEMENT INHIBITION REMOVES A SPECIFIC DEFENCE AND THE WARNING IS IN THE
+    LABEL.** Eculizumab and ravulizumab leave patients susceptible to meningococcal
+    disease, which can be rapidly fatal; vaccination before starting is mandatory
+    and does not eliminate the risk. That is a permanent exposure for as long as
+    treatment continues, which is indefinitely.
+    Inebilizumab depletes B cells and causes hypogammaglobulinaemia that can
+    persist. Satralizumab blocks IL-6 signalling with the infection risk that
+    carries.
+    And the older regimens, which is what most of the world's patients actually
+    receive: azathioprine and mycophenolate over decades, with malignancy and
+    infection risk, and **repeated courses of high-dose corticosteroid for acute
+    attacks**, bringing the same osteoporosis and diabetes `giant-cell-arteritis`
+    records.
+    `major` rather than `catastrophic` because the harms are largely reversible on
+    stopping — but the meningococcal risk is a small chance of a catastrophic
+    outcome rather than a certainty of a moderate one, and this field cannot
+    express that shape.
+  incidence:
+    value: 0.15
+    units: >
+      fraction-of-treated (permanent harm attributable to treatment) — a reasoned
+      estimate, dominated by cumulative corticosteroid exposure from treated
+      attacks rather than by the biologics
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **WHAT THE ATTACKS TOOK BEFORE THE TREATMENT STARTED, AND IT DOES NOT COME
+    BACK.** An optic neuritis attack in NMOSD is typically more severe than in
+    multiple sclerosis and frequently leaves permanent visual loss in that eye;
+    bilateral involvement is common. A longitudinally extensive cord lesion leaves
+    permanent weakness, sensory loss, and bladder and bowel dysfunction.
+    Relapse prevention that works perfectly from the day it starts preserves
+    everything from that day forward and restores nothing from before — and because
+    the disease was routinely misdiagnosed as multiple sclerosis and sometimes
+    treated with agents that worsen it, **a proportion of this residue is
+    iatrogenic in origin and permanent in effect.**
+    This is why `window` and `residue` travel together here and why the
+    `diagnosis` blocker below is the most consequential one in the record.
+  incidence:
+    value: 0.6
+    units: >
+      fraction-of-treated (permanent neurological or visual deficit present by the
+      time effective treatment begins) — a reasoned estimate and a high one,
+      because diagnosis typically follows at least one and often several attacks
+    src: reasoning
+
+window:
+  what: >
+    **THE WINDOW IS NOT A MOMENT, IT IS EVERY ATTACK, AND IT CLOSES TWICE.**
+    Acutely: high-dose corticosteroid and plasma exchange given early in an attack
+    limit the deficit that attack leaves. Given late, the deficit is fixed.
+    Strategically: every attack before the correct diagnosis is a permanent
+    subtraction, so the interval between first presentation and an AQP4 antibody
+    result is the real window — and historically that interval was years, spent
+    being treated for multiple sclerosis.
+    **The second kind is the one the register should notice**, because it is closed
+    by a blood test rather than by a drug, and because for part of that interval
+    the patient may be receiving a treatment that makes the disease worse.
+  closes_on: >
+    completion of each attack's astrocyte and axonal injury — days to weeks — and,
+    cumulatively, every attack that occurs before the antibody is measured
+  caught_in_time:
+    value: 0.4
+    units: >
+      fraction-of-patients (correctly diagnosed and started on effective relapse
+      prevention before accumulating major permanent deficit) — a reasoned
+      estimate, better in settings with ready access to cell-based assay and much
+      worse elsewhere
+    src: reasoning
+
+witness:
+  mechanism: >
+    `established`, and it belongs beside `myasthenia-gravis` as the register's
+    second antibody-proven mechanism.
+    **THE CHAIN.** Aquaporin-4 is a water channel expressed densely on astrocyte
+    foot processes, particularly at the optic nerve, spinal cord and
+    circumventricular organs — which is exactly where the lesions occur. The IgG1
+    autoantibody binds it, fixes complement, and lyses the astrocyte; loss of
+    astrocyte support causes secondary demyelination and axonal death. **So the
+    demyelination in NMOSD is a consequence rather than the primary event, which is
+    the fundamental difference from multiple sclerosis** and explains both the
+    distinct pathology and why MS drugs do not work.
+    **THE ANTIBODY IS PATHOGENIC AND NOT MERELY DIAGNOSTIC.** Patient IgG
+    reproduces the lesion in animal models, and the complement-dependence of that
+    effect is what nominated complement as a drug target — which then worked in
+    humans with a hazard ratio of 0.06. **A mechanism that identified a target that
+    produced that effect size is as well-validated as anything in this register.**
+    The lesion distribution matching AQP4 expression density is the kind of
+    anatomical confirmation most autoimmune records never get.
+    The hole is the usual one and it is the only one: **what starts the antibody
+    response.** Nothing is established.
+  intervention: >
+    `suppressive`, and the rung is correct while the effect size is extraordinary.
+    **THREE APPROVED BIOLOGICS, EACH FROM A DIFFERENT POINT ON THE MECHANISM.**
+    Eculizumab and ravulizumab block complement C5 — the effector step. Satralizumab
+    blocks IL-6 receptor signalling, which supports plasmablast survival and
+    antibody production. Inebilizumab depletes CD19 B cells, removing the cells that
+    make the antibody. **Three drugs, three nodes on one chain, all working** — the
+    same pattern `psoriasis` shows and with a larger effect.
+    From PREVENT (`10.1056/nejmoa1900866`): *"Adjudicated relapses occurred in 3 of
+    96 patients (3%) in the eculizumab group and 20 of 47 (43%) in the placebo
+    group (hazard ratio, 0.06; 95% confidence interval [CI], 0.02 to 0.20"*. Note
+    also that *"76% of the patients continued to receive their previous
+    immunosuppressive therapy during the trial"* — so that is the effect **on top
+    of** existing immunosuppression, not against nothing.
+    **AND NOTHING IS CURED.** The antibody returns, the drugs are indefinite, and
+    nothing recovers a deficit already accrued. Acute attacks are still treated with
+    corticosteroid and plasma exchange, which limit damage and do not reverse it.
+    **So the register records near-complete prevention of future harm with no
+    repair of past harm**, which is what `suppressive` plus a `major` permanent
+    `residue` is for.
+  prevention: >
+    `none`. No exposure, no vaccine, no screening, no pre-clinical state with an
+    intervention. AQP4 antibody can precede clinical disease and nobody is
+    screened, because the population prevalence is far too low for screening to be
+    sane and because the drugs' toll is not justifiable in a well person.
+  ongoing: >
+    `moderate`. Eculizumab is an intravenous infusion every two weeks; ravulizumab
+    every eight; satralizumab a monthly injection; inebilizumab a twice-yearly
+    infusion. All indefinite, all with meningococcal or infection precautions, plus
+    MRI and clinical surveillance. For patients on azathioprine or mycophenolate it
+    is daily tablets with blood monitoring.
+    It is not dialysis and it is not a single tablet. The infusion schedule itself
+    is a substantial life imposition that the axis records as one word.
+
+moved:
+  - date: 2019
+    axis: efficacy
+    from: 0.6
+    to: 0.95
+    why: >
+      **ECULIZUMAB, ON PREVENT, AND THE EFFECT SIZE IS THE LARGEST IN THIS
+      REGISTER.** Before it, relapse prevention rested on off-label rituximab,
+      azathioprine and mycophenolate with no randomised evidence in this disease;
+      relapses continued in a substantial fraction and every relapse cost sight or
+      cord function. A hazard ratio of 0.06 on adjudicated relapse is a different
+      order of result.
+      The `from` value is a reconstruction of where the axis stood on off-label
+      immunosuppression and is not itself sourced. The date marks the trial's
+      publication and the approval that followed.
+    src:
+      id: 10.1056/nejmoa1900866
+      retrieved: 2026-12-06
+      quote: >
+        Adjudicated relapses occurred in 3 of 96 patients (3%) in the eculizumab
+        group and 20 of 47 (43%) in the placebo group (hazard ratio, 0.06; 95%
+        confidence interval [CI], 0.02 to 0.20
+  - date: 2004
+    axis: mechanism
+    from: correlates
+    to: established
+    why: >
+      **IDENTIFICATION OF THE AQUAPORIN-4 AUTOANTIBODY, WHICH DID NOT IMPROVE A
+      DISEASE — IT CREATED ONE.** Before it, this was severe multiple sclerosis with
+      a bad prognosis and no separate account. After it, a distinct disease with a
+      distinct target, a distinct pathology, a diagnostic test, and the explanation
+      for why several MS therapies made patients worse.
+      **This entry has no `src` and the omission is deliberate**: the 2004 paper was
+      not retrieved or read here, and a citation would imply otherwise. The
+      mechanism's current state is sourced through PREVENT on the axes above.
+    src: recall
+
+holes:
+  - >
+    **THE PREVALENCE FIGURE IS `src: recall` AND AN ORDER OF MAGNITUDE**, and the
+    ancestry gradient — commoner in East Asian and African populations, the inverse
+    of multiple sclerosis — makes a single global figure genuinely difficult. It is
+    also the gradient that matters most for access, since the populations with the
+    highest prevalence have the least availability of cell-based assay and of the
+    approved drugs.
+  - >
+    **THE `survival` BLOCK IS THE WEAKEST IN THIS RECORD AND POSSIBLY IN TODAY'S
+    SET.** Both values are `reasoning`, and `untreated` reconstructs a natural
+    history that became unobservable the moment the antibody test existed. It is
+    kept because omitting it would hide the magnitude of what changed.
+  - >
+    **MOG ANTIBODY DISEASE WAS CARVED OUT OF THIS RECORD AND IS NOT A RECORD.**
+    Part of the seronegative group turned out to be a separate antibody-defined
+    disease with a different course and treatment response. **So this entity has
+    been split twice — out of multiple sclerosis, then again** — and the register
+    holds neither the parent's child nor the child's child.
+  - >
+    **THE IATROGENIC SHARE OF THE RESIDUE CANNOT BE SEPARATED.** Some permanent
+    deficit in this population was caused by multiple sclerosis therapies given
+    before the correct diagnosis, which worsen NMOSD. `residue` holds what the
+    disease took; it cannot hold *what the wrong treatment took*, and gaps.md has
+    no field for harm caused by correct treatment of a misdiagnosis.
+  - >
+    **ONLY ONE OF THREE APPROVED DRUGS WAS READ.** Satralizumab's and
+    inebilizumab's randomised evidence is named and not rated. The `efficacy`
+    figure rests on PREVENT alone, in 143 patients, in a trial stopped early after
+    23 of 24 prespecified events — which the abstract states and which is worth
+    knowing before quoting the hazard ratio.
+  - >
+    **SEROPOSITIVE AND SERONEGATIVE DISEASE ARE NOT STRATA AND PROBABLY SHOULD BE.**
+    All three approved drugs were trialled in AQP4-positive patients. The
+    seronegative group has no approved therapy and a less certain mechanism, and
+    the record's axes describe the positive group.
+
+blockers:
+  - kind: diagnosis
+    blocks: measuring the antibody before the attacks accumulate
+    obstacles: []
+    what: >
+      **THE MOST CONSEQUENTIAL BLOCKER IN THIS RECORD, AND IT IS A BLOOD TEST.**
+      Cell-based AQP4 assay is not universally available, and the disease is
+      commonest in the populations where it is least available. Until it is done the
+      patient is usually carrying a multiple sclerosis diagnosis — and may be
+      receiving interferon beta, natalizumab or fingolimod, **which make NMOSD
+      worse.**
+      So the cost of the missing test is not only delay. It is attacks that occur
+      during the delay, each taking sight or cord function permanently, some of them
+      caused by the treatment given in the interval. A test that exists, works, and
+      is not run.
+    who_could: [health-system, government, academic, nonprofit]
+    scale: 1.0e8
+    standing: documented
+    src: recall
+
+  - kind: cost
+    blocks: eculizumab, ravulizumab, satralizumab and inebilizumab
+    obstacles: []
+    what: >
+      Four approved agents, all biologics, all indefinite, in a rare disease — which
+      is the Orphan Drug Act's pricing logic applied to a condition whose highest
+      prevalence is in low- and middle-income populations. **Most of the world's
+      NMOSD is treated with off-label rituximab, azathioprine or mycophenolate**,
+      on no randomised evidence in this disease.
+      The register's usual asymmetry is sharp here: the knowledge problem is solved
+      to a hazard ratio of 0.06, and the delivery problem is most of the patients.
+      No price is asserted; `scale` is an order of magnitude.
+    who_could: [payer, manufacturer, government, philanthropy]
+    scale: 1.0e9
+    standing: alleged
+    src: recall
+
+  - kind: knowledge
+    blocks: repairing deficits already accrued
+    obstacles: []
+    what: >
+      Relapse prevention is close to complete and **nothing restores a lost optic
+      nerve or a damaged cord.** The register records a `major` permanent `residue`
+      in a majority of treated patients precisely because treatment arrives after
+      attacks have occurred.
+      Remyelination and neural repair are the research targets and belong to the
+      same unsolved problem as `multiple-sclerosis` and `peripheral-nerve-injury`.
+      `scale: null`.
+    who_could: [academic, sponsor, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    blocks: treating seronegative and MOG-antibody disease on evidence
+    obstacles: []
+    what: >
+      Every approved drug was trialled in AQP4-antibody-positive patients. The
+      seronegative group — including those with MOG antibodies, a separate disease —
+      is treated by extrapolation. **So the register's confidence in this record
+      applies to the fraction of patients defined by the test, and the rest are
+      managed on inference.**
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0198
+  rated: 2026-12-06
+  by: [claude, jeremy]

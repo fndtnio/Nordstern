@@ -1,0 +1,276 @@
+slug: hashimotos-thyroiditis
+id: FND-D-0192
+name: Hashimoto's thyroiditis
+also: [chronic lymphocytic thyroiditis, autoimmune thyroiditis, Hashimoto disease, autoimmune hypothyroidism]
+mondo: MONDO:0007699
+kind: disease
+residual: false
+contested: false
+
+# **THE SCHEMA ALREADY USED THIS DISEASE'S TREATMENT AS ITS OWN BENCHMARK AND THE
+# DISEASE WAS NOT A RECORD.**
+#
+# `SCHEMA.md` line 187, explaining the `ongoing` axis: *"the gulf between one
+# levothyroxine tablet and thrice-weekly dialysis."* That sentence has anchored the
+# bottom of the axis since the schema was written. Levothyroxine is the treatment
+# for this disease, and until today the register held neither it nor the condition
+# it treats. **A benchmark with no record behind it is the shape this file exists
+# to correct.**
+#
+# **AND THE TREATMENT DOES NOT TOUCH THE DISEASE.** This is the register's clearest
+# instance of medicine solving the *consequence* and leaving the *cause* entirely
+# alone. The autoimmune destruction of the thyroid proceeds regardless;
+# levothyroxine replaces the hormone the gland can no longer make. Nobody stops the
+# lymphocytes. Nobody tries. **And the outcome is excellent** — which is a genuinely
+# uncomfortable result for any argument that understanding a mechanism is what
+# makes a disease tractable, and it belongs on the record rather than in a footnote.
+#
+# Compare `myasthenia-gravis`, written the same day: there the antibody is the
+# effector and every modern drug targets it. Here the antibodies are markers of a
+# cell-mediated process, the effector is cytotoxic T-cell destruction, and the
+# treatment ignores both.
+
+burden:
+  prevalence:
+    value: 4.94e-2
+    units: >
+      fraction-of-population with undiagnosed hypothyroidism in Europe — **4.94%
+      (95% credibility interval 4.75-5.13)**, and two reasoning steps separate that
+      from this disease. The figure is *thyroid dysfunction*, not Hashimoto's; and
+      it is *undiagnosed* dysfunction, so it excludes everyone already on
+      treatment. **In iodine-sufficient populations autoimmune thyroiditis is the
+      overwhelming cause of hypothyroidism**, which is the step that makes this
+      number usable here — and it would not hold in iodine-deficient regions, where
+      goitre and iodine deficiency dominate. Europe only; no global figure located
+    src:
+      id: 10.1210/jc.2013-2409
+      retrieved: 2026-12-06
+      quote: >
+        The prevalence of undiagnosed thyroid dysfunction was assessed in 7 studies
+        with a mean result of 6.71% (95% credibility interval, 6.49%-6.93%): 4.94%
+        (4.75%-5.13%) and 1.72% (1.66%-1.88%) for undiagnosed hypothyroidism and
+        hyperthyroidism, respectively.
+  note: >
+    **NO `deaths` FIELD AND NO `survival` BLOCK.** Treated autoimmune hypothyroidism
+    does not shorten life. Untreated, severe hypothyroidism is lethal — myxoedema
+    coma has a high case fatality — but that is an event in the untreated tail of a
+    disease that is almost always treated, and no cohort exists to source it from.
+    **This is the register's largest record by prevalence with no mortality figure
+    at all**, and it is not a gap in the data so much as a fact about the disease:
+    on one tablet a day, nothing happens.
+    **The figure the register most needs here it cannot have.** Autoimmune
+    thyroiditis is the commonest autoimmune disease in the world by a wide margin,
+    and `prevalence` above is a European undiagnosed-dysfunction rate standing in
+    for it. Also absent: any count of the people with thyroid autoantibodies and
+    normal thyroid function, who are far more numerous than the patients and are
+    not diseased by any definition this register uses.
+
+axes:
+  mechanism: established
+  intervention: suppressive
+  prevention: none
+  ongoing: low
+  efficacy:
+    value: 0.95
+    units: >
+      fraction-of-patients (restored to normal thyroid function on levothyroxine) —
+      **and the number refers to biochemistry, which is the honest caveat.** TSH is
+      normalised in essentially every adherent patient, and a well-documented
+      minority report persistent fatigue, cognitive and weight symptoms despite
+      normal thyroid function. Whether that residue is the disease, the replacement
+      regimen's failure to reproduce physiological T3 delivery, or unrelated, is
+      unresolved — see `holes`
+    src: reasoning
+  access:
+    value: 0.75
+    units: >
+      fraction-of-patients (diagnosed and taking levothyroxine) — **the drug is the
+      easy part.** Levothyroxine is off-patent, oral, thermostable, costs pennies
+      and is on the WHO essential medicines list. The binding constraint is that
+      the diagnosis requires a blood test in someone complaining of tiredness,
+      which is why the sourced prevalence figure above is a rate of *undiagnosed*
+      disease
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: n/a
+  witness: >
+    **DIAGNOSTIC IS `objective` AND THE TEST IS CHEAP, OLD AND EVERYWHERE.** TSH
+    with free T4 establishes the functional state; anti-thyroid peroxidase and
+    anti-thyroglobulin antibodies establish the cause. Ultrasound adds gland
+    texture. There is no diagnostic uncertainty worth recording.
+    **THE INTERESTING MEASUREMENT PROBLEM IS THE OPPOSITE ONE: THE TEST FINDS
+    PEOPLE WHO ARE NOT ILL.** Thyroid autoantibodies are present in a large
+    fraction of the population with entirely normal thyroid function, and
+    subclinical hypothyroidism — raised TSH with normal T4 — is commoner still and
+    its treatment is genuinely contested. So the boundary of this record is drawn
+    by a threshold on a continuous variable, and `contested: false` is a statement
+    about the disease rather than about where it starts.
+    PROGNOSTIC is `partial`: antibody titre and TSH trajectory predict progression
+    to overt hypothyroidism at group level and not individually.
+    PREDICTIVE is `n/a` on the hepatitis C grounds — there is nothing to select
+    between. One treatment exists, it works in nearly everyone, and the only
+    question is dose.
+
+toll:
+  severity: none
+  permanent: false
+  what: >
+    **ESSENTIALLY NOTHING, AND THIS RECORD IS PARTLY HERE TO BE THE FLOOR OF THE
+    AXIS.** Levothyroxine is the hormone the body is missing, given at the dose the
+    body needs. Over-replacement causes atrial fibrillation and bone loss and is a
+    dosing error rather than a price of treatment; it is detected by the same cheap
+    test that guides the dose.
+    No surgery, no immunosuppression, no infection risk, no second malignancy. The
+    daily imposition is swallowing a tablet on an empty stomach and a blood test
+    once or twice a year. **Compare `anca-associated-vasculitis`, written the same
+    day, whose treatment causes infertility and bladder cancer** — the two records
+    bracket the `toll` axis almost exactly.
+  incidence:
+    value: 0.0
+    units: >
+      fraction-of-treated (permanent harm attributable to treatment) — a literal
+      zero, which the register should be able to record and rarely can
+    src: reasoning
+
+witness:
+  mechanism: >
+    `established`, and the chain is complete without the autoantibodies being the
+    effector — which is the distinction this record contributes.
+    **WHAT HAPPENS.** Autoreactive T cells infiltrate the thyroid; the gland fills
+    with lymphocytes and germinal centres; cytotoxic T cells and cytokine-mediated
+    apoptosis destroy follicular cells over years to decades. The gland shrinks or
+    becomes goitrous, thyroid hormone output falls, TSH rises, and the clinical
+    syndrome follows directly from hormone deficiency — every symptom of
+    hypothyroidism is explicable from the physiology of thyroid hormone.
+    **THE ANTIBODIES ARE DIAGNOSTIC AND ARE NOT THE MECHANISM**, and the contrast
+    with `myasthenia-gravis` is the point. Anti-TPO and anti-thyroglobulin
+    antibodies mark the autoimmune process and are not clearly destructive; the
+    destruction is cell-mediated. **So this is an antibody-defined disease in which
+    the antibody is a witness rather than the agent**, and `graves-disease` — the
+    same organ, the same autoimmunity — is the opposite, where the antibody *is* the
+    agent. Two records, one gland, and the antibody doing two different jobs.
+    `established` is defensible because the route from gland destruction to
+    phenotype is complete and quantitative. **The hole is the same one every
+    autoimmune record here has: what starts it.** Iodine intake, selenium,
+    pregnancy, HLA type and a long list of susceptibility loci are associated;
+    nothing is a cause.
+  intervention: >
+    `suppressive`, and the rung is exactly right in a way that is worth stating:
+    nobody is cured, the treatment never stops, and the outcome is nonetheless
+    close to normal life.
+    **LEVOTHYROXINE REPLACES THE PRODUCT OF A DESTROYED ORGAN.** One tablet daily,
+    titrated against TSH, for life. It is not immunosuppression, it is not
+    disease-modifying, and it makes no attempt to be — **the autoimmune destruction
+    continues to completion and it does not matter**, because once the gland is
+    gone the replacement dose simply stabilises.
+    That is an unusual and underrated kind of solution. The register's usual
+    categories are *stop the disease* or *remove the diseased thing*; this is
+    *let the disease finish and substitute for what it destroyed*. **Transplant and
+    insulin are the obvious relatives**, and `type-1-diabetes` is the instructive
+    comparison — the same strategy, the same autoimmunity, and a far worse outcome,
+    because replacing insulin requires minute-to-minute dosing against a moving
+    target while replacing thyroxine requires a tablet and a long half-life.
+    **The difference between those two records is pharmacokinetics, not biology.**
+    There is no immunological therapy for Hashimoto's thyroiditis and no trial
+    programme seeking one, because replacement works and the gland is expendable.
+  prevention: >
+    `none`. No intervention prevents autoimmune thyroiditis. Iodine supplementation
+    prevents a different cause of hypothyroidism and may slightly raise autoimmune
+    thyroiditis incidence; selenium has been trialled for antibody titres with no
+    established effect on progression. Nothing is screened for, because a positive
+    antibody test in a euthyroid person leads to nothing but monitoring.
+  ongoing: >
+    `low`, and this is the record that defines the bottom of the axis — the
+    schema's own example. One oral tablet daily, taken fasting and away from
+    calcium and iron. A TSH check every six to twelve months once stable. Dose
+    changes in pregnancy. **That is the entire lifelong burden of the commonest
+    autoimmune disease in the world.**
+
+holes:
+  - >
+    **THE PREVALENCE FIGURE IS NOT THIS DISEASE.** It is a European
+    undiagnosed-thyroid-dysfunction rate with two reasoning steps attached, and it
+    is the weakest number in the record. No global prevalence estimate for
+    autoimmune thyroiditis specifically was located, in the commonest autoimmune
+    disease there is.
+  - >
+    **PERSISTENT SYMPTOMS ON ADEQUATE REPLACEMENT ARE REAL, COMMON AND
+    UNEXPLAINED.** A substantial minority of biochemically euthyroid patients
+    report continuing fatigue, weight and cognitive symptoms. Combination T4/T3
+    therapy has been trialled repeatedly with no consistent benefit at group level,
+    while some patients insist on it. **`efficacy: 0.95` measures TSH and the
+    complaint is about how people feel**, and the register has no field in which
+    those two can disagree — which is the same hole `copd` and `measles` record from
+    the other direction (gaps.md #98).
+  - >
+    **THE DISEASE BOUNDARY IS A THRESHOLD ON A CONTINUUM.** Subclinical
+    hypothyroidism is commoner than overt disease and whether to treat it is
+    unresolved; antibody positivity without dysfunction is commoner still and is
+    not disease. `prevalence` therefore depends on a cut-off somebody chose, which
+    is gaps.md #90 arriving in the largest denominator it has yet had.
+  - >
+    **NOBODY IS TRYING TO STOP THE AUTOIMMUNITY**, and this record does not claim
+    that is wrong. But it means the disease's mechanism — which is `established` —
+    has produced no therapeutic programme at all, which is the exact inverse of
+    `../framing.org`'s complaint. A mechanism can be understood, complete, and
+    commercially irrelevant because a cheap workaround exists.
+  - >
+    **THE RELATIONSHIP TO `graves-disease` IS NOT MODELLED.** Same gland, same
+    autoimmunity, opposite function, and patients occasionally convert between
+    them. They are two records and the register has no way to say they are two
+    faces of one process — if that is what they are, which is not established.
+
+blockers:
+  - kind: diagnosis
+    blocks: finding the people who have it
+    obstacles: []
+    what: >
+      **THE BINDING CONSTRAINT IN THIS RECORD IS NOT THE DRUG, IT IS THE BLOOD
+      TEST.** The sourced prevalence figure is a rate of *undiagnosed*
+      hypothyroidism — roughly one in twenty adults in Europe — in a disease whose
+      treatment is a pennies-a-day tablet with no toll. **Every one of those people
+      is a solved case that has not been found.**
+      The symptoms are fatigue, weight gain, cold intolerance and low mood, which
+      are the four commonest complaints in primary care. What closes this is TSH
+      testing policy, not science.
+    who_could: [health-system, government, software]
+    scale: 1.0e9
+    standing: documented
+    src: recall
+
+  - kind: logistics
+    blocks: levothyroxine supply and dose consistency
+    obstacles: []
+    what: >
+      The drug is cheap and the therapeutic window is narrow, so bioequivalence
+      between formulations matters and supply interruptions matter. In settings
+      without reliable TSH testing, titration is guesswork. Filed `logistics`
+      rather than `cost` because price is not the obstacle anywhere.
+    who_could: [health-system, manufacturer, government]
+    scale: 1.0e8
+    standing: alleged
+    src: recall
+
+  - kind: knowledge
+    blocks: explaining persistent symptoms on adequate replacement
+    obstacles: []
+    what: >
+      A minority of patients with normal TSH remain unwell, and after decades there
+      is no agreed account of why. Candidate explanations — tissue-level T3
+      deficiency that serum TSH cannot see, deiodinase polymorphisms, residual
+      autoimmune activity, or misattribution of unrelated symptoms — are not
+      distinguished by any available measurement.
+      **This is a small knowledge gap in absolute terms and a large one in people**,
+      because the denominator is one in twenty adults. `scale: null`.
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0193
+  rated: 2026-12-06
+  by: [claude, jeremy]

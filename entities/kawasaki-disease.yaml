@@ -1,0 +1,383 @@
+slug: kawasaki-disease
+id: FND-D-0191
+name: Kawasaki disease
+also: [Kawasaki syndrome, mucocutaneous lymph node syndrome, infantile polyarteritis]
+mondo: MONDO:0012727
+kind: disease
+residual: false
+contested: false
+
+# **THE INVERSE OF `myasthenia-gravis`, AND THE TWO RECORDS WERE WRITTEN ON THE
+# SAME DAY ON PURPOSE.**
+#
+# In myasthenia gravis the cause was proved by transfer and the treatments were
+# designed from it. Here **nobody knows what causes Kawasaki disease** — no
+# organism, no antigen, no autoantibody, nothing transferable — and the treatment
+# was found by trial in the 1980s, works, and is given to almost every patient
+# without anyone being able to say why it works.
+#
+# **SO THIS RECORD LANDS IN `empirical luck`**, the cell of the register's map
+# where the mechanism is not known and the course is nonetheless held or ended.
+# `../framing.org` notes that the neighbouring cell — *empirical foothold* — was
+# unoccupied; this one has had `depression` in it and little else. Kawasaki disease
+# is a far cleaner instance than depression, because the intervention is finite,
+# the endpoint is a coronary artery on an echocardiogram, and the effect size is
+# not arguable.
+#
+# **THE CLOCK IS THE WHOLE DISEASE.** Immunoglobulin given inside roughly ten days
+# of fever onset prevents coronary aneurysms. Given later it does not undo them.
+# An untreated child mostly recovers from the fever and a substantial minority is
+# left with a damaged coronary artery for life — which is why this is the leading
+# cause of acquired heart disease in children in the countries that count it, and
+# why the record carries both a `window` and a `residue`.
+
+burden:
+  incidence:
+    value: 1.969e-3
+    units: >
+      new cases per child under 5 per year, expressed as a fraction — **196.9 per
+      100,000 children under 5** in a South Korean nationwide survey covering
+      2015-2017. Incidence is strikingly geographic: Japan and Korea report the
+      highest rates in the world by an order of magnitude over European
+      populations, and no explanation for that is established. The Japanese
+      nationwide survey counted **21,930 patients across 2021-2022**
+      (`10.1111/ped.70007`)
+    src:
+      id: 10.1097/inf.0000000000002793
+      retrieved: 2026-12-06
+      quote: >
+        In the 3-year survey period, a total of 15,378 (5449 in 2015, 5171 in 2016
+        and 4758 in 2017) cases of KD were reported. The mean age at diagnosis was
+        33.0 ± 24.8 months (range: 0-205 months), and the male-to-female ratio was
+        1.41:1. The overall KD incidence was 196.9 (202.2 in 2015, 197.1 in 2016
+        and 191.0 in 2017) per 100,000 younger than 5 years population
+  note: >
+    **NO `deaths` FIELD AND NO `prevalence` FIELD, FOR DIFFERENT REASONS.**
+    Acute mortality with treatment is very low and is not what the disease costs;
+    what it costs is coronary arteries, and that lands decades later as ischaemic
+    heart disease in a young adult rather than as a Kawasaki death. **The register
+    cannot follow a residue across a thirty-year gap into another record** —
+    `colorectal-cancer`'s colibactin entry records the same structural problem from
+    the causal direction, and `../framing.org`'s third category is this shape
+    exactly: a mechanism that runs forward across a span no trial observes.
+    Prevalence is absent because the entity is an acute episode; what persists is
+    the sequela, which the `residue` block holds.
+    **The geographic gradient is the loudest unexplained fact in this record** and
+    it has no field: a disease twenty to thirty times commoner in Japan than in
+    much of Europe, in children, with no identified exposure.
+
+survival:
+  course: acute
+  horizon: 30 days from fever onset
+  untreated:
+    value: 0.99
+    units: >
+      fraction alive — acute Kawasaki disease is rarely fatal even untreated; the
+      acute mortality was historically on the order of 1-2% and is now far lower.
+      **THIS NUMBER IS THE LEAST INFORMATIVE ONE IN THE RECORD AND IS INCLUDED TO
+      SAY SO**: survival is not what treatment changes
+    src: reasoning
+  treated:
+    value: 0.999
+    units: >
+      fraction alive with immunoglobulin and supportive care
+    src: reasoning
+  witness: >
+    **THE SURVIVAL AXIS IS ALMOST BLIND TO THIS DISEASE AND THE RECORD SAYS SO
+    LOUDLY.** Both numbers round to *everybody lives*, the derived gain is about
+    +0.009, and a view ranked on that would place Kawasaki disease among the least
+    consequential records here. What immunoglobulin actually does is cut the
+    coronary aneurysm rate several-fold — an outcome measured on an echocardiogram,
+    not a death certificate.
+    This is `measles`' witness problem in a different organ: *"the survival columns
+    are nearly identical and nearly irrelevant"*. Here the relevant figure is
+    `residue.incidence`, and the schema gives it less weight than a mortality
+    fraction that measures nothing.
+
+axes:
+  mechanism: correlates
+  intervention: curative
+  prevention: none
+  ongoing: low
+  efficacy:
+    value: 0.75
+    units: >
+      fraction-of-patients (fever resolution and aneurysm prevention on first-line
+      intravenous immunoglobulin) — **the Japanese nationwide survey reports that
+      almost all patients receive IVIg and about 25% do not respond**, which makes
+      the responder fraction roughly three quarters. Non-responders are retreated
+      or escalated to infliximab or ciclosporin and most are then controlled, so
+      this is the first-line figure rather than the ceiling
+    src:
+      id: 10.1111/ped.70007
+      retrieved: 2026-12-06
+      quote: >
+        Almost all patients were treated with intravenous immunoglobulin, and about
+        25% of them did not respond to the therapy.
+  access:
+    value: 0.45
+    units: >
+      fraction-of-patients (diagnosed inside the window and given immunoglobulin) —
+      a reasoned estimate, and low for two compounding reasons. **IVIg is a
+      plasma-derived product with a constrained global supply and a real cost**, so
+      it is not uniformly available; and the diagnosis is clinical, in a feverish
+      toddler, against a long list of commoner causes of fever. In the countries
+      that run nationwide surveillance almost every child is treated; those
+      countries are not most of the world
+    src: reasoning
+
+measurement:
+  diagnostic: clinical
+  prognostic: partial
+  predictive: partial
+  witness: >
+    **DIAGNOSTIC IS `clinical`, AND THERE IS NO TEST AT ALL.** The diagnosis is a
+    count of features — fever plus conjunctivitis, oral changes, rash, extremity
+    changes, cervical lymphadenopathy — with no confirmatory assay anywhere. **About
+    20% of cases in the Japanese survey were incomplete**, meaning they did not
+    meet the full criteria and were diagnosed on judgement.
+    That is the register's hardest kind of measurement problem combined with its
+    hardest kind of window: **a clinical diagnosis that must be made within days,
+    in a child, for a treatment that is useless afterwards.** `trachoma` and
+    `low-back-pain` are `clinical` and `complaint` without a clock; this one has
+    one.
+    PROGNOSTIC is `partial`. Risk scores for IVIg resistance exist and perform
+    reasonably in Japanese cohorts and poorly elsewhere — which is itself a finding
+    about the disease not being the same thing in every population.
+    PREDICTIVE is `partial` for the same reason: those scores are what is used to
+    decide who gets corticosteroids or infliximab added up front, and they do not
+    transfer between populations.
+
+toll:
+  severity: minor
+  permanent: false
+  what: >
+    **THE TREATMENT IS NEARLY FREE AND THAT IS PART OF WHY THIS RECORD SITS WHERE
+    IT DOES.** Immunoglobulin causes infusion reactions, occasional haemolysis and
+    rarely aseptic meningitis; aspirin in children carries a theoretical Reye
+    syndrome risk that has not materialised at the doses used here. Essentially
+    nothing permanent is taken.
+    **The toll that exists is systemic rather than individual.** IVIg is pooled
+    human plasma: every dose depends on donors, and a disease whose first-line
+    treatment is a blood product inherits that supply chain's constraints. That is
+    not a harm to the patient and it has no field in this schema.
+  incidence:
+    value: 0.005
+    units: >
+      fraction-of-treated (permanent harm attributable to treatment) — a reasoned
+      estimate, near zero
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **THE DISEASE'S COST IS A CORONARY ARTERY AND THE CURE DOES NOT GIVE IT BACK.**
+    The Japanese nationwide survey reports **cardiac sequelae in 2.3% of patients
+    one month after onset** — in a treated population where almost everyone
+    received immunoglobulin. Untreated, the coronary aneurysm rate is several times
+    higher.
+    A giant aneurysm does not remodel. It thromboses, stenoses or ruptures, and the
+    child carries lifelong antiplatelet or anticoagulant treatment, exercise
+    restriction and surveillance imaging — and a risk of myocardial infarction in
+    early adulthood. **So a finite treatment ends the disease and a minority are
+    left with acquired coronary artery disease at the age of two.**
+    This is why `restored` reads `both` rather than `restored`, and it is the
+    register's youngest instance of permanent cardiovascular damage.
+  incidence:
+    value: 0.023
+    units: >
+      fraction-of-cases (cardiac sequelae at one month, in a treated population) —
+      **this is the number the record is about**, and it is lower than the untreated
+      rate by a factor the survey does not state
+    src:
+      id: 10.1111/ped.70007
+      retrieved: 2026-12-06
+      quote: >
+        The proportion of patients with cardiac sequelae 1 month after onset was
+        2.3%.
+
+window:
+  what: >
+    **THE CLEAREST WINDOW IN THE REGISTER AFTER `pku`, AND IT IS MEASURED IN
+    DAYS.** Immunoglobulin given within roughly ten days of fever onset sharply
+    reduces coronary aneurysm formation. Given after the arteries have dilated it
+    does not reverse them.
+    What closes the window is the natural history of the vasculitis, not the
+    availability of the drug — so every day of diagnostic delay in a feverish child
+    is a permanent cost, and the diagnosis has no test. **The window and the
+    `clinical` diagnostic rating are the same problem seen twice.**
+  closes_on: >
+    roughly ten days from fever onset — after which coronary dilatation has
+    occurred and immunoglobulin does not reverse it
+  caught_in_time:
+    value: 0.6
+    units: >
+      fraction-of-patients (treated inside the window) — a reasoned estimate, high
+      in Japan and Korea where awareness and surveillance are intense and much
+      lower elsewhere, because elsewhere a toddler with five days of fever is
+      treated as a viral illness
+    src: reasoning
+
+witness:
+  mechanism: >
+    `correlates`, and the register should be read as meaning *reproducible
+    associations and no chain at all*.
+    **WHAT IS REPRODUCIBLE, AND SOME OF IT IS STRANGE.** A sharp age distribution
+    peaking under five and essentially absent in the first weeks of life and after
+    adolescence. A twenty-to-thirtyfold incidence gradient with East Asian ancestry
+    that persists in emigrant populations. Seasonality. Epidemic waves. Published
+    associations with tropospheric wind trajectories. Male predominance.
+    Susceptibility loci including *ITPKC*.
+    **AND THERE IS NO CHAIN.** No organism has been isolated, no antigen
+    identified, no autoantibody found, nothing transferable to an animal. The
+    leading accounts — an unidentified infectious trigger in genetically
+    susceptible children, or a superantigen response — are hypotheses that have
+    survived forty years without being established or refuted. The age window and
+    the ancestry gradient are the two strongest clues in the disease and nothing
+    has been built on either.
+    **So this record holds the register's largest gap between what can be done and
+    what is understood.** Compare `myasthenia-gravis`, written the same day: there
+    the cause was moved from a human into a mouse. Here there is nothing to move.
+  intervention: >
+    `curative`, with `course: acute`, and the rung is defensible: a finite
+    treatment ends the disease and most children are fully restored.
+    **AND IT WAS FOUND WITHOUT A MECHANISM.** High-dose intravenous immunoglobulin
+    was trialled in the 1980s on the reasoning that the disease was immune-mediated
+    and immunoglobulin was immunomodulatory — which is barely a hypothesis — and it
+    worked, cutting coronary aneurysms several-fold. Aspirin was added for
+    antiplatelet effect. Forty years later **the mechanism of IVIg in Kawasaki
+    disease is still not established**: Fc receptor blockade, scavenging of an
+    unidentified antigen, modulation of regulatory T cells and several other
+    accounts are all live.
+    *"Almost all patients were treated with intravenous immunoglobulin, and about
+    25% of them did not respond to the therapy."* Non-responders get a second dose,
+    corticosteroids, infliximab or ciclosporin, and most are then controlled.
+    **THIS IS THE REGISTER'S BEST ARGUMENT AGAINST ITS OWN STANDARD, AND IT BELONGS
+    ON THE RECORD.** `../framing.org` demands that a mechanism run forward to count
+    as established. Kawasaki disease has no mechanism that runs in any direction
+    and a treatment that cures most children inside a ten-day window. **The demand
+    is about what *counts as understanding*, not about what counts as help**, and
+    this record is the clearest case in the corpus where those two came apart in
+    medicine's favour.
+  prevention: >
+    `none`, and it could not be otherwise: with no identified cause there is
+    nothing to avoid, no vaccine to make and nobody to screen. The only lever is
+    recognition speed, which belongs to `window`.
+  ongoing: >
+    `low` for the majority — the episode ends, aspirin continues for some weeks,
+    and a child with normal echocardiograms at six to eight weeks is generally
+    discharged from follow-up. **For the 2.3% with sequelae it is not low at all**:
+    lifelong antiplatelet or anticoagulant therapy, serial imaging, exercise
+    restriction and cardiology follow-up from toddlerhood. The record-level rating
+    describes the modal patient and the `residue` block holds the other one.
+
+moved:
+  - date: 1984
+    axis: intervention
+    from: symptomatic
+    to: curative
+    why: >
+      **INTRAVENOUS IMMUNOGLOBULIN, AND IT IS THE REGISTER'S PUREST INSTANCE OF A
+      TREATMENT ARRIVING WITHOUT A MECHANISM.** Before it, the fever was managed
+      and the coronary arteries were watched; a substantial minority of children
+      were left with aneurysms. After it, most are not. Nothing about the cause of
+      the disease was known in 1984 and nothing about it is known now.
+      The date marks the first randomised evidence rather than a regulatory event.
+      **This entry has no `src`, and the omission is deliberate**: the 1984 trial
+      was not retrieved or read here, and a citation would imply it had been. The
+      modern survey figures that establish the current state are sourced on the
+      axes above.
+    src: recall
+
+holes:
+  - >
+    **NO CAUSE, AFTER SIXTY YEARS.** Named first in 1967 and still without an
+    organism, antigen, antibody or animal model. This is the hole the whole record
+    is organised around, and it is `mechanism: correlates` rather than `none` only
+    because the epidemiological associations are strong and repeatable.
+  - >
+    **WHY IVIg WORKS IS UNKNOWN.** A treatment given to essentially every patient
+    worldwide for forty years, with no established mechanism. The register has
+    `intervention: curative` and `mechanism: correlates` in the same file, which is
+    an honest reading and an uncomfortable one.
+  - >
+    **THE GEOGRAPHIC GRADIENT HAS NO FIELD AND NO EXPLANATION.** Twenty to thirty
+    times commoner in Japan and Korea than in many European populations, persisting
+    in emigrants. The burden figure in this record is a Korean rate and is labelled
+    as such; applying it globally would be wrong by more than an order of
+    magnitude in either direction depending on the population.
+  - >
+    **THE RESIDUE ARRIVES DECADES LATE AND LANDS IN ANOTHER RECORD.** A coronary
+    aneurysm at two causes a myocardial infarction at thirty, which is counted as
+    `ischaemic-heart-disease`. `residue` holds what the disease left in the
+    patient; it has no way to say *and it will be attributed elsewhere in forty
+    years*.
+  - >
+    **THE RISK SCORES DO NOT TRANSFER BETWEEN POPULATIONS**, which means
+    `predictive: partial` is partial in Japan and closer to absent elsewhere. The
+    axis has one value per record and this disease appears to need two.
+  - >
+    **MIS-C IS NOT THIS RECORD AND IS NOT A RECORD.** The multisystem inflammatory
+    syndrome in children that followed SARS-CoV-2 infection overlaps Kawasaki
+    disease clinically, has a known trigger, and is a separate Mondo term. Its
+    existence is the strongest evidence yet that a Kawasaki-like syndrome can
+    follow an identified infection — and the register holds neither the comparison
+    nor the entity.
+
+blockers:
+  - kind: knowledge
+    blocks: knowing what causes the disease, and therefore preventing it
+    obstacles: []
+    what: >
+      **SIXTY YEARS, NO AGENT.** Without a cause there is no prevention, no
+      screening, no diagnostic test, and no way to explain the age window or the
+      ancestry gradient — which between them are the strongest hints any disease in
+      this register offers and have yielded nothing.
+      Note what is *not* blocked: treatment. A child diagnosed in time is cured by
+      a plasma product whose mechanism is also unknown. **This blocker costs
+      understanding rather than lives**, which makes it unusual here and makes it
+      the register's best example of the two being separable.
+      `scale: null`.
+    who_could: [academic, sponsor, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: diagnosis
+    blocks: treating inside the ten-day window
+    obstacles: []
+    what: >
+      **THE DIAGNOSIS IS A JUDGEMENT ABOUT A FEVERISH TODDLER AND THERE IS NO
+      TEST.** About 20% of cases do not meet full criteria. Outside the countries
+      with nationwide surveillance and intense clinician awareness, a child with
+      five days of fever and a rash is managed as a viral illness, and by the time
+      the pattern is recognised the arteries have dilated.
+      A confirmatory assay would not treat anyone and would convert this record's
+      `window` from a race into a decision. It is the single highest-value missing
+      test in this family.
+    who_could: [academic, health-system, software]
+    scale: 1.0e8
+    standing: documented
+    src: recall
+
+  - kind: logistics
+    blocks: intravenous immunoglobulin where plasma supply is constrained
+    obstacles: []
+    what: >
+      The first-line treatment is pooled human plasma, at 2 g/kg. **A curative
+      treatment that can only be made from donated blood has a ceiling no
+      manufacturing investment removes**, and global IVIg supply is already
+      allocated across immunodeficiency, neurology and haematology.
+      Filed `logistics` rather than `cost` because the constraint is donors and
+      fractionation capacity rather than price, and it is the reason `access` is
+      0.45 in a disease whose treatment is otherwise simple.
+    who_could: [health-system, government, manufacturer, nonprofit]
+    scale: 1.0e9
+    standing: alleged
+    src: recall
+
+assertion:
+  id: FND-A-0192
+  rated: 2026-12-06
+  by: [claude, jeremy]

@@ -1,0 +1,318 @@
+slug: anca-associated-vasculitis
+id: FND-D-0190
+name: ANCA-associated vasculitis
+also: [AAV, granulomatosis with polyangiitis, GPA, Wegener's granulomatosis, microscopic polyangiitis, MPA, eosinophilic granulomatosis with polyangiitis, EGPA]
+mondo: MONDO:0015492
+kind: disease
+residual: false
+contested: false
+
+# **ONE RECORD FOR THREE NAMED DISEASES, AND THAT IS A DECISION.**
+#
+# Granulomatosis with polyangiitis, microscopic polyangiitis and eosinophilic GPA
+# are distinct clinical entities with distinct organ patterns. They are held here
+# as one record because they share the autoantibody, the trials, the drugs and the
+# outcome measures — RAVE enrolled GPA and MPA together — and because splitting
+# them would produce three records whose axes are copies of each other.
+# **The serological split is arguably the real one:** PR3-ANCA and MPO-ANCA cut
+# across the clinical labels and predict relapse better than they do.
+# `../Nordstern/gaps.md` #265 proposed exactly this grouping; this is it, and it is
+# the register's largest deliberate lumping to date.
+#
+# **THE RETRACTION IS WHY THIS RECORD MATTERS BEYOND THE DISEASE.**
+# gaps.md #265 was written because the mandatory corrections check caught that
+# ADVOCATE — the pivotal trial for avacopan, the first oral drug designed on this
+# disease's mechanism — **had been retracted by the New England Journal of
+# Medicine**, and that a record drafted from recall would have cited it for a
+# superiority claim its own independent readjudication no longer supports. That
+# catch happened before any record existed. **This file is what the catch was
+# for**, and the `intervention` witness states the fair reading rather than either
+# headline.
+
+burden:
+  prevalence:
+    value: 2.51e-5
+    units: >
+      incidence per person-year, expressed as a fraction — **25.1 per million
+      person-years (95% CI 22.5-27.9)** over thirty years in Norfolk, UK, which the
+      authors call the longest incidence study of AAV in the world. The subtype
+      split in the same study: GPA 13.6, MPA 8.5, EGPA 3.0 per million
+      person-years. This is incidence, not prevalence, and a single UK county; no
+      pooled global figure was located
+    src:
+      id: 10.1093/rheumatology/keag325
+      retrieved: 2026-12-06
+      quote: >
+        From 1991 to 2020, the incidence (95% CI) of AAV, GPA, MPA and EGPA was
+        25.1 (22.5, 27.9), 13.6 (11.7, 15.8), 8.5 (7.0, 10.2) and 3.0 (2.1, 4.0)
+        per million person-years, respectively.
+  note: >
+    **NO `deaths` FIELD, AND THE REASON IS THAT THE MODERN FIGURE DESCRIBES A
+    TREATED DISEASE.** A contemporary cohort reports **1-year mortality of 3.2%**
+    with **19.4% requiring renal replacement therapy at presentation** and **26.6%
+    progressing to RRT**, relapse in 23%, over a median 54 months
+    (`10.1159/000549121`). Untreated, AAV was historically fatal within months —
+    that is the comparison that makes the treatment remarkable and it is not a
+    number this register can source to a cohort, because no such cohort has
+    existed since the 1960s.
+    So the honest entry is no entry: a `deaths` value here would describe
+    immunosuppression working, and the `survival` block is absent for the same
+    reason. **The register has no way to say *this disease was uniformly fatal and
+    is now not*, which is the single most important fact about it.**
+    The MPO/PR3 serological split from the same incidence study, for the strata
+    this record does not have: PR3-AAV 11.5 and MPO-AAV 11.7 per million
+    person-years, with MPO-AAV rising linearly over twenty years.
+
+axes:
+  mechanism: partial
+  intervention: suppressive
+  prevention: none
+  ongoing: moderate
+  efficacy:
+    value: 0.64
+    units: >
+      fraction-of-patients (complete remission at 6 months on the best demonstrated
+      induction regimen) — **RAVE's rituximab arm, 64% against 53% on
+      cyclophosphamide**, which met non-inferiority. In relapsing disease
+      rituximab was superior, 67% against 42%. Read it as induction of remission,
+      not cure: relapse runs around a quarter of patients and maintenance is a
+      separate question this axis cannot hold
+    src: reasoning
+  access:
+    value: 0.5
+    units: >
+      fraction-of-patients (reaching a centre able to diagnose AAV, start
+      induction immunosuppression and dialyse if needed) — a reasoned estimate.
+      **Cyclophosphamide is off-patent and the regimen is deliverable in most
+      middle-income settings; what is not deliverable is the diagnosis.** AAV
+      presents as fatigue, sinusitis, haemoptysis or falling kidney function, needs
+      ANCA serology and usually a biopsy, and is untreatable once the kidneys are
+      gone
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: partial
+  witness: >
+    **DIAGNOSTIC IS `objective` AND THE TEST IS NAMED IN THE DISEASE.** ANCA
+    serology by indirect immunofluorescence and antigen-specific assay for
+    proteinase 3 and myeloperoxidase, with renal or other tissue biopsy showing
+    pauci-immune necrotising vasculitis. The antibody is both the diagnostic and —
+    for MPO — the demonstrated cause, which is the rare configuration
+    `myasthenia-gravis` is in the register to illustrate.
+    **AND A MINORITY ARE ANCA-NEGATIVE**, which makes the diagnosis a clinical and
+    histological one in those patients and puts a slice of this record in the
+    position `residual: false` is a judgement about.
+    PROGNOSTIC is `partial`, and the useful predictor is serological rather than
+    clinical: **PR3-ANCA relapses more than MPO-ANCA**, and renal function at
+    presentation predicts renal survival. Neither says what any individual will do.
+    PREDICTIVE is `partial` and earned. The same serological split that predicts
+    relapse informs whether to use rituximab or cyclophosphamide and how long to
+    maintain — RAVE's superiority in relapsing disease is a selection fact, not
+    just an efficacy fact.
+
+toll:
+  severity: catastrophic
+  permanent: true
+  what: >
+    **THIS IS THE REGISTER'S CLEAREST CASE OF A TREATMENT WHOSE PRICE IS PAID IN A
+    DIFFERENT ORGAN FROM THE ONE IT SAVES.**
+    Cyclophosphamide induction causes infertility in both sexes at cumulative
+    dose, haemorrhagic cystitis, and a dose-dependent excess of bladder cancer and
+    myelodysplasia years later. Rituximab causes hypogammaglobulinaemia that can
+    persist for years and leaves patients vulnerable to infection indefinitely.
+    High-dose glucocorticoids on top of either bring the osteoporosis, diabetes and
+    cataract that `giant-cell-arteritis` records in full.
+    And the infections are the proximate killer: in a disease whose own mortality
+    at one year is 3.2%, a substantial share of early deaths are infective rather
+    than vasculitic. **The treatment and the disease compete to be the cause of
+    death in the first year**, which is what `catastrophic` is for.
+    Avacopan's claim was to reduce the glucocorticoid half of this — see the
+    `intervention` witness, and the retraction.
+  incidence:
+    value: 0.2
+    units: >
+      fraction-of-treated (permanent harm attributable to treatment — infertility,
+      second malignancy, persistent hypogammaglobulinaemia, steroid sequelae) — a
+      reasoned estimate over a population whose exposure depends heavily on era and
+      on whether cyclophosphamide or rituximab was used
+    src: reasoning
+
+witness:
+  mechanism: >
+    `partial`, and the hole is specific enough to name the molecule it is missing.
+    **WHAT IS ASSEMBLED, AND IT IS MORE THAN AN ASSOCIATION.** ANCA bind
+    myeloperoxidase or proteinase 3 on primed neutrophils, activating them to
+    degranulate and release reactive oxygen species and neutrophil extracellular
+    traps against the vessel wall; complement activation through the alternative
+    pathway amplifies it, and C5a recruits more neutrophils in a feedback loop.
+    The result is pauci-immune necrotising inflammation of small vessels — pauci-
+    immune because the antibody acts on the neutrophil rather than depositing in
+    the wall. **Transferring anti-MPO IgG into mice reproduces the
+    glomerulonephritis**, which is the same class of evidence that makes
+    `myasthenia-gravis` the register's calibration case.
+    **TWO HOLES, AND THEY ARE NOT THE SAME SIZE.** First, **PR3 has no equivalent
+    transfer model**, so half the disease by serology rests on weaker causal
+    evidence than the other half — and PR3 is the half that relapses more. Second,
+    and as everywhere in this family, **nothing explains what starts the antibody
+    response.** Silica exposure, certain drugs and infection are associated;
+    nothing is established.
+    `partial` rather than `established` is a judgement, and the argument for it is
+    the PR3 gap rather than the missing trigger — the trigger is missing in every
+    autoimmune record here.
+  intervention: >
+    `suppressive`, and this disease is the strongest argument in the register that
+    the rung undersells what happened.
+    **IT WAS UNIFORMLY FATAL AND IT IS NOT.** Untreated generalised AAV killed
+    within months. Cyclophosphamide and corticosteroids changed that in the 1970s,
+    and the modern one-year mortality is a few percent. **No `moved` entry can
+    record it, because the register has no sourced before-figure and the schema has
+    no way to say *this used to kill everyone*.**
+    **RAVE IS THE MODERN EVIDENCE** (`10.1056/nejmoa0909905`): *"Sixty-three
+    patients in the rituximab group (64%) reached the primary end point, as
+    compared with 52 patients in the control group (53%), a result that met the
+    criterion for noninferiority (P<0.001). The rituximab-based regimen was more
+    efficacious than the cyclophosphamide-based regimen for inducing remission of
+    relapsing disease; 34 of 51 patients in the rituximab group (67%) as compared
+    with 21 of 50 patients in the control group (42%) reached the primary end point
+    (P=0.01)."* That is a targeted biologic matching and in one subgroup beating a
+    cytotoxic drug, in 197 patients.
+    **AND NOW THE PART THIS FILE EXISTS TO STATE CORRECTLY.** Avacopan is an oral
+    C5a receptor antagonist — a drug designed directly on the complement step of
+    the mechanism above, and the most forward-running design in the family. Its
+    pivotal trial, ADVOCATE, **was retracted by the New England Journal of Medicine**
+    (retraction notice `10.1056/nejme2608684`, retracting
+    `10.1056/nejmoa2023386`), following concerns raised about the 2019 primary
+    endpoint adjudication process.
+    An independent blinded readjudication by a contract research organisation
+    reports concordance of 95.2% and 93.6% and concludes that it *"further supports
+    the efficacy of avacopan"*. On those numbers **non-inferiority at both weeks 26
+    and 52 survives**; the week-52 **superiority** does not — the confidence
+    interval moves from 2.6-22.3 to **-0.3-19.9** and crosses zero. The median 81%
+    reduction in glucocorticoid exposure is intact. **That readjudication is a
+    non-peer-reviewed preprint** (`10.64898/2026.08.13.26360315`) and is reported
+    here as such.
+    Two things this is not. It is not evidence the drug does not work — the
+    steroid-sparing effect is large and the non-inferiority holds. And it is not a
+    withdrawal of regulatory approval: **no regulatory status was checked here and
+    none should be inferred.** KDIGO issued a response to the retraction of the
+    trial behind its own recommendation, which was not read here either.
+  prevention: >
+    `none`. No exposure to avoid with established effect, no screening, no
+    pre-clinical state. ANCA can be detectable before clinical disease and nobody
+    is screened, because there is nothing to offer a well person with a positive
+    test except the toll recorded above.
+  ongoing: >
+    `moderate`. Induction is months of high-dose immunosuppression with infection
+    prophylaxis. Maintenance is years of rituximab infusions or oral
+    immunosuppression with monitoring, and for the quarter who reach renal
+    replacement it becomes `chronic-kidney-disease`'s burden instead — dialysis
+    three times a week, which is the register's own benchmark for the top of this
+    axis.
+
+moved:
+  - date: 2010
+    axis: efficacy
+    from: 0.53
+    to: 0.64
+    why: >
+      Rituximab, on RAVE. The first targeted biologic to match cyclophosphamide for
+      induction and to beat it in relapsing disease, which mattered most because
+      cyclophosphamide's toll is cumulative and relapsing patients are the ones who
+      accumulate it. The `from` value is RAVE's own control arm.
+    src:
+      id: 10.1056/nejmoa0909905
+      retrieved: 2026-12-06
+      quote: >
+        Sixty-three patients in the rituximab group (64%) reached the primary end
+        point, as compared with 52 patients in the control group (53%), a result
+        that met the criterion for noninferiority (P<0.001).
+
+holes:
+  - >
+    **PR3 HAS NO TRANSFER MODEL AND MPO DOES.** Half the disease by serology rests
+    on causal evidence a grade weaker than the other half, and it is the half that
+    relapses. This is the named hole behind `mechanism: partial`.
+  - >
+    **THE PIVOTAL TRIAL FOR THE ONE MECHANISM-DESIGNED ORAL DRUG IS RETRACTED.**
+    Recorded in full in the `intervention` witness. The register's position is that
+    non-inferiority and the glucocorticoid reduction survive and the week-52
+    superiority does not, and that the source for the readjudication is a preprint.
+    **Any future record or chart citing avacopan for superiority at week 52 is
+    citing a retracted paper for a claim its own readjudication does not support.**
+  - >
+    **THE RETRACTION NOTICE'S STATED REASONS WERE NOT READ HERE**, only the fact of
+    the retraction and the readjudication's own summary. The KDIGO response was not
+    read. Both are named so the gap is visible.
+  - >
+    **THREE DISEASES IN ONE RECORD, AND EGPA FITS WORST.** EGPA has eosinophilia,
+    asthma and a much lower ANCA-positive fraction, and is increasingly treated as
+    an eosinophilic disease with IL-5 blockade rather than as an ANCA disease.
+    It is in here because the incidence source counts it here, and that is a reason
+    of convenience.
+  - >
+    **NO `strata`, AND THIS RECORD WANTS THEM MORE THAN MOST.** Capability differs
+    by serology (PR3 versus MPO relapse risk and drug choice) and by renal function
+    at presentation — the 19.4% needing dialysis on day one are a different disease
+    from the rest in every way the axes measure. The fractions exist in the
+    incidence source as rates rather than as fraction-of-diagnoses, and the
+    per-stratum efficacy figures were not located.
+  - >
+    **NO `deaths` AND NO `survival`, SO THE RECORD IS INVISIBLE TO EVERY WEIGHTED
+    VIEW** — and in this case the absent number is the most dramatic one in the
+    file, because the disease went from uniformly fatal to a few percent at one
+    year. The register can narrate that in prose and cannot rank on it.
+
+blockers:
+  - kind: knowledge
+    blocks: anything that ends the disease rather than suppressing it
+    obstacles: []
+    what: >
+      Induction and maintenance both work by suppressing or depleting immune
+      function broadly; nothing removes the ANCA-producing clones durably, because
+      nothing is known about why they arose. Relapse in roughly a quarter of
+      patients is the consequence, and every relapse adds cumulative treatment
+      toll. `scale: null`.
+    who_could: [academic, sponsor, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    blocks: causal evidence for PR3-ANCA equal to what exists for MPO-ANCA
+    obstacles: []
+    what: >
+      Anti-MPO IgG transferred into mice reproduces the glomerulonephritis; PR3 has
+      no equivalent model, for reasons including differences in neutrophil PR3
+      expression between mice and humans. **So the species problem is blocking the
+      causal proof for half of this disease** — the same shape as the
+      cholesterol-in-rabbits-but-not-mice case, arriving in autoimmunity.
+      A model that works would not treat anybody and would change what every
+      subsequent mechanistic claim about PR3 disease is allowed to assert.
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: diagnosis
+    blocks: starting induction before the kidneys are lost
+    obstacles: []
+    what: >
+      **THE TREATMENT WORKS AND A FIFTH OF PATIENTS ARRIVE ON DIALYSIS.** 19.4%
+      required renal replacement therapy at presentation in a contemporary cohort,
+      and 26.6% progressed to it. Those kidneys are not recoverable. The
+      presentation is non-specific — fatigue, sinusitis, a rising creatinine — and
+      ANCA is not a test anyone orders early.
+      This is the register's `diagnosis` blocker in its most expensive form: the
+      capability exists, the window is months rather than hours, and the organ is
+      gone before the test is ordered.
+    who_could: [health-system, software, government]
+    scale: 1.0e8
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0191
+  rated: 2026-12-06
+  by: [claude, jeremy]

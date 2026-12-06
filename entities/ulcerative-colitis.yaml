@@ -1,0 +1,301 @@
+slug: ulcerative-colitis
+id: FND-D-0196
+name: ulcerative colitis
+also: [UC, idiopathic proctocolitis, inflammatory bowel disease - ulcerative colitis]
+mondo: MONDO:0005101
+kind: disease
+residual: false
+contested: false
+
+# **THE PAIR TO `crohns`, AND THE REASON FOR HOLDING BOTH IS THAT THEIR CAPABILITY
+# DIFFERS.**
+#
+# Crohn's disease can affect any part of the gut from mouth to anus, so there is no
+# operation that removes it. **Ulcerative colitis is confined to the colon, and the
+# colon is expendable** — total colectomy ends the disease permanently. That is a
+# genuine cure by the schema's own definition, and it costs the patient either a
+# permanent ileostomy or an ileal pouch with eight or more bowel movements a day
+# and a risk of pouchitis.
+#
+# So two diseases that share a drug cabinet, a specialty and often a diagnosis sit
+# on different rungs: `crohns` cannot be cured and this one can, at a price the
+# `toll` field was built for. **Holding only one of them would have made the IBD
+# entry in this register a statement about drugs rather than about anatomy.**
+#
+# **AND THE DRUGS ARE WEAKER THAN THE PSORIASIS DRUGS BY A LARGE MARGIN**, which is
+# worth stating beside `psoriasis`, written the same day. Same era, same biologic
+# technology, same kind of mechanism-led target selection — and induction remission
+# rates in the teens rather than clearance in the majority. The mechanism in the
+# gut is less well specified, and the outcome shows it.
+
+burden:
+  prevalence:
+    value: 5.0e6
+    units: >
+      people worldwide — an order of magnitude. Prevalence is highest in Europe,
+      North America and Australasia at roughly 0.2-0.5% of the population and is
+      rising steeply in newly industrialising countries, which is the most
+      informative epidemiological fact about the disease and the hardest to put in
+      a single number. **No pooled global estimate was located and this figure is
+      recall**
+    src: recall
+  note: >
+    **NO `deaths` FIELD.** Modern ulcerative colitis rarely kills. Acute severe
+    colitis can perforate or cause toxic megacolon and was commonly fatal before
+    corticosteroids and before surgery became safe; colorectal cancer risk is
+    raised by longstanding extensive colitis and those deaths are counted as
+    `colorectal-cancer`. **So the mortality this disease causes is attributed
+    elsewhere or belongs to a pre-1950 natural history**, and no sourced figure for
+    either exists here.
+    **The rising-incidence story has no field.** Ulcerative colitis was rare
+    outside the industrialised West within living memory and is now appearing
+    across Asia, South America and Africa as those economies change. That is one of
+    the strongest environmental signals in autoimmunity and the register can only
+    record it as prose.
+
+axes:
+  mechanism: partial
+  intervention: curative
+  prevention: none
+  ongoing: moderate
+  efficacy:
+    value: 0.35
+    units: >
+      fraction-of-patients (sustained steroid-free remission on best medical
+      therapy) — **and the sourced induction figures are sobering.** In UNIFI,
+      clinical remission at week 8 was **15.6% and 15.5% on the two ustekinumab
+      doses against 5.3% on placebo**. Modern practice stacks induction and
+      maintenance across several agent classes and reaches a considerably higher
+      cumulative figure, which is where 0.35 comes from and which is `reasoning`.
+      **Colectomy, by contrast, ends the disease in essentially everyone** and is
+      the reason the intervention rung reads `curative` while this number is low
+    src: reasoning
+  access:
+    value: 0.45
+    units: >
+      fraction-of-patients (reaching the therapy their disease severity warrants) —
+      5-aminosalicylates and corticosteroids are cheap and widely available and
+      control mild to moderate disease; thiopurines are cheap; the biologics and
+      JAK inhibitors are not. **Surgery requires a colorectal surgeon who can build
+      a pouch**, which is a narrower resource than the drugs and is the reason the
+      curative option is less accessible than the suppressive one
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: none
+  witness: >
+    **DIAGNOSTIC IS `objective` AND IT IS A DIAGNOSIS OF PATTERN PLUS EXCLUSION.**
+    Colonoscopy shows continuous inflammation extending proximally from the rectum
+    with a clear margin, and biopsy shows crypt abscesses and distorted
+    architecture confined to the mucosa. Faecal calprotectin tracks activity
+    non-invasively. Infection must be excluded, repeatedly, because *C. difficile*
+    and CMV both mimic and complicate a flare.
+    **AND THE BOUNDARY WITH `crohns` IS NOT ALWAYS DRAWABLE.** A proportion of
+    colitis is classified as inflammatory bowel disease unclassified, and patients
+    are occasionally reclassified years later — sometimes after a pouch has been
+    built, which is the worst possible moment to discover the disease was Crohn's.
+    **So the distinction this record exists to make is itself sometimes
+    unavailable**, and `residual: false` is a judgement that the entity is well
+    defined in the typical case rather than in every case.
+    PROGNOSTIC is `partial`: extent of disease, early steroid requirement and
+    endoscopic severity predict colectomy at group level. Who among the newly
+    diagnosed will lose their colon is not predictable.
+    PREDICTIVE is `none`, as in `psoriasis` and for the same reason: several
+    mechanistically distinct classes, no biomarker to choose between them, and
+    months to find out.
+
+toll:
+  severity: catastrophic
+  permanent: true
+  what: >
+    **THE CURE REMOVES AN ORGAN AND THE SCHEMA SHOULD SAY SO IN THE HARSHEST GRADE
+    IT HAS.** Total colectomy with either a permanent end ileostomy or an ileal
+    pouch-anal anastomosis ends ulcerative colitis. A stoma is permanent and
+    life-altering. A pouch typically means six to twelve bowel movements a day
+    including at night, a risk of pouchitis that recurs, reduced fecundity in women
+    from pelvic adhesions, and a failure rate that sends some patients back to a
+    stoma years later. **That is `catastrophic` by the schema's definition —
+    permanently disabling in its own right — and it is the price of the only
+    definitive answer.**
+    The medical toll is separate and real: thiopurines carry lymphoma and
+    non-melanoma skin cancer risk over years; corticosteroids bring the
+    osteoporosis, diabetes and cataract that `giant-cell-arteritis` records in
+    full; JAK inhibitors carry thrombotic and cardiovascular warnings; every
+    biologic carries infection and reactivation risk.
+    **And the most consequential harm is iatrogenic by omission**: prolonged
+    steroid courses in place of escalation, which is the commonest way this disease
+    is treated badly.
+  incidence:
+    value: 0.2
+    units: >
+      fraction-of-treated (permanent harm attributable to treatment) — dominated by
+      the fraction who undergo colectomy, which is of that order over a lifetime of
+      disease in most cohorts, plus the long-term harms of thiopurines and
+      steroids. A reasoned estimate
+    src: reasoning
+
+witness:
+  mechanism: >
+    `partial`, and the honest comparison is with `psoriasis` on the same day: there
+    a cytokine axis was named and blocking it cleared the disease. Here the
+    equivalent has not happened.
+    **WHAT IS ASSEMBLED.** A genetically susceptible host — over two hundred IBD
+    risk loci, many shared with Crohn's — with a defective colonic mucus barrier and
+    epithelial integrity, an altered microbiome, and a dysregulated mucosal immune
+    response to luminal bacterial antigens. The inflammation is continuous, mucosal
+    and distal-to-proximal, which is a real and unexplained difference from
+    Crohn's transmural patchy pattern. Cytokine involvement is broad rather than
+    dominated by one axis: TNF, IL-12/23 and JAK-STAT signalling all matter enough
+    to be drug targets, and **none of them is *the* mechanism.**
+    **WHAT IS MISSING IS THE INITIATING ANTIGEN AND THE REASON FOR THE
+    ANATOMY.** No organism, no antigen, no autoantibody with an established
+    pathogenic role. Nothing explains why the disease starts at the rectum and
+    marches proximally, or why it stops at the ileocaecal valve. **The epidemiology
+    points hard at the environment** — incidence rising with industrialisation,
+    appendicectomy and smoking both apparently protective, which is the same
+    strange protective-smoking finding `parkinsons` records and is equally
+    unexplained.
+    `partial` rather than `established` is the rating the drug efficacy argues for:
+    a mechanism understood well enough to pick a target would produce better
+    numbers than 15% induction remission.
+  intervention: >
+    `curative`, and the rung belongs to the surgeon rather than the physician.
+    **COLECTOMY ENDS THE DISEASE.** Remove the colon and ulcerative colitis is over
+    — no recurrence, no maintenance drug, no surveillance for dysplasia in an organ
+    that is gone. It is a finite intervention that ends the disease, which is the
+    schema's definition of `curative`, and the `toll` field carries what it costs.
+    **This is the one thing `crohns` cannot have**, because Crohn's can recur
+    anywhere in the gut, and it is the whole reason these are two records.
+    **THE MEDICAL LADDER IS REAL AND MODEST.** 5-aminosalicylates for mild disease;
+    corticosteroids for flares and never for maintenance; thiopurines;
+    then TNF inhibitors, vedolizumab against gut-selective integrin, ustekinumab
+    and the IL-23 inhibitors, and the JAK inhibitors. From UNIFI
+    (`10.1056/nejmoa1900750`): *"The percentage of patients who had clinical
+    remission at week 8 among patients who received intravenous ustekinumab at a
+    dose of 130 mg (15.6%) or 6 mg per kilogram (15.5%) was significantly higher
+    than that among patients who received placebo (5.3%)"*.
+    **FIFTEEN PERCENT AGAINST FIVE IS A REAL DRUG AND A MODEST ONE**, and it is the
+    current state of the art from a major programme. Sequencing agents over years
+    gets most patients to acceptable control; a substantial minority still lose
+    their colon. The gap between this and psoriasis's thirty-percent-symptom-free
+    is the clearest available measure of how much less the gut mechanism is
+    understood.
+  prevention: >
+    `none`. No vaccine, no screening, no exposure whose removal prevents disease.
+    Appendicectomy and smoking are both associated with lower risk and neither is
+    an intervention anybody would offer — the register has no rung for *an exposure
+    that protects and must not be recommended*, which is the same problem
+    `parkinsons` has with tobacco.
+    What is screened for is the *complication*: colonoscopic surveillance for
+    dysplasia in longstanding extensive colitis, which prevents `colorectal-cancer`
+    rather than this disease.
+  ongoing: >
+    `moderate`. Daily oral 5-ASA or thiopurine, or an injection or infusion every
+    two to eight weeks, indefinitely. Colonoscopic surveillance every one to five
+    years after eight to ten years of extensive disease. Flare management, steroid
+    courses, faecal calprotectin monitoring.
+    **For the patient with a pouch it is not moderate and the axis cannot say so**
+    — eight or more bowel movements daily for life is a continuous burden that
+    arrives *after* the disease has been cured, and the schema records it in `toll`
+    where it does not affect this rating.
+
+holes:
+  - >
+    **BOTH BURDEN FIGURES ARE RECALL OR ABSENT.** Prevalence is an order of
+    magnitude with `src: recall`, and there is no `deaths` field. For a disease with
+    millions of patients and a rising global incidence, the register cannot source
+    its own denominator — the same failure as `psoriasis`, written the same day.
+  - >
+    **THE RISING INCIDENCE IS THE MOST IMPORTANT FACT AND HAS NO FIELD.** A disease
+    that was rare outside the industrialised West within living memory is now
+    appearing wherever economies industrialise. That is a strong environmental
+    signal with a time course, and `moved:` records changes in *ratings* rather
+    than in *the disease*.
+  - >
+    **`intervention: curative` IS TRUE AND WILL BE MISREAD.** The cure is removal of
+    the colon. The record puts the price in `toll` at `catastrophic` and derives
+    `terms: harsh`, which is the schema working as designed — but a reader scanning
+    for `curable` will see a solved disease.
+  - >
+    **THE BOUNDARY WITH `crohns` IS SOMETIMES UNDRAWABLE**, and the consequences of
+    getting it wrong are permanent: a pouch built for ulcerative colitis in a
+    patient who turns out to have Crohn's frequently fails. Inflammatory bowel
+    disease unclassified is a real category and is not a record.
+  - >
+    **NO `strata`, AND THE RECORD NEEDS THEM.** Proctitis, left-sided colitis and
+    extensive colitis differ in treatment, in colectomy risk and in cancer
+    surveillance requirement — they are genuinely different capability
+    populations. The fractions were not located.
+  - >
+    **SMOKING AND APPENDICECTOMY PROTECT AND CANNOT BE RECOMMENDED.** Two robust
+    protective associations that are therapeutically unusable, which is
+    `parkinsons`' situation exactly and is the second instance in the register.
+
+blockers:
+  - kind: knowledge
+    blocks: a mechanism specific enough to pick a target that works well
+    obstacles: []
+    what: >
+      **THE DRUGS ARE THE EVIDENCE FOR THIS BLOCKER.** Four mechanistically distinct
+      classes all produce induction remission in the teens to low thirties, which is
+      the signature of hitting downstream nodes in a network rather than its driver.
+      `psoriasis`, with a named driving axis, achieves clearance in the majority.
+      What is missing is the initiating antigen and the reason for the anatomy. A
+      mechanism that explained why inflammation starts at the rectum would be a
+      different kind of fact from another cytokine. `scale: null`.
+    who_could: [academic, sponsor, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    blocks: predicting who will lose their colon, and which drug will work
+    obstacles: [who-progresses]
+    what: >
+      Both halves matter and neither is answerable. Nobody can tell a newly
+      diagnosed patient whether they face a lifetime of tablets or a colectomy at
+      thirty, and nobody can choose their biologic other than by trying one for
+      three months.
+      **In a disease where the alternative to successful medical therapy is losing
+      an organ, the cost of trial-and-error is measured in colons.**
+    who_could: [academic, sponsor, health-system]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: cost
+    blocks: biologics and JAK inhibitors
+    obstacles: []
+    what: >
+      The agents above the thiopurine rung are expensive and the disease is
+      lifelong. Where they are unavailable, the alternatives are prolonged
+      corticosteroids — whose toll is recorded above and is permanent — or surgery.
+      **So the access gap in this record is paid in steroid harm and in
+      colectomies**, which is a more concrete currency than usual. Biosimilar TNF
+      agents have narrowed it; the newer classes are on patent. No price is
+      asserted and `scale` is an order of magnitude.
+    who_could: [payer, manufacturer, health-system, government]
+    scale: 1.0e10
+    standing: alleged
+    src: recall
+
+  - kind: logistics
+    blocks: pouch surgery done by someone who does it often
+    obstacles: []
+    what: >
+      Ileal pouch-anal anastomosis outcomes depend heavily on surgical volume, and
+      a failed pouch is worse than the stoma it was meant to avoid. **So the
+      curative option in this record is gated by the availability of a specific
+      surgical skill** rather than by a drug supply, which is unusual here and is
+      why `access` is lower than the drug situation alone would imply.
+    who_could: [health-system, government]
+    scale: 1.0e9
+    standing: alleged
+    src: recall
+
+assertion:
+  id: FND-A-0197
+  rated: 2026-12-06
+  by: [claude, jeremy]

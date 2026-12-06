@@ -1,0 +1,280 @@
+slug: psoriasis
+id: FND-D-0195
+name: psoriasis
+also: [plaque psoriasis, psoriasis vulgaris, chronic plaque psoriasis]
+mondo: MONDO:0005083
+kind: disease
+residual: false
+contested: false
+
+# **THE REGISTER'S BEST CASE THAT A CYTOKINE CAN BE READ OFF A DISEASE AND
+# BLOCKED.**
+#
+# Psoriasis is where the modern biologic era was built. The sequence ran: an
+# immune-mediated skin disease treated for decades with tar, light and
+# methotrexate; then TNF; then the discovery that the IL-23/IL-17 axis is the
+# driver; then antibodies against IL-17 and IL-23 that clear the skin of a large
+# fraction of patients outright. **Nothing in `../framing.org`'s indictment applies
+# to that sequence** — the mechanism was identified, the target was chosen from it,
+# and the drugs work better than the mechanism's discoverers expected.
+#
+# **AND THE DISEASE IS STILL NOT CURED**, which is the part worth keeping. Stop the
+# drug and the plaques return. The autoimmunity is held, not ended, and the price
+# of holding it is a biologic every few weeks indefinitely and a cost structure
+# that puts it out of reach for most of the world's patients. So this record's
+# interest is almost entirely in the gap between `efficacy` and `access`.
+
+burden:
+  prevalence:
+    value: 6.0e7
+    units: >
+      people worldwide — **AND THIS IS THE WEAKEST NUMBER IN THE RECORD.** Reported
+      prevalence runs roughly 2-3% in northern European populations and
+      substantially lower in East Asian and most African populations, so a global
+      figure depends heavily on how the gradient is weighted. No pooled global
+      estimate was located and this is an order of magnitude rather than an
+      estimate
+    src: recall
+  note: >
+    **NO `deaths` FIELD.** Psoriasis does not kill directly. Severe psoriasis
+    carries excess cardiovascular mortality through mechanisms that are plausibly
+    inflammatory and are confounded by obesity, smoking and alcohol, and the
+    register has no honest way to apportion that — a `deaths` value here would be a
+    judgement about attribution dressed as a count.
+    **The burden is disability and it is invisible to every weighted view the
+    register has.** Psoriasis is a disfiguring, itching, visible disease of the
+    skin and scalp, and its measurable cost is in quality of life, work and mental
+    health. `knowledge_yld` would see it; it is rated for a handful of records.
+    Psoriatic arthritis affects a substantial minority and is permanently
+    destructive of joints. It is not a record and is not held here.
+
+axes:
+  mechanism: established
+  intervention: suppressive
+  prevention: none
+  ongoing: moderate
+  efficacy:
+    value: 0.75
+    units: >
+      fraction-of-patients (major skin clearance on an IL-23 or IL-17 inhibitor) —
+      and the sourced anchor is deliberately a *stringent* endpoint rather than a
+      flattering one. In the UltIMMa programme, **30.3% of risankizumab patients
+      reached a Psoriasis Symptom Scale of zero — no symptoms at all — against
+      15.1% on ustekinumab and 1.0% on placebo.** Near-complete clearance by
+      lesion-area measures is achieved in a substantially larger fraction, which is
+      where 0.75 comes from and which is `reasoning` rather than sourced
+    src: reasoning
+  access:
+    value: 0.25
+    units: >
+      fraction-of-patients (able to obtain the treatment their severity warrants) —
+      **the largest efficacy-to-access gap among today's records.** Topical
+      therapy, phototherapy and methotrexate are cheap and widely available and
+      control mild and moderate disease; the biologics that produce the figure
+      above are among the most expensive drugs in routine use, and most of the
+      world's severe psoriasis is treated with neither a biologic nor
+      phototherapy
+    src: reasoning
+
+measurement:
+  diagnostic: clinical
+  prognostic: partial
+  predictive: none
+  witness: >
+    **DIAGNOSTIC IS `clinical` AND THAT IS NOT A WEAKNESS HERE.** Psoriasis is
+    diagnosed by looking: well-demarcated salmon-pink plaques with silvery scale on
+    extensor surfaces and scalp, with nail pitting and onycholysis. Biopsy is
+    confirmatory and rarely needed. **The diagnosis is easy and the severity scoring
+    is the measurement problem** — PASI and body-surface-area measures are
+    observer-dependent, insensitive at the clear end where modern drugs now operate,
+    and say nothing about where the plaques are. Genital, scalp and palmoplantar
+    disease is small by area and disproportionately disabling, which every
+    area-weighted score underrates.
+    PROGNOSTIC is `partial`. Severity, early onset and nail involvement predict
+    psoriatic arthritis at group level; nothing identifies the individual who will
+    develop it, and **nothing is given to prevent it even though a destructive
+    arthritis is coming for a known fraction.**
+    PREDICTIVE is `none`, and it is the live commercial and clinical question.
+    There are four or more biologic classes, no biomarker selects between them, and
+    the standard approach is sequential trial-and-error over months while the
+    patient remains affected.
+
+toll:
+  severity: minor
+  permanent: false
+  what: >
+    **THE MODERN DRUGS ARE REMARKABLY WELL TOLERATED AND THE OLD ONES ARE NOT, AND
+    THE RECORD HOLDS BOTH.** IL-17 and IL-23 inhibitors carry infection risk,
+    predominantly candidiasis for the IL-17 class — a mechanistically predicted
+    effect, since IL-17 defends mucosa against fungi — and IL-17 blockade can
+    unmask or worsen inflammatory bowel disease. Injection-site reactions.
+    Nothing permanent in most patients.
+    What costs permanently belongs to the earlier eras and is still in use where
+    biologics are not: **methotrexate's hepatic fibrosis with cumulative dose,
+    ciclosporin's irreversible nephrotoxicity and hypertension**, and PUVA
+    phototherapy's dose-dependent squamous cell carcinoma risk. Systemic
+    corticosteroids cause rebound and are contraindicated, which is itself a
+    recorded harm of a treatment that is nonetheless given.
+    **So the toll in this record is a function of which decade and which country the
+    patient is treated in**, and `minor` describes the modern high-income case.
+  incidence:
+    value: 0.05
+    units: >
+      fraction-of-treated (permanent harm attributable to treatment) — a reasoned
+      estimate weighted toward modern biologic therapy, and it would be several
+      times higher in a population managed on long-term methotrexate, ciclosporin
+      or PUVA
+    src: reasoning
+
+witness:
+  mechanism: >
+    `established`, and it is one of the few records here where the rating was
+    earned prospectively rather than argued backwards.
+    **THE CHAIN.** Dendritic cells in the dermis produce IL-23, which drives
+    differentiation and maintenance of T helper 17 cells; those cells produce
+    IL-17A and IL-22; IL-17 acts on keratinocytes to drive proliferation,
+    incomplete differentiation and the recruitment of neutrophils. The result is
+    the histology — acanthosis, parakeratosis, loss of the granular layer,
+    neutrophil microabscesses — and the clinical plaque follows from it directly.
+    Genetic susceptibility is dominated by **HLA-C*06:02** and by variants in
+    *IL23R* and *IL12B*, which is the genetics pointing at the same axis as the
+    immunology.
+    **AND THE PROOF IS THERAPEUTIC, WHICH IS THE STRONGEST KIND AVAILABLE SHORT OF
+    TRANSFER.** The IL-23/IL-17 axis was nominated as the driver and then blocked at
+    three separate points — IL-12/23 p40, IL-23 p19, IL-17A and its receptor — and
+    every one of them clears skin. **A mechanism that predicts four working drug
+    targets is not a retrospectively-consistent narrative.** The IL-17 class's
+    signature adverse effects, mucosal candidiasis and worsened inflammatory bowel
+    disease, are *also* predicted by the same mechanism, which is a further and
+    rarely-noted confirmation.
+    The hole is upstream and familiar: **what initiates it.** Streptococcal
+    pharyngitis triggers guttate psoriasis, trauma triggers plaques at the site of
+    injury, and smoking, obesity, stress and lithium are associated. No cause is
+    established, and nothing explains why the plaques sit where they sit.
+  intervention: >
+    `suppressive`, and the rung understates the degree of control while being
+    correct about its nature.
+    **THE LADDER, FIVE DECADES OF IT.** Topical corticosteroids and vitamin D
+    analogues; narrowband UVB and PUVA; methotrexate, ciclosporin and acitretin;
+    then TNF inhibitors; then ustekinumab against IL-12/23; then the IL-17 and
+    IL-23 inhibitors that define the current ceiling. **Each step up this ladder was
+    a step toward the mechanism**, and the efficacy rose monotonically with it.
+    From the UltIMMa programme (`10.1001/jamadermatol.2020.3617`, 997 patients):
+    *"At week 16, a significantly greater proportion of patients treated with
+    risankizumab than those treated with ustekinumab or placebo achieved PSS = 0,
+    indicating no psoriasis symptoms (30.3% [181/598], 15.1% [30/199], 1.0% [2/200"*
+    **Read that placebo arm.** One percent of patients achieve no symptoms
+    spontaneously over sixteen weeks; thirty percent do on a drug chosen from the
+    mechanism. That ratio is the argument.
+    **AND IT IS NOT A CURE, WHICH IS WHY THE RUNG IS RIGHT.** Withdraw the drug and
+    the disease returns, usually within months. Nothing resets the memory T cells
+    resident in the skin. **So psoriasis is the register's clearest instance of
+    complete phenotypic control without any progress toward ending the disease** —
+    and no trial programme is aimed at ending it, because indefinite suppression
+    works and is a better business.
+  prevention: >
+    `none`. No vaccine, no screening, no identified exposure whose removal prevents
+    disease. Weight loss and smoking cessation improve severity and response to
+    treatment and are `risk-reduction` at best, which SCHEMA.md is explicit does
+    not count.
+    **The prevention target that exists and is unaddressed is psoriatic
+    arthritis**: a known fraction of patients will develop permanent joint
+    destruction, the risk factors are known at group level, and nobody is treated
+    to prevent it because nobody can say who. That is a `diagnosis`-shaped hole
+    inside a prevention question.
+  ongoing: >
+    `moderate`. A subcutaneous injection every four to twelve weeks depending on
+    agent, indefinitely, with screening for latent tuberculosis before starting and
+    infection vigilance throughout. For those on phototherapy it is two or three
+    hospital visits a week, which is a far heavier burden than the biologic and is
+    what most of the world's treated patients actually do. Topical therapy applied
+    to large body areas daily is its own substantial and widely underestimated
+    labour.
+
+holes:
+  - >
+    **THE PREVALENCE FIGURE IS `src: recall` AND IS AN ORDER OF MAGNITUDE.** In a
+    disease affecting tens of millions of people, the register cannot source its
+    own denominator. The ancestry gradient makes a single global number genuinely
+    hard rather than merely unlocated.
+  - >
+    **`efficacy: 0.75` IS NOT THE SOURCED NUMBER.** The sourced figure is 30.3%
+    achieving *no symptoms at all* on a stringent patient-reported scale. The 0.75
+    refers to major clearance on lesion-area measures, which is `reasoning`. The
+    record states both because quoting only the second would flatter and quoting
+    only the first would mislead.
+  - >
+    **PSORIATIC ARTHRITIS IS NOT A RECORD AND SHOULD BE.** It affects a substantial
+    minority of psoriasis patients, destroys joints permanently, is often diagnosed
+    late, and shares the drugs. Holding psoriasis without it is holding the visible
+    half of a two-organ disease.
+  - >
+    **NOTHING IS AIMED AT CURE AND THE RECORD DOES NOT CALL THAT IRRATIONAL.**
+    Skin-resident memory T cells are the identified reason the disease returns on
+    withdrawal, and no programme targets them. Indefinite suppression is effective
+    and remunerative; that is an observation about incentives, not an accusation.
+  - >
+    **SEVERITY SCORING IS INSENSITIVE WHERE THE DRUGS NOW OPERATE.** PASI was built
+    to distinguish bad from very bad and is being used to distinguish clear from
+    nearly clear, and it weights by area in a disease whose worst sites are small.
+    `diagnostic: clinical` is a statement about this, not about diagnostic
+    difficulty.
+  - >
+    **THE GENITAL, SCALP AND PALMOPLANTAR DISEASE PROBLEM HAS NO FIELD.** A
+    patient with 2% body surface area involved at the palms may be more disabled
+    than one with 20% on the trunk, and no axis in this schema can say so.
+
+blockers:
+  - kind: cost
+    blocks: IL-17 and IL-23 inhibitors
+    obstacles: []
+    what: >
+      **THIS IS THE RECORD'S BINDING CONSTRAINT AND IT IS THE REGISTER'S FAMILIAR
+      ONE.** The mechanism was solved, the drugs work, and they are priced such
+      that the large majority of the world's severe psoriasis is treated with
+      methotrexate, phototherapy or nothing. Biosimilars for the older TNF agents
+      have reduced that gap and the IL-23 class is largely still on patent.
+      **So the toll recorded above is unevenly distributed by exactly the same
+      line**: the patients who cannot access biologics are the ones accumulating
+      methotrexate's hepatic fibrosis and PUVA's carcinoma risk. No price is
+      asserted here — none was verified — and `scale` is an order of magnitude.
+    who_could: [payer, manufacturer, government, health-system]
+    scale: 1.0e11
+    standing: alleged
+    src: recall
+
+  - kind: knowledge
+    blocks: predicting which biologic class will work in which patient
+    obstacles: []
+    what: >
+      Four or more mechanistically distinct classes, no biomarker to choose between
+      them, and a response assessment that takes three to four months. **So
+      treatment selection is sequential trial-and-error in a disease that is
+      visible and distressing throughout.**
+      HLA-C*06:02 status has shown association with response to some agents and
+      does not guide practice. A test that worked would not create any new
+      capability and would convert months of failed therapy into weeks.
+    who_could: [academic, sponsor, manufacturer]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    blocks: anything that ends the disease rather than holding it
+    obstacles: []
+    what: >
+      Skin-resident memory T cells persist through treatment and reconstitute the
+      plaque when it stops. Nothing clears them. **Every available therapy requires
+      lifelong administration to maintain a result it achieves within months**,
+      which is the difference between this record's `suppressive` and the
+      `curative` it could in principle be.
+      `scale: null`.
+    who_could: [academic, sponsor, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0196
+  rated: 2026-12-06
+  by: [claude, jeremy]

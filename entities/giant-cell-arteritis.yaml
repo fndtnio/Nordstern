@@ -1,0 +1,308 @@
+slug: giant-cell-arteritis
+id: FND-D-0189
+name: giant cell arteritis
+also: [GCA, temporal arteritis, Horton's disease, cranial arteritis]
+mondo: MONDO:0008538
+kind: disease
+residual: false
+contested: false
+
+# **THE FIRST VASCULITIS IN THE REGISTER, AND IT ARRIVES BECAUSE gaps.md #265
+# COUNTED ZERO.**
+#
+# That entry checked every Chapel Hill group against 186 records and found the
+# family wholly absent, with the string "ANCA" occurring nowhere in the corpus. It
+# also argued that admitting the vasculitides would probably *raise* the register's
+# ratings rather than lower them, because GiACTA and RAVE are the
+# `mechanism`-to-`intervention` chains `../framing.org` says biology rarely
+# delivers. This record is the first half of that bet being settled.
+#
+# **WHAT MAKES IT URGENT IS THE EYE.** Untreated GCA causes irreversible monocular
+# blindness by occluding the posterior ciliary arteries, and the second eye follows
+# within days. So treatment is started on clinical suspicion *before* the diagnosis
+# is confirmed — the register has a `window` for this and almost no other record
+# where the window is closed by a decision made in ignorance on purpose.
+#
+# **AND IT IS THE REGISTER'S CLEAREST STEROID-TOLL RECORD.** For seventy years the
+# treatment was high-dose prednisone for one to two years, and the toll of that is
+# the disease's main residue in survivors. Tocilizumab is the first thing to move
+# the number, and what it moved was *steroid exposure* rather than survival.
+
+burden:
+  prevalence:
+    value: 1.5e-4
+    units: >
+      fraction-of-population aged over 50 — **AND A GLOBAL FIGURE IS NOT GIVEN
+      HERE ON PURPOSE.** The sourced quantity is a mean annual incidence of 14.7
+      per 100,000 people over 50 in a New Zealand population that was 93.9%
+      European, and the same paper reports GCA is *"uncommon in Māori, Pacific
+      Islander and Asian ethnic groups"*. Incidence is strongly ancestry-dependent,
+      so multiplying a European-descent rate by world population would overstate
+      it by an unknown factor. The number above is the order of magnitude of
+      annual incidence in the population where it has been measured
+    src:
+      id: 10.26635/6965.6379
+      retrieved: 2026-12-06
+      quote: >
+        The mean annual incidence of clinical GCA was 14.7 per 100,000 people over
+        50 years (95% confidence interval [CI] 12.7-16.6). The SMR was 1.18 (95% CI
+        0.83-1.52).
+  note: >
+    **NO `deaths` FIELD, AND THE SOURCE IS THE REASON.** The same study reports a
+    standardised mortality ratio of **1.18 (95% CI 0.83-1.52)** — an interval that
+    crosses 1, so GCA's excess mortality is not demonstrated in that cohort. The
+    disease's damage is sight and the treatment's damage is cardiovascular, and
+    neither is a death certificate. A fabricated `deaths` figure would rank this
+    record in a mortality view it should be absent from.
+    **The burden that matters has no field here.** Irreversible blindness in one or
+    both eyes is a permanent, non-fatal loss, and `knowledge_yld` — the only
+    operator that could see it — is rated for a handful of records
+    (`records-queue.md`'s first instruction).
+
+axes:
+  mechanism: partial
+  intervention: suppressive
+  prevention: none
+  ongoing: moderate
+  efficacy:
+    value: 0.55
+    units: >
+      fraction-of-patients (sustained remission at 52 weeks on the best
+      demonstrated regimen) — anchored on GiACTA's tocilizumab arms, **56% and 53%
+      against 14% and 18% on prednisone taper alone**. Note what that is a
+      remission *from*: it is sustained disease control, not cure, and the trial's
+      comparator was a taper rather than no treatment
+    src: reasoning
+  access:
+    value: 0.6
+    units: >
+      fraction-of-patients (able to obtain the regimen their disease needs) — and
+      the tier matters more than the number. **Prednisone is available everywhere
+      and works**; tocilizumab is an on-patent biologic. So the sight-saving part
+      of treatment is near-universally accessible and the steroid-sparing part is
+      not, which means the toll below falls hardest where access is worst
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: none
+  predictive: none
+  witness: >
+    **DIAGNOSTIC IS `objective` AND THE TEST ARRIVES TOO LATE TO BE USED.**
+    Temporal artery biopsy showing granulomatous inflammation with giant cells is
+    definitive, and vascular ultrasound showing the halo sign is now widely used.
+    Both are objective. **Neither can be waited for**, because the interval between
+    first symptom and irreversible visual loss is short and steroids must start on
+    suspicion. The register has records where the test does not exist; this is a
+    record where the test exists, works, and is overtaken by the clock.
+    A further consequence: because treatment precedes confirmation, biopsy
+    sensitivity falls after steroids begin, so the act of treating degrades the
+    evidence for the diagnosis being treated.
+    PROGNOSTIC is `none`. Who relapses on taper, who loses vision, who needs two
+    years of steroids rather than one — none of it is predictable at presentation.
+    PREDICTIVE is `none`. Nothing selects between a steroid taper and tocilizumab
+    other than how badly the first one is going.
+
+toll:
+  severity: major
+  permanent: true
+  what: >
+    **THE TOLL IS GLUCOCORTICOID AND IT IS THE MOST THOROUGHLY DOCUMENTED IN THIS
+    FAMILY.** One to two years of prednisone, frequently longer, in a population
+    whose median age is over seventy. The permanent consequences are osteoporosis
+    and vertebral fracture, steroid-induced diabetes, cataract, skin fragility,
+    adrenal suppression and weight gain.
+    A primary-care cohort of 4,105 polymyalgia rheumatica and 700 GCA patients
+    found **more than a third still prescribed glucocorticoids two years after
+    diagnosis**, a median QRISK3 cardiovascular score of 29.5% and 25.3% with
+    pre-existing cardiovascular or cerebrovascular disease at entry
+    (`10.1093/rap/rkag123`). **That paper measures co-occurrence, not causation** —
+    it describes a population carrying high cardiovascular risk and prolonged
+    steroid exposure together, not steroids causing the risk.
+    Tocilizumab's contribution is to lower the dose rather than to be harmless: it
+    carries infection risk, and GiACTA's own numbers are the argument for it —
+    cumulative median prednisone of **1,862 mg against 3,296 mg** on the 26-week
+    taper arm.
+  incidence:
+    value: 0.35
+    units: >
+      fraction-of-treated (permanent harm attributable to treatment) — a reasoned
+      estimate, high because the exposure is long, the dose is large and the
+      population is old. It is the one scalar in this record most likely to be
+      wrong in the generous direction
+    src: reasoning
+
+window:
+  what: >
+    **THE SHORTEST CONSEQUENTIAL WINDOW IN THE REGISTER THAT IS CLOSED BY A
+    DECISION RATHER THAN BY A TEST.** Visual loss in GCA is sudden, painless and
+    permanent, and once the first eye is lost the second is at immediate risk.
+    High-dose glucocorticoid started on suspicion prevents it; started after, it
+    restores nothing.
+    So the standard of care is to treat before confirming — which means the window
+    is held open by clinicians acting on incomplete information, and the cost of
+    that policy is everyone who receives steroids and turns out not to have GCA.
+    **The register has no field for the toll of a correct policy applied to the
+    wrong patient**, and this is the clearest instance of it.
+  closes_on: >
+    occlusion of the posterior ciliary arteries and infarction of the optic nerve
+    head — after which no treatment returns the sight
+  caught_in_time:
+    value: 0.85
+    units: >
+      fraction-of-patients (treated before permanent visual loss) — a reasoned
+      estimate. Permanent visual loss occurs in a minority of diagnosed patients in
+      high-income settings and the figure will be worse wherever presentation is
+      later
+    src: reasoning
+
+witness:
+  mechanism: >
+    `partial`, and the hole is at the top of the chain.
+    **WHAT IS ASSEMBLED.** GCA is a granulomatous inflammation of large and
+    medium-sized arteries with a predilection for branches of the external carotid
+    and for the aorta. Dendritic cells in the adventitia activate, T cells and
+    macrophages infiltrate the vessel wall, multinucleate giant cells form at the
+    media-intima junction, and the intima proliferates until the lumen occludes.
+    **IL-6 is central enough that blocking its receptor is a treatment** — which is
+    the strongest mechanistic statement this record can make, because it was tested
+    prospectively rather than inferred.
+    **WHAT IS MISSING IS WHY IT STARTS, AND IN WHOM.** No antigen, no trigger, no
+    autoantibody identified. The age restriction is absolute and unexplained: GCA
+    essentially does not occur before 50, and incidence climbs steeply after. The
+    ancestry restriction is equally unexplained. **A disease that requires both an
+    age and an ancestry and has no identified cause is a chain missing its first
+    link**, and `partial` says so.
+    Its relationship to polymyalgia rheumatica is unresolved — overlapping,
+    frequently co-occurring, treated similarly, and not agreed to be one disease.
+  intervention: >
+    `suppressive`, and the rung is honest: treatment holds the disease and nobody
+    is cured.
+    **GLUCOCORTICOIDS, SINCE THE 1950S, AND THEY WORK.** High-dose prednisone
+    arrests the inflammation and saves sight. The problem has never been efficacy;
+    it has been that the dose is large, the course is long, and relapse on taper is
+    common.
+    **GiACTA IS THE REGISTER'S CASE FOR A MECHANISM PAYING OUT**
+    (`10.1056/nejmoa1613849`): *"Sustained remission at week 52 occurred in 56% of
+    the patients treated with tocilizumab weekly and in 53% of those treated with
+    tocilizumab every other week, as compared with 14% of those in the placebo
+    group that underwent the 26-week prednisone taper and 18% of those in the
+    placebo group that underwent the 52-week prednisone taper (P<0.001 ...)"*, with
+    cumulative median prednisone of *"1862 mg in each tocilizumab group, as
+    compared with 3296 mg"*.
+    **READ THE ENDPOINT CAREFULLY, BECAUSE IT IS NOT SURVIVAL AND IT IS NOT
+    SIGHT.** What tocilizumab demonstrably does is let people stop taking steroids.
+    That is a large and real benefit in a disease whose chief residue is iatrogenic
+    — and it is an argument that the most valuable thing a new drug did here was
+    reduce the harm of the old one.
+  prevention: >
+    `none`. No exposure, no screening, no pre-clinical state to intervene in. The
+    only modifiable thing about GCA is how fast it is recognised, which belongs to
+    `window` and to the `diagnosis` blocker rather than to prevention.
+  ongoing: >
+    `moderate`. Months to years of tapering glucocorticoids with the monitoring
+    that requires — bone density, glucose, blood pressure, eyes — plus relapse
+    surveillance. Tocilizumab is a weekly or fortnightly injection. It is a
+    schedule and a set of consequences rather than a single daily tablet.
+
+moved:
+  - date: 2017
+    axis: efficacy
+    from: 0.3
+    to: 0.55
+    why: >
+      Tocilizumab, on GiACTA. The first agent to beat a prednisone taper in a
+      randomised trial, and the first steroid-sparing drug in the disease's
+      history. The `from` value is a reconstruction of where the axis stood on
+      glucocorticoids alone — sight generally saved, relapse on taper common — and
+      is not itself sourced.
+    src:
+      id: 10.1056/nejmoa1613849
+      retrieved: 2026-12-06
+      quote: >
+        Sustained remission at week 52 occurred in 56% of the patients treated with
+        tocilizumab weekly and in 53% of those treated with tocilizumab every other
+        week, as compared with 14% of those in the placebo group that underwent the
+        26-week prednisone taper and 18% of those in the placebo group that
+        underwent the 52-week prednisone taper
+
+holes:
+  - >
+    **WHY FIFTY, AND WHY EUROPEAN ANCESTRY.** Both restrictions are robust and
+    neither is explained. They are the sharpest clue the disease offers and nothing
+    has been built on them.
+  - >
+    **THE BURDEN FIGURE IS A SINGLE-REGION INCIDENCE AND IS LABELLED AS ONE.** No
+    pooled global estimate was located, and the ancestry dependence makes
+    extrapolation from a 93.9%-European cohort unsafe rather than merely imprecise.
+    This is the register's usual problem — see `multiple-symmetric-lipomatosis` —
+    arriving in a disease that is not rare where it occurs.
+  - >
+    **MORTALITY IS NOT DEMONSTRATED AND THE RECORD THEREFORE CANNOT BE RANKED.**
+    SMR 1.18 (0.83-1.52). With no `deaths` field, `knowledge_gap` and
+    `delivery_gap` are both null and this record is invisible to every weighted
+    view — the same structural hole `tinnitus` records from the disability side.
+  - >
+    **`efficacy: 0.55` IS A 52-WEEK REMISSION RATE FROM ONE TRIAL** and is not a
+    statement about sight preserved, which is what the disease is actually about.
+    No trial has been powered on visual outcome, because the event is too rare once
+    treatment starts promptly.
+  - >
+    **THE RELATIONSHIP TO POLYMYALGIA RHEUMATICA IS UNSETTLED** and PMR is not a
+    record. The toll citation here draws on a combined PMR-and-GCA cohort, which is
+    the clearest sign that the register is holding one of a pair.
+  - >
+    **TAKAYASU ARTERITIS IS THE MISSING SIBLING.** Large-vessel granulomatous
+    vasculitis in the young, predominantly non-European, and absent here. The
+    pairing would test whether the age and ancestry restrictions above are facts
+    about GCA or artefacts of who gets looked at.
+
+blockers:
+  - kind: knowledge
+    blocks: anything that prevents the disease or identifies who will get it
+    obstacles: []
+    what: >
+      No cause, no antigen, no trigger, no marker of susceptibility beyond age and
+      ancestry. Every treatment is immunosuppression applied after the vessel wall
+      is already inflamed. `scale: null`.
+    who_could: [academic, sponsor, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: diagnosis
+    blocks: treating before sight is lost rather than after
+    obstacles: []
+    what: >
+      **THE TREATMENT EXISTS AND WORKS; THE PROBLEM IS THE CLOCK.** A new headache,
+      jaw pain on chewing or transient visual loss in a person over 50 is the
+      presentation, and it is routinely attributed to something else first. Once
+      the optic nerve head infarcts there is nothing to offer.
+      What would close it is not a new test — biopsy and ultrasound both work — but
+      recognition at first contact, which is a health-system problem rather than a
+      scientific one. Fast-track GCA pathways exist in some systems and reduce
+      visual loss; they are not standard.
+    who_could: [health-system, government, nonprofit]
+    scale: 1.0e8
+    standing: alleged
+    src: recall
+
+  - kind: cost
+    blocks: tocilizumab, and therefore the steroid-sparing half of treatment
+    obstacles: []
+    what: >
+      Glucocorticoids cost nothing and carry the toll; the biologic that halves the
+      steroid exposure is on patent. So the population least able to afford
+      tocilizumab is the population that accumulates the full glucocorticoid
+      burden, in a disease of the elderly where that burden lands on bone and
+      glucose. No price is asserted — none was verified — and `scale` is an
+      order-of-magnitude placeholder.
+    who_could: [payer, manufacturer, health-system]
+    scale: 1.0e9
+    standing: alleged
+    src: recall
+
+assertion:
+  id: FND-A-0190
+  rated: 2026-12-06
+  by: [claude, jeremy]
