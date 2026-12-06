@@ -17554,3 +17554,76 @@ the cases that flatter its thesis is not measuring anything.
   nodosa, the IgA and cryoglobulinaemic vasculitides, or sarcoidosis.** Seven of
   the family's members remain unmeasured here, which is why only three are
   shortlisted.
+
+## 266
+
+**Nerve damage is a problem shared by 35 records and owned by none, and in most
+of them it is iatrogenic.** Raised by Jeremy on 2026-12-06 while adding
+`bells-palsy` — *"another vote for we need work on nerve damage and repair,
+because it pops up in many places now"* — and it measures out stronger than the
+intuition.
+
+**The census, and its method, which is crude.** Records whose text contains
+`nerve|neuropath|axon|demyelinat|myelin|denervat|neurodegener|ganglion|plexus|neurite|reinnervat|schwann`
+three or more times: **35 of 199.** That is a word count and not a verdict — it
+will catch a record that mentions a nerve in passing three times and miss one
+that means it once. It is reported as a proxy and the grouping below is what
+actually carries the finding.
+
+**Where the words sit is the result.** Counting the same pattern inside the
+`toll:` and `residue:` blocks specifically:
+
+- **23 records carry nerve damage in `toll`** — the permanent price of a
+  treatment that worked. `lung-cancer` (4), `peripheral-nerve-injury` (4),
+  `pleomorphic-adenoma` (4), `colorectal-cancer` (3), `chagas` (3),
+  `al-amyloidosis` (3), `multiple-symmetric-lipomatosis` (3), then
+  `nasopharyngeal-carcinoma`, `pancreatic-cancer`, `testicular-cancer`,
+  `breast-cancer`, `thyroid-cancer`, `tuberculosis`, `rhabdomyosarcoma`,
+  `soft-tissue-sarcoma`, `als`, `parkinsons`, `rabies`, `type-1-diabetes`,
+  `hearing-loss`, `graves-disease`, `varicella-zoster`, `msl-partial-lipodystrophy`.
+- **13 carry it in `residue`** — what the cure does not undo.
+  `peripheral-nerve-injury` (9), `leprosy` (6), `nasopharyngeal-carcinoma` (6),
+  `multiple-sclerosis` (4), `glaucoma` (3), `al-amyloidosis`, `road-injuries`,
+  `sarcopenia`, `type-2-diabetes`, `botulism`, `rhabdomyosarcoma`,
+  `soft-tissue-sarcoma`, `bells-palsy`.
+- And in a minority it is **the disease**: `als`, `parkinsons`,
+  `multiple-sclerosis`, `multiple-system-atrophy`, `peripheral-nerve-injury`,
+  `nmosd`, `glioblastoma`.
+
+**SO THE REGISTER'S NERVE PROBLEM IS NOT MAINLY NEUROLOGY. IT IS SURGICAL AND
+ONCOLOGICAL COLLATERAL.** Nine of the `toll` records are cancers, and the shape
+is the same in each: the tumour is cured and a nerve is spent doing it. That is
+not what "we need work on nerve damage" sounds like when said aloud, and it
+changes what the work would be — a register of curable cancers paying in nerves
+is an argument for intraoperative nerve preservation and for repair, not for
+neurodegeneration research.
+
+**The register's own verdict on the underlying capability is already filed.**
+`peripheral-nerve-injury`: `mechanism: established`, `intervention:
+disease-modifying`, `efficacy: 0.45`, quadrant **known & modifiable**. The
+biology is understood and nothing arrests it — which is the register's way of
+saying this is an engineering problem with a known target.
+
+**And `bells-palsy` states the sharpest version of why it matters:** its
+synkinesis is reinnervation that *happened* and arrived at the wrong muscles, so
+the eye closes when the mouth moves. Repair is not absent here. Direction is.
+Nothing in the register regrows a nerve to the right target, and
+`bells-palsy`'s third blocker files that as shared rather than local for exactly
+this reason.
+
+**What is missing from the schema.** No field expresses a capability whose
+absence limits 35 records across five capability tiers. `blockers[].obstacles`
+links a blocker to a named obstacle, which is the nearest thing, and no obstacle
+covers this. **This is the strongest case the register has produced for a
+cross-record shared-blocker object** — stronger than the four cause-in /
+condition-out findings, because those were each fixed by writing one record and
+this one cannot be.
+
+**Not decided, and both are Jeremy's:**
+
+- Whether a shared blocker gets a first-class representation, or whether
+  `obstacles` is extended to carry it.
+- Whether `peripheral-nerve-injury` is promoted to being the register's named
+  home for the capability — it already holds 158 of the pattern's hits, nine
+  times the next record — or whether that conflates a disease with a missing
+  technology, which is the mistake `obesity` was nearly filed under.

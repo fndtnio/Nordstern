@@ -95,6 +95,7 @@
 | liver-cancer ⚑ ⧗ ⧉ | established | obje·part·none | curative | **curable** | **costly** | 0.09 | barely |
 | lung-cancer ⚑ ⧗ ⧉ | established | obje·part·good | curative | **curable** | **costly** | 0.0875 | barely |
 | strongyloidiasis ⚑ ⧗ | established | obje·none·none | curative | **curable** | clean | 0.085 | barely |
+| bells-palsy ⚑ ⧗ | correlates | clin·part·none | curative | **curable** | clean | 0.076 | barely |
 | pancreatic-cancer ⚑ ⧗ ⧉ | established | obje·part·part | curative | **curable** | **costly** | 0.066 | barely |
 | type-2-diabetes ⚑ ⧗ ⧉ | established | obje·part·part | curative | **curable** | **costly** | 0.035 | undelivered |
 | chagas ⚑ ⧗ ⧉ | partial | obje·none·none | curative | **curable** | clean | 0.03 | undelivered |
@@ -250,7 +251,7 @@
   - mesothelioma (toll major, predictive none)
   - dipg (toll major, predictive none)
 
-184/198 records carry a prognostic or predictive gap.
+185/199 records carry a prognostic or predictive gap.
 predictive question with no answer needed: pleomorphic-adenoma, botulism, genital-chlamydia, syphilis, schistosomiasis, buruli-ulcer, yaws, hepatitis-c, noma, hashimotos-thyroiditis, cholera, presbyopia, celiac-disease
   three different reasons, indistinguishable in the schema: abolished by a
   good-enough treatment, nothing course-altering to predict, or only one
@@ -362,6 +363,7 @@ predictive question with no answer needed: pleomorphic-adenoma, botulism, genita
 | **asthma** | `both` | costly | major | 0.12 |
 | **atrial-fibrillation** | `cure-costs` | costly | — | — |
 | **bacterial-meningitis** | `disease-residue` | clean | catastrophic | 0.2 |
+| **bells-palsy** | `disease-residue` | clean | major | 0.17 |
 | **benign-prostatic-hyperplasia** | `both` | costly | major | 0.12 |
 | **bipolar** | `cure-costs` | costly | — | — |
 | **bladder-cancer** | `cure-costs` | costly | — | — |
@@ -541,6 +543,7 @@ register has no axis that records it (gaps.md #98).
 describes no patient. Read the strata, not the row.
 
 - **non-hodgkin-lymphoma** — efficacy 0.55, capability **curable** · 6 strata spanning curable, managed, partial
+- **bells-palsy** — efficacy 0.19, capability **curable** · **and no strata at all**, so nothing carries the real numbers
 - **mcas** — efficacy 0.9, capability **managed** · **and no strata at all**, so nothing carries the real numbers
 - **low-back-pain** — efficacy 0.3, capability **unsolved** · **and no strata at all**, so nothing carries the real numbers
 - **peripheral-nerve-injury** — efficacy 0.45, capability **partial** · 3 strata spanning curable, partial
@@ -932,6 +935,7 @@ describes no patient. Read the strata, not the row.
 - **liver-cancer** — closes on growth beyond transplantable or resectable limits, vascular invasion, or decompensation of the underlying liver — whichever comes first, and the last of those is not about the tumour; 0.25 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **lung-cancer** — closes on local invasion and metastatic spread, which occur before any symptom in roughly half of cases; 0.2 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **strongyloidiasis** — closes on initiation of corticosteroids or other immunosuppression; HTLV-1 co-infection; transplantation; haematological malignancy; 0.15 caught in time
+- **bells-palsy** — closes on roughly 72 hours from the onset of weakness, after which the corticosteroid benefit is not established; 0.45 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
 - **pancreatic-cancer** — closes on dissemination beyond the pancreas — **which may occur before the tumour is detectable**, and that is the open question rather than a stated fact; 0.2 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **type-2-diabetes** — closes on irreversible beta cell loss, and the accumulation of vascular complications — a few years from onset; 0.1 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **chagas** — closes on established cardiomyopathy or megaviscera — conduction tissue and enteric nerve loss, structural and irreversible; 0.1 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
@@ -1089,6 +1093,7 @@ describes no patient. Read the strata, not the row.
 - **liver-cancer** — curable, barely (reach 0.09) · blockers: diagnosis,knowledge,logistics,policy · from ~$2e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, payer, philanthropy, regulator, software, sponsor
 - **lung-cancer** — curable, barely (reach 0.0875) · blockers: cost,diagnosis,knowledge,policy · from ~$4e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, payer, philanthropy, sponsor
 - **strongyloidiasis** — curable, barely (reach 0.085) · blockers: diagnosis,knowledge,logistics,policy,regulatory · from ~$2e+07 · academic, government, health-system, manufacturer, nonprofit, philanthropy, regulator, software, sponsor
+- **bells-palsy** — curable, barely (reach 0.076) · blockers: knowledge,logistics · from ~$1e+06 · academic, government, health-system, patient-org, philanthropy, sponsor
 - **pancreatic-cancer** — curable, barely (reach 0.066) · blockers: diagnosis,knowledge,logistics,no-sponsor · from ~$1e+09 · academic, government, health-system, manufacturer, patient-org, payer, philanthropy, regulator, software, sponsor
 - **type-2-diabetes** — curable, undelivered (reach 0.035) · blockers: cost,diagnosis,knowledge,logistics,policy · from ~$5e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, payer, philanthropy, regulator, sponsor
 - **chagas** — curable, undelivered (reach 0.03) · blockers: diagnosis,knowledge,logistics,no-sponsor · from ~$5e+07 · academic, government, health-system, nonprofit, patient-org, philanthropy, sponsor
@@ -1166,14 +1171,14 @@ describes no patient. Read the strata, not the row.
 | mechanism | a treatment that works | alters the course | nothing yet |
 |---|---|---|---|
 | **known** | **known & treatable**<br>abdominal-aortic-aneurysm · amr-infection · anaemia · anal-cancer · anca-associated-vasculitis · anti-nmda-receptor-encephalitis · asthma · atrial-fibrillation · bacterial-meningitis · benign-prostatic-hyperplasia · bladder-cancer · botulism · breast-cancer · burns · buruli-ulcer · candidaemia · cataract · celiac-disease · cellulitis · cervical-cancer · chagas · childhood-all · childhood-pneumonia · chronic-kidney-disease · cirrhosis · clubfoot · cml · coccidioidomycosis · colorectal-cancer · congenital-heart-disease · covid-19 · cre · crohns · cryptococcal-meningitis · cystic-fibrosis · dengue · dental-caries · diarrhoeal-disease · ebola · echinococcosis · endometriosis · eosinophilic-oesophagitis · epilepsy · ewing-sarcoma · familial-hypercholesterolaemia · gastric-cancer · genital-chlamydia · genital-herpes · giant-cell-arteritis · gist · glaucoma · gonorrhoea · graves-disease · h-pylori-infection · h-pylori-ulcer · hashimotos-thyroiditis · hat · head-neck-cancer · hearing-loss · hepatitis-b · hepatitis-c · hiv · hpv-infection · hypertension · influenza · invasive-aspergillosis · leprosy · listeriosis · liver-cancer · lung-cancer · lupus · lymphatic-filariasis · macular-degeneration · malaria · maternal-haemorrhage · mcas · measles · melanoma · migraine · migraine-with-aura · mrsa · multiple-sclerosis · myasthenia-gravis · mycetoma · mycoplasma-genitalium · narcolepsy-type-1 · nasopharyngeal-carcinoma · neonatal-conditions · neonatal-diabetes · nmosd · noma · non-hodgkin-lymphoma · non-typhoidal-salmonellosis · obesity · obstetric-fistula · onchocerciasis · opioid-use-disorder · osteoarthritis · osteoporosis · osteosarcoma · pancreatic-cancer · penile-cancer · periodontitis · pku · pleomorphic-adenoma · polycythaemia-vera · pots · presbyopia · prostate-cancer · psoriasis · rabies · refractive-error · renal-cell-carcinoma · retinopathy-of-prematurity · rhabdomyosarcoma · rheumatoid-arthritis · road-injuries · scabies · schistosomiasis · schizophrenia · sepsis · sickle-cell · smallpox · snakebite · soft-tissue-sarcoma · soil-transmitted-helminths · spinal-muscular-atrophy · strongyloidiasis · syphilis · taeniasis-cysticercosis · testicular-cancer · thoracic-aortic-aneurysm · thyroid-cancer · trachoma · trichomoniasis · tuberculosis · type-1-diabetes · type-2-diabetes · typhoid · ulcerative-colitis · uterine-cancer · uterine-fibroids · uveal-melanoma · vaginal-cancer · varicella-zoster · visceral-leishmaniasis · vulvar-cancer · wilsons-disease · yaws | **known & modifiable**<br>acute-myeloid-leukaemia · al-amyloidosis · als · alzheimers · cholera · cmv-infection · dipg · duchenne · glioblastoma · h5n1 · heart-failure · idiopathic-pulmonary-fibrosis · ischaemic-heart-disease · mesothelioma · peripheral-nerve-injury · rheumatic-heart-disease · sarcopenia · stroke · toxoplasmosis | **engineering problem**<br>acute-bronchitis · cerebral-palsy · copd · cryptosporidiosis · disorders-of-consciousness · dracunculiasis · ebv-infection · food-allergy · huntington · marburg · msl-partial-lipodystrophy · msmds · multiple-system-atrophy · parkinsons · patau-syndrome · prion-disease · tay-sachs · usher-syndrome |
-| **not known** | **empirical foothold**<br>— | **empirical luck**<br>anxiety-disorders · bipolar · idiopathic-hypersomnia · kawasaki-disease | **frontier**<br>depression · heds · keloid · kleine-levin-syndrome · low-back-pain · me-cfs · multiple-symmetric-lipomatosis · tinnitus |
+| **not known** | **empirical foothold**<br>— | **empirical luck**<br>anxiety-disorders · bells-palsy · bipolar · idiopathic-hypersomnia · kawasaki-disease | **frontier**<br>depression · heds · keloid · kleine-levin-syndrome · low-back-pain · me-cfs · multiple-symmetric-lipomatosis · tinnitus |
 
 ## Blocker census
 
 | kind | n |
 |---|---|
-| knowledge | 255 |
-| logistics | 140 |
+| knowledge | 257 |
+| logistics | 141 |
 | diagnosis | 134 |
 | policy | 101 |
 | cost | 77 |
@@ -1185,8 +1190,8 @@ describes no patient. Read the strata, not the row.
 | candidate-untested | 11 |
 | manufacturing | 10 |
 
-**864 across 198 records.**
+**867 across 199 records.**
 
-standing: alleged=48 · disputed=10 · documented=805 · refuted=1
+standing: alleged=48 · disputed=10 · documented=808 · refuted=1
 
 knowledge-blocked only (no delivery lever): rhabdomyosarcoma, huntington

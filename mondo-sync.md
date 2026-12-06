@@ -5,8 +5,8 @@ identifier once; this checks that it is still true and reports what Mondo
 knows that the register does not. Re-run after a Mondo release.
 
 - Mondo release: **2026-12-01** · checked 2026-12-06
-- 157 identifiers checked
-- 0 dead · 2 scope warnings · 119 import proposals
+- 158 identifiers checked
+- 0 dead · 2 scope warnings · 120 import proposals
 
 ## Dead join keys
 
@@ -40,6 +40,7 @@ reproducible in the first place.
 - **anti-nmda-receptor-encephalitis** — Mondo exact synonyms not in `also`: `limbic encephalitis with N-methyl-D-aspartate receptor antibodies`, `limbic encephalitis with NMDA receptor antibodies`
 - **atrial-fibrillation** — Mondo exact synonyms not in `also`: `atrial fibrillation (disease)`
 - **bacterial-meningitis** — Mondo exact synonyms not in `also`: `Bacteria caused infectious meningitis`
+- **bells-palsy** — Mondo exact synonyms not in `also`: `facial nerve palsy`, `facial nerve paralysis`, `palsy of facial nerve`
 - **bipolar** — Mondo exact synonyms not in `also`: `major affective disorder`
 - **bladder-cancer** — Mondo exact synonyms not in `also`: `cancer of urinary bladder`, `malignant bladder neoplasm`, `malignant bladder tumor`, `malignant bladder tumour`, `malignant neoplasm of bladder`, `malignant neoplasm of the bladder`, `malignant neoplasm of the urinary bladder`, `malignant neoplasm of urinary bladder`, `malignant neoplasm, bladder`, `malignant neoplasm, urinary bladder`, `malignant tumor of bladder`, `malignant tumor of the bladder`, `malignant tumor of the urinary bladder`, `malignant tumor of urinary bladder`, `malignant tumor, urinary bladder`, `malignant tumour of bladder`, `malignant tumour of the bladder`, `malignant tumour of the urinary bladder`, `malignant tumour of urinary bladder`, `malignant urinary bladder neoplasm`, `malignant urinary bladder tumor`, `malignant urinary bladder tumour`, `urinary bladder malignant neoplasm`, `urinary bladder malignant tumor`, `urinary bladder malignant tumour`
 - **breast-cancer** — Mondo exact synonyms not in `also`: `cancer of breast`, `malignant breast neoplasm`, `malignant breast tumor`, `malignant breast tumour`, `malignant neoplasm of breast`, `malignant neoplasm of the breast`, `malignant tumor of breast`, `malignant tumor of the breast`, `malignant tumour of breast`, `malignant tumour of the breast`
@@ -187,31 +188,31 @@ is a join key into a dataset the register cannot currently reach.
 
 | source | records | what it unlocks |
 |---|---|---|
-| `MEDGEN` | 148/157 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
-| `UMLS` | 148/157 | concept mapping across vocabularies |
-| `DOID` | 133/157 | disease ontology |
-| `NCIT` | 130/157 | cancer and biomedical terminology |
-| `SCTID` | 129/157 | clinical coding (SNOMED CT) |
-| `MESH` | 123/157 | literature search |
-| `ICD9` | 113/157 | burden — historical coding, still the key for older series |
-| `icd11.foundation` | 99/157 | burden — current WHO classification |
-| `EFO` | 85/157 | experimental factor ontology — the key into GWAS and biobank data |
-| `ICD10CM` | 84/157 | burden — the route into GBD cause mappings |
-| `Orphanet` | 76/157 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
-| `GARD` | 74/157 | rare disease information |
-| `MedDRA` | 48/157 | adverse event and regulatory coding |
-| `NANDO` | 37/157 | Japanese intractable disease designations |
-| `ICD10WHO` | 35/157 | burden — the route into GBD cause mappings |
-| `OMIM` | 32/157 | genetic — gene and variant level |
-| `NORD` | 27/157 | rare disease information |
-| `HP` | 19/157 | — |
-| `ONCOTREE` | 10/157 | — |
-| `OMIMPS` | 9/157 | OMIM phenotypic series |
-| `birnlex` | 8/157 | neuroscience terminology |
-| `ICDO` | 7/157 | oncology morphology coding |
-| `CSP` | 3/157 | — |
-| `MFOMD` | 1/157 | mental functioning ontology |
-| `Wikipedia` | 1/157 | — |
+| `MEDGEN` | 149/158 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
+| `UMLS` | 149/158 | concept mapping across vocabularies |
+| `DOID` | 134/158 | disease ontology |
+| `NCIT` | 131/158 | cancer and biomedical terminology |
+| `SCTID` | 130/158 | clinical coding (SNOMED CT) |
+| `MESH` | 124/158 | literature search |
+| `ICD9` | 114/158 | burden — historical coding, still the key for older series |
+| `icd11.foundation` | 99/158 | burden — current WHO classification |
+| `EFO` | 86/158 | experimental factor ontology — the key into GWAS and biobank data |
+| `ICD10CM` | 85/158 | burden — the route into GBD cause mappings |
+| `Orphanet` | 77/158 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
+| `GARD` | 74/158 | rare disease information |
+| `MedDRA` | 48/158 | adverse event and regulatory coding |
+| `NANDO` | 37/158 | Japanese intractable disease designations |
+| `ICD10WHO` | 35/158 | burden — the route into GBD cause mappings |
+| `OMIM` | 32/158 | genetic — gene and variant level |
+| `NORD` | 27/158 | rare disease information |
+| `HP` | 19/158 | — |
+| `ONCOTREE` | 10/158 | — |
+| `OMIMPS` | 9/158 | OMIM phenotypic series |
+| `birnlex` | 8/158 | neuroscience terminology |
+| `ICDO` | 7/158 | oncology morphology coding |
+| `CSP` | 3/158 | — |
+| `MFOMD` | 1/158 | mental functioning ontology |
+| `Wikipedia` | 1/158 | — |
 
 Per record:
 
@@ -228,6 +229,7 @@ Per record:
 - **asthma** — `DOID:2841` · `HP:0002099` · `ICD10CM:J45` · `ICD10WHO:J45` · `ICD9:493,493.81,493.9` · `MEDGEN:2109` · `MESH:D001249` · `NCIT:C28397` · `SCTID:31387002` · `UMLS:C0004096` · `icd11.foundation:1656445230`
 - **atrial-fibrillation** — `DOID:0060224` · `EFO:0000275` · `HP:0005110` · `ICD9:427.31` · `MEDGEN:445` · `MESH:D001281` · `NANDO:2100051,2200226` · `NCIT:C50466` · `SCTID:49436004` · `UMLS:C0004238` · `icd11.foundation:171698302`
 - **bacterial-meningitis** — `DOID:9470` · `EFO:1000831` · `GARD:0005881` · `ICD9:320,320.7,320.89,320.9` · `MEDGEN:39048` · `MESH:D016920` · `MedDRA:10004049` · `NCIT:C118297` · `SCTID:95883001` · `UMLS:C0085437` · `icd11.foundation:684930313`
+- **bells-palsy** — `DOID:12506` · `EFO:0007167` · `ICD10CM:G51.0` · `ICD9:351.0` · `MEDGEN:87660` · `MESH:D020330` · `NCIT:C26769` · `Orphanet:2810` · `SCTID:193093009` · `UMLS:C0376175`
 - **bipolar** — `DOID:3312` · `ICD10CM:F31` · `ICD10WHO:F31` · `ICD9:296.40,296.60,296.80,296.89` · `MEDGEN:2649` · `MESH:D001714` · `NCIT:C34423` · `SCTID:13746004` · `UMLS:C0005586` · `birnlex:12754`
 - **bladder-cancer** — `DOID:11054` · `ICD10CM:C67` · `ICD9:188,188.8,188.9` · `MEDGEN:14150` · `NCIT:C9334` · `OMIM:109800` · `Orphanet:157980` · `SCTID:399326009` · `UMLS:C0005684` · `icd11.foundation:1244512758`
 - **botulism** — `CSP:5000-0060` · `DOID:11976` · `EFO:0005542` · `GARD:0000943` · `MEDGEN:14204` · `MESH:D001906` · `MedDRA:10006041` · `NCIT:C84599` · `Orphanet:1267` · `SCTID:398565003` · `UMLS:C0006057` · `icd11.foundation:78422942`
@@ -548,4 +550,4 @@ which are one word and genuine — so it is left visible and named here.
 
 ## Changes since the last snapshot
 
-- `MONDO:0005530` **new** — first time this identifier has been snapshotted
+- `MONDO:0005665` **new** — first time this identifier has been snapshotted

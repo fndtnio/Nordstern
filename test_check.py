@@ -401,9 +401,25 @@ class TestResidual(unittest.TestCase):
         # over different denominators, not a partition of the diagnosed. The
         # record says so in its own `holes`, and inventing the fractions to
         # satisfy `strata` is the failure this register exists to refuse.
+        #
+        # `bells-palsy` JOINED THE LIST ON 2026-12-06, AND THE DECISION IS THE
+        # SAME SHAPE AS `mcas`'s. The record wants strata: degree of weakness at
+        # presentation is its main prognostic split, with complete paralysis
+        # recovering materially worse than partial. What does not exist is a
+        # sourced partition of the diagnosed into those two groups. The trial the
+        # record rests on (`10.1056/nejmoa072006`) reports recovery by treatment
+        # arm, not by presenting severity, so the fractions would have to be
+        # invented — and `strata` with invented fractions is worse than absent
+        # `strata`, because a reader cannot see that it was guessed. The record
+        # says this in its own `holes`.
+        #
+        # It is also the narrowest residual record in the corpus and the only one
+        # with an effective treatment, which is worth noting against the other
+        # three: `residual: true` marks a bucket diagnosed by exclusion, not a
+        # disease nobody can help.
         bare = sorted(r["slug"] for r in self.records
                       if r.get("residual") and not r.get("strata"))
-        self.assertEqual(bare, ["low-back-pain", "mcas", "tinnitus"],
+        self.assertEqual(bare, ["bells-palsy", "low-back-pain", "mcas", "tinnitus"],
                          "a new residual record without strata needs a decision, "
                          "not a silent addition")
 

@@ -26894,6 +26894,209 @@
    }
   },
   {
+   "slug": "bells-palsy",
+   "id": "FND-D-0199",
+   "name": "Bell's palsy",
+   "also": [
+    "idiopathic facial palsy",
+    "idiopathic facial nerve paralysis",
+    "acute idiopathic facial paresis"
+   ],
+   "mondo": "MONDO:0005665",
+   "kind": "disease",
+   "residual": true,
+   "contested": false,
+   "burden": {
+    "incidence": {
+     "value": 0.00023,
+     "units": "cases per person per year — roughly 15 to 30 per 100,000 annually in the series that report it, which over the world's population is of the order of one to two million episodes a year. **The figure is recalled and the range is wide**: ascertainment depends on whether mild cases present at all, and on how reliably secondary causes are excluded before the label is applied, which for a diagnosis of exclusion is the whole difficulty",
+     "src": "recall"
+    },
+    "note": "**NO `deaths` FIELD, AND THAT IS NOT AN OMISSION.** Bell's palsy does not kill. It is therefore invisible to `knowledge_gap` and `delivery_gap`, and it is the 54th record in the corpus that can be ranked on neither deaths nor `ylds` — the structural problem `records-queue.md` named on 2026-09-01 and that `ylds_ingest.py` now exists to fix. **It may not be fixable for this record even then.** GBD does not obviously carry Bell's palsy as its own cause, so the export may leave the field empty where other records get filled. That is worth knowing before the pass runs: the ingester's unmapped list is the place it will show up."
+   },
+   "axes": {
+    "mechanism": "correlates",
+    "intervention": "curative",
+    "prevention": "none",
+    "ongoing": "none",
+    "efficacy": {
+     "value": 0.19,
+     "units": "fraction-of-patients (**absolute** gain in complete recovery attributable to early prednisolone) — 83.0% minus 63.6%, from the trial cited below. **THIS IS AN ATTRIBUTABLE EFFECT AND NOT AN OUTCOME RATE, AND THE TWO DIFFER BY A FACTOR OF FOUR HERE.** Roughly 64% of patients recover complete facial function with no treatment at all; treating everybody raises that to 83%. Reading the outcome rate as efficacy would credit the drug with the two thirds who were going to recover anyway. The convention followed is `osteoporosis`'s, which states its own units as *meaningful absolute risk reduction* for the same reason",
+     "src": {
+      "id": "10.1056/nejmoa072006",
+      "retrieved": "2026-12-06",
+      "quote": "At 3 months, the proportions of patients who had recovered facial function were 83.0% in the prednisolone group as compared with 63.6% among patients who did not receive prednisolone"
+     }
+    },
+    "access": {
+     "value": 0.4,
+     "units": "fraction-of-patients (receiving corticosteroids inside the effective window) — a reasoned estimate, and limited by three different things rather than by the drug. Prednisolone is generic, oral and cheap, so cost is not the constraint: **presenting within 72 hours is**, as is being diagnosed correctly rather than sent away, and as is a clinician willing to treat before secondary causes have been excluded. In well-served systems this is high; globally it is not",
+     "src": "reasoning"
+    }
+   },
+   "measurement": {
+    "diagnostic": "clinical",
+    "prognostic": "partial",
+    "predictive": "none",
+    "witness": "**THIS IS THE REGISTER'S CLEANEST CASE OF A DIAGNOSIS THAT CANNOT BE CONFIRMED, ONLY FAILED TO BE REFUTED.** `diagnostic: clinical`, and the clinical act is subtraction. Bell's palsy is *defined* as acute lower-motor-neuron facial weakness with no cause found, so the diagnosis is what remains after `stroke` (which spares the forehead and is the error that matters most), `varicella-zoster`'s Ramsay Hunt (vesicles, ear pain, hearing loss), Lyme disease, parotid and skull-base tumours including `pleomorphic-adenoma`, Guillain-Barré, sarcoidosis and middle-ear disease have been considered and rejected. **There is no test that says yes.** Every test in the work-up is there to say no to something else. That is why `residual: true`. It is the `SCHEMA.md` definition exactly — *\"an idiopathic/non-specific bucket\"* — and unlike `low-back-pain`, `mcas` and `tinnitus` the bucket here is narrow, acute and has an effective treatment, which makes it the most tractable residual record in the corpus. PROGNOSTIC is `partial` and genuinely useful: **the degree of weakness at presentation is the main predictor**, with complete paralysis recovering worse than partial, and electrophysiology adding something after the first week — too late to guide the decision that matters. PREDICTIVE is `none`: nothing identifies who will benefit from steroids, which is why everyone inside the window is treated to gain the 19%."
+   },
+   "toll": {
+    "severity": "minor",
+    "permanent": false,
+    "what": "Ten days of oral prednisolone. Insomnia, mood disturbance, raised blood glucose — which in a patient with `type-1-diabetes` or `type-2-diabetes` is a real and sometimes hospitalising problem rather than a nuisance — and the small risks that attend any short steroid course. Nothing permanent, and nothing after the course ends, which is why `ongoing` is `none`. **Acyclovir is not here, and its absence is the finding.** The same trial that establishes the steroid effect tested it: *\"There is no evidence of a benefit of acyclovir given alone or an additional benefit of acyclovir in combination with prednisolone.\"* Antivirals are still widely given on the strength of the viral hypothesis that `mechanism: correlates` declines to accept — **treatment following a mechanism the evidence does not support**, which is the inverse of this register's usual complaint and worth one record saying so.",
+    "incidence": {
+     "value": 0.01,
+     "units": "fraction-of-treated (harm from a ten-day steroid course that outlasts it) — a reasoned estimate, low",
+     "src": "reasoning"
+    }
+   },
+   "residue": {
+    "severity": "major",
+    "permanent": true,
+    "what": "**WHAT INCOMPLETE RECOVERY LEAVES IS `SCHEMA.md`'S OWN EXAMPLE OF `major`.** Permanent facial asymmetry, visible at rest and worse on movement. Synkinesis — the eye closing when the mouth moves, because regrowing axons reach the wrong muscles — which is the register's clearest instance of repair happening and happening *wrongly*. Incomplete eye closure, with the corneal exposure and sight risk that follows. Altered taste, and in some patients persistent hyperacusis. This is a face, so the residue is also social in the way `obstetric-fistula`'s record established a residue can be: it is permanently visible to everyone the patient meets, and the severity field holds one word for that.",
+    "incidence": {
+     "value": 0.17,
+     "units": "fraction-of-patients (failing to recover complete facial function despite early prednisolone) — the complement of the treated arm's 83.0% in the trial below, so this figure and `efficacy` come from the same two numbers and move together",
+     "src": {
+      "id": "10.1056/nejmoa072006",
+      "retrieved": "2026-12-06",
+      "quote": "At 3 months, the proportions of patients who had recovered facial function were 83.0% in the prednisolone group as compared with 63.6% among patients who did not receive prednisolone"
+     }
+    }
+   },
+   "window": {
+    "what": "**SEVENTY-TWO HOURS, AND IT IS ONE OF THE FEW HARD WINDOWS IN THE REGISTER THAT IS BOTH SHORT AND WELL EVIDENCED.** The trial that establishes the steroid effect randomised patients within 72 hours of onset, so the 19 points of extra complete recovery are a claim about treatment started inside that window and not about prednisolone in general. Started later, the evidence does not support it. **What closes the window is almost entirely how the patient and the system read the first day.** A sudden one-sided facial droop that turns out to be a `stroke` is a hospital emergency everywhere; the same droop that turns out to be this is frequently a routine appointment in a few days' time — and the triage that correctly rules out stroke has, by then, often spent the window that mattered for the diagnosis it ruled in.",
+    "closes_on": "roughly 72 hours from the onset of weakness, after which the corticosteroid benefit is not established",
+    "recurs": false,
+    "caught_in_time": {
+     "value": 0.45,
+     "units": "fraction-of-patients (treated inside 72 hours) — a reasoned estimate, close to `access` because for this record they are nearly the same quantity: the drug is cheap and available, so access is mostly a question of arriving in time",
+     "src": "reasoning"
+    }
+   },
+   "witness": {
+    "mechanism": "`correlates`, **and this is the rating this record exists to defend.** The lesion is not in doubt: acute inflammation and oedema of the facial nerve within the fallopian canal, where bone leaves it nowhere to swell, producing compression and conduction block. That much is anatomy and is secure, and it is also why a short steroid course is the rational treatment. **WHAT CAUSES THE INFLAMMATION IS NOT KNOWN.** The leading account is reactivation of herpes simplex virus type 1 in the geniculate ganglion. It is plausible, it has been pursued for decades, and it rests on viral genome detection in nerve tissue, animal models, and the analogy with `varicella-zoster`'s Ramsay Hunt — where the virus *is* identified and the disease is therefore not this one. **AND THE TREATMENT TRIAL ARGUES AGAINST IT.** If HSV-1 reactivation were the operative cause, aciclovir should help. It does not: `10.1056/nejmoa072006` found *\"no evidence of a benefit of acyclovir given alone or an additional benefit of acyclovir in combination with prednisolone.\"* That is not a refutation of the hypothesis — the drug may be given too late, or the damage may be immune rather than viral by the time anyone presents — but it is the sort of forward test `../framing.org` demands, and the mechanism did not pass it. So: reproducible associations, no chain that would survive a refutation attempt, and a licensed drug derived from the chain that fails to work. `correlates` is the honest rung. **`partial` would have been the comfortable one** — the anatomy tempts it — but `partial` means *a chain with a named hole*, and here the hole is the first step. Note what that does to this record's quadrant: it is a disease the register can treat effectively and cannot explain. The reverse of the usual complaint.",
+    "intervention": "`curative`, read strictly: **a finite intervention ends the disease.** Ten days of prednisolone, nothing afterwards, and in those it helps the episode ends with complete recovery of function. `ongoing: none` for the same reason, and `recurs: false` — this is not a disease anybody is managed for. **THE AWKWARDNESS IS THAT THE DISEASE ALSO ENDS BY ITSELF IN ABOUT 64% OF PATIENTS**, which is what `efficacy: 0.19` carries and what the rung cannot. The ladder describes what the treatment does when it works; the scalar describes how often the working is attributable to it. Keeping them apart is the only way a record like this can be honest, and it is the first record where the two readings differ by a factor of four. Eye protection — lubrication, taping at night — is not on the ladder and prevents a `residue` rather than altering the course. Surgical decompression is not supported. Physiotherapy and, for established synkinesis, botulinum toxin, are treatments of the residue and belong to it.",
+    "prevention": "`none`, and this is the rung with no argument to it. Nothing is known to reduce the chance of an episode, because nothing is known about what starts one — `prevention: none` here is a direct consequence of `mechanism: correlates` rather than an independent finding. `SCHEMA.md` notes that prevention is independent of intervention; this record is a case where it is not independent of *mechanism*. The register has no rung for *protecting against the sequela rather than the disease*, which is what corneal care actually is, and `celiac-disease` made the same complaint about avoidance from the other direction.",
+    "ongoing": "`none`. A finite ten-day course and no monitoring, no maintenance and no follow-up obligation for the large majority who recover. This is the floor of the axis and one of the few records that genuinely sits on it — useful mainly as the anchor against which `opioid-use-disorder`'s daily supervised dosing and `SCHEMA.md`'s dialysis benchmark can be read."
+   },
+   "holes": [
+    "> **NO `strata`, AND THE RECORD SHOULD PROBABLY HAVE THEM.** Degree of weakness at presentation is the main prognostic split — complete paralysis recovers materially worse than partial — and it is exactly the kind of division `strata` exists for. **The fractions were not located**, and a stratum with invented fractions is worse than none, so the field is absent and this entry stands in its place. `residual: true` without `strata` also puts this record into `test_check.py`'s tripwire list, which is where it belongs: the tripwire's purpose is to make the omission a decision rather than an oversight.",
+    "> **`access: 0.4` AND `caught_in_time: 0.45` ARE REASONED AND NEARLY THE SAME NUMBER.** For most records those are independent; here the drug is cheap and everywhere, so both are mostly asking whether the patient arrived inside 72 hours. A sourced figure for the proportion treated within the window — from any national dataset — would improve both at once and is the single most valuable addition to this file.",
+    "> **THE INCIDENCE FIGURE IS `src: recall` AND THE RANGE IN THE LITERATURE IS WIDE.** For a diagnosis of exclusion, incidence depends on how rigorously secondary causes were excluded before the label was applied, so series are not straightforwardly comparable. It is the weakest sourced claim here.",
+    "> **NERVE REPAIR IS THE COMMONALITY THIS RECORD MAKES VISIBLE, AND IT IS BIGGER THAN THIS RECORD.** Thirty-seven records in the corpus turn on nerve damage or its repair, and they are spread across every capability tier: as **the disease** (`als`, `parkinsons`, `multiple-sclerosis`, `peripheral-nerve-injury`, `prion-disease`, `multiple-system-atrophy`), as **the permanent toll of curing something else** (`nasopharyngeal-carcinoma`, `pleomorphic-adenoma`, `colorectal-cancer`, `pancreatic-cancer`, `lung-cancer`, `soft-tissue-sarcoma`), and as **the residue a cure does not undo** (`leprosy`, `chagas`, `varicella-zoster`, and this record). The register's own verdict on the underlying problem is already filed: `peripheral-nerve-injury` is `mechanism: established`, `intervention: disease-modifying`, `efficacy: 0.45`, quadrant **known & modifiable** — meaning the biology is understood and nothing arrests it. **Nothing in the register regrows a nerve correctly**, and this record's synkinesis is the clearest statement of why that matters: repair does happen here, and it reaches the wrong muscles. **No field expresses a problem shared across thirty-seven records**, and this is the strongest case yet for one. It belongs in gaps.md rather than in this file.",
+    "> **ACYCLOVIR IS STILL GIVEN AND THE TRIAL SAYS NOT TO.** The register has no way to record *a treatment in common use that the evidence does not support*. `low-back-pain` has the same problem from the harm side with opioids and imaging; here the drug is merely useless rather than harmful, which may be why nothing flags it."
+   ],
+   "blockers": [
+    {
+     "kind": "knowledge",
+     "blocks": "saying what causes the inflammation",
+     "obstacles": [],
+     "what": "The HSV-1 reactivation hypothesis has been pursued for decades without becoming a chain, and the aciclovir arm of `10.1056/nejmoa072006` is evidence against its being operative at the time patients present. Until something replaces it there is no prevention and no way to select patients for anything. **This is the blocker that holds `mechanism` at `correlates` and `prevention` at `none` simultaneously**, which is unusual — in most records those two are limited by different things.",
+     "who_could": [
+      "academic",
+      "sponsor"
+     ],
+     "scale": null,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "logistics",
+     "blocks": "getting a cheap generic drug into a patient inside 72 hours",
+     "obstacles": [],
+     "what": "Prednisolone is oral, generic and costs almost nothing, and the benefit depends entirely on starting within about three days of onset. The failure is one of recognition and routing: the patient who does not know a facial droop is urgent, and the system that correctly excludes `stroke` and then books a routine follow-up. **A drug this cheap failing this often is a pure delivery problem**, and it is the kind this register was built to count. Filed `logistics` rather than `policy` because nothing forbids the treatment.",
+     "who_could": [
+      "health-system",
+      "government",
+      "patient-org"
+     ],
+     "scale": 1000000.0,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "knowledge",
+     "blocks": "making a regrowing axon reach the muscle it came from",
+     "obstacles": [],
+     "what": "Synkinesis is misrouted reinnervation: the nerve does recover, and the axons arrive at the wrong targets, leaving the eye closing when the mouth moves. Nothing directs regrowth, so the treatment for the result is botulinum toxin to weaken the wrong movement. **This is the shared blocker named in `holes` above**, and it is the reason to file it here rather than only there: the same missing capability sits behind `peripheral-nerve-injury`'s `disease-modifying` ceiling, `leprosy`'s permanent residue, and the nerve-sacrifice toll of several cancers in this register.",
+     "who_could": [
+      "academic",
+      "sponsor",
+      "philanthropy"
+     ],
+     "scale": null,
+     "standing": "documented",
+     "src": "recall"
+    }
+   ],
+   "assertion": {
+    "id": "FND-A-0200",
+    "rated": "2026-12-06",
+    "by": [
+     "claude",
+     "jeremy"
+    ]
+   },
+   "mondo_term": {
+    "label": "Bell's palsy",
+    "definition": "Partial or complete paralysis of the facial muscles of one side of a person's face. It is caused by damage to the seventh cranial nerve. It is usually temporary but it may recur.",
+    "release": "2026-12-01"
+   },
+   "derived": {
+    "status": "active",
+    "superseded_by": null,
+    "capability": "curable",
+    "terms": "clean",
+    "residue_terms": "costly",
+    "restored": "disease-residue",
+    "has_residue": true,
+    "reach": 0.076,
+    "delivery": "barely",
+    "knowledge_gap": null,
+    "delivery_gap": null,
+    "bucket": "changes-you",
+    "bucket_tags": [
+     "no-starting-point",
+     "cannot-reach-people"
+    ],
+    "solved": false,
+    "solved_step": 1,
+    "knowledge_yld": null,
+    "delivery_yld": null,
+    "quadrant": "empirical luck",
+    "orphaned": true,
+    "survival_band": "n/a",
+    "survival_outcome": "n/a",
+    "survival_sentence": "",
+    "survival_gain": null,
+    "was_uniformly_fatal": false,
+    "no_longer_terminal": false,
+    "spans_ladder": false,
+    "has_window": true,
+    "overtreatment_risk": false,
+    "futile_treatment_risk": false,
+    "cured_at_a_price": false,
+    "harm_without_benefit": false,
+    "cheapest_priced_blocker": 1000000.0,
+    "only_knowledge_blockers": false,
+    "measurement_gap": false,
+    "blocker_kinds": [
+     "knowledge",
+     "logistics"
+    ],
+    "actors": [
+     "academic",
+     "government",
+     "health-system",
+     "patient-org",
+     "philanthropy",
+     "sponsor"
+    ],
+    "unsourced_scalars": 0
+   }
+  },
+  {
    "slug": "pancreatic-cancer",
    "id": "FND-D-0060",
    "name": "pancreatic cancer",

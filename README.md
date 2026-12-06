@@ -1,7 +1,7 @@
 # Nordstern
 
-> **Experimental.** This is a schema under test, not a data source. 148
-> diseases rated by hand, mostly from memory; 71 of roughly 2,400 empirical
+> **Experimental.** This is a schema under test, not a data source. 199
+> diseases rated by hand, mostly from memory; 267 of roughly 3,400 empirical
 > numbers carry a citation. The ratings are meant to be argued with. Nothing
 > here should be cited as a fact about medicine without reading the record and
 > its `src` fields first. See *Before citing anything* below.
@@ -20,6 +20,31 @@ already exists (GBD). What does not exist is the column in between: for each
 disease, **where does it stand?** This register is an attempt at that column,
 built so that it can be re-measured. The loop it is meant to close is *measure
 where we are, take something off the queue, solve it, re-measure*.
+
+### What belongs in it — widened 2026-12-06
+
+**A record earns its place by being a major problem, not by being a deadly one.**
+The register was built to see things that kill people, and `records-queue.md`
+noticed on 2026-09-01 that most of what disables people does not. The inclusion
+bar is now breadth: if a condition is a significant problem for the people who
+have it, it belongs here, whether or not it appears in a mortality table.
+
+**Two reasons, and the second is the one that changed the rule.** The quadrant
+map still answers *how many things can kill you and cannot be stopped* — that
+reading does not need every record to carry a death count, because the records
+that do carry one still supply it. And a larger corpus is what makes
+**commonalities** findable: a capability that limits thirty-five records across
+five capability tiers is invisible in a register of fifty diseases and obvious in
+a register of two hundred. gaps.md #266 is the first finding of that kind that
+could not have come from any single record, and it arrived only because the
+corpus was large enough for a word to recur.
+
+**What this does not relax.** A record still needs a real `src` on every scalar,
+still may not fill a hole with a plausible guess, and still has to say what it
+does not know. Loosening *what counts as important* is not loosening *what counts
+as known*. The cost is accepted openly: 54 of 199 records can be ranked on
+neither deaths nor `ylds`, which is why `ylds_ingest.py` exists and why the GBD
+export is the next thing the register needs.
 
 ## What it is trying to do
 
