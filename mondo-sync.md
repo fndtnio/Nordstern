@@ -4,9 +4,9 @@
 identifier once; this checks that it is still true and reports what Mondo
 knows that the register does not. Re-run after a Mondo release.
 
-- Mondo release: **2026-11-03** · checked 2026-11-13
-- 137 identifiers checked
-- 0 dead · 2 scope warnings · 107 import proposals
+- Mondo release: **2026-12-01** · checked 2026-12-06
+- 156 identifiers checked
+- 0 dead · 2 scope warnings · 118 import proposals
 
 ## Dead join keys
 
@@ -36,6 +36,7 @@ reproducible in the first place.
 - **alzheimers** — Mondo exact synonyms not in `also`: `Alzheimer's dementia`
 - **anaemia** — Mondo exact synonyms not in `also`: `anaemia (disease)`, `anemia (disease)`
 - **anal-cancer** — Mondo exact synonyms not in `also`: `cancer of anal canal`, `malignant anal canal neoplasm`, `malignant neoplasm of anal canal`
+- **anca-associated-vasculitis** — Mondo exact synonyms not in `also`: `anti-neutrophil antibody associated vasculitis`, `antineutrophil cytoplasmic antibody-associated vasculitis`
 - **anti-nmda-receptor-encephalitis** — Mondo exact synonyms not in `also`: `limbic encephalitis with N-methyl-D-aspartate receptor antibodies`, `limbic encephalitis with NMDA receptor antibodies`
 - **atrial-fibrillation** — Mondo exact synonyms not in `also`: `atrial fibrillation (disease)`
 - **bacterial-meningitis** — Mondo exact synonyms not in `also`: `Bacteria caused infectious meningitis`
@@ -44,6 +45,7 @@ reproducible in the first place.
 - **breast-cancer** — Mondo exact synonyms not in `also`: `cancer of breast`, `malignant breast neoplasm`, `malignant breast tumor`, `malignant breast tumour`, `malignant neoplasm of breast`, `malignant neoplasm of the breast`, `malignant tumor of breast`, `malignant tumor of the breast`, `malignant tumour of breast`, `malignant tumour of the breast`
 - **buruli-ulcer** — Mondo exact synonyms not in `also`: `Mycobacterium ulcerans caused disease or disorder`
 - **cataract** — Mondo exact synonyms not in `also`: `cataract (disease)`
+- **celiac-disease** — Mondo exact synonyms not in `also`: `gluten-induced enteropathy`, `non tropical sprue`
 - **cerebral-palsy** — Mondo exact synonyms not in `also`: `infantile cerebral palsy`
 - **cervical-cancer** — Mondo exact synonyms not in `also`: `cancer of uterine cervix`, `malignant cervical neoplasm`, `malignant cervical tumor`, `malignant cervical tumour`, `malignant cervix neoplasm`, `malignant cervix tumor`, `malignant cervix tumour`, `malignant cervix uteri neoplasm`, `malignant cervix uteri tumor`, `malignant cervix uteri tumour`, `malignant neoplasm of cervix`, `malignant neoplasm of cervix uteri`, `malignant neoplasm of the cervix`, `malignant neoplasm of the cervix uteri`, `malignant neoplasm of the uterine cervix`, `malignant neoplasm of uterine cervix`, `malignant tumor of cervix`, `malignant tumor of cervix uteri`, `malignant tumor of the cervix`, `malignant tumor of the cervix uteri`, `malignant tumor of the uterine cervix`, `malignant tumor of uterine cervix`, `malignant tumour of cervix`, `malignant tumour of cervix uteri`, `malignant tumour of the cervix`, `malignant tumour of the cervix uteri`, `malignant tumour of the uterine cervix`, `malignant tumour of uterine cervix`, `malignant uterine cervix neoplasm`, `malignant uterine cervix tumor`, `malignant uterine cervix tumour`, `uterine cervix cancer`
 - **chagas** — Mondo exact synonyms not in `also`: `Trypanosoma cruzi caused disease or disorder`
@@ -71,10 +73,12 @@ reproducible in the first place.
 - **gastric-cancer** — Mondo exact synonyms not in `also`: `GC`, `cancer of stomach`, `malignant gastric neoplasm`, `malignant gastric tumor`, `malignant gastric tumour`, `malignant neoplasm of stomach`, `malignant neoplasm of the stomach`, `malignant stomach neoplasm`, `malignant tumor of stomach`, `malignant tumor of the stomach`, `malignant tumour of body of stomach`, `malignant tumour of greater curve of stomach`, `malignant tumour of lesser curve of stomach`, `malignant tumour of stomach`, `malignant tumour of the stomach`
 - **genital-chlamydia** — Mondo exact synonyms not in `also`: `Chlamydia trachomatis caused disease or disorder`, `Chlamydial infection`
 - **genital-herpes** — Mondo exact synonyms not in `also`: `herpes genitalia`, `herpes genitalis`
+- **giant-cell-arteritis** — Mondo exact synonyms not in `also`: `temporal artery inflammation`
 - **glioblastoma** — Mondo exact synonyms not in `also`: `GBM (glioblastoma)`, `glioblastoma (disease)`, `glioblastoma multiforme (disease)`, `grade IV astrocytic tumour`, `spongioblastoma multiforme`
 - **gonorrhoea** — Mondo exact synonyms not in `also`: `GC`
 - **h-pylori-infection** — Mondo exact synonyms not in `also`: `Helicobacter pylori caused disease or disorder`
 - **h-pylori-ulcer** — Mondo exact synonyms not in `also`: `acute peptic ulcer with haemorrhage`, `acute peptic ulcer with haemorrhage and perforation`, `acute peptic ulcer without haemorrhage and without perforation`, `peptic ulcer`
+- **hashimotos-thyroiditis** — Mondo exact synonyms not in `also`: `Hashimoto hypothyroidism`, `Hashimoto's syndrome`
 - **hat** — Mondo exact synonyms not in `also`: `Africam sleeping sickness`, `African trypanosomiasis`
 - **head-neck-cancer** — Mondo exact synonyms not in `also`: `SCCHN`, `craniocervical region squamous cell carcinoma`, `squamous cell carcinoma of head and neck`, `squamous cell carcinoma of the head and neck`
 - **hearing-loss** — Mondo exact synonyms not in `also`: `hypoacuses`, `hypoacusis`, `loss, hearing`
@@ -86,22 +90,27 @@ reproducible in the first place.
 - **hypertension** — Mondo exact synonyms not in `also`: `hypertensive disease`, `vascular hypertensive disorder`
 - **influenza** — Mondo exact synonyms not in `also`: `Influenza with other manifestations`, `influenza infection`, `orthomyxoviridae caused disease or disorder`, `orthomyxoviridae infectious disease`
 - **ischaemic-heart-disease** — Mondo exact synonyms not in `also`: `coronary artery disease or disorder`, `coronary disease`, `disease of coronary artery`, `disorder of coronary artery`
+- **kawasaki-disease** — Mondo exact synonyms not in `also`: `acute febrile mucocutaneous lymph node syndrome`, `acute febrile mucocutaneous lymph node syndrome [MCLS]`, `infantile polyarteritis nodosa`
 - **leprosy** — Mondo exact synonyms not in `also`: `Mycobacterium leprae caused disease or disorder`
 - **listeriosis** — Mondo exact synonyms not in `also`: `Listeria monocytogenes caused disease or disorder`
 - **liver-cancer** — Mondo exact synonyms not in `also`: `cancer of liver`, `hepatic cancer`, `malignant liver neoplasm`, `malignant neoplasm of liver`, `malignant neoplasm of liver, not specified as primary or secondary`, `malignant neoplasm of liver, primary`, `malignant tumour of liver`, `primary malignant liver neoplasm`, `primary malignant neoplasm of liver`
 - **lung-cancer** — Mondo exact synonyms not in `also`: `cancer of lung`, `malignant lung neoplasm`, `malignant lung tumor`, `malignant lung tumour`, `malignant neoplasm of lung`, `malignant neoplasm of the lung`, `malignant tumor of lung`, `malignant tumor of the lung`, `malignant tumour of lung`, `malignant tumour of the lung`
 - **lupus** — Mondo exact synonyms not in `also`: `SLE - lupus erythematosus, systemic`, `lupus erythematosus, systemic`, `systemic lupus erythematosus (disease)`
 - **lymphatic-filariasis** — Mondo exact synonyms not in `also`: `eyelid elephantiasis`
+- **macular-degeneration** — Mondo exact synonyms not in `also`: `Senile macular retinal degeneration`, `macular degeneration, age-related`
 - **marburg** — Mondo exact synonyms not in `also`: `MHF`, `Marburg disease`
 - **mcas** — Mondo exact synonyms not in `also`: `MACS`, `disorder of mast cell activation`, `mast cell activation disease`
 - **me-cfs** — Mondo exact synonyms not in `also`: `CFS`, `myalgic encephalitis`, `myalgic encephalomyelitis`, `systemic exertion intolerance disease`
 - **measles** — Mondo exact synonyms not in `also`: `Measles morbillivirus caused disease or disorder`, `rubeola infection`
 - **melanoma** — Mondo exact synonyms not in `also`: `melanoma (disease)`, `melanoma, malignant`
 - **msmds** — Mondo exact synonyms not in `also`: `ACTA2-related smooth muscle dysfunction syndrome`
+- **multiple-symmetric-lipomatosis** — Mondo exact synonyms not in `also`: `Launois-Bensaude lipomatosis`, `cephalothoracic lipodystrophy`, `cervical symmetrical lipomatosis`, `familial benign cervical lipomatosis`, `lipodystrophy, cephalothoracic`, `lipomatosis, familial benign cervical`, `multiple symmetrical lipomatosis`
+- **myasthenia-gravis** — Mondo exact synonyms not in `also`: `acquired myasthenia`, `autoimmune myasthenia gravis`
 - **mycoplasma-genitalium** — Mondo exact synonyms not in `also`: `mycoplasmosis`
 - **narcolepsy-type-1** — Mondo exact synonyms not in `also`: `Gelineau syndrome`, `Gelineau's syndrome`, `Gélineau disease`
 - **nasopharyngeal-carcinoma** — Mondo exact synonyms not in `also`: `carcinoma of nasopharynx`, `carcinoma of the nasopharynx`, `nasopharynx carcinoma`, `squamous cell carcinoma of the nasopharynx`
 - **neonatal-diabetes** — Mondo exact synonyms not in `also`: `congenital diabetes mellitus`, `diabetes mellitus syndrome in newborn infant`
+- **nmosd** — Mondo exact synonyms not in `also`: `NMOSD with anti-AQP4 antibodies`, `Neuromyelitis optica spectrum disorder with anti-aquaporin 4 antibodies`
 - **non-hodgkin-lymphoma** — Mondo exact synonyms not in `also`: `non-Hodgkin's lymphoma (NHL)`, `non-Hodgkins lymphoma`
 - **onchocerciasis** — Mondo exact synonyms not in `also`: `infection by Onchocerca volvulus`
 - **osteoporosis** — Mondo exact synonyms not in `also`: `bone mineral density quantitative trait locus`, `osteoporosis, involutional`, `osteoporosis, postmenopausal`
@@ -121,6 +130,7 @@ reproducible in the first place.
 - **sickle-cell** — Mondo exact synonyms not in `also`: `Haemoglobin S disease without crisis`, `Hb-S/Hb-C disease`, `sickle cell anemia`, `sickle-cell/Hb-C disease without crisis`, `sickling disorder due to Haemoglobin S`, `sickling disorder due to Hemoglobin S`
 - **smallpox** — Mondo exact synonyms not in `also`: `Variola virus caused disease or disorder`
 - **stroke** — Mondo exact synonyms not in `also`: `stroke syndrome`
+- **strongyloidiasis** — Mondo exact synonyms not in `also`: `Anguilluliasis`, `Anguillulosis`
 - **syphilis** — Mondo exact synonyms not in `also`: `Treponema pallidum caused disease or disorder`
 - **thyroid-cancer** — Mondo exact synonyms not in `also`: `cancer of thyroid gland`, `malignant neoplasm of the thyroid`, `malignant neoplasm of the thyroid gland`, `malignant neoplasm of thyroid`, `malignant neoplasm of thyroid gland`, `malignant thyroid gland neoplasm`, `malignant thyroid gland tumor`, `malignant thyroid gland tumour`, `malignant thyroid neoplasm`, `malignant thyroid tumor`, `malignant thyroid tumour`, `malignant tumor of the thyroid`, `malignant tumor of the thyroid gland`, `malignant tumor of thyroid`, `malignant tumor of thyroid gland`, `malignant tumour of the thyroid`, `malignant tumour of the thyroid gland`, `malignant tumour of thyroid`, `malignant tumour of thyroid gland`, `thyroid gland cancer`
 - **toxoplasmosis** — Mondo exact synonyms not in `also`: `Toxoplasma gondii caused disease or disorder`
@@ -129,6 +139,7 @@ reproducible in the first place.
 - **type-1-diabetes** — Mondo exact synonyms not in `also`: `IDDM`, `immune mediated diabetes`, `type I diabetes`, `type I diabetes mellitus`
 - **type-2-diabetes** — Mondo exact synonyms not in `also`: `NIDDM`, `T2DM - type 2 diabetes mellitus`, `diabetes mellitus, noninsulin-dependent`, `diabetes mellitus, type 2`, `diabetes, type 2`, `non-insulin dependent diabetes mellitus`, `noninsulin dependent diabetes`, `noninsulin-dependent diabetes mellitus`, `type 2 diabetes mellitus non-insulin dependent`, `type II diabetes`, `type II diabetes mellitus`
 - **typhoid** — Mondo exact synonyms not in `also`: `typhoid`, `typhoidal salmonellosis`
+- **ulcerative-colitis** — Mondo exact synonyms not in `also`: `colitis ulcerative`, `ulcerative colitis (disease)`
 - **uterine-cancer** — Mondo exact synonyms not in `also`: `body of uterus cancer`, `cancer of body of uterus`, `cancer of the corpus uteri`, `corpus uteri cancer`, `malignant body of uterus neoplasm`, `malignant neoplasm of body of uterus`
 - **uveal-melanoma** — Mondo exact synonyms not in `also`: `melanoma of the uvea`, `melanoma of uvea`, `melanoma, uveal, malignant`, `uvea melanoma (disease)`
 - **vaginal-cancer** — Mondo exact synonyms not in `also`: `cancer of vagina`, `malignant neoplasm of the vagina`, `malignant neoplasm of vagina`, `malignant tumor of the vagina`, `malignant tumor of vagina`, `malignant tumour of the vagina`, `malignant tumour of vagina`, `malignant vagina neoplasm`, `malignant vagina tumor`, `malignant vagina tumour`, `malignant vaginal neoplasm`, `malignant vaginal tumor`, `malignant vaginal tumour`, `vagina cancer`
@@ -144,6 +155,7 @@ Reported, never acted on. Some of these are deliberate: Mondo names
 several diseases after their sequela rather than their cause.
 
 - **acute-myeloid-leukaemia** — we call it **acute myeloid leukaemia**; Mondo's label is **acute myeloid leukemia**
+- **anca-associated-vasculitis** — we call it **ANCA-associated vasculitis**; Mondo's label is **anti-neutrophil cytoplasmic antibody-associated vasculitis**
 - **childhood-all** — we call it **childhood acute lymphoblastic leukaemia**; Mondo's label is **childhood acute lymphoblastic leukemia**
 - **childhood-pneumonia** — we call it **pneumonia in children under five**; Mondo's label is **pneumonia**
 - **cirrhosis** — we call it **cirrhosis**; Mondo's label is **cirrhosis of liver**
@@ -162,6 +174,7 @@ several diseases after their sequela rather than their cause.
 - **mrsa** — we call it **MRSA infection**; Mondo's label is **methicillin-resistant staphylococcus aureus infectious disease**
 - **mycoplasma-genitalium** — we call it **Mycoplasma genitalium infection**; Mondo's label is **Mycoplasmoides infection**
 - **neonatal-conditions** — we call it **neonatal conditions**; Mondo's label is **perinatal disease**
+- **nmosd** — we call it **neuromyelitis optica spectrum disorder**; Mondo's label is **neuromyelitis optica spectrum disorder with anti-AQP4 antibodies**
 - **polycythaemia-vera** — we call it **polycythaemia vera**; Mondo's label is **acquired polycythemia vera**
 - **snakebite** — we call it **snakebite envenoming**; Mondo's label is **snakebite envenomation**
 - **stroke** — we call it **stroke**; Mondo's label is **stroke disorder**
@@ -173,40 +186,43 @@ is a join key into a dataset the register cannot currently reach.
 
 | source | records | what it unlocks |
 |---|---|---|
-| `MEDGEN` | 130/137 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
-| `UMLS` | 130/137 | concept mapping across vocabularies |
-| `DOID` | 117/137 | disease ontology |
-| `SCTID` | 116/137 | clinical coding (SNOMED CT) |
-| `NCIT` | 116/137 | cancer and biomedical terminology |
-| `MESH` | 109/137 | literature search |
-| `ICD9` | 100/137 | burden — historical coding, still the key for older series |
-| `icd11.foundation` | 84/137 | burden — current WHO classification |
-| `EFO` | 73/137 | experimental factor ontology — the key into GWAS and biobank data |
-| `ICD10CM` | 73/137 | burden — the route into GBD cause mappings |
-| `GARD` | 62/137 | rare disease information |
-| `Orphanet` | 62/137 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
-| `MedDRA` | 41/137 | adverse event and regulatory coding |
-| `ICD10WHO` | 32/137 | burden — the route into GBD cause mappings |
-| `NANDO` | 29/137 | Japanese intractable disease designations |
-| `OMIM` | 27/137 | genetic — gene and variant level |
-| `NORD` | 21/137 | rare disease information |
-| `HP` | 18/137 | — |
-| `ONCOTREE` | 10/137 | — |
-| `ICDO` | 7/137 | oncology morphology coding |
-| `birnlex` | 7/137 | neuroscience terminology |
-| `OMIMPS` | 5/137 | OMIM phenotypic series |
-| `CSP` | 3/137 | — |
-| `MFOMD` | 1/137 | mental functioning ontology |
+| `MEDGEN` | 147/156 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
+| `UMLS` | 147/156 | concept mapping across vocabularies |
+| `DOID` | 132/156 | disease ontology |
+| `NCIT` | 130/156 | cancer and biomedical terminology |
+| `SCTID` | 128/156 | clinical coding (SNOMED CT) |
+| `MESH` | 122/156 | literature search |
+| `ICD9` | 112/156 | burden — historical coding, still the key for older series |
+| `icd11.foundation` | 99/156 | burden — current WHO classification |
+| `EFO` | 84/156 | experimental factor ontology — the key into GWAS and biobank data |
+| `ICD10CM` | 83/156 | burden — the route into GBD cause mappings |
+| `Orphanet` | 76/156 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
+| `GARD` | 74/156 | rare disease information |
+| `MedDRA` | 48/156 | adverse event and regulatory coding |
+| `NANDO` | 37/156 | Japanese intractable disease designations |
+| `ICD10WHO` | 35/156 | burden — the route into GBD cause mappings |
+| `OMIM` | 32/156 | genetic — gene and variant level |
+| `NORD` | 27/156 | rare disease information |
+| `HP` | 19/156 | — |
+| `ONCOTREE` | 10/156 | — |
+| `OMIMPS` | 9/156 | OMIM phenotypic series |
+| `birnlex` | 8/156 | neuroscience terminology |
+| `ICDO` | 7/156 | oncology morphology coding |
+| `CSP` | 3/156 | — |
+| `MFOMD` | 1/156 | mental functioning ontology |
+| `Wikipedia` | 1/156 | — |
 
 Per record:
 
 - **abdominal-aortic-aneurysm** — `DOID:7693` · `EFO:0004214` · `MEDGEN:56524` · `MESH:D017544` · `SCTID:233985008` · `UMLS:C0162871` · `icd11.foundation:1154633768`
 - **acute-bronchitis** — `CSP:2596-1500` · `DOID:6132` · `EFO:0009661` · `ICD9:466.0,490,491` · `MEDGEN:2736` · `MESH:D001991` · `NCIT:C2911` · `SCTID:32398004` · `UMLS:C0006277` · `icd11.foundation:11753425`
 - **acute-myeloid-leukaemia** — `DOID:9119` · `EFO:0000222` · `GARD:0012757` · `ICD10CM:C92.0` · `ICD9:205.0,205.00` · `ICDO:9861/3` · `MEDGEN:9730` · `MESH:D015470` · `MedDRA:10000880` · `NCIT:C3171` · `NORD:1905` · `OMIM:601626` · `ONCOTREE:AML` · `Orphanet:519` · `SCTID:91861009` · `UMLS:C0023467`
+- **al-amyloidosis** — `DOID:0080933` · `GARD:0005797` · `ICD10CM:E85.81` · `MEDGEN:75674` · `MESH:C531616` · `MedDRA:10036673` · `NANDO:1200211` · `NCIT:C158963` · `Orphanet:85443` · `UMLS:C0268381` · `icd11.foundation:1061366491,113043090`
 - **als** — `DOID:332` · `GARD:0005786` · `HP:0007354` · `ICD10CM:G12.21` · `ICD9:335.20` · `MEDGEN:274` · `MESH:D000690` · `MedDRA:10002026` · `NANDO:1200002` · `NCIT:C34373` · `NORD:768` · `Orphanet:803` · `SCTID:86044005` · `UMLS:C0002736` · `birnlex:12566` · `icd11.foundation:1982355687`
 - **alzheimers** — `DOID:10652` · `HP:0002511` · `ICD10CM:G30` · `ICD10WHO:G30` · `ICD9:290.1,331.0` · `MEDGEN:1853` · `MESH:D000544` · `NCIT:C2866` · `Orphanet:238616` · `SCTID:142811000119104` · `UMLS:C0002395` · `birnlex:2092` · `icd11.foundation:1611724421`
 - **anaemia** — `DOID:2355` · `HP:0001903` · `ICD9:285.8,285.9` · `MEDGEN:1526` · `MESH:D000740` · `NCIT:C2869` · `SCTID:271737000` · `UMLS:C0002871`
 - **anal-cancer** — `DOID:0050688` · `ICD10CM:C21.1` · `ICD9:154.2` · `MEDGEN:509296` · `SCTID:363352004` · `UMLS:C0153445` · `icd11.foundation:655574575`
+- **anca-associated-vasculitis** — `GARD:0013011` · `MEDGEN:403453` · `MESH:D056648` · `Orphanet:156152` · `UMLS:C2717865` · `icd11.foundation:1404622826`
 - **anti-nmda-receptor-encephalitis** — `GARD:0020513` · `MEDGEN:458943` · `MESH:D060426` · `NANDO:2201317` · `NCIT:C94853` · `Orphanet:217253` · `SCTID:716684004` · `UMLS:C2986717` · `icd11.foundation:1568915618`
 - **asthma** — `DOID:2841` · `HP:0002099` · `ICD10CM:J45` · `ICD10WHO:J45` · `ICD9:493,493.81,493.9` · `MEDGEN:2109` · `MESH:D001249` · `NCIT:C28397` · `SCTID:31387002` · `UMLS:C0004096` · `icd11.foundation:1656445230`
 - **atrial-fibrillation** — `DOID:0060224` · `EFO:0000275` · `HP:0005110` · `ICD9:427.31` · `MEDGEN:445` · `MESH:D001281` · `NANDO:2100051,2200226` · `NCIT:C50466` · `SCTID:49436004` · `UMLS:C0004238` · `icd11.foundation:171698302`
@@ -219,6 +235,7 @@ Per record:
 - **buruli-ulcer** — `DOID:0050456` · `GARD:0009520` · `MEDGEN:43206` · `MESH:D054312` · `NCIT:C84604` · `SCTID:15845006` · `UMLS:C0085568` · `icd11.foundation:1974989140`
 - **candidaemia** — `GARD:0025878` · `MEDGEN:163760` · `MESH:D058387` · `SCTID:432261003` · `UMLS:C0877445`
 - **cataract** — `DOID:83` · `HP:0000518` · `ICD9:366,366.44,366.8,366.9` · `MEDGEN:39462` · `MESH:D002386` · `NCIT:C26713` · `OMIMPS:116200` · `SCTID:193570009` · `UMLS:C0086543` · `icd11.foundation:109841337`
+- **celiac-disease** — `DOID:10608` · `EFO:0001060` · `ICD10CM:K90.0` · `ICD9:579.0` · `MEDGEN:3291` · `MESH:D002446` · `NCIT:C26714` · `OMIMPS:212750` · `Orphanet:555` · `SCTID:396331005` · `UMLS:C0007570` · `icd11.foundation:2005943638`
 - **cerebral-palsy** — `CSP:0723-4729` · `DOID:1969` · `EFO:1000632` · `HP:0100021` · `ICD10CM:G80` · `ICD10WHO:G80` · `ICD9:343.8,343.9` · `MEDGEN:854` · `MESH:D002547` · `NCIT:C34460` · `SCTID:128188000` · `UMLS:C0007789` · `icd11.foundation:76906748`
 - **cervical-cancer** — `DOID:4362` · `ICD10CM:C53` · `ICD9:180,180.8,180.9` · `MEDGEN:890252` · `NCIT:C9311` · `OMIM:603956` · `SCTID:363354003` · `UMLS:C4048328` · `icd11.foundation:1256072522`
 - **chagas** — `DOID:12140` · `GARD:0018795` · `ICD10CM:B57` · `ICD10WHO:B57` · `ICD9:086.2` · `MEDGEN:11935` · `MESH:D014355` · `MedDRA:10001935` · `NCIT:C84629` · `Orphanet:3386` · `SCTID:77506005` · `UMLS:C0041234` · `icd11.foundation:1365585570`
@@ -251,11 +268,14 @@ Per record:
 - **gastric-cancer** — `DOID:10534` · `GARD:0007704` · `ICD10CM:C16` · `ICD9:151,151.4,151.5,151.6,151.9` · `MEDGEN:44264` · `NCIT:C9331` · `OMIM:613659` · `UMLS:C0024623` · `icd11.foundation:1397617262`
 - **genital-chlamydia** — `DOID:11263` · `EFO:0007205` · `ICD9:078.88,079.88,079.98` · `NCIT:C34463` · `SCTID:105629000`
 - **genital-herpes** — `DOID:8704` · `EFO:0007282` · `ICD9:054.1,054.10,054.19` · `MEDGEN:42436` · `MESH:D006558` · `NCIT:C14364` · `SCTID:33839006` · `UMLS:C0019342`
+- **giant-cell-arteritis** — `DOID:13375` · `EFO:1001209` · `GARD:0009615` · `ICD9:446.5` · `MEDGEN:365495` · `MedDRA:10018250,10043207` · `NANDO:1200258,1200259,1200260` · `NCIT:C35065` · `NORD:805` · `OMIM:187360` · `Orphanet:397` · `SCTID:400130008` · `UMLS:C1956391` · `icd11.foundation:1929970386`
 - **glioblastoma** — `DOID:3068` · `EFO:0000519` · `GARD:0002491` · `HP:0012174,0100843` · `ICDO:9440/3` · `MEDGEN:42228` · `MESH:D005909` · `MedDRA:10018336,10018337` · `NANDO:2200087` · `NCIT:C3058` · `NORD:1187` · `ONCOTREE:GB,GBM` · `Orphanet:360` · `SCTID:393563007` · `UMLS:C0017636`
 - **gonorrhoea** — `DOID:7551` · `ICD9:098,098.2,098.32,098.89` · `MEDGEN:9077` · `MESH:D006069` · `NCIT:C92950` · `Orphanet:100642` · `SCTID:15628003` · `UMLS:C0018081`
+- **graves-disease** — `DOID:12361` · `EFO:0004237` · `ICD9:242.0` · `MEDGEN:6677` · `MESH:D006111` · `NANDO:2200328` · `NCIT:C3071` · `SCTID:353295004` · `UMLS:C0018213`
 - **h-pylori-infection** — `EFO:1000961` · `MESH:D016481`
 - **h-pylori-ulcer** — `DOID:750` · `ICD9:533` · `MEDGEN:45384` · `MESH:D010437` · `NCIT:C3318` · `SCTID:13200003` · `UMLS:C0030920`
 - **h5n1** — `DOID:4492` · `EFO:0005222` · `GARD:0021897` · `MEDGEN:42091` · `MESH:D005585` · `Orphanet:454836` · `SCTID:55604004` · `UMLS:C0016627`
+- **hashimotos-thyroiditis** — `DOID:7188` · `EFO:0003779` · `ICD10CM:E06.3` · `ICD9:245.2` · `MEDGEN:151769` · `MESH:D050031` · `NANDO:2200335` · `NCIT:C27191` · `OMIM:140300` · `Orphanet:855` · `UMLS:C0677607` · `Wikipedia:Hashimoto's_thyroiditis` · `icd11.foundation:972507934`
 - **hat** — `DOID:10112` · `EFO:0005225` · `GARD:0007826` · `ICD9:086.5` · `MEDGEN:21714` · `MESH:D014353` · `MedDRA:10001461` · `NCIT:C84541` · `Orphanet:3385` · `SCTID:27031003` · `UMLS:C0041228`
 - **head-neck-cancer** — `DOID:5520` · `EFO:0000181` · `GARD:0008503` · `MEDGEN:257911` · `MESH:C535575` · `MedDRA:10060121` · `NCIT:C34447` · `OMIM:275355` · `ONCOTREE:HNSC` · `Orphanet:67037` · `SCTID:716659002` · `UMLS:C1168401`
 - **hearing-loss** — `EFO:0004238` · `ICD10CM:H90` · `ICD9:389,389.8,389.9` · `MEDGEN:235586` · `MESH:D034381` · `NCIT:C35731` · `SCTID:15188001` · `UMLS:C1384666`
@@ -271,12 +291,14 @@ Per record:
 - **influenza** — `DOID:8469` · `EFO:0007328` · `ICD9:487,487.8` · `MEDGEN:9466` · `MESH:D007251,D009976` · `NCIT:C53482` · `SCTID:61700007` · `UMLS:C0021400` · `icd11.foundation:145723401`
 - **invasive-aspergillosis** — `DOID:0050073` · `GARD:0022735` · `MEDGEN:922866` · `SCTID:721798004` · `UMLS:C0238013` · `icd11.foundation:1314810340`
 - **ischaemic-heart-disease** — `DOID:3393` · `EFO:0001645` · `ICD9:410-414,414.0,414.9` · `MEDGEN:365486` · `MESH:D003324` · `NCIT:C26732` · `SCTID:414024009` · `UMLS:C1956346` · `icd11.foundation:1059873720`
+- **kawasaki-disease** — `DOID:13378` · `EFO:0004246` · `GARD:0006816` · `ICD10CM:M30.3` · `ICD9:446.1` · `MEDGEN:10118` · `MESH:D009080` · `MedDRA:10023320` · `NCIT:C34825` · `NORD:186` · `OMIM:611775` · `Orphanet:2331` · `SCTID:75053002` · `UMLS:C0026691` · `icd11.foundation:540285662`
 - **leprosy** — `DOID:1024` · `EFO:0001054` · `GARD:0006886` · `ICD10CM:A30` · `ICD9:030,030.8,030.9` · `MEDGEN:6049` · `MESH:D007918` · `MedDRA:10024229` · `NCIT:C84824` · `NORD:1362` · `Orphanet:548` · `SCTID:81004002` · `UMLS:C0023343` · `icd11.foundation:149072669`
 - **listeriosis** — `DOID:11573` · `EFO:0007347` · `GARD:0006915` · `ICD10CM:A32` · `ICD10WHO:A32` · `ICD9:027.0` · `MEDGEN:9788` · `MESH:D008088` · `MedDRA:10024641` · `NCIT:C82994` · `NORD:1375` · `Orphanet:533` · `UMLS:C0023860` · `icd11.foundation:419706488`
 - **liver-cancer** — `DOID:3571` · `GARD:0027613` · `ICD9:155.0,155.2` · `MEDGEN:87520` · `NCIT:C34803` · `SCTID:93870000` · `UMLS:C0345904` · `icd11.foundation:1605020868`
 - **lung-cancer** — `DOID:1324` · `ICD9:162.3,162.4,162.5,162.8,162.9` · `MEDGEN:66885` · `NCIT:C7377` · `OMIM:211980` · `SCTID:363358000` · `UMLS:C0242379`
 - **lupus** — `DOID:9074` · `HP:0002725` · `ICD10CM:M32` · `ICD10WHO:M32` · `ICD9:710.0` · `MEDGEN:6146` · `MESH:D008180` · `NANDO:1200272,2200416` · `NCIT:C3201` · `NORD:38` · `OMIM:152700` · `OMIMPS:601744` · `Orphanet:536` · `SCTID:55464009` · `UMLS:C0024141` · `icd11.foundation:749596428`
 - **lymphatic-filariasis** — `DOID:12211` · `EFO:0007272` · `GARD:0003321` · `ICD9:374.83` · `MEDGEN:8583` · `MESH:D004605` · `MedDRA:10016675` · `NCIT:C128360` · `NORD:1082` · `Orphanet:2035` · `SCTID:14100003,240820001` · `UMLS:C0013884` · `icd11.foundation:247221550`
+- **macular-degeneration** — `DOID:10871` · `EFO:0001365` · `GARD:0027715` · `ICD9:362.50` · `MEDGEN:116576` · `NCIT:C84391` · `OMIMPS:603075` · `Orphanet:279` · `SCTID:267718000` · `UMLS:C0242383` · `birnlex:12812` · `icd11.foundation:1514301548`
 - **malaria** — `DOID:12365` · `EFO:0001068` · `GARD:0006961` · `ICD10CM:B53` · `ICD9:084,084.6` · `MEDGEN:7443` · `MESH:D008288` · `MedDRA:10025487` · `NCIT:C34797` · `NORD:1395` · `Orphanet:673` · `SCTID:61462000` · `UMLS:C0024530` · `icd11.foundation:1439886552`
 - **marburg** — `DOID:4327` · `EFO:0007358` · `GARD:0009444` · `ICD10CM:A98.3` · `ICD9:078.89` · `MEDGEN:9888` · `MESH:D008379` · `MedDRA:10026822` · `NCIT:C84883` · `Orphanet:99826` · `SCTID:77503002` · `UMLS:C0024788` · `icd11.foundation:696598707`
 - **mcas** — `GARD:0012981` · `MEDGEN:1698540` · `MESH:D000090267` · `UMLS:C5200989`
@@ -285,14 +307,18 @@ Per record:
 - **melanoma** — `DOID:1909` · `EFO:0000756` · `HP:0002861` · `ICDO:8720/3` · `MEDGEN:9944` · `MESH:D008545` · `NANDO:2200077` · `NCIT:C3224` · `ONCOTREE:MEL` · `Orphanet:411533` · `SCTID:372244006` · `UMLS:C0025202`
 - **mesothelioma** — `EFO:0000588` · `ICD10CM:C45` · `MEDGEN:9975` · `MESH:D008654` · `NCIT:C3234` · `UMLS:C0025500`
 - **mrsa** — `EFO:0008555` · `MEDGEN:575565` · `UMLS:C0343401`
+- **msl-partial-lipodystrophy** — `GARD:0028166`
 - **msmds** — `GARD:0012811` · `MEDGEN:462551` · `OMIM:613834` · `Orphanet:404463` · `UMLS:C3151201`
 - **multiple-sclerosis** — `DOID:2377` · `ICD10CM:G35` · `ICD10WHO:G35` · `ICD9:340` · `MEDGEN:10123` · `MESH:D009103` · `NANDO:1200023,2100250,2200904` · `NCIT:C3243` · `Orphanet:802` · `SCTID:24700007` · `UMLS:C0026769` · `icd11.foundation:1298865187`
+- **multiple-symmetric-lipomatosis** — `DOID:14116` · `EFO:1000737` · `GARD:0006957` · `MEDGEN:7349` · `NCIT:C4392` · `NORD:778` · `OMIM:151800` · `Orphanet:2398` · `SCTID:238902007` · `UMLS:C0023804`
+- **myasthenia-gravis** — `DOID:437` · `EFO:0004991` · `GARD:0007122` · `ICD10CM:G70.0` · `ICD9:358.0,358.00` · `MEDGEN:7764` · `MESH:D009157` · `MedDRA:10028417` · `NANDO:1200020,2100252,2200906` · `NCIT:C60989` · `NORD:1478` · `OMIM:254200` · `Orphanet:589` · `SCTID:91637004` · `UMLS:C0026896` · `icd11.foundation:1270100227`
 - **mycetoma** — `GARD:0003862` · `ICD10CM:B47` · `ICD10WHO:B47` · `MEDGEN:44241` · `MESH:D008271` · `MedDRA:10028427` · `NCIT:C85505` · `Orphanet:2583` · `SCTID:410039003` · `UMLS:C0024449`
 - **mycoplasma-genitalium** — *no cross-references*
 - **narcolepsy-type-1** — `GARD:0007162` · `ICD10CM:G47.4,G47.411` · `ICD9:347.0` · `MEDGEN:199638` · `MedDRA:10028713` · `Orphanet:2073` · `UMLS:C0751362` · `icd11.foundation:1851015159`
 - **nasopharyngeal-carcinoma** — `DOID:9261` · `GARD:0007163` · `ICD9:147,147.0,147.1,147.2,147.3` · `MEDGEN:419909` · `MESH:C538339,D00007727,D000077274` · `MedDRA:10028793` · `NCIT:C3871` · `ONCOTREE:NPC` · `Orphanet:150` · `SCTID:363398003` · `UMLS:C2931822` · `icd11.foundation:1883313543`
 - **neonatal-conditions** — `EFO:0010238` · `ICD10CM:P00-P96` · `MEDGEN:75717` · `UMLS:C0270075`
 - **neonatal-diabetes** — `DOID:11717` · `GARD:0018682` · `ICD10CM:P70.2` · `ICD9:775.1` · `MEDGEN:57645` · `MedDRA:10028933` · `NANDO:2200463` · `NCIT:C99248` · `Orphanet:224` · `SCTID:49817004` · `UMLS:C0158981` · `icd11.foundation:1217915084`
+- **nmosd** — `GARD:0022372` · `MEDGEN:1842475` · `Orphanet:592850` · `UMLS:C5680295` · `icd11.foundation:73324466`
 - **noma** — `DOID:9672` · `EFO:1001063` · `GARD:0004001` · `ICD10CM:A69.0` · `ICD9:528.1` · `MEDGEN:10366` · `MESH:D009625` · `MedDRA:10029502` · `NCIT:C34852` · `Orphanet:2700` · `SCTID:18116006` · `UMLS:C0028271` · `icd11.foundation:340823130`
 - **non-hodgkin-lymphoma** — `DOID:0060060` · `EFO:0005952` · `ICDO:9591/3` · `MEDGEN:6160` · `MESH:D008228` · `MedDRA:10029547` · `NCIT:C3211` · `ONCOTREE:NHL` · `Orphanet:547` · `UMLS:C0024305`
 - **obesity** — `DOID:9970` · `EFO:0001073` · `HP:0001513` · `ICD9:278.0,278.00` · `MEDGEN:18127` · `NCIT:C3283` · `Orphanet:521399` · `SCTID:414916001` · `UMLS:C0028754`
@@ -301,12 +327,15 @@ Per record:
 - **osteoporosis** — `DOID:11476` · `EFO:0003882` · `ICD10CM:M81` · `ICD9:733.0,733.00,733.09` · `MEDGEN:14535` · `MESH:D010024` · `NCIT:C3298` · `OMIM:166710` · `SCTID:64859006` · `UMLS:C0029456` · `icd11.foundation:2113001430`
 - **pancreatic-cancer** — `DOID:1793` · `EFO:1000359` · `GARD:0027792` · `ICD10CM:C25` · `ICD9:157.0,157.1,157.2,157.8` · `MEDGEN:138068` · `NCIT:C9005` · `UMLS:C0346647` · `icd11.foundation:542147910`
 - **parkinsons** — `DOID:14330` · `ICD10CM:G20` · `ICD10WHO:G20` · `ICD9:332,332.0` · `MEDGEN:10590` · `MESH:D010300` · `NANDO:1200010` · `NCIT:C26845` · `OMIMPS:168600` · `Orphanet:319705` · `SCTID:49049000` · `UMLS:C0030567` · `birnlex:2098` · `icd11.foundation:296066191`
+- **patau-syndrome** — `DOID:11665` · `GARD:0007341` · `ICD9:758.1` · `MEDGEN:56261` · `MESH:C536305` · `MedDRA:10044686` · `NANDO:2200964` · `NCIT:C101223,C36529` · `NORD:1796` · `Orphanet:3378` · `SCTID:21111006` · `UMLS:C0152095` · `icd11.foundation:1435958084`
 - **penile-cancer** — `DOID:11615` · `GARD:0009366` · `ICD10CM:C60` · `ICD9:187.3,187.4` · `MEDGEN:102277` · `NCIT:C7547` · `Orphanet:398043` · `SCTID:363516004` · `UMLS:C0153601` · `icd11.foundation:969101922`
 - **pku** — `DOID:9281` · `GARD:0007383` · `ICD9:270.1` · `MEDGEN:19244` · `MESH:D010661` · `MedDRA:10034872` · `NANDO:1200784,1200785,2200467,2201075` · `NCIT:C81315` · `NORD:1574` · `OMIM:261600` · `Orphanet:716` · `SCTID:7573000` · `UMLS:C0031485` · `icd11.foundation:444122923`
 - **pleomorphic-adenoma** — `DOID:452` · `GARD:0017789` · `ICDO:8940/0` · `MEDGEN:275400` · `MESH:D008949` · `NCIT:C8602` · `OMIM:181030` · `Orphanet:454821` · `SCTID:447888006` · `UMLS:C1519176`
 - **polycythaemia-vera** — `DOID:8997` · `EFO:0002429` · `GARD:0007422` · `ICD10CM:D45` · `ICD9:238.4` · `ICDO:9950/3` · `MEDGEN:45996` · `MESH:D011087` · `MedDRA:10036057` · `NANDO:2100186,2200643` · `NCIT:C3336` · `OMIM:263300` · `ONCOTREE:PV` · `Orphanet:729` · `UMLS:C0032463` · `icd11.foundation:818364947`
+- **presbyopia** — `DOID:11638` · `ICD10CM:H52.4` · `ICD9:367.4` · `MEDGEN:10912` · `MESH:D011305` · `SCTID:41256004` · `UMLS:C0033075` · `icd11.foundation:22794400`
 - **prion-disease** — `DOID:649` · `EFO:0004720` · `GARD:0024183` · `ICD9:046.19` · `MEDGEN:56445` · `MESH:D017096` · `NANDO:1200186` · `NCIT:C128346` · `SCTID:230284004` · `UMLS:C0162534`
 - **prostate-cancer** — `DOID:10283` · `ICD10CM:C61` · `ICD9:185` · `MEDGEN:138169` · `MESH:D011471` · `NCIT:C7378` · `SCTID:399068003` · `UMLS:C0376358`
+- **psoriasis** — `DOID:8893` · `EFO:0000676` · `ICD10CM:L40` · `ICD10WHO:L40` · `ICD9:696,696.1,696.5,696.8` · `MEDGEN:10997` · `MESH:D011565` · `NCIT:C3346` · `OMIMPS:177900` · `SCTID:9014002` · `UMLS:C0033860` · `icd11.foundation:63698555`
 - **rabies** — `DOID:11260` · `GARD:0007516` · `ICD10CM:A82` · `ICD10WHO:A82` · `ICD9:071` · `MEDGEN:48308` · `MESH:D011818` · `MedDRA:10037742` · `NCIT:C28182` · `NORD:1644` · `Orphanet:770` · `SCTID:14168008` · `UMLS:C0034494` · `icd11.foundation:854762584`
 - **renal-cell-carcinoma** — `DOID:4450` · `EFO:0000681` · `GARD:0013215` · `HP:0005584` · `ICD9:189.0` · `MEDGEN:766` · `MESH:D002292` · `MedDRA:10067946` · `NANDO:2200045` · `NORD:1657` · `ONCOTREE:RCC` · `Orphanet:217071` · `SCTID:702391001` · `UMLS:C0007134`
 - **rheumatic-heart-disease** — `DOID:0050827` · `EFO:1001161` · `ICD9:398.90,398.99` · `MEDGEN:20565` · `MESH:D012214` · `MedDRA:10062110` · `NCIT:C34882` · `SCTID:23685000` · `UMLS:C0035439` · `icd11.foundation:291726710`
@@ -319,9 +348,11 @@ Per record:
 - **snakebite** — `GARD:0021881` · `Orphanet:449285` · `SCTID:61288004`
 - **spinal-muscular-atrophy** — `GARD:0004531` · `MEDGEN:870510` · `NANDO:2100231` · `NORD:1729` · `Orphanet:70` · `UMLS:C4024957`
 - **stroke** — `DOID:0051061` · `EFO:0000712` · `HP:0001297` · `MEDGEN:52522` · `MESH:D020521` · `NCIT:C3390` · `SCTID:230690007` · `UMLS:C0038454` · `birnlex:12783`
+- **strongyloidiasis** — `DOID:10955` · `EFO:0007501` · `GARD:0008195` · `ICD10CM:B78` · `ICD10WHO:B78` · `ICD9:127.2` · `MEDGEN:20976` · `MESH:D013322` · `MedDRA:10042254` · `NCIT:C128398` · `Orphanet:76` · `SCTID:187176005` · `UMLS:C0038463` · `icd11.foundation:2088326190`
 - **syphilis** — `DOID:4166` · `EFO:0007504` · `GARD:0027732` · `ICD9:097.9` · `MEDGEN:21447` · `MESH:D013587` · `MedDRA:10062120` · `NCIT:C35055` · `SCTID:76272004` · `UMLS:C0039128` · `icd11.foundation:455894495`
 - **thoracic-aortic-aneurysm** — `DOID:14004` · `EFO:0004282` · `MEDGEN:56525` · `MESH:D017545` · `SCTID:433068007` · `UMLS:C0162872` · `icd11.foundation:1383534118`
 - **thyroid-cancer** — `DOID:1781` · `ICD10CM:C73` · `ICD9:193` · `MEDGEN:2869` · `NANDO:2200074` · `NCIT:C7510` · `SCTID:363478007` · `UMLS:C0007115` · `icd11.foundation:447433352`
+- **tinnitus** — `ICD10CM:H93.1` · `MEDGEN:52760` · `UMLS:C0040264`
 - **toxoplasmosis** — `DOID:9965` · `EFO:0007517` · `ICD10CM:B58` · `ICD10WHO:B58` · `ICD9:130,130.7,130.9` · `MEDGEN:21597` · `MESH:D014123` · `NCIT:C3418` · `SCTID:187192000` · `UMLS:C0040558` · `icd11.foundation:738999268`
 - **trachoma** — `DOID:11265` · `ICD10CM:A71` · `ICD10WHO:A71` · `ICD9:076,076.0,076.1,076.9` · `MEDGEN:52801` · `MESH:D014141` · `SCTID:2576002` · `UMLS:C0040592` · `icd11.foundation:372424530`
 - **trichomoniasis** — `DOID:1947` · `ICD10CM:A59` · `ICD10WHO:A59` · `ICD9:131,131.8,131.9` · `MEDGEN:52838` · `MESH:D014245` · `NCIT:C35720` · `SCTID:56335008` · `UMLS:C0040921` · `icd11.foundation:1220564554`
@@ -329,6 +360,8 @@ Per record:
 - **type-1-diabetes** — `DOID:9744` · `ICD10CM:E10` · `ICD10WHO:E10` · `MEDGEN:41522` · `MESH:D003922` · `NANDO:2200460` · `NCIT:C2986` · `OMIM:222100` · `Orphanet:243377` · `SCTID:46635009` · `UMLS:C0011854` · `icd11.foundation:1651053999`
 - **type-2-diabetes** — `DOID:9352` · `ICD10CM:E11` · `ICD10WHO:E11` · `MEDGEN:41523` · `MESH:D003924` · `NANDO:2200461` · `NCIT:C26747` · `OMIM:125853` · `SCTID:44054006` · `UMLS:C0011860` · `icd11.foundation:119724091`
 - **typhoid** — `DOID:13258` · `EFO:0006789` · `GARD:0009564` · `ICD10CM:A01.0` · `ICD9:002.0` · `MEDGEN:11973` · `MESH:D014435` · `NCIT:C35089` · `Orphanet:99745` · `SCTID:4834000` · `UMLS:C0041466` · `icd11.foundation:1528414070`
+- **ulcerative-colitis** — `DOID:8577` · `EFO:0000729` · `HP:0100279` · `ICD10CM:K51` · `ICD10WHO:K51` · `ICD9:556,556.5,556.8,556.9` · `MEDGEN:3532` · `MESH:D003093` · `NANDO:1200449,2200920` · `NCIT:C2952` · `Orphanet:771` · `SCTID:64766004` · `UMLS:C0009324` · `icd11.foundation:784669405`
+- **usher-syndrome** — `DOID:0050439` · `GARD:0007843` · `MESH:D052245` · `MedDRA:10063396` · `NANDO:1200941` · `NCIT:C85217` · `NORD:1816` · `OMIMPS:276900` · `Orphanet:886` · `icd11.foundation:1452641873`
 - **uterine-cancer** — `DOID:9460` · `EFO:0007532` · `ICD9:182` · `NCIT:C61574` · `SCTID:371972005`
 - **uveal-melanoma** — `DOID:6039` · `EFO:1000616` · `GARD:0008621` · `MEDGEN:65077` · `MESH:C536494` · `MedDRA:10061252` · `NCIT:C7712` · `OMIM:155720` · `ONCOTREE:UM` · `Orphanet:39044` · `UMLS:C0220633`
 - **vaginal-cancer** — `DOID:119` · `ICD10CM:C52` · `ICD9:184.0` · `MEDGEN:12040` · `MESH:D014625` · `NCIT:C7410` · `SCTID:363445000` · `UMLS:C0042237` · `icd11.foundation:798353632`
@@ -389,6 +422,9 @@ work. Same question as the strata section, asked from the other side.
 - **anaemia** — `also: pernicious anaemia` is the label of `MONDO:0008228` **pernicious anemia** — the ontology holds it as its own entity, which the register currently folds into this record
 - **anal-cancer** — `also: anal canal carcinoma` is the label of `MONDO:0007108` **anal canal carcinoma** — the ontology holds it as its own entity, which the register currently folds into this record
 - **anal-cancer** — `also: anal squamous cell carcinoma` is the label of `MONDO:0006082` **anal squamous cell carcinoma** — the ontology holds it as its own entity, which the register currently folds into this record
+- **anca-associated-vasculitis** — `also: granulomatosis with polyangiitis` is the label of `MONDO:0012105` **granulomatosis with polyangiitis** — the ontology holds it as its own entity, which the register currently folds into this record
+- **anca-associated-vasculitis** — `also: microscopic polyangiitis` is the label of `MONDO:0019124` **microscopic polyangiitis** — the ontology holds it as its own entity, which the register currently folds into this record
+- **anca-associated-vasculitis** — `also: eosinophilic granulomatosis with polyangiitis` is the label of `MONDO:0015943` **eosinophilic granulomatosis with polyangiitis** — the ontology holds it as its own entity, which the register currently folds into this record
 - **anti-nmda-receptor-encephalitis** — `also: autoimmune encephalitis` is the label of `MONDO:0020640` **autoimmune encephalitis** — the ontology holds it as its own entity, which the register currently folds into this record
 - **asthma** — `also: allergic asthma` is the label of `MONDO:0004784` **allergic asthma** — the ontology holds it as its own entity, which the register currently folds into this record
 - **asthma** — `also: reactive airway disease` is the label of `MONDO:0100470` **reactive airway disease** — the ontology holds it as its own entity, which the register currently folds into this record
@@ -427,6 +463,7 @@ work. Same question as the strata section, asked from the other side.
 - **lung-cancer** — `also: lung carcinoma` is the label of `MONDO:0005138` **lung carcinoma** — the ontology holds it as its own entity, which the register currently folds into this record
 - **lung-cancer** — `also: bronchogenic carcinoma` is the label of `MONDO:0002806` **bronchogenic carcinoma** — the ontology holds it as its own entity, which the register currently folds into this record
 - **lupus** — `also: lupus erythematosus` is the label of `MONDO:0004670` **lupus erythematosus** — the ontology holds it as its own entity, which the register currently folds into this record
+- **macular-degeneration** — `also: macular degeneration` is the label of `MONDO:0003004` **macular degeneration** — the ontology holds it as its own entity, which the register currently folds into this record
 - **mcas** — `also: idiopathic mast cell activation syndrome` is the label of `MONDO:0100051` **idiopathic mast cell activation syndrome** — the ontology holds it as its own entity, which the register currently folds into this record
 - **melanoma** — `also: cutaneous melanoma` is the label of `MONDO:0005012` **cutaneous melanoma** — the ontology holds it as its own entity, which the register currently folds into this record
 - **melanoma** — `also: mucosal melanoma` is the label of `MONDO:0000544` **mucosal melanoma** — the ontology holds it as its own entity, which the register currently folds into this record
@@ -434,6 +471,7 @@ work. Same question as the strata section, asked from the other side.
 - **mesothelioma** — `also: malignant pleural mesothelioma` is the label of `MONDO:0005112` **malignant pleural mesothelioma** — the ontology holds it as its own entity, which the register currently folds into this record
 - **mesothelioma** — `also: peritoneal mesothelioma` is the label of `MONDO:0006362` **peritoneal mesothelioma** — the ontology holds it as its own entity, which the register currently folds into this record
 - **neonatal-conditions** — `also: neonatal sepsis` is the label of `MONDO:0700217` **neonatal sepsis** — the ontology holds it as its own entity, which the register currently folds into this record
+- **nmosd** — `also: neuromyelitis optica` is the label of `MONDO:0019100` **neuromyelitis optica** — the ontology holds it as its own entity, which the register currently folds into this record
 - **non-hodgkin-lymphoma** — `also: diffuse large B-cell lymphoma` is the label of `MONDO:0018905` **diffuse large B-cell lymphoma** — the ontology holds it as its own entity, which the register currently folds into this record
 - **non-hodgkin-lymphoma** — `also: follicular lymphoma` is the label of `MONDO:0018906` **follicular lymphoma** — the ontology holds it as its own entity, which the register currently folds into this record
 - **non-hodgkin-lymphoma** — `also: MALT lymphoma` is the label of `MONDO:0007650` **MALT lymphoma** — the ontology holds it as its own entity, which the register currently folds into this record
@@ -441,6 +479,7 @@ work. Same question as the strata section, asked from the other side.
 - **osteoporosis** — `also: postmenopausal osteoporosis` is the label of `MONDO:0008159` **postmenopausal osteoporosis** — the ontology holds it as its own entity, which the register currently folds into this record
 - **osteoporosis** — `also: glucocorticoid-induced osteoporosis` is the label of `MONDO:0000757` **glucocorticoid-induced osteoporosis** — the ontology holds it as its own entity, which the register currently folds into this record
 - **pancreatic-cancer** — `also: pancreatic ductal adenocarcinoma` is the label of `MONDO:0005184` **pancreatic ductal adenocarcinoma** — the ontology holds it as its own entity, which the register currently folds into this record
+- **patau-syndrome** — `also: complete trisomy 13` is the label of `MONDO:0700033` **complete trisomy 13** — the ontology holds it as its own entity, which the register currently folds into this record
 - **penile-cancer** — `also: penile carcinoma` is the label of `MONDO:0006360` **penile carcinoma** — the ontology holds it as its own entity, which the register currently folds into this record
 - **prion-disease** — `also: fatal familial insomnia` is the label of `MONDO:0010808` **fatal familial insomnia** — the ontology holds it as its own entity, which the register currently folds into this record
 - **prion-disease** — `also: kuru` is the label of `MONDO:0006825` **kuru** — the ontology holds it as its own entity, which the register currently folds into this record
@@ -506,4 +545,22 @@ which are one word and genuine — so it is left visible and named here.
 
 ## Changes since the last snapshot
 
-- `MONDO:0016391` **new** — first time this identifier has been snapshotted
+- `MONDO:0001330` **new** — first time this identifier has been snapshotted
+- `MONDO:0005083` **new** — first time this identifier has been snapshotted
+- `MONDO:0005101` **new** — first time this identifier has been snapshotted
+- `MONDO:0005130` **new** — first time this identifier has been snapshotted
+- `MONDO:0005150` **new** — first time this identifier has been snapshotted
+- `MONDO:0005364` **new** — first time this identifier has been snapshotted
+- `MONDO:0005974` **new** — first time this identifier has been snapshotted
+- `MONDO:0007699` **new** — first time this identifier has been snapshotted
+- `MONDO:0007908` **new** — first time this identifier has been snapshotted
+- `MONDO:0008538` **new** — first time this identifier has been snapshotted
+- `MONDO:0009688` **new** — first time this identifier has been snapshotted
+- `MONDO:0012727` **new** — first time this identifier has been snapshotted
+- `MONDO:0015492` **new** — first time this identifier has been snapshotted
+- `MONDO:0018068` **new** — first time this identifier has been snapshotted
+- `MONDO:0019438` **new** — first time this identifier has been snapshotted
+- `MONDO:0019501` **new** — first time this identifier has been snapshotted
+- `MONDO:0035663` **new** — first time this identifier has been snapshotted
+- `MONDO:0700322` **new** — first time this identifier has been snapshotted
+- `MONDO:1060153` **new** — first time this identifier has been snapshotted
