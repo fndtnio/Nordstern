@@ -5,8 +5,8 @@ identifier once; this checks that it is still true and reports what Mondo
 knows that the register does not. Re-run after a Mondo release.
 
 - Mondo release: **2026-12-01** · checked 2026-12-06
-- 156 identifiers checked
-- 0 dead · 2 scope warnings · 118 import proposals
+- 157 identifiers checked
+- 0 dead · 2 scope warnings · 119 import proposals
 
 ## Dead join keys
 
@@ -113,6 +113,7 @@ reproducible in the first place.
 - **nmosd** — Mondo exact synonyms not in `also`: `NMOSD with anti-AQP4 antibodies`, `Neuromyelitis optica spectrum disorder with anti-aquaporin 4 antibodies`
 - **non-hodgkin-lymphoma** — Mondo exact synonyms not in `also`: `non-Hodgkin's lymphoma (NHL)`, `non-Hodgkins lymphoma`
 - **onchocerciasis** — Mondo exact synonyms not in `also`: `infection by Onchocerca volvulus`
+- **opioid-use-disorder** — Mondo exact synonyms not in `also`: `opioid type dependence`
 - **osteoporosis** — Mondo exact synonyms not in `also`: `bone mineral density quantitative trait locus`, `osteoporosis, involutional`, `osteoporosis, postmenopausal`
 - **pancreatic-cancer** — Mondo exact synonyms not in `also`: `cancer of pancreas`, `malignant neoplasm of pancreas`, `malignant neoplasm of the pancreas`, `malignant pancreas neoplasm`, `pancreas cancer`
 - **penile-cancer** — Mondo exact synonyms not in `also`: `cancer of penis`, `malignant neoplasm of penis`, `malignant neoplasm of the penis`, `malignant penile neoplasm`, `malignant penile tumor`, `malignant penile tumour`, `malignant penis neoplasm`, `malignant tumor of penis`, `malignant tumor of the penis`, `malignant tumour of penis`, `malignant tumour of the penis`, `penis cancer`
@@ -186,31 +187,31 @@ is a join key into a dataset the register cannot currently reach.
 
 | source | records | what it unlocks |
 |---|---|---|
-| `MEDGEN` | 147/156 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
-| `UMLS` | 147/156 | concept mapping across vocabularies |
-| `DOID` | 132/156 | disease ontology |
-| `NCIT` | 130/156 | cancer and biomedical terminology |
-| `SCTID` | 128/156 | clinical coding (SNOMED CT) |
-| `MESH` | 122/156 | literature search |
-| `ICD9` | 112/156 | burden — historical coding, still the key for older series |
-| `icd11.foundation` | 99/156 | burden — current WHO classification |
-| `EFO` | 84/156 | experimental factor ontology — the key into GWAS and biobank data |
-| `ICD10CM` | 83/156 | burden — the route into GBD cause mappings |
-| `Orphanet` | 76/156 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
-| `GARD` | 74/156 | rare disease information |
-| `MedDRA` | 48/156 | adverse event and regulatory coding |
-| `NANDO` | 37/156 | Japanese intractable disease designations |
-| `ICD10WHO` | 35/156 | burden — the route into GBD cause mappings |
-| `OMIM` | 32/156 | genetic — gene and variant level |
-| `NORD` | 27/156 | rare disease information |
-| `HP` | 19/156 | — |
-| `ONCOTREE` | 10/156 | — |
-| `OMIMPS` | 9/156 | OMIM phenotypic series |
-| `birnlex` | 8/156 | neuroscience terminology |
-| `ICDO` | 7/156 | oncology morphology coding |
-| `CSP` | 3/156 | — |
-| `MFOMD` | 1/156 | mental functioning ontology |
-| `Wikipedia` | 1/156 | — |
+| `MEDGEN` | 148/157 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
+| `UMLS` | 148/157 | concept mapping across vocabularies |
+| `DOID` | 133/157 | disease ontology |
+| `NCIT` | 130/157 | cancer and biomedical terminology |
+| `SCTID` | 129/157 | clinical coding (SNOMED CT) |
+| `MESH` | 123/157 | literature search |
+| `ICD9` | 113/157 | burden — historical coding, still the key for older series |
+| `icd11.foundation` | 99/157 | burden — current WHO classification |
+| `EFO` | 85/157 | experimental factor ontology — the key into GWAS and biobank data |
+| `ICD10CM` | 84/157 | burden — the route into GBD cause mappings |
+| `Orphanet` | 76/157 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
+| `GARD` | 74/157 | rare disease information |
+| `MedDRA` | 48/157 | adverse event and regulatory coding |
+| `NANDO` | 37/157 | Japanese intractable disease designations |
+| `ICD10WHO` | 35/157 | burden — the route into GBD cause mappings |
+| `OMIM` | 32/157 | genetic — gene and variant level |
+| `NORD` | 27/157 | rare disease information |
+| `HP` | 19/157 | — |
+| `ONCOTREE` | 10/157 | — |
+| `OMIMPS` | 9/157 | OMIM phenotypic series |
+| `birnlex` | 8/157 | neuroscience terminology |
+| `ICDO` | 7/157 | oncology morphology coding |
+| `CSP` | 3/157 | — |
+| `MFOMD` | 1/157 | mental functioning ontology |
+| `Wikipedia` | 1/157 | — |
 
 Per record:
 
@@ -323,6 +324,7 @@ Per record:
 - **non-hodgkin-lymphoma** — `DOID:0060060` · `EFO:0005952` · `ICDO:9591/3` · `MEDGEN:6160` · `MESH:D008228` · `MedDRA:10029547` · `NCIT:C3211` · `ONCOTREE:NHL` · `Orphanet:547` · `UMLS:C0024305`
 - **obesity** — `DOID:9970` · `EFO:0001073` · `HP:0001513` · `ICD9:278.0,278.00` · `MEDGEN:18127` · `NCIT:C3283` · `Orphanet:521399` · `SCTID:414916001` · `UMLS:C0028754`
 - **onchocerciasis** — `DOID:11678` · `EFO:0007402` · `GARD:0007252` · `ICD10CM:B73` · `ICD10WHO:B73` · `ICD9:125.3` · `MEDGEN:14477` · `MESH:D009855` · `MedDRA:10030314,10039202` · `NCIT:C34861` · `Orphanet:2737` · `SCTID:38539003` · `UMLS:C0029001` · `icd11.foundation:106136071`
+- **opioid-use-disorder** — `DOID:2559` · `EFO:0005611` · `ICD10CM:F11.2` · `ICD9:304.0,304.00` · `MEDGEN:99372` · `MESH:D009293` · `SCTID:75544000` · `UMLS:C0524662`
 - **osteoarthritis** — `DOID:8398` · `HP:0002758` · `ICD10CM:M15-M19,M19` · `ICD9:715.3` · `MEDGEN:45244` · `MESH:D010003` · `NCIT:C3293` · `SCTID:396275006` · `UMLS:C0029408` · `icd11.foundation:558562409`
 - **osteoporosis** — `DOID:11476` · `EFO:0003882` · `ICD10CM:M81` · `ICD9:733.0,733.00,733.09` · `MEDGEN:14535` · `MESH:D010024` · `NCIT:C3298` · `OMIM:166710` · `SCTID:64859006` · `UMLS:C0029456` · `icd11.foundation:2113001430`
 - **pancreatic-cancer** — `DOID:1793` · `EFO:1000359` · `GARD:0027792` · `ICD10CM:C25` · `ICD9:157.0,157.1,157.2,157.8` · `MEDGEN:138068` · `NCIT:C9005` · `UMLS:C0346647` · `icd11.foundation:542147910`
@@ -476,6 +478,7 @@ work. Same question as the strata section, asked from the other side.
 - **non-hodgkin-lymphoma** — `also: follicular lymphoma` is the label of `MONDO:0018906` **follicular lymphoma** — the ontology holds it as its own entity, which the register currently folds into this record
 - **non-hodgkin-lymphoma** — `also: MALT lymphoma` is the label of `MONDO:0007650` **MALT lymphoma** — the ontology holds it as its own entity, which the register currently folds into this record
 - **non-hodgkin-lymphoma** — `also: Burkitt lymphoma` is the label of `MONDO:0007243` **Burkitt lymphoma** — the ontology holds it as its own entity, which the register currently folds into this record
+- **opioid-use-disorder** — `also: heroin dependence` is the label of `MONDO:0005367` **heroin dependence** — the ontology holds it as its own entity, which the register currently folds into this record
 - **osteoporosis** — `also: postmenopausal osteoporosis` is the label of `MONDO:0008159` **postmenopausal osteoporosis** — the ontology holds it as its own entity, which the register currently folds into this record
 - **osteoporosis** — `also: glucocorticoid-induced osteoporosis` is the label of `MONDO:0000757` **glucocorticoid-induced osteoporosis** — the ontology holds it as its own entity, which the register currently folds into this record
 - **pancreatic-cancer** — `also: pancreatic ductal adenocarcinoma` is the label of `MONDO:0005184` **pancreatic ductal adenocarcinoma** — the ontology holds it as its own entity, which the register currently folds into this record
@@ -545,22 +548,4 @@ which are one word and genuine — so it is left visible and named here.
 
 ## Changes since the last snapshot
 
-- `MONDO:0001330` **new** — first time this identifier has been snapshotted
-- `MONDO:0005083` **new** — first time this identifier has been snapshotted
-- `MONDO:0005101` **new** — first time this identifier has been snapshotted
-- `MONDO:0005130` **new** — first time this identifier has been snapshotted
-- `MONDO:0005150` **new** — first time this identifier has been snapshotted
-- `MONDO:0005364` **new** — first time this identifier has been snapshotted
-- `MONDO:0005974` **new** — first time this identifier has been snapshotted
-- `MONDO:0007699` **new** — first time this identifier has been snapshotted
-- `MONDO:0007908` **new** — first time this identifier has been snapshotted
-- `MONDO:0008538` **new** — first time this identifier has been snapshotted
-- `MONDO:0009688` **new** — first time this identifier has been snapshotted
-- `MONDO:0012727` **new** — first time this identifier has been snapshotted
-- `MONDO:0015492` **new** — first time this identifier has been snapshotted
-- `MONDO:0018068` **new** — first time this identifier has been snapshotted
-- `MONDO:0019438` **new** — first time this identifier has been snapshotted
-- `MONDO:0019501` **new** — first time this identifier has been snapshotted
-- `MONDO:0035663` **new** — first time this identifier has been snapshotted
-- `MONDO:0700322` **new** — first time this identifier has been snapshotted
-- `MONDO:1060153` **new** — first time this identifier has been snapshotted
+- `MONDO:0005530` **new** — first time this identifier has been snapshotted

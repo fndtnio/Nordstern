@@ -2,18 +2,18 @@
  "date": "2026-12-06",
  "register": "nordstern",
  "records": {
-  "active": 197,
+  "active": 198,
   "deprecated": 0
  },
  "capability": {
   "curable": 96,
-  "managed": 50,
+  "managed": 51,
   "unsolved": 26,
   "partial": 19,
   "preventable": 6
  },
  "solved": {
-  "of": 197,
+  "of": 198,
   "can_end": 102,
   "reaches_most": 12,
   "solved": 10,
@@ -28,13 +28,13 @@
  "survival": {
   "bands": {
    "good chance": 101,
-   "n/a": 78,
+   "n/a": 79,
    "a chance": 10,
    "terminal": 8
   },
   "rated": 119,
   "outcomes": {
-   "n/a": 78,
+   "n/a": 79,
    "cured": 71,
    "delayed": 22,
    "held": 20,
@@ -206,7 +206,7 @@
   },
   "a": {
    "changes-you": 78,
-   "held-off": 50,
+   "held-off": 51,
    "defines-your-life": 21,
    "ends-it-later": 21,
    "back-to-normal": 20,
@@ -215,7 +215,7 @@
    "never-safe": 1
   },
   "b": {
-   "cannot-reach-people": 83,
+   "cannot-reach-people": 84,
    "needs-more-evidence": 60,
    "nobody-makes-it": 35,
    "cannot-aim-it": 32,
@@ -1517,6 +1517,13 @@
      "cannot-reach-people"
     ]
    },
+   "opioid-use-disorder": {
+    "id": "FND-D-0198",
+    "a": "held-off",
+    "b": [
+     "cannot-reach-people"
+    ]
+   },
    "tay-sachs": {
     "id": "FND-D-0143",
     "a": "ends-it",
@@ -1599,33 +1606,34 @@
   }
  },
  "quadrant": {
-  "known & treatable": 148,
+  "known & treatable": 149,
   "known & modifiable": 19,
   "engineering problem": 18,
   "frontier": 8,
   "empirical luck": 4
  },
  "delivery": {
-  "barely": 94,
+  "barely": 95,
   "partly": 55,
   "—": 32,
   "mostly": 11,
   "undelivered": 5
  },
  "gaps": {
-  "yld_rated": 5,
-  "knowledge_yld": 65920000.0,
-  "delivery_yld": 46301100.0,
+  "yld_rated": 6,
+  "knowledge_yld": 71530000.0,
+  "delivery_yld": 51350100.0,
   "top_knowledge_yld": [
    "low-back-pain",
    "anaemia",
    "osteoarthritis",
+   "opioid-use-disorder",
    "periodontitis",
    "asthma"
   ],
-  "rated": 143,
-  "knowledge": 22683375.1,
-  "delivery": 37255796.3,
+  "rated": 144,
+  "knowledge": 22733175.1,
+  "delivery": 37300616.3,
   "top_knowledge": [
    "stroke",
    "ischaemic-heart-disease",
@@ -1652,26 +1660,26 @@
   ]
  },
  "terms": {
-  "clean": 100,
+  "clean": 101,
   "costly": 90,
   "harsh": 7
  },
  "axes": {
   "mechanism": {
    "established": 127,
-   "partial": 58,
+   "partial": 59,
    "correlates": 10,
    "none": 2
   },
   "intervention": {
    "curative": 95,
-   "suppressive": 50,
+   "suppressive": 51,
    "symptomatic": 30,
    "disease-modifying": 19,
    "none": 3
   },
   "prevention": {
-   "risk-reduction": 103,
+   "risk-reduction": 104,
    "none": 54,
    "prophylaxis": 39,
    "eradicated": 1
@@ -1679,23 +1687,23 @@
   "ongoing": {
    "moderate": 74,
    "low": 62,
-   "high": 41,
+   "high": 42,
    "none": 20
   }
  },
  "measurement": {
   "diagnostic": {
    "objective": 155,
-   "clinical": 39,
+   "clinical": 40,
    "complaint": 3
   },
   "prognostic": {
-   "partial": 122,
+   "partial": 123,
    "good": 41,
    "none": 34
   },
   "predictive": {
-   "partial": 87,
+   "partial": 88,
    "none": 70,
    "n/a": 25,
    "good": 15
@@ -1707,44 +1715,44 @@
   "futile_treatment_risk": 32,
   "cured_at_a_price": 87,
   "harm_without_benefit": 10,
-  "orphaned": 151,
+  "orphaned": 152,
   "spans_ladder": 73,
-  "has_window": 135,
-  "has_residue": 123,
+  "has_window": 136,
+  "has_residue": 124,
   "only_knowledge_blockers": 2
  },
  "contested": 23,
  "reach": {
-  "mean": 0.259,
+  "mean": 0.2579,
   "median": 0.2275
  },
  "blockers": {
-  "total": 860,
+  "total": 864,
   "by_kind": {
-   "knowledge": 254,
+   "knowledge": 255,
    "logistics": 140,
    "diagnosis": 134,
-   "policy": 99,
+   "policy": 101,
    "cost": 77,
    "evidence-incomplete": 51,
    "no-sponsor": 34,
-   "adherence": 20,
+   "adherence": 21,
    "tooling": 18,
    "regulatory": 12,
    "candidate-untested": 11,
    "manufacturing": 10
   },
   "by_standing": {
-   "documented": 801,
+   "documented": 805,
    "alleged": 48,
    "disputed": 10,
    "refuted": 1
   },
-  "priced": 602,
+  "priced": 605,
   "by_kind_priced": {
    "adherence": {
-    "total": 20,
-    "priced": 19
+    "total": 21,
+    "priced": 20
    },
    "candidate-untested": {
     "total": 11,
@@ -1763,7 +1771,7 @@
     "priced": 51
    },
    "knowledge": {
-    "total": 254,
+    "total": 255,
     "priced": 13
    },
    "logistics": {
@@ -1779,8 +1787,8 @@
     "priced": 33
    },
    "policy": {
-    "total": 99,
-    "priced": 94
+    "total": 101,
+    "priced": 96
    },
    "regulatory": {
     "total": 12,
@@ -1792,24 +1800,24 @@
    }
   },
   "actors": {
-   "academic": 510,
-   "government": 510,
-   "health-system": 474,
-   "nonprofit": 375,
-   "sponsor": 333,
-   "philanthropy": 331,
+   "government": 513,
+   "academic": 511,
+   "health-system": 477,
+   "nonprofit": 377,
+   "sponsor": 334,
+   "philanthropy": 332,
    "manufacturer": 283,
    "payer": 235,
+   "patient-org": 126,
    "regulator": 125,
-   "patient-org": 124,
-   "legislator": 79,
+   "legislator": 81,
    "software": 46
   }
  },
  "moved": {
-  "total": 387,
+  "total": 388,
   "by_axis": {
-   "efficacy": 107,
+   "efficacy": 108,
    "intervention": 94,
    "mechanism": 50,
    "prevention": 44,
@@ -1836,42 +1844,42 @@
    "1990s": 48,
    "2000s": 51,
    "2010s": 104,
-   "2020s": 99
+   "2020s": 100
   }
  },
  "provenance": {
-  "scalars": 3404,
+  "scalars": 3417,
   "by_src": {
-   "reasoning": 1751,
-   "recall": 1379,
-   "cited": 262,
-   "unknown": 12
+   "reasoning": 1756,
+   "recall": 1383,
+   "cited": 265,
+   "unknown": 13
   },
-  "cited": 262,
+  "cited": 265,
   "by_tier": {
    "sourceable": {
-    "total": 625,
-    "cited": 42
+    "total": 628,
+    "cited": 44
    },
    "supportable": {
-    "total": 1032,
-    "cited": 161
+    "total": 1035,
+    "cited": 162
    },
    "judged": {
-    "total": 1747,
+    "total": 1754,
     "cited": 59
    }
   },
-  "verified": 262,
-  "unknown": 12,
-  "mondo_resolved": 156,
+  "verified": 265,
+  "unknown": 13,
+  "mondo_resolved": 157,
   "mondo_unresolved": 41,
   "note": "Every empirical scalar carries a src. `recall` is the model's memory, `reasoning` is its arithmetic, and `unknown` means nobody has the number — none of the three is a citation. `by_tier` is the honest denominator: a citation SETTLES a sourceable scalar, SUPPORTS a supportable one, and cannot touch a judged one, because no dataset holds a quantity this register defines. Blockers are judged and carry their evidential status in `standing` instead."
  },
  "burden": {
-  "records_with_deaths": 112,
+  "records_with_deaths": 113,
   "records_without_deaths": 85,
-  "attributed_deaths_sum": 77479869.0,
+  "attributed_deaths_sum": 77579469.0,
   "note": "An UPPER BOUND, not a total. Records overlap — TB deaths in people with HIV are in both, sepsis is the mode of death for several others — and the sum exceeds annual global mortality. Do not chart this as a total."
  }
 }

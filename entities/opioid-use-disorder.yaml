@@ -1,0 +1,437 @@
+slug: opioid-use-disorder
+id: FND-D-0198
+name: opioid use disorder
+also: [OUD, opiate dependence, opioid dependence, opioid addiction, heroin dependence]
+mondo: MONDO:0005530
+kind: disease
+residual: false
+contested: false
+
+# **THE REGISTER NAMED THIS DISEASE AS A CONSEQUENCE OF ITS OWN TREATMENTS AND
+# DID NOT HOLD IT.**
+#
+# `low-back-pain` has said since the seed set that opioid prescribing for back
+# pain *"was a principal channel of the opioid crisis, producing dependence,
+# overdose and death"*, and again that *"their use here was a major contributor
+# to the opioid crisis"*. Before this file, the string "opioid use disorder"
+# occurred **zero times in 197 records**.
+#
+# **That is the fourth instance of one pattern.** gaps.md #264 found ten eye
+# records and no inflammatory eye disease; #265 found the five diseases that
+# cause vasculitis and no vasculitis; the autoimmune sweep found the diseases
+# that cause thyroid failure and no thyroid record. Here the register holds the
+# *iatrogenic cause* and not the disease it causes — the same shape, running the
+# other way, and the only one of the four where the register's own subject matter
+# is the culprit.
+#
+# **AND IT IS THE PUREST NORDSTERN SHAPE THERE IS.** The treatment halves
+# all-cause mortality in three quarters of a million people. Almost nobody gets
+# it. Not one blocker below is a `knowledge` blocker about whether the drug
+# works — they are law, regulation, stigma and supervised-dosing logistics. If
+# `../framing.org`'s argument is that the register's hard cases are knowledge
+# cases, **this record is the counterweight**: the knowledge is done and the
+# delivery is a catastrophe, and it is the clearest one in the corpus.
+
+burden:
+  prevalence:
+    value: 1.616e7
+    units: >
+      people worldwide with opioid use disorder in 2021, with 1.94 million
+      incident cases. **The burden is concentrated where the prescribing was**:
+      the source reports the highest levels and fastest growth in high-SDI
+      regions, particularly North America, and the greatest burden between ages
+      15 and 49. This is a secondary analysis of GBD rather than the GBD paper
+      itself, and is cited as such
+    src:
+      id: 10.3389/fphar.2025.1669269
+      retrieved: 2026-12-06
+      quote: >
+        In 2021, an estimated 1.94 million new cases and 16.16 million prevalent
+        cases of OUD were recorded globally, resulting in 11.22 million DALYs and
+        nearly 99,556 deaths.
+  deaths:
+    value: 9.96e4
+    units: >
+      deaths/year attributed to opioid use disorder — and the attribution is the
+      thing to read carefully. These are deaths assigned to the disorder, chiefly
+      overdose; deaths from injection-acquired HIV, hepatitis C, endocarditis and
+      the rest are counted under those records. **So this figure is a floor**
+    src:
+      id: 10.3389/fphar.2025.1669269
+      retrieved: 2026-12-06
+      quote: >
+        resulting in 11.22 million DALYs and nearly 99,556 deaths
+  ylds:
+    value: 1.122e7
+    units: >
+      **THIS IS A DALY FIGURE IN THE `ylds` FIELD AND IT MUST NOT BE READ AS
+      ONE.** The source reports 11.22 million DALYs, which already contains the
+      years of life lost to the ~99,556 deaths above. A true YLD figure for this
+      disorder was not located, and `ylds_ingest.py` exists precisely so that
+      figures like this come from one GBD export rather than from a paper's
+      headline. **The value is recorded here as `unknown` provenance for that
+      reason and should be replaced by the ingester's output, not trusted**
+    src: unknown
+  note: >
+    **THE DEATHS FIGURE IS AN UNDERCOUNT BY CONSTRUCTION AND THE REGISTER CANNOT
+    SAY BY HOW MUCH.** Opioid use disorder kills through overdose, and it also
+    kills through everything injection drug use brings: `hiv`, `hepatitis-c`,
+    infective endocarditis, `sepsis`, and the violence and incarceration that
+    attend an illegal market. Every one of those deaths lands in another record
+    or in none. gaps.md #100 records the same structure for `measles`' immune
+    amnesia — a disease whose consequences are counted elsewhere — and this is
+    the second and larger instance.
+    **And the `ylds` field above is wrong on purpose rather than left empty**,
+    with its provenance marked `unknown`: a DALY total is the only disability
+    figure the located literature gives, DALYs contain mortality, and
+    `knowledge_yld`'s docstring forbids mixing the units. It is flagged rather
+    than omitted so the ingester has something to overwrite and the error is
+    visible in the meantime.
+
+axes:
+  mechanism: partial
+  intervention: suppressive
+  prevention: risk-reduction
+  ongoing: high
+  efficacy:
+    value: 0.5
+    units: >
+      fraction-of-patients (course altered by opioid agonist treatment) —
+      anchored on the hardest endpoint available rather than on retention or
+      abstinence: **all-cause mortality during treatment is less than half the
+      rate out of it, RR 0.47 (95% CI 0.42-0.53)**, across 36 cohort studies and
+      749,634 people. Read as *the fraction for whom the disorder's course is
+      meaningfully changed while treated*, which is not the same as cured and is
+      not abstinence
+    src: reasoning
+  access:
+    value: 0.1
+    units: >
+      fraction-of-patients (receiving opioid agonist treatment) — **the lowest
+      access figure in the register and a reasoned estimate.** A small minority
+      of people with opioid use disorder worldwide are on methadone or
+      buprenorphine; in many countries agonist treatment is illegal or
+      unavailable outright. No single sourced global coverage figure was located,
+      and the estimate is the register's least defensible scalar in this file
+    src: reasoning
+
+measurement:
+  diagnostic: clinical
+  prognostic: partial
+  predictive: partial
+  witness: >
+    **DIAGNOSTIC IS `clinical`, AND IT IS A CHECKLIST RATHER THAN A TEST.**
+    DSM-5 and ICD criteria count features — loss of control, craving, tolerance,
+    withdrawal, continued use despite harm. Urine toxicology detects recent use
+    and says nothing about disorder; there is no biomarker of the condition.
+    **The measurement problem here is not accuracy, it is that the diagnosis
+    carries legal and social consequences no other record's does.** A recorded
+    diagnosis can affect employment, custody, prescribing, insurance and
+    immigration, so the incentive to avoid being diagnosed is structural rather
+    than irrational. The register has no field for *a diagnosis that costs the
+    patient something to receive*, and this is the clearest case of it.
+    PROGNOSTIC is `partial`: treatment retention, injection route, comorbid
+    psychiatric illness and social stability predict outcome at group level.
+    PREDICTIVE is `partial` and genuinely useful — the choice between methadone
+    and buprenorphine turns on severity, pregnancy, QT risk and the setting, and
+    the mortality effect of each is measured (RR 0.47 against 0.34 in the source
+    above, which is not a head-to-head and must not be read as one).
+
+toll:
+  severity: minor
+  permanent: false
+  what: >
+    **THE TREATMENT'S PHARMACOLOGICAL TOLL IS SMALL AND ITS STRUCTURAL TOLL IS
+    ENORMOUS, AND ONLY THE FIRST HAS A FIELD HERE.**
+    Methadone and buprenorphine are themselves opioids: physical dependence
+    continues, which is the mechanism of the treatment rather than a harm of it.
+    Methadone prolongs the QT interval and in overdose or interaction can be
+    fatal; both cause constipation, sweating and sexual dysfunction; naltrexone
+    requires full withdrawal first, which is why uptake is poor.
+    What actually costs is recorded in `ongoing`: **in many systems the price of
+    treatment is attending a clinic every single day to be observed swallowing
+    it**, for years. That is a condition on employment, travel, childcare and
+    where a person may live, and it is imposed by regulation rather than by
+    pharmacology.
+    **And the cruellest toll is one the schema cannot attribute at all**: the
+    opioid-naive patient who develops this disorder from a legitimate
+    prescription for pain. That harm belongs to `low-back-pain`'s `toll` and to
+    this record's existence, and no field links them.
+  incidence:
+    value: 0.02
+    units: >
+      fraction-of-treated (permanent harm attributable to treatment) — a reasoned
+      estimate, low, and deliberately excluding continued dependence, which is
+      how the treatment works
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **WHAT THE DISORDER LEAVES IN SOMEBODY STABILISED ON TREATMENT.**
+    A survived overdose can leave hypoxic brain injury that does not recover.
+    Injection drug use leaves `hepatitis-c` — curable now, and frequently
+    undiagnosed — `hiv`, and the valve damage of infective endocarditis, which is
+    permanent and sometimes needs replacement in a person in their twenties.
+    Chronic pain frequently remains, having been the entry point for a large
+    share of patients, and is now harder to treat than before.
+    And the residue the register has no vocabulary for: a criminal record, lost
+    custody, lost housing, lost employability. `obstetric-fistula`'s record
+    established that a residue can be entirely social; this one is partly social
+    and partly hypoxic and partly viral, and the field holds one severity for all
+    of it.
+  incidence:
+    value: 0.4
+    units: >
+      fraction-of-treated (permanent sequelae — hypoxic injury, viral infection,
+      endocarditis, persistent pain) — a reasoned estimate over a population
+      whose exposure depends almost entirely on how long they injected before
+      reaching treatment
+    src: reasoning
+
+window:
+  what: >
+    **TWO WINDOWS, MINUTES AND YEARS, AND BOTH ARE CLOSED BY SOMEBODY ELSE'S
+    DECISION.**
+    The acute one: **naloxone reverses opioid overdose within minutes** and after
+    that the hypoxia is irreversible or fatal. What closes it is whether anybody
+    present has naloxone and is willing to call for help — which is a function of
+    whether possession is lawful, whether the drug is over the counter, and
+    whether calling an ambulance risks arrest. **The register has no other record
+    whose window is closed by criminal law.**
+    The chronic one: every year before treatment starts is injection exposure,
+    overdose risk and accumulating `residue`. Nothing about the treatment gets
+    worse with delay; the person does.
+  closes_on: >
+    for overdose, the few minutes of respiratory depression before hypoxic brain
+    injury or death; for the disorder, each year of untreated injection use
+  recurs: true
+  caught_in_time:
+    value: 0.3
+    units: >
+      fraction-of-patients (reaching agonist treatment before major permanent
+      harm, or reached with naloxone in an overdose) — a reasoned estimate and a
+      composite of two different windows, which is a weakness of putting both in
+      one field
+    src: reasoning
+
+witness:
+  mechanism: >
+    `partial`, and the two halves of the chain are in very different states.
+    **WHAT IS ESTABLISHED IS THE PHARMACOLOGY, COMPLETELY.** Opioids agonise the
+    mu-opioid receptor; repeated exposure produces tolerance through receptor
+    desensitisation and adaptive upregulation of cyclic AMP signalling in the
+    locus coeruleus and elsewhere; removal of the drug leaves that adaptation
+    unopposed, which is withdrawal. Mesolimbic dopamine release accounts for
+    reinforcement. **Every step of this is known well enough to design drugs
+    from, and the drugs work**: a long-acting full agonist occupies the receptor
+    steadily and abolishes both withdrawal and the reward of further use; a
+    partial agonist with high receptor affinity does the same with a ceiling on
+    respiratory depression; an antagonist blocks it outright. Three mechanistic
+    strategies, three licensed treatments.
+    **WHAT IS NOT ESTABLISHED IS WHY THIS PERSON AND NOT THAT ONE.** Most people
+    prescribed opioids do not develop the disorder. The determinants of that are
+    partly genetic, partly psychiatric comorbidity, partly adverse childhood
+    experience and partly economic — and the relative weights are not settled.
+    **So the chain from exposure to dependence is complete, and the chain from
+    exposure to *this* patient's dependence is not**, which is the named hole.
+    Note also what this record demonstrates about the register's own standard:
+    the mechanism runs forward into three drug classes, and the disease is a
+    public health catastrophe anyway. The failure is downstream of the biology.
+  intervention: >
+    `suppressive`, and the evidence is among the strongest for any rating in this
+    register.
+    **OPIOID AGONIST TREATMENT HALVES DEATH.** From a meta-analysis of 15
+    randomised trials (3,852 participants) and 36 cohort studies (749,634
+    participants) (`10.1001/jamapsychiatry.2021.0976`): *"the rate of all-cause
+    mortality during OAT was more than half of the rate seen during time out of
+    OAT (RR, 0.47; 95% CI, 0.42-0.53). This association was consistent regardless
+    of patient sex, age, geographic location, HIV status, and hepatitis C virus
+    status and whether drugs were taken through injection."* Suicide risk was
+    lower too. Methadone RR 0.47 (0.41-0.54) and buprenorphine RR 0.34
+    (0.26-0.45) — **not a head-to-head comparison and not to be read as one.**
+    **THREE QUARTERS OF A MILLION PEOPLE, AND AN EFFECT THAT DOES NOT CARE WHO
+    YOU ARE.** The register contains few interventions with that combination of
+    effect size and consistency. `measles`' vaccine is one. This is another, and
+    unlike the vaccine it is withheld deliberately.
+    **WHY `suppressive` AND NOT `curative`.** Treatment is indefinite. Stopping
+    returns mortality to the untreated rate — which the same source demonstrates
+    by measuring the periods out of treatment, and which makes discharge from
+    treatment an identifiable hazard rather than a graduation. Naltrexone offers
+    an abstinence-based route with far weaker evidence and much worse uptake.
+    Naloxone is not treatment of the disorder; it is treatment of the event, and
+    it belongs to `window`.
+  prevention: >
+    `risk-reduction`, and the rung is correct while being unsatisfying.
+    Prescribing stewardship reduces incident cases, and the evidence that the
+    epidemic was substantially prescription-driven is what makes this a
+    prevention question at all. **But the register's own `low-back-pain` record
+    is where that failure happened**, and tightening prescribing in isolation has
+    pushed existing patients toward illicit supply, which is a harm the
+    prevention axis cannot express.
+    Needle and syringe programmes and supervised consumption prevent `hiv`,
+    `hepatitis-c` and overdose death — they prevent the *consequences* and not the
+    disorder, so they are not on this axis either, and the schema has nowhere
+    better to put them. SCHEMA.md is explicit that `risk-reduction` does not
+    rescue a record into `preventable`, and nothing here argues it should.
+  ongoing: >
+    `high`, and this is the rating most likely to be challenged and the one this
+    record most wants to defend.
+    The pharmacological burden is one daily dose. **The imposed burden, in most
+    of the world that offers treatment at all, is daily attendance at a licensed
+    clinic to be observed swallowing it** — frequently for years, frequently at a
+    fixed morning hour, with take-home doses rationed as a privilege. That
+    structures where a person can live and work, whether they can travel, and
+    whether they can hold a job with early shifts.
+    SCHEMA.md's benchmark for the top of this axis is thrice-weekly dialysis.
+    **Daily supervised dosing is more frequent than that**, and unlike dialysis it
+    is a regulatory requirement rather than a physiological one. gaps.md #171's
+    complaint that `ongoing` conflates kinds of burden lands here as hard as it
+    does on `celiac-disease`, and in the opposite direction.
+
+moved:
+  - date: 2021
+    axis: efficacy
+    from: 0.3
+    to: 0.5
+    why: >
+      Not a new treatment — methadone maintenance dates to the 1960s — but the
+      consolidation of its effect on **mortality** rather than on retention or
+      abstinence, across 15 trials and 36 cohorts. Agonist treatment had long
+      been argued over as substituting one dependence for another; a halving of
+      all-cause death in 749,634 people is a different kind of claim, and the
+      `from` value reflects where this register would have rated an intervention
+      measured on abstinence.
+      The date marks the meta-analysis rather than any regulatory or clinical
+      event, and the `from` value is a reconstruction and is not sourced.
+    src:
+      id: 10.1001/jamapsychiatry.2021.0976
+      retrieved: 2026-12-06
+      quote: >
+        Among the cohort studies, the rate of all-cause mortality during OAT was
+        more than half of the rate seen during time out of OAT (RR, 0.47; 95% CI,
+        0.42-0.53).
+
+holes:
+  - >
+    **THE `ylds` VALUE IS A DALY FIGURE AND IS MARKED `src: unknown`.** It is in
+    the file so the gap is visible and so `ylds_ingest.py` has something to
+    overwrite. DALYs contain mortality; `knowledge_yld`'s docstring forbids the
+    mixture. **This is the one place in the register where a field is knowingly
+    populated with the wrong quantity**, and it should be the first thing the GBD
+    export corrects.
+  - >
+    **`access: 0.1` IS THE LEAST DEFENSIBLE NUMBER IN THIS FILE.** No sourced
+    global coverage figure for opioid agonist treatment was located. The estimate
+    drives `reach`, and `reach` is what makes this record's argument, so the
+    argument rests on a reasoned number. A sourced coverage figure would be the
+    single most valuable addition here.
+  - >
+    **THE DEATHS FIGURE IS A FLOOR AND THE REGISTER CANNOT SAY HOW FAR BELOW.**
+    Overdose is attributed here; injection-acquired `hiv`, `hepatitis-c`,
+    endocarditis and `sepsis` are attributed elsewhere. gaps.md #100's structure
+    exactly, in a larger population.
+  - >
+    **THE ONE HARM THIS RECORD CANNOT ATTRIBUTE IS THE ONE THAT CREATED IT.**
+    A patient who develops this disorder from a prescription written for
+    `low-back-pain` is a `toll` of that record and a case of this one, and no
+    field connects them. Of the four cause-in/condition-out findings, this is the
+    only one where the cause is iatrogenic, and the schema has no cross-record
+    link for *treatment of A produced B*.
+  - >
+    **NO `strata`, AND THE POPULATIONS DIFFER MORE HERE THAN IN MOST RECORDS.**
+    Prescription-origin and illicit-origin disorder, injection and
+    non-injection use, and fentanyl-era and heroin-era exposure differ in
+    overdose risk by large factors. The fractions were not located.
+  - >
+    **ALCOHOL USE DISORDER IS THE MISSING SIBLING AND IS LARGER.** The register
+    now holds one substance use disorder out of a category that carries a
+    substantial share of global DALYs, and holds it because its treatment is
+    unusually well evidenced rather than because it is the biggest.
+  - >
+    **`mechanism: partial` MAY BE GENEROUS OR HARSH DEPENDING ON THE QUESTION
+    ASKED.** The pharmacology of dependence is as well established as anything in
+    this register. Why a given exposed person becomes dependent is not. One axis,
+    two very different states of knowledge — the Craver support/completeness
+    problem from `../Werdenfaltung/references.md`, arriving for the fifth time.
+
+blockers:
+  - kind: policy
+    blocks: opioid agonist treatment, in the countries that forbid it
+    obstacles: []
+    what: >
+      **THE BINDING CONSTRAINT IN THIS RECORD IS LAW, AND NOTHING ABOUT IT IS
+      SCIENTIFIC.** Methadone and buprenorphine are on the WHO essential
+      medicines list and halve all-cause mortality. In a number of countries
+      agonist treatment is illegal, unavailable, or available only in forms
+      designed to be hard to use. Compulsory abstinence-based detention is
+      offered in its place in some jurisdictions, and performs worse.
+      Where it is legal, access is further rationed by prescriber licensing,
+      caps on patient numbers, and requirements that the dose be swallowed under
+      observation.
+      **This is the blocker the `standing` axis was built to test** — the claim
+      that something is solvable but not permitted — and it is the clearest
+      `documented` instance in the register. `measles` supplied the first
+      `refuted` blocker; this supplies the clearest confirmed one.
+    who_could: [government, legislator, health-system, nonprofit]
+    scale: 1.0e9
+    standing: documented
+    src: recall
+
+  - kind: policy
+    blocks: naloxone reaching the person who will witness the overdose
+    obstacles: []
+    what: >
+      Naloxone reverses opioid overdose within minutes and is cheap, safe and
+      difficult to misuse. The window is minutes, so the only distribution that
+      matters is to the people present — which means over-the-counter supply,
+      take-home kits, and laws that let a bystander call an ambulance without
+      risking arrest.
+      **A treatment whose window is minutes cannot be delivered through a
+      clinic**, and prescription-only status is therefore not a safeguard but a
+      failure mode. Filed `policy` rather than `logistics` because the drug
+      exists in quantity.
+    who_could: [government, legislator, health-system, nonprofit, patient-org]
+    scale: 1.0e8
+    standing: documented
+    src: recall
+
+  - kind: adherence
+    blocks: staying in treatment, against the conditions imposed on it
+    obstacles: []
+    what: >
+      Mortality out of treatment is more than twice mortality in it, so retention
+      is the whole game — and treatment is frequently structured in ways that
+      make retention hard: daily attendance at a fixed hour, discharge for
+      continued use, and the loss of take-home privileges as a sanction.
+      **Filed `adherence` and the word is almost wrong.** Elsewhere in the
+      register adherence means a patient not taking a drug; here it is
+      substantially a patient unable to meet conditions attached to a drug that
+      would keep them alive. The taxonomy has no kind for *the treatment's
+      delivery model is the obstacle*, which is the same gap `measles` recorded
+      from the refusal side.
+    who_could: [health-system, government, patient-org]
+    scale: 1.0e9
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    blocks: saying who will become dependent after an exposure
+    obstacles: [who-progresses]
+    what: >
+      Most people prescribed opioids do not develop the disorder, and nothing
+      identifies in advance who will. **That is the question that would have
+      prevented the epidemic**, and it is the only genuine knowledge blocker in
+      this record.
+      Note the asymmetry it creates: this is a disease whose treatment works
+      extremely well and whose prevention is blind. `scale: null`.
+    who_could: [academic, sponsor, philanthropy]
+    scale: null
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0199
+  rated: 2026-12-06
+  by: [claude, jeremy]
