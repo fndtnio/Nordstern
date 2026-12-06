@@ -27,6 +27,7 @@ import glob
 import re
 import os
 import tempfile
+import copy
 
 import check
 
@@ -386,12 +387,23 @@ class TestResidual(unittest.TestCase):
         self.assertTrue(check.spans_ladder(nhl))
 
     def test_residual_without_strata_is_flagged(self):
-        # Two records set the flag and carry no strata, so the record-level
+        # Three records set the flag and carry no strata, so the record-level
         # scalar is the ONLY number and it describes an unnamed set. The check
         # warns; this pins that they are known about rather than overlooked.
+        #
+        # `tinnitus` added 2026-12-05, and the decision is recorded rather than
+        # waved through, which is what this tripwire is for. Capability there
+        # genuinely differs by severity — bimodal neuromodulation is indicated
+        # at a Tinnitus Handicap Inventory score of 38 or higher, and TENT-A3's
+        # benefit appears only in the moderate-or-worse group — so the record
+        # WANTS strata. What does not exist is a fraction-of-diagnoses split:
+        # the published 14.4%-any / 2.3%-severe figures are prevalence shares
+        # over different denominators, not a partition of the diagnosed. The
+        # record says so in its own `holes`, and inventing the fractions to
+        # satisfy `strata` is the failure this register exists to refuse.
         bare = sorted(r["slug"] for r in self.records
                       if r.get("residual") and not r.get("strata"))
-        self.assertEqual(bare, ["low-back-pain", "mcas"],
+        self.assertEqual(bare, ["low-back-pain", "mcas", "tinnitus"],
                          "a new residual record without strata needs a decision, "
                          "not a silent addition")
 
@@ -2123,3 +2135,49 @@ class TestClosedCorpus(unittest.TestCase):
                     self.assertEqual(check.src_kind(c.get("src")), "cited",
                                      f"{slug} closed[{i}] closes a whole "
                                      f"{c['scope']} on src={c.get('src')!r}")
+
+
+class TestBuilderSurvivesAnAbsentMondoKey(unittest.TestCase):
+    """`check.py` passed six records that `--build` could not write.
+
+    THE BUG, 2026-12-06. `mondo:` is optional in practice: 41 records carry
+    `unresolved`, and the validator reports a missing id as a NOTE rather than
+    an error. Six records — cellulitis, ewing-sarcoma, gist, osteosarcoma,
+    rhabdomyosarcoma, soft-tissue-sarcoma — omitted the key entirely. Every
+    reader in check.py tolerated that except `flatten()`, which subscripted it.
+
+    So the register validated with **0 errors** and `--build` died with a bare
+    `KeyError: 'mondo'`, and the published views sat two weeks and twenty-two
+    records stale with nothing saying so. A checker that reports `ok` on a
+    record the builder cannot handle is the failure this project is organised
+    against, which is why this test exists rather than a spine rule: the rest
+    of the file deliberately allows the key to be absent, and a rule requiring
+    it would contradict them.
+    """
+
+    def test_flatten_does_not_raise_without_a_mondo_key(self):
+        r = copy.deepcopy(check.load("entities/gist.yaml"))
+        r.pop("mondo", None)
+        row = check.flatten(r, check.derive(r))          # must not raise
+        self.assertEqual(row["mondo"], "unresolved",
+                         "an absent mondo key must flatten to the same value "
+                         "as an explicit `mondo: unresolved`")
+
+    def test_absent_and_explicit_unresolved_flatten_identically(self):
+        # The invariant that matters: the CSV cannot tell the two apart, so a
+        # record omitting the key is not silently a different kind of row.
+        r = check.load("entities/gist.yaml")
+        explicit = check.flatten({**copy.deepcopy(r), "mondo": "unresolved"},
+                                 check.derive(r))
+        absent = dict(copy.deepcopy(r)); absent.pop("mondo", None)
+        self.assertEqual(check.flatten(absent, check.derive(r)), explicit)
+
+    def test_every_record_can_be_flattened(self):
+        # The end-to-end guard. Whatever the spine rules say, every record in
+        # the corpus must survive the call `--build` makes on it.
+        for path in sorted(glob.glob("entities/*.yaml")):
+            if os.path.basename(path) == "LICENSE":
+                continue
+            r = check.load(path)
+            with self.subTest(record=os.path.basename(path)):
+                check.flatten(r, check.derive(r))

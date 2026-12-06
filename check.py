@@ -1592,7 +1592,21 @@ def flatten(rec, d) -> dict:
     ax, m, toll = rec["axes"], rec["measurement"], rec["toll"]
     return {
         "slug": rec["slug"], "name": rec["name"], "kind": rec["kind"],
-        "mondo": rec["mondo"], "residual": rec["residual"], "contested": rec["contested"],
+        # `.get` RATHER THAN A SUBSCRIPT, AND THE REASON IS A REAL FAILURE.
+        # `mondo:` is optional in practice — 41 records carry `unresolved` and the
+        # validator reports a missing id as a NOTE, not an error. Every other
+        # reader in this file already allows the key to be absent entirely
+        # (`r.get("mondo", "unresolved")` in the snapshot aggregates,
+        # `r.get("mondo") or ""` in the card builder). This line did not, so six
+        # records that omitted the key outright passed `check.py` with 0 errors
+        # and crashed `--build` with a bare `KeyError: 'mondo'`.
+        # **The published views were silently stale for two weeks as a result.**
+        # A checker that reports `ok` on a record the builder cannot handle is the
+        # one failure this project is organised against, so the fix is to make
+        # this line agree with the rest of the file rather than to add a spine
+        # rule that would contradict it.
+        "mondo": rec.get("mondo", "unresolved"),
+        "residual": rec["residual"], "contested": rec["contested"],
         "mechanism": ax["mechanism"], "intervention": ax["intervention"],
         "prevention": ax["prevention"], "ongoing": ax["ongoing"],
         "efficacy": ax["efficacy"]["value"], "access": ax["access"]["value"],

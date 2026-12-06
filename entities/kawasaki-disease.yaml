@@ -67,7 +67,6 @@ burden:
     much of Europe, in children, with no identified exposure.
 
 survival:
-  course: acute
   horizon: 30 days from fever onset
   untreated:
     value: 0.99
@@ -240,8 +239,11 @@ witness:
     what is understood.** Compare `myasthenia-gravis`, written the same day: there
     the cause was moved from a human into a mouse. Here there is nothing to move.
   intervention: >
-    `curative`, with `course: acute`, and the rung is defensible: a finite
-    treatment ends the disease and most children are fully restored.
+    `curative`, and the rung is defensible: a finite treatment ends the disease
+    and most children are fully restored. **`course:` is deliberately absent** —
+    SCHEMA.md consults it only for records below `suppressive`, so declaring it
+    here would be a declaration nothing reads, and `test_check.py` enforces that.
+    The `cured` outcome comes off the ladder without it.
     **AND IT WAS FOUND WITHOUT A MECHANISM.** High-dose intravenous immunoglobulin
     was trialled in the 1980s on the reasoning that the disease was immune-mediated
     and immunoglobulin was immunomodulatory — which is barely a hypothesis — and it
