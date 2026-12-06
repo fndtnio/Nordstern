@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nordstern — how much of medicine is solved</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper:#f7f2e6; --paper-deep:#efe7d3; --card:#fbf8ef;
+    --ink:#22304a; --ink-soft:rgba(34,48,74,.55); --ink-faint:rgba(34,48,74,.16);
+    --vermilion:#c8451f; --teal:#1f7a6d; --water:#3d7fa6; --gold:#b98a1d;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body {
+    background:var(--paper);
+    background-image:
+      repeating-linear-gradient(0deg,transparent 0 23px,rgba(34,48,74,.045) 23px 24px),
+      repeating-linear-gradient(90deg,transparent 0 23px,rgba(34,48,74,.045) 23px 24px);
+    color:var(--ink); font-family:'IBM Plex Mono',monospace; font-size:13px;
+    padding:16px clamp(14px,4vw,44px) 40px; line-height:1.5;
+  }
+  .wrap { max-width:1000px; margin:0 auto; }
+  a { color:var(--water); }
+
+  header { border-bottom:2px solid var(--ink); padding-bottom:9px; margin-bottom:14px;
+           display:flex; align-items:baseline; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+  h1 { font-family:Fraunces,serif; font-weight:600; font-style:italic; font-size:24px; }
+  h1 .fig { font-family:'IBM Plex Mono',monospace; font-style:normal; font-weight:500; font-size:11px;
+            letter-spacing:.2em; text-transform:uppercase; color:var(--vermilion); margin-right:10px; }
+  .sub { font-size:11.5px; color:var(--ink-soft); max-width:60ch; margin-top:3px; }
+  .tool { font-size:11px; font-weight:500; border:2px solid var(--ink); padding:5px 10px; color:var(--ink);
+          text-decoration:none; box-shadow:3px 3px 0 var(--ink); background:var(--paper); white-space:nowrap; }
+  .tool:hover { background:var(--paper-deep); }
+
+  /* the provenance banner — rendered by banner.js, styled as on every page */
+  .prov { border:2px solid var(--vermilion); background:#fdf1ec; color:var(--vermilion);
+          padding:9px 14px; margin:0 0 22px; font-size:12px; line-height:1.5; }
+  .prov b { font-weight:500; }
+  .prov .big { font-family:Fraunces,serif; font-style:italic; font-size:17px; display:block; margin-bottom:2px; }
+  .prov a { color:inherit; }
+  .prov .provmore { margin-top:5px; }
+  .prov .provmore > summary { cursor:pointer; opacity:.8; font-size:11px; }
+  .prov .provmore > div { margin-top:6px; padding-top:6px; border-top:1px solid rgba(200,69,31,.3); }
+
+  /* the number */
+  .hero { display:grid; grid-template-columns: minmax(200px, 300px) 1fr; gap:26px; align-items:start;
+          border:2px solid var(--ink); background:var(--card); padding:22px 26px 20px; box-shadow:4px 4px 0 var(--ink-faint); }
+  .hero .pct { font-family:Fraunces,serif; font-style:italic; font-weight:600; font-size:clamp(84px, 14vw, 132px); line-height:.9;
+               color:var(--vermilion); letter-spacing:-.02em; }
+  .hero .pct a { color:inherit; text-decoration:none; }
+  .hero .of { font-size:11px; letter-spacing:.15em; text-transform:uppercase; color:var(--ink-soft); margin-top:12px; }
+  .hero .def { font-family:Fraunces,serif; font-size:21px; line-height:1.4; }
+  .hero .def b { font-weight:600; }
+  .hero .defnote { font-size:11.5px; color:var(--ink-soft); margin-top:10px; max-width:62ch; }
+  @media (max-width:720px) { .hero { grid-template-columns:1fr; } }
+
+  /* the staircase */
+  .stairs { margin:22px 0 6px; }
+  .stairs h2, .states h2 { font-family:Fraunces,serif; font-style:italic; font-weight:600; font-size:17px; margin-bottom:8px; }
+  .stairs h2 .k, .states h2 .k { font-family:'IBM Plex Mono',monospace; font-style:normal; font-weight:500; font-size:10px;
+                    letter-spacing:.2em; text-transform:uppercase; color:var(--vermilion); margin-right:10px; }
+  .step { display:grid; grid-template-columns: 5.2em 1fr; gap:14px; align-items:center; padding:9px 0;
+          border-top:1px solid var(--ink-faint); text-decoration:none; color:inherit; }
+  .step:last-of-type { border-bottom:1px solid var(--ink-faint); }
+  .step:hover .lbl { text-decoration:underline; }
+  .step .n { font-family:Fraunces,serif; font-style:italic; font-size:30px; line-height:1; text-align:right; font-variant-numeric:tabular-nums; }
+  .step .n small { font-family:'IBM Plex Mono',monospace; font-style:normal; font-size:10px; color:var(--ink-soft); display:block; margin-top:3px; }
+  .step .lbl { font-size:13.5px; }
+  .step .lbl b { font-weight:500; }
+  .step .why { font-size:11px; color:var(--ink-soft); margin-top:2px; }
+  .step .bar { height:10px; background:var(--ink-faint); margin-top:7px; position:relative; }
+  .step .bar i { position:absolute; left:0; top:0; bottom:0; display:block; }
+  .step.s1 .bar i { background:var(--water); } .step.s2 .bar i { background:var(--gold); } .step.s3 .bar i { background:var(--teal); }
+  .step.s3 .n { color:var(--teal); }
+
+  .who { margin:14px 0 0; font-size:12px; color:var(--ink-soft); }
+  .who .chip { display:inline-block; border:1.5px solid var(--ink); padding:2px 8px; margin:3px 4px 0 0; font-size:11.5px;
+               color:var(--ink); background:var(--card); text-decoration:none; }
+  .who .chip:hover { background:var(--paper-deep); }
+  .who .chip i { color:var(--ink-soft); font-style:italic; }
+
+  .caveats { margin:18px 0 0; font-size:11.5px; color:var(--ink-soft); line-height:1.6; max-width:92ch; }
+  .caveats li { list-style:none; padding-left:14px; position:relative; }
+  .caveats li::before { content:"—"; position:absolute; left:0; }
+  .caveats b { color:var(--ink); font-weight:500; }
+
+  /* the eight states */
+  .states { margin-top:34px; }
+  .states .lede { font-size:11.5px; color:var(--ink-soft); max-width:76ch; margin-bottom:10px; }
+  .strip { border:2px solid var(--ink); background:var(--card); padding:8px; }
+  .strip svg { width:100%; height:auto; display:block; }
+  .segn { font-size:10px; font-weight:500; }
+  .legend { display:grid; grid-template-columns:repeat(auto-fill, minmax(290px, 1fr)); gap:4px 22px; margin-top:10px; font-size:11.5px; }
+  .legend a { display:flex; gap:9px; align-items:baseline; color:inherit; text-decoration:none; padding:2px 0; }
+  .legend a:hover .t { text-decoration:underline; }
+  .legend .sw { width:12px; height:12px; flex:none; display:inline-block; transform:translateY(1px); }
+  .legend .c { font-family:Fraunces,serif; font-style:italic; font-size:15px; width:2em; text-align:right; }
+
+  .more { margin-top:28px; display:flex; gap:10px; flex-wrap:wrap; }
+
+  footer { margin-top:34px; border-top:2px solid var(--ink); padding-top:10px; font-size:11px; color:var(--ink-soft); line-height:1.6; }
+  footer b { color:var(--ink); font-weight:500; }
+  .tag { font-family:'IBM Plex Mono',monospace; background:var(--paper-deep); padding:0 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div>
+    <h1><span class="fig">Nordstern</span>how much of medicine is solved</h1>
+    <div class="sub">A register of diseases, each rated on what medicine can do about it,
+      re-measured every year. One number first; everything behind it one click away.</div>
+  </div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <a class="tool" href="query.html">the diseases →</a>
+    <a class="tool" href="fallakte.html">the case files →</a>
+    <a class="tool" href="engpass.html">what is in the way →</a>
+    <a class="tool" href="readings.html">the readings →</a>
+  </div>
+</header>
+
+<div class="prov" id="prov"></div>
+
+<div id="body"></div>
+
+<footer>
+  <b>Every number on this page is derived</b> from <span class="tag">entities/*.yaml</span> by
+  <span class="tag">check.py</span> at build time and frozen into a dated snapshot. The page owns
+  no calculation of its own; it arranges what the build produced, and every figure links to the
+  query that returns it, so you can check the number against the records.
+  <span id="series"></span>
+</footer>
+
+</div>
+<script src="banner.js"></script>
+<script src="slim.js"></script>
+<script src="snapshots.js"></script>
+<script src="engpass-snapshots.js"></script>
+<script>
+/* ============================================================================
+   Nordstern — the front page. ONE NUMBER, and what it is made of.
+
+   The rules are the dashboard's. This file computes no derivation: the three
+   counts arrive in the snapshot under `solved`, already calculated by check.py
+   (`solved_staircase`), and the names arrive in slim.js with their step. Every
+   figure links to the query that produces it, and landing.test.js runs those
+   queries against the real records and compares.
+
+   WHY A NUMBER AT ALL, when readings.html opens by saying an average would be a
+   number about nothing: this is not an average. It is a count with its
+   definition printed under it, which is what the register does for everything
+   else — derived, arguable, linked. The staircase under the number is the
+   thesis: how many diseases medicine knows how to end, how many of those it
+   delivers, how many of those leave no mark.
+   ============================================================================ */
+const SLIM  = window.NORDSTERN_SLIM || [];
+const SNAPS = window.NORDSTERN_SNAPSHOTS || [];
+const S = SNAPS[SNAPS.length - 1] || null;
+
+const qurl = q => "query.html?q=" + encodeURIComponent(q);
+const esc  = s => String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
+const pct  = (n, d) => d ? Math.round(100 * n / d) : 0;
+
+const BUCKET_ORDER = ["ends-it", "ends-it-unless-caught", "ends-it-later", "held-off",
+                      "never-safe", "defines-your-life", "changes-you", "back-to-normal"];
+const BUCKET_COLOUR = {
+  "ends-it":               ["var(--vermilion)", 1],
+  "ends-it-unless-caught": ["var(--vermilion)", .74],
+  "ends-it-later":         ["var(--vermilion)", .48],
+  "held-off":              ["var(--water)",    .85],
+  "never-safe":            ["#7a5ea6",          .85],
+  "defines-your-life":     ["var(--gold)",      .95],
+  "changes-you":           ["var(--gold)",      .5],
+  "back-to-normal":        ["var(--teal)",      .8],
+};
+
+function banner() {
+  document.getElementById("prov").innerHTML =
+    window.NordsternBanner.render(S, { tone: "lead", queryHref: "query.html?q=" });
+}
+
+/* ---- the number ------------------------------------------------------- */
+function hero() {
+  const v = S.solved, p = pct(v.solved, v.of);
+  return `<div class="hero">
+    <div>
+      <div class="pct"><a href="${qurl("solved:true")}" title="the ${v.solved} records this counts">${p}%</a></div>
+      <div class="of"><span data-count="records" data-q="solved:true">${v.solved}</span> of ${v.of} diseases rated so far</div>
+    </div>
+    <div>
+      <div class="def">A disease is <b>solved</b> when medicine can end it, the treatment reaches
+        most of the people who have it, and it costs them nothing permanent.</div>
+      <div class="defnote">That is the whole definition, and it is the register's, not a committee's.
+        Each clause is a fact already recorded for every disease here, so the number is a count,
+        not a score, and you can argue with any clause by name.</div>
+    </div>
+  </div>`;
+}
+
+/* ---- the staircase ---------------------------------------------------- */
+const STEPS = [
+  ["s1", "solved_step:>=1", "can_end",      "medicine can end it",
+   "a finite cure, or a vaccine or preventive treatment that stops it. Being kept alive on treatment for life (HIV) is real capability and is not this."],
+  ["s2", "solved_step:>=2", "reaches_most", "and it reaches most of the people who have it",
+   "the treatment works and arrives for at least 60% of patients. Where the answer is prevention the register has no reach number yet, so those pass on trust and this line says so."],
+  ["s3", "solved:true",     "solved",       "and it costs them nothing permanent",
+   "no lasting toll from the cure itself: no organ gone, no lifelong drug, no new disease in place of the old one."],
+];
+function stairs() {
+  const v = S.solved;
+  const rows = STEPS.map(([cls, q, key, lbl, why]) => {
+    const n = v[key];
+    return `<a class="step ${cls}" href="${qurl(q)}">
+      <div class="n"><span data-count="records" data-q="${esc(q)}">${n}</span><small>${pct(n, v.of)}%</small></div>
+      <div><div class="lbl"><b>${esc(lbl)}</b></div><div class="why">${esc(why)}</div>
+           <div class="bar"><i style="width:${pct(n, v.of)}%"></i></div></div>
+    </a>`;
+  }).join("");
+  return `<div class="stairs">
+    <h2><span class="k">how the number falls</span>of ${v.of} diseases</h2>${rows}</div>`;
+}
+
+/* ---- which ones ------------------------------------------------------- */
+const byName = (a, b) => (a.name || a.slug).localeCompare(b.name || b.slug);
+function who() {
+  const ids = S.buckets && S.buckets.members || {};
+  const done = SLIM.filter(r => r.solved_step === 3).sort(byName);
+  const chips = done.map(r => {
+    const id = ids[r.slug] && ids[r.slug].id;
+    const plain = r.common && r.common.toLowerCase() !== r.name.toLowerCase() ? ` <i>· ${esc(r.common)}</i>` : "";
+    return `<a class="chip" href="${qurl(id ? "id:" + id : "slug:" + r.slug)}">${esc(r.name)}${plain}</a>`;
+  }).join("");
+  return `<div class="who"><b>The ${done.length}</b>, by that definition: ${chips}</div>`;
+}
+
+/* ---- what the number does not say ------------------------------------ */
+function caveats() {
+  const v = S.solved, prev = (S.capability || {}).preventable || 0;
+  return `<ul class="caveats">
+    <li><b>It counts diseases, not people.</b> A rare cured disease and a common unsolved one count one each.
+        A people-weighted number is the better one and the burden data here is too thin to carry it yet.</li>
+    <li><b>It counts ${v.of} diseases rated so far, not medicine.</b> They were chosen to test the schema, not to be a sample of anything.</li>
+    <li><b>"Reaches most" is a line drawn at ${Math.round(v.reach_floor * 100)}%</b> of patients, and it is a line.
+        ${prev} of the ${v.can_end} that medicine can end are ended by prevention, for which the register holds no reach number,
+        so they pass that step by assumption.</li>
+    <li><b>The ratings are the register's own</b>, mostly from memory, as the banner above says. The definition is fixed; the inputs are meant to be argued with.</li>
+  </ul>`;
+}
+
+/* ---- the eight states ------------------------------------------------- */
+function states() {
+  const A = S.buckets.a, N = S.buckets.names, total = BUCKET_ORDER.reduce((s, k) => s + (A[k] || 0), 0);
+  const W = 720, H = 44;
+  let x = 0;
+  const segs = BUCKET_ORDER.map(k => {
+    const n = A[k] || 0, w = n / total * W, [fill, op] = BUCKET_COLOUR[k];
+    const seg = `<a href="${qurl("bucket:" + k)}"><rect x="${x}" y="0" width="${w}" height="${H}" fill="${fill}" fill-opacity="${op}"
+        stroke="var(--card)" stroke-width="1.5"><title>${esc(N[k])} — ${n} of ${total}</title></rect>${
+        w > 26 ? `<text x="${x + w / 2}" y="${H / 2 + 4}" text-anchor="middle" class="segn" fill="var(--card)">${n}</text>` : ""}</a>`;
+    x += w; return seg;
+  }).join("");
+  const legend = BUCKET_ORDER.map(k => {
+    const [fill, op] = BUCKET_COLOUR[k];
+    return `<a href="${qurl("bucket:" + k)}"><span class="sw" style="background:${fill};opacity:${op}"></span>
+      <span class="c" data-count="records" data-q="bucket:${k}">${A[k] || 0}</span><span class="t">${esc(N[k])}</span></a>`;
+  }).join("");
+  return `<div class="states">
+    <h2><span class="k">the other way to read it</span>what the disease does to your life</h2>
+    <div class="lede">Solved or not is one cut. This is the other: every one of the ${total} diseases is in
+      <b>exactly one</b> of eight states, read left to right from worst to best. Click a state for its diseases.</div>
+    <div class="strip"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="every record, by what the disease does to your life">${segs}</svg></div>
+    <div class="legend">${legend}</div>
+  </div>`;
+}
+
+function more() {
+  return `<div class="more">
+    <a class="tool" href="query.html">the diseases, one per row →</a>
+    <a class="tool" href="readings.html">26 more readings of the same records →</a>
+    <a class="tool" href="engpass.html">what is in the way, and who could move it →</a>
+  </div>`;
+}
+
+/* ---- the series line in the footer ------------------------------------ */
+function series() {
+  const withSolved = SNAPS.filter(s => s.solved);
+  const first = withSolved[0], n = SNAPS.length;
+  let t = ` Snapshots: ${n} bearing${n === 1 ? "" : "s"} since ${SNAPS[0] ? SNAPS[0].date : "—"}.`;
+  if (withSolved.length <= 1)
+    t += ` The number was first frozen on ${first ? first.date : "—"}; next year this line will say what it was then, and whether it moved.`;
+  else {
+    const a = withSolved[0].solved, b = S.solved;
+    t += ` The number was ${pct(a.solved, a.of)}% (${a.solved} of ${a.of}) on ${withSolved[0].date} and is ${pct(b.solved, b.of)}% (${b.solved} of ${b.of}) now.`;
+  }
+  document.getElementById("series").textContent = t;
+}
+
+function render() {
+  if (!S || !S.solved) {
+    document.getElementById("body").innerHTML =
+      `<div class="hero"><div class="def">No snapshot carries the number yet — run <span class="tag">python3 check.py --build</span>.</div></div>`;
+    return;
+  }
+  banner();
+  document.getElementById("body").innerHTML = hero() + stairs() + who() + caveats() + states() + more();
+  series();
+}
+render();
+</script>
+</body>
+</html>
