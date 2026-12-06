@@ -53260,6 +53260,220 @@
    }
   },
   {
+   "slug": "self-harm",
+   "id": "FND-D-0200",
+   "name": "self-harm and suicide",
+   "also": [
+    "suicide",
+    "suicidality",
+    "suicidal behaviour",
+    "suicide attempt",
+    "intentional self-harm",
+    "DSH"
+   ],
+   "mondo": "unresolved",
+   "kind": "disease",
+   "residual": false,
+   "contested": false,
+   "burden": {
+    "deaths": {
+     "value": 746000.0,
+     "units": "deaths/year from suicide, 2021 — 519,000 male and 227,000 female, so **the sex ratio is better than two to one** and is one of the largest in the register. **The age-standardised rate has fallen about 40% since 1990**, from 14.9 to 9.0 per 100,000, which this record treats as its single most important number: see `witness.prevention`",
+     "src": {
+      "id": "10.1016/s2468-2667(25)00006-4",
+      "retrieved": "2026-12-06",
+      "quote": "Globally, 746 000 deaths (95% UI 692 000-800 000) from suicide occurred in 2021, including 519 000 deaths (485 000-556 000) among males and 227 000 (200 000-255 000) among females."
+     }
+    },
+    "note": "**THE SOURCE CARRIES AN ERRATUM AND THIS RECORD DISCLOSES IT.** Europe PMC lists `Erratum in` (PMID 40738549) against `10.1016/s2468-2667(25)00006-4`. **The erratum itself was not read**, so what it corrects is unknown here and should be checked before this figure is quoted anywhere that matters. The retraction and expression-of-concern checks are clean; an erratum on a GBD paper is ordinary and is usually a table or affiliation fix, but *usually* is not a reading. **Non-fatal self-harm is far commoner than suicide and is not counted above.** The deaths figure is the fatal subset; attempts requiring medical care run many times higher, and the source notes their incidence is *\"consistently higher at the regional level for females than for males\"* — the inverse of the mortality ratio. **No `ylds` figure is recorded**: GBD's cause name is *Self-harm*, so this record is mappable in `ylds_ingest.py`, and the figure should come from that export rather than from a paper's headline."
+   },
+   "axes": {
+    "mechanism": "correlates",
+    "intervention": "disease-modifying",
+    "prevention": "risk-reduction",
+    "ongoing": "moderate",
+    "efficacy": {
+     "value": 0.2,
+     "units": "fraction-of-patients (course altered by treatment given to the person) — a reasoned estimate and deliberately low, because **the evidence for the drugs most associated with suicide prevention is thinner than their reputation.** The lithium umbrella review below pools six events against sixteen and its confidence interval touches 1.00. Clozapine's anti-suicidal effect is described in the 2025 literature as *\"limited and often inconsistent\"*. Psychological therapies reduce repetition modestly. **This scalar rates treatment of the person and not restriction of the means**, which is on `prevention` and is where the strong evidence actually is",
+     "src": "reasoning"
+    },
+    "access": {
+     "value": 0.2,
+     "units": "fraction-of-patients (reaching mental health care able to act) — a reasoned estimate. Most of the world's suicides occur in countries with a handful of psychiatrists per million people, and in many of them self-harm or suicide attempt remains a criminal offence, which converts care-seeking into legal exposure",
+     "src": "reasoning"
+    }
+   },
+   "measurement": {
+    "diagnostic": "clinical",
+    "prognostic": "none",
+    "predictive": "none",
+    "witness": "**`prognostic: none` AND `predictive: none`, AND THESE ARE THE TWO MOST CONSEQUENTIAL RATINGS IN THE FILE.** There is no instrument that identifies which individual will die. Risk scales, structured assessments and categorical risk stratification have been studied extensively and **do not perform well enough to allocate care**; large numbers of people classified low-risk die, and the overwhelming majority classified high-risk do not. Several national guidelines now advise against using risk stratification to determine management, which is a rare instance of a field formally retiring its own prediction tools. `diagnostic: clinical` is almost a category error here. The determination is that an act occurred or that a person reports intent — not the detection of a hidden state. **And the act of asking is the measurement**, which means the instrument depends on a disclosure the patient may have strong reason to withhold: in some jurisdictions disclosure risks detention, and in many it risks consequences for employment, custody or immigration. That is the same structure `opioid-use-disorder` recorded — **a diagnosis that costs the patient something to receive** — arriving a second time and in a more acute form. Two records now want a field the schema does not have."
+   },
+   "toll": {
+    "severity": "major",
+    "permanent": true,
+    "what": "**TWO TOLLS, AND THE SCHEMA HAS A FIELD FOR ONLY ONE.** The pharmacological one: lithium, the drug with the best claim to reducing suicide, causes permanent kidney damage in a minority on long-term treatment, along with thyroid dysfunction and a narrow therapeutic index that makes it itself lethal in overdose — **a drug prescribed to reduce suicide that is a means of it**, which no other record in the register can say. Clozapine requires indefinite haematological monitoring for agranulocytosis. The one with no field: **involuntary detention.** Treatment for acute risk is, in most systems, lawful confinement without consent — days to weeks of lost liberty, a record that persists, and for some patients a lasting unwillingness to disclose to any clinician again. It is imposed *because* the intervention is believed to work, which makes it a toll in this schema's sense and not a `blocker`. `severity: major` and `permanent: true` are rated on the union of the two. **If the register ever separates toll into physiological and imposed, this record and `opioid-use-disorder` are the two that force it.**",
+    "incidence": {
+     "value": 0.08,
+     "units": "fraction-of-treated (permanent harm from treatment, including renal injury on long-term lithium and the durable consequences of involuntary admission) — reasoned, and a composite of two unlike things, which is the weakness the `what` field above describes",
+     "src": "reasoning"
+    }
+   },
+   "residue": {
+    "severity": "major",
+    "permanent": true,
+    "what": "**WHAT SURVIVAL LEAVES, AND THE REGISTER HAS NO ROOM FOR MOST OF IT.** Physically: permanent visible scarring, which is stigmatising in a way few residues are because it is read by others as evidence of the act. Hypoxic brain injury after hanging or drowning. Spinal and orthopaedic injury after a fall from height. Liver failure after paracetamol overdose, occasionally requiring transplantation — `cirrhosis` and `liver-cancer` hold the organ and not this route to it. Caustic injury to the oesophagus after ingestion. Socially: a psychiatric record, altered employment and insurance, and in countries where the act is criminal, prosecution. **And the residue this register cannot attribute at all is borne by people who are not the patient.** Each death leaves bereaved relatives at measurably raised risk of the same outcome, which makes this one of the few records whose `residue` propagates to other people — a structure the schema has no field for and that `measles`' immune amnesia and `opioid-use-disorder`'s undercounted deaths only gesture at.",
+    "incidence": {
+     "value": 0.25,
+     "units": "fraction-of-patients (permanent physical or social sequelae among those who survive an act of self-harm) — reasoned, and highly dependent on method, which the record does not stratify",
+     "src": "reasoning"
+    }
+   },
+   "window": {
+    "what": "**THE WINDOW IS THE WHOLE EXPLANATION OF WHY THIS PROBLEM IS TRACTABLE, AND IT IS SHORTER THAN ALMOST ANY OTHER IN THE REGISTER.** Acute suicidal crises are frequently brief — minutes to hours between decision and act. That single fact is why **means restriction works**, and it is a mechanism of a kind: if the interval is short and the method at hand determines lethality, then removing the lethal method converts a fatal act into a survivable one without anybody having understood, diagnosed or treated the person. **The intervention does not need the mechanism.** The corollary is the thing that makes this record unlike its neighbours: survival is not a deferral. The large majority of people who survive an attempt do not go on to die by suicide, so a window held open once is frequently held open for good.",
+    "closes_on": "the minutes to hours of an acute crisis, during which the lethality of the method immediately available largely determines whether the person lives",
+    "recurs": true,
+    "caught_in_time": {
+     "value": 0.5,
+     "units": "fraction-of-patients (surviving the act) — reasoned, and essentially a statement about method availability rather than about care: the same intent with a firearm and with a non-lethal method produce different numbers, which is the finding and not a confounder",
+     "src": "reasoning"
+    }
+   },
+   "witness": {
+    "mechanism": "`correlates`, **and this is the rating the record was written to defend.** There are decades of reproducible associations — psychiatric illness, prior attempt, male sex for death and female for attempt, alcohol, access to means, bereavement, incarceration, pain, isolation, season, altitude, unemployment. None of them is a chain. Prior attempt is the strongest single predictor and it is a restatement of the outcome rather than an explanation of it. **THE LARGEST GENETIC STUDY EVER CONDUCTED ON THIS DOES NOT CHANGE THE RATING, AND ITS OWN NUMBERS ARE THE REASON.** From `10.1038/s41588-026-02789-3` (*Nature Genetics*, 2026, Psychiatric Genomics Consortium; 77 loci, 59 previously unreported, 54 cohorts, 259,747 ideation cases, 64,993 attempt, 9,197 death): **\"Single-nucleotide polymorphism-based heritability ranged from 2.0% to 6.7%.\"** The paper's own conclusion is that it \"establish[es] suicidality as a polygenic set of traits... providing a foundation for future studies\" — it reports no polygenic risk score performance, no odds ratios in its abstract, and makes no prediction claim. **So the paper is honest and the headline is not.** Mount Sinai's release is titled *\"77 Genomic Regions Linked to Suicide Risk\"*, where the word *risk* imports a prediction the paper does not make; the release body is more careful and states that \"the findings do not change clinical care today\". **THE NUMBER THAT MATTERS MOST IS NOT IN THIS PAPER.** Twin estimates for suicide attempt run from roughly 17% to 55%, against 2-6% from SNPs — and in at least one analysis **SNP heritability of attempt fell from 0.05 to 0.02 after adjusting for psychiatric comorbidity**, with a twin estimate dropping to 17% on the same adjustment. If most of the signal is the genetics of depression wearing a different outcome label, then these 77 loci are substantially a `depression` finding. **The abstract does not say whether the loci survive adjustment for psychiatric disorders, and the full text is paywalled and was not read**, so this record cannot answer the question it most wants answered. That is a hole, and it is recorded as one. The honest summary: reproducible associations, no chain, and the best-powered genomic attempt yet accounts for at most one-fifteenth of the variation. A register that rated this `partial` would be rating the ambition.",
+    "intervention": "`disease-modifying` — rates are reduced, nothing is arrested — and the rung is generous rather than harsh, because **the evidence for the treatments is weaker than their standing.** **LITHIUM IS THE CASE IN POINT AND THE RESULT IS UNCOMFORTABLE.** From an umbrella review and meta-analysis (`10.1176/appi.ajp.20260631`, 2026; ten systematic reviews, 20 trial publications, 3,675 participants): for completed suicide, *\"11 informative comparisons, 2,292 participants; six events with lithium vs. 16 with comparators\"*, pooled **OR = 0.39 (95% CI 0.15-1.00)**, I² = 0%. **The interval touches the null.** A Peto sensitivity analysis reached significance (OR = 0.42). So the drug most widely described as the one agent that reduces suicide rests, in randomised evidence, on twenty-two events. The direction is consistent and the precision is not, and this record declines to round that up. Clozapine carries an indication for suicidality in schizophrenia; a 2025 comparison of clozapine, lithium and valproate describes the evidence as *\"limited and often inconsistent\"*. Ketamine lowers ideation scores within hours, which is a real and unusual effect, and whether it lowers deaths is unestablished. Psychological therapies reduce repetition modestly. **`disease-modifying` and not `symptomatic` rests mainly on the lithium direction and the clozapine indication**, and if the lithium interval is taken at face value the rung is arguable. It is flagged in `holes` as the rating most likely to be wrong.",
+    "prevention": "`risk-reduction`, **and this is the axis that carries the record — the only one in the file where the evidence is strong and the effect is counted.** **REMOVING THE MEANS WORKS, AND THE BODIES NOT IN THE MORGUE HAVE BEEN COUNTED.** From South Korea (`10.1136/bmjgh-2025-022329`, 2026): bans on paraquat and eight insecticides in 2011-2012 were *\"followed by a 15% reduction in pesticide suicide rates in 2012 and a further 36% reduction in 2013, accompanied by an additional 6% annual decline in trend in 2013-2019 versus 2003-2011, with an estimated 8353 pesticide suicides averted (2012-2019)\"* — concentrated in males, people aged 70 and over, and rural populations. A Sri Lankan series reports the same shape. **NOTE WHAT WAS NOT REQUIRED TO ACHIEVE THAT.** No mechanism, no diagnosis, no risk score, no contact with a health system, and no treatment of any person. A regulator restricted a chemical and a national mortality rate fell. **This is the clearest case in the whole register of a large effect obtained without understanding**, and it belongs beside `kawasaki-disease` and `bells-palsy` in the empirical-luck family even though the derived quadrant will not put it there. The register-wide decline supports the same reading: the age-standardised rate fell roughly 40% between 1990 and 2021 while `mechanism` stayed at `correlates`. Barriers on bridges, firearm restrictions, paracetamol pack limits and catalytic converters all belong to the same family. **WHY NOT `prophylaxis`.** `SCHEMA.md` reserves the upper rung for preventing the phenotype in an individual, and means restriction does not: it acts on populations and on method availability, and an individual's intent is untouched. **The record argues this is a genuine gap in the axis** — there is no rung for *population-level prevention with a measured mortality effect and no individual-level claim* — and says so in `holes` rather than taking the higher rung it would prefer.",
+    "ongoing": "`moderate`, and it is a weighted guess across very unlike situations. A person on long-term lithium has regular blood monitoring for levels, renal function and thyroid function, indefinitely — comparable to other chronic drug monitoring in the register. A person on clozapine has mandatory and more frequent haematological monitoring. A person after a single episode who engages with no service has none. The axis has no way to express that most of the affected population is not being treated at all, so `ongoing` describes the treated minority. gaps.md"
+   },
+   "holes": [
+    "> **DOES THE GENETIC SIGNAL SURVIVE ADJUSTMENT FOR PSYCHIATRIC ILLNESS? THE RECORD CANNOT SAY.** `10.1038/s41588-026-02789-3` is paywalled and only its abstract was read. The abstract reports genetic correlations of 0.70-0.88 *between its own suicidality phenotypes* and says nothing about conditioning on `depression`, `bipolar` or `schizophrenia`. Given that an earlier analysis saw SNP heritability of attempt fall from 0.05 to 0.02 on exactly that adjustment, **this is the question that determines whether the paper is about suicide at all**, and it is unanswered here. Reading the methods is the single highest-value thing anybody could do for this record.",
+    "> **`kind: disease` IS WRONG AND IS USED FOR WANT OF A VALUE.** This is an act and an outcome, not a disease, a syndrome or a presentation. The precedent is `road-injuries`, the register's other external cause of death, which is also filed `kind: disease` with `mondo: unresolved`. **Two records now sit in a category none of the three available values describes**, and `falls` — named in this morning's gap list and appearing in 74 records as a consequence of other things — would be the third. `SCHEMA.md` says rating the mechanism of a `complaint` is a category error; rating the mechanism of an *act* is a different category error with no flag for it.",
+    "> **`mondo: unresolved` AND IT SHOULD STAY THAT WAY UNLESS SOMETHING REAL IS FOUND.** Mondo is an ontology of diseases and this is not one. Forcing a behavioural or psychiatric term in to satisfy a field would be worse than the honest `unresolved`, which 41 other records already carry.",
+    "> **`intervention: disease-modifying` IS THE RATING MOST LIKELY TO BE WRONG.** It rests on lithium's consistent direction and clozapine's indication. If the lithium confidence interval (0.15-1.00, six events against sixteen) is taken at face value and clozapine's evidence is as inconsistent as the 2025 literature says, `symptomatic` is defensible — and that would move `capability` and the quadrant. **This is the rating to argue with first.**",
+    "> **NO RUNG FOR POPULATION PREVENTION WITH A MEASURED MORTALITY EFFECT.** Means restriction averted 8,353 deaths in one country over eight years and sits on the same rung as advice to exercise. `celiac-disease` argued for a sixth `intervention` rung for avoidance; this record argues for the equivalent on `prevention`, and the two complaints should probably be resolved together.",
+    "> **NO `strata`, AND THIS RECORD WANTS THEM MORE THAN MOST.** Method determines lethality, and therefore determines `caught_in_time`, `residue` and the entire effect of means restriction: firearm, hanging, pesticide, pack-limited paracetamol and fall from height are not one population. The sex asymmetry runs in opposite directions for death and for attempt. **The fractions were not sourced and were not invented.**",
+    "> **THE RESIDUE FALLS ON PEOPLE WHO ARE NOT THE PATIENT.** Bereavement by suicide raises the risk of the same outcome in relatives, so this record's harm propagates into other records' populations. Nothing in the schema represents a residue borne by a third party.",
+    "> **THE BURDEN SOURCE CARRIES AN UNREAD ERRATUM** (PMID 40738549 against `10.1016/s2468-2667(25)00006-4`). What it corrects is unknown. Also no `ylds`: GBD's cause is named *Self-harm*, so this record is mappable and the figure should come from the export."
+   ],
+   "blockers": [
+    {
+     "kind": "knowledge",
+     "blocks": "identifying which individual is about to die",
+     "obstacles": [],
+     "what": "`prognostic: none` and `predictive: none` are the two ratings with the most consequence in this file. Risk stratification does not perform well enough to allocate care, and several national guidelines now advise against using it for that purpose — **a field formally retiring its own prediction tools**, which is rare enough to be worth recording as a blocker rather than as a limitation. Note what this does and does not block. It blocks targeting. It does not block the thing that demonstrably works, because means restriction needs no target. `scale: null`.",
+     "who_could": [
+      "academic",
+      "sponsor"
+     ],
+     "scale": null,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "policy",
+     "blocks": "restricting access to the most lethal means",
+     "obstacles": [],
+     "what": "The best-evidenced intervention for this record is regulatory and is not a treatment. Pesticide bans averted an estimated 8,353 deaths in South Korea alone between 2012 and 2019; barriers on bridges, firearm restrictions and analgesic pack limits are the same lever. **Every one of these is a legislative decision, and each is contested on grounds unrelated to the mortality evidence** — agricultural productivity, constitutional rights, convenience. Filed `policy` and `documented`: this is the clearest case in the register of a measured, counted mortality benefit that is available and not taken.",
+     "who_could": [
+      "government",
+      "legislator",
+      "health-system"
+     ],
+     "scale": 700000.0,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "policy",
+     "blocks": "a person seeking help without legal jeopardy",
+     "obstacles": [],
+     "what": "Self-harm or attempted suicide remains a criminal offence in a number of countries, and in many more a disclosure can trigger involuntary detention. **The measurement in this record is an answer to a question**, so a legal consequence attached to the answer degrades the instrument directly — which is a different failure from a person declining care. The same structure appears in `opioid-use-disorder`: a diagnosis that costs the patient something to receive. Two records, one missing field.",
+     "who_could": [
+      "government",
+      "legislator",
+      "patient-org"
+     ],
+     "scale": 100000000.0,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "diagnosis",
+     "blocks": "the question being asked at all",
+     "obstacles": [],
+     "what": "Detection here is a conversation. The 2026 myasthenia gravis guideline makes asking about suicidal ideation a *strong* Key Action Statement, which is evidence that the question is known to go unasked in general medical care — and `myasthenia-gravis` is one of ten records in this register that referenced this problem before it had a record of its own. Filed `diagnosis` rather than `knowledge` because nothing needs to be discovered for the question to be asked.",
+     "who_could": [
+      "health-system",
+      "academic",
+      "patient-org"
+     ],
+     "scale": 100000000.0,
+     "standing": "documented",
+     "src": "recall"
+    }
+   ],
+   "assertion": {
+    "id": "FND-A-0201",
+    "rated": "2026-12-06",
+    "by": [
+     "claude"
+    ]
+   },
+   "derived": {
+    "status": "active",
+    "superseded_by": null,
+    "capability": "partial",
+    "terms": "costly",
+    "residue_terms": "costly",
+    "restored": "both",
+    "has_residue": true,
+    "reach": 0.04,
+    "delivery": "undelivered",
+    "knowledge_gap": 596800.0,
+    "delivery_gap": 119360.0,
+    "bucket": "changes-you",
+    "bucket_tags": [
+     "cannot-aim-it",
+     "no-starting-point"
+    ],
+    "solved": false,
+    "solved_step": 0,
+    "knowledge_yld": null,
+    "delivery_yld": null,
+    "quadrant": "empirical foothold",
+    "orphaned": true,
+    "survival_band": "n/a",
+    "survival_outcome": "n/a",
+    "survival_sentence": "",
+    "survival_gain": null,
+    "was_uniformly_fatal": false,
+    "no_longer_terminal": false,
+    "spans_ladder": false,
+    "has_window": true,
+    "overtreatment_risk": true,
+    "futile_treatment_risk": true,
+    "cured_at_a_price": true,
+    "harm_without_benefit": false,
+    "cheapest_priced_blocker": 700000.0,
+    "only_knowledge_blockers": false,
+    "measurement_gap": true,
+    "blocker_kinds": [
+     "diagnosis",
+     "knowledge",
+     "policy"
+    ],
+    "actors": [
+     "academic",
+     "government",
+     "health-system",
+     "legislator",
+     "patient-org",
+     "sponsor"
+    ],
+    "unsourced_scalars": 0
+   }
+  },
+  {
    "slug": "tay-sachs",
    "id": "FND-D-0143",
    "name": "Tay-Sachs disease",

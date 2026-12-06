@@ -96,6 +96,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 #                                          the whole cause.
 #   "Low back pain"                     -> mapped; it is one cause and one record.
 CAUSE_TO_SLUG = {
+    "Self-harm": "self-harm",
     "Low back pain": "low-back-pain",
     "Age-related and other hearing loss": "hearing-loss",
     "Osteoarthritis": "osteoarthritis",
