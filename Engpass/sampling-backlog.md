@@ -104,26 +104,56 @@ The rank is *what waits on it*. Each line names the records that would cite it.
    tells them apart.** The cheapest of the five is his TF question: whether these
    proteins are transcriptionally regulated is answerable from existing public
    data, and a positive answer would largely kill the relic hypothesis.
-3. **Orphan receptors — endogenous ligands unknown.** → A pharmacological gap
-   with a named shape: receptors that are druggable and whose natural signal is
-   unidentified. Cleaner than item 2 and smaller.
-4. **Learning and memory — where memories are stored and retrieved.** →
-   `alzheimers` (reach 0.02, `mechanism: partial`). The claim would be that the
-   disease's causal hole is about memory substrate; the counter-claim is that it
-   is about proteinopathy. Worth filing as `alleged` and arguing.
-5. **Neuroplasticity — how plastic is the mature brain.** → `stroke`,
-   `peripheral-nerve-injury`, and gaps.md #266's 35-record nerve cluster.
-   Overlaps `FND-O-0020` and `FND-O-0023`; **check it is not a duplicate before
-   filing.**
+**RANKS 3-7 WERE RE-MEASURED AND RE-ORDERED ON 2026-12-07, AFTER THE FIRST TWO
+WERE FILED.** The original order was set by argument. Having watched what
+actually decided both filings — bottom-up support, every time — the remaining
+five were counted against the corpus, and **the measurement contradicted the
+ranking.** Counts are records mentioning the subject, records mentioning it three
+or more times, and obstacles already touching it:
+
+| candidate | records | ≥3 | obstacles | was | now |
+|---|---:|---:|---:|---:|---|
+| learning and memory | 29 | 3 | 2 | 4 | **3** |
+| cell size | 22 | 5 | 9 | 6 | **6 — probably a claim, not an entry** |
+| EDHF | 11 | 2 | 2 | 7 | **5** |
+| neuroplasticity | 8 | 2 | 1 | 5 | **4** |
+| orphan receptors | **1** | **0** | **0** | 3 | **demoted to tier 2** |
+
+3. **Learning and memory — where memories are stored and retrieved.**
+   → **The strongest remaining candidate, and the counts are genuinely cognitive
+   rather than immunological** — checked, because "memory cell" would have
+   inflated this badly. `alzheimers` 13 mentions (reach 0.02, `mechanism:
+   partial`), `anti-nmda-receptor-encephalitis` 10, `schizophrenia` 9 (`partial`,
+   `suppressive`), plus `epilepsy`, `depression`, `glioblastoma`, and the
+   cognitive sequelae in `malaria` and `anaemia`.
+   **And a citation already exists waiting for it.**
+   `anti-nmda-receptor-encephalitis` carries a `knowledge` blocker with
+   `obstacles: None` — *"shortening recovery, and knowing when to stop
+   immunotherapy"*. That disease is `curable` with `mechanism: established`, so
+   it is **not** waiting on memory mechanism for its treatment; it is waiting to
+   know **why recovery takes months to years after the antibody is gone.** That
+   is a plasticity-and-memory question in a disease where the lesion is a single
+   identified receptor — **an experiment of nature on memory substrate**, and the
+   best bottom-up hook on this list since aggregation.
+4. **Neuroplasticity — how plastic is the mature brain.** → `stroke`,
+   `peripheral-nerve-injury`, gaps.md #266's nerve cluster. **Overlaps
+   `FND-O-0020` and `FND-O-0023` and may be a duplicate** — and it overlaps item 3
+   enough that the two should probably be considered together, not sequentially.
+5. **Endothelium-derived hyperpolarizing factor — identity unknown.** → Moved up
+   on 11 records. Still carries its own deflation: `hypertension` holds the
+   register's largest `delivery_gap`, so identifying EDHF would not touch what is
+   binding there.
 6. **Cell size — how a cell decides when to divide, and at what size.** →
-   `FND-O-0015` is about *tissue* size; this is the cell-level question and the
-   cancers are downstream of it. Possibly a second claim on `growth-control`
-   rather than a new entry.
-7. **Endothelium-derived hyperpolarizing factor — identity unknown.** → A named
-   unidentified substance in vascular physiology, and `hypertension` carries the
-   largest `delivery_gap` in the register. **Rank 7 because the delivery gap is
-   the binding constraint there and an identified EDHF would not touch it** — the
-   same deflation that cut `ageing-mechanism`'s claims in half.
+   **The counts argue it is already held.** Nine obstacles touch cell-cycle and
+   proliferation language, `growth-control` (`FND-O-0015`) among them. The
+   original note guessed this; the measurement supports it. **File as a claim on
+   `FND-O-0015`, not as a new obstacle**, and only if a record asks.
+7. *(moved to tier 2)* **Orphan receptors — endogenous ligands unknown.** →
+   **Demoted on evidence: 1 record, 0 records with three or more mentions, 0
+   obstacles.** It is a real pharmacological gap and it is an industry question
+   rather than a Nordstern one — nothing here waits on it. Ranking it third was
+   an argument about drug discovery in general, which is exactly the reasoning
+   this register's admission test exists to refuse.
 
 ---
 
