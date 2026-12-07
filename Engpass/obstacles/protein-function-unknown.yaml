@@ -1,0 +1,155 @@
+slug: protein-function-unknown
+id: FND-O-0035
+name: What do the human proteins with no assigned function do, and how would we know?
+kind: entity
+resolution: open
+
+# **REFRAMED BY JEREMY ON 2026-12-07, AND THE REFRAME IS WHAT MADE IT ADMISSIBLE.**
+#
+# It sat at tier 1 of `sampling-backlog.md` as Wikipedia has it — *"about 20% of
+# proteins still lack an established role"* — with the objection recorded that
+# **this is a statement of ignorance rather than a question**, and that Engpass
+# has no precedent for one. A count of what we do not know is not an obstacle; it
+# is a measurement of the dark.
+#
+# His questions turned it into something answerable: *"What role if any does this
+# 20% play? What separates them from other proteins? Why do we believe it has no
+# role? Are there no TFs that seem to trigger it? Is it just left over from
+# earlier life? Does it, while not used directly, provide a benefit?"*
+#
+# **Each of those is a test with a possible negative result**, which is the
+# difference. The last two in particular are falsifiable in a way the headline
+# figure is not: a protein that is transcriptionally regulated is being used for
+# something, and a protein under purifying selection is not leftover.
+
+question: >
+  A large fraction of human proteins — Wikipedia says about 20%, and see `holes`
+  on that figure — have no established molecular function. **Many of them are
+  conserved**, which is the fact that makes the gap interesting rather than
+  merely incomplete: something has been maintaining them against mutation for a
+  long time.
+  The question is not "what are they all for", which is a research programme and
+  not an obstacle. It is **how you would decide, for any one of them, which of
+  five situations you are in**:
+  **(a) It has a function nobody has looked for.** The assay does not exist, or
+  the phenotype appears only in a tissue, a stress or a life stage nobody tested.
+  **(b) It has a function that is redundant.** Knock it out and a paralogue
+  covers it, so every loss-of-function screen reads as no phenotype. This is the
+  commonest way a real function hides.
+  **(c) It is regulated but not understood.** If a protein has a promoter,
+  responds to transcription factors, and its expression changes with cell state,
+  **it is being used for something** — and that is checkable independently of
+  knowing what. Jeremy's question about TFs is this one, and it is the cheapest
+  of the five to answer because the data mostly exists.
+  **(d) It is a relic.** Retained from an earlier state, drifting, not
+  maintained. **Purifying selection is the test**, and a relic should show the
+  signature of neutral drift rather than constraint.
+  **(e) It is useful without being used.** Buffering, robustness, a reserve that
+  matters only when something else fails — the hardest to establish, because the
+  phenotype exists only in a condition nobody imposes.
+  **The obstacle is that nothing currently distinguishes (a) from (b) from (e).**
+  Absence of a phenotype is reported identically in all three, and that is a
+  method failure rather than a fact about the proteins.
+
+what_it_unblocks: >
+  **A NEGATIVE RESULT THAT MEANS SOMETHING.** Every target-discovery effort in
+  this register asks what a protein does and takes silence for an answer. A
+  method that distinguished *no function* from *function not found* would change
+  what a screen's negatives are worth, which is a claim about research
+  productivity rather than about a cure — the same shape `rna-folding` recorded
+  and the register still cannot weigh.
+  **The sharper and narrower claim is about the register's unexplained records.**
+  `FND-O-0004` asks *What is actually wrong in these people?* for `me-cfs`,
+  `heds`, `mcas` and `pots`. **If the answer in any of them involves a protein
+  nobody has characterised, no current method would find it** — the candidate
+  would never enter a list to be tested. That is a conditional claim about a
+  conditional, and it is filed as `alleged` accordingly.
+  What it probably does **not** unblock is a specific disease. No Nordstern
+  record is waiting on this, and the honest reading of why is that a disease
+  record names the protein it is about.
+
+why_hard: >
+  **Absence of evidence is produced industrially here.** A knockout with no
+  phenotype, a cell line with no change, a binding assay with no partner — each
+  is a negative that could mean anything, and the literature accumulates them
+  without a way to tell them apart. **The field's output on these proteins is
+  structurally uninformative**, which is not the same as the proteins being
+  uninteresting.
+  **Redundancy defeats the main tool.** Paralogues buffer loss, so the single
+  knockout — the workhorse — is close to useless for exactly the fraction in
+  question. Combinatorial knockouts scale badly and the right combination is
+  unknown.
+  **Conservation argues for function and does not say which.** Purifying
+  selection tells you something is maintained; it gives no clue what for. So the
+  most suggestive available evidence is also the least actionable.
+  **And the condition may be the missing variable rather than the assay.** A
+  protein needed only under a stress nobody applies, at an age nobody models, in
+  a tissue nobody sampled, is indistinguishable from a protein needed never.
+  `no-model-system` (`FND-O-0013`) and `animal-translation` (`FND-O-0010`) are
+  both adjacent.
+  **There is also a bookkeeping problem that is not the same question.** The
+  "dark proteome" literature is largely about **unannotated** open reading frames
+  — small ORFs, alternative start sites, translation from RNAs considered
+  noncoding — which is a different dark fraction from annotated proteins with no
+  assigned function. See `holes`; conflating the two inflates both.
+
+claims:
+  - unblocks: me-cfs
+    standing: alleged
+    why: >
+      `me-cfs` is `unsolved` with no established mechanism, and `FND-O-0004`
+      already holds the question of what is wrong in these patients.
+      **The claim here is narrower and conditional: if the answer involves a
+      protein nobody has characterised, no current method would surface it as a
+      candidate.** That is not a prediction that it does. It is a statement that
+      the search space has a region nothing searches, and that `contested`
+      records are where an unsearched region would hurt most.
+      `alleged`, and weak: the competing reading is that ME/CFS is not a
+      single-protein problem at all, in which case this is irrelevant to it.
+
+holes:
+  - >
+    **THE 20% FIGURE IS UNSOURCED HERE AND SHOULD NOT BE REPEATED UNTIL IT IS.**
+    It comes from Wikipedia's entry, on a page running ~38% inline citation, and
+    the number depends entirely on what counts as "an established role" —
+    a GO annotation, a published assay, a confident homology inference, or a
+    mechanism. **Those give very different percentages** and the figure is
+    quoted without saying which. Sourcing it is the cheapest improvement to this
+    record.
+  - >
+    **TWO DIFFERENT DARK FRACTIONS ARE EASILY CONFLATED AND THIS RECORD IS ABOUT
+    ONLY ONE.** *Annotated proteins with no assigned function* is this obstacle.
+    *Unannotated ORFs and microproteins* — translation from small ORFs,
+    alternative start sites and RNAs previously called noncoding
+    (`10.1016/j.tcb.2021.10.010`, `10.1093/nar/gkz734`) — is a separate and
+    possibly larger gap, and it is the one the phrase "dark proteome" usually
+    names. **Whether that deserves its own entry is undecided**; it is a counting
+    and annotation problem more than a function problem, which may make it
+    `epidemiology`-kind rather than `entity`.
+  - >
+    **QUESTION (c) IS MUCH CHEAPER THAN THE OTHER FOUR AND SHOULD BE DONE FIRST.**
+    Whether these proteins are transcriptionally regulated — promoters, TF
+    binding, expression changing with cell state — is answerable from existing
+    public data without new experiments. **If most of them turn out to be
+    regulated, (d) is largely dead and the fraction is being used for something**;
+    if most are not, the relic hypothesis gains a lot. Nobody in this project has
+    looked, and this entry should not be read as reporting that nobody has.
+  - >
+    **NO NORDSTERN RECORD CITES THIS AND THE REASON IS STRUCTURAL.** A disease
+    record names the protein it concerns, so a protein nobody has characterised
+    cannot appear in one. **This obstacle is invisible to the register's own
+    bottom-up mechanism by construction** — which is a different situation from
+    `ageing-mechanism`, where records exist and simply do not cite it, and it is
+    the first entry here where the absence of citations is not evidence against
+    the question.
+  - >
+    **IT OVERLAPS `FND-O-0004` AND MAY BE REDUNDANT WITH IT.** That obstacle asks
+    what is wrong in the unexplained-illness records; this asks a general question
+    whose only disease claim is one of them. If the only thing this unblocks is
+    `FND-O-0004`, it is a dependency rather than an obstacle — **the second
+    instance of one obstacle conditioning another**, after `FND-O-0032`, and the
+    register still cannot express it.
+
+asserted:
+  date: 2026-12-07
+  by: [claude, jeremy]

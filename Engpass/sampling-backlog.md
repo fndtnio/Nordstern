@@ -3,7 +3,7 @@
 From *List of unsolved problems in biology*, revision 1379882679, last edited
 12 October 2026. Protocol and provenance verdicts: `external-lists.md`.
 
-**Status: 7 disposed as already held · 3 filed · 1 split into 3 · 88 open.**
+**Status: 7 disposed as already held · 4 filed · 1 split into 3 · 87 open · 1 raised here.**
 *Last pass 2026-12-07.*
 
 ---
@@ -94,12 +94,16 @@ The rank is *what waits on it*. Each line names the records that would cite it.
    for that, not stronger, and says so. It also **declines to claim
    `cystic-fibrosis` and `cataract`**, the two aggregation diseases the register
    already deals with — by chaperoning one protein and by removing the lens.
-2. **~20% of human proteins have no established role**, many of them conserved.
-   → Upstream of every target-discovery blocker in the register. The honest
-   objection is that it is a *statement of ignorance* rather than a question, and
-   Engpass has no precedent for one. **Ranked here because `cell-targeting`
-   (`FND-O-0008`) and `function-restoration` (`FND-O-0020`) both presuppose
-   knowing what a protein does.**
+2. ~~**~20% of human proteins have no established role**~~ — **FILED 2026-12-07
+   as `FND-O-0035` `protein-function-unknown`, and only after Jeremy reframed
+   it.** The objection recorded here was that a count of what we do not know is
+   a statement of ignorance rather than a question. His questions fixed that by
+   making it five distinguishable situations with possible negative results —
+   function not looked for, function redundant, regulated-but-unexplained, relic,
+   or useful-without-being-used — **and the obstacle is that nothing currently
+   tells them apart.** The cheapest of the five is his TF question: whether these
+   proteins are transcriptionally regulated is answerable from existing public
+   data, and a positive answer would largely kill the relic hypothesis.
 3. **Orphan receptors — endogenous ligands unknown.** → A pharmacological gap
    with a named shape: receptors that are druggable and whose natural signal is
    unidentified. Cleaner than item 2 and smaller.
@@ -221,6 +225,52 @@ the nervous system of *Lobatocerebrida* (a simple animal with a complex brain) a
 which bears on `mitochondrial-disease` only rhetorically).
 
 ---
+
+## Raised here rather than sampled
+
+Questions that came out of working on this project instead of off somebody's
+list. Kept separate so the provenance stays clear — a sampled entry has an
+outside source behind it and these do not.
+
+### Does DNA's physical extent do work, independently of its sequence?
+
+Raised by Jeremy, 2026-12-07, in his words: *"I wonder if in DNA that a lot of
+the spacing actually has a physical effect that is used. A large db that takes a
+long time to scan will affect how you work with it. ... It makes some proteins
+found faster or slower? ... it is not just information it takes up physical
+space, changing the physical rules of it."*
+
+**The first half of this is a named research programme, not speculation.** How a
+transcription factor finds one site in a genome of three billion base pairs is a
+classical problem with a classical answer: the **Berg–von Hippel model** of
+**facilitated diffusion**, in which the protein alternates between
+three-dimensional diffusion through the nucleus and **one-dimensional sliding
+along the DNA itself**, which finds targets faster than 3D search alone permits
+(`10.1016/j.bpj.2012.04.008`). The field even has a named difficulty — the
+**speed–stability paradox**: a protein that binds tightly enough to stay put
+cannot slide fast enough to search, and vice versa. **And whether any of it
+survives in the crowded interior of a real cell is openly disputed**
+(`10.1371/journal.pone.0053956`, which calls the question "highly disputed").
+So the intuition that physical layout changes search cost is correct, forty
+years old, and still argued over.
+
+**The second half is the part that is less settled and is closer to his actual
+claim.** Facilitated diffusion is a model of *how* search works given a genome.
+Jeremy's version is stronger: that the **spacing is used** — that the physical
+arrangement is doing work that selection maintains, rather than being the
+substrate search happens on. That shades into genome-size evolution, nuclear
+organisation and the long argument about how much of a large genome is
+functional, and it is much less resolved than the search mechanism is.
+
+**Verdict: not an Engpass obstacle, and not because it is wrong.** Nothing in
+either register is held up by not knowing it, which is this register's only
+admission test. Recorded here so it is not lost, with the literature named so
+that anybody picking it up starts forty years in rather than from scratch.
+
+**Not checked:** whether anyone has tested the strong version — spacing as a
+selected, functional property affecting binding kinetics — as opposed to the
+mechanism of search. That is the search worth running before this is raised
+again.
 
 ## Working rule
 
