@@ -267,10 +267,67 @@ either register is held up by not knowing it, which is this register's only
 admission test. Recorded here so it is not lost, with the literature named so
 that anybody picking it up starts forty years in rather than from scratch.
 
-**Not checked:** whether anyone has tested the strong version — spacing as a
-selected, functional property affecting binding kinetics — as opposed to the
-mechanism of search. That is the search worth running before this is raised
-again.
+### The strong version, searched 2026-12-07
+
+Ran it. **The answer is that the strong version has been tested at three scales
+with mixed results, that the specific mechanism proposed is the part most
+deflated by the biophysics, and that the one study closest to a direct test could
+not separate this hypothesis from the obvious rival.** Sources below are a mix of
+peer-reviewed papers and preprints and are labelled; none was read in full.
+
+**Where selection on spacing is supported.**
+
+- **Binding-site scale, bacteria — the closest direct test.** An analysis of
+  *E. coli* promoters reports that *"the spacing between all closely packed TFs
+  are significantly conserved"*, which the authors read as selection on spacing.
+  **And they name facilitated diffusion as one candidate cause** — which is
+  precisely the proposal. **But they also name TF–TF interaction, and cannot
+  distinguish the two.** (arXiv preprint 1312.7262.) So the hypothesis is live,
+  tested once at this scale, and unresolved against its main rival.
+- **Enhancer–promoter scale, Drosophila.** Close linear spacing supports target
+  *specificity*; increasing it makes an enhancer promiscuous for other nearby
+  promoters, and the optimum differs per enhancer–promoter pair
+  (`10.1093/genetics/iyac098`). **Distance does functional work here**, though via
+  contact geometry rather than scan time.
+- **Megabase scale, vertebrates.** Long-range promoter–enhancer contacts are
+  conserved across species, which the authors call *"consistent with the idea
+  that the presence of long-range regulatory interactions constrains the
+  large-scale evolution of vertebrate genomes"* — tested by synteny over 100 kb
+  to 1.5 Mb (Genome Research).
+
+**Where it is contradicted.**
+
+- Enhancer function is reported as *weakly constrained by position* relative to
+  its promoter, with shadow enhancers providing redundancy, and **spacing between
+  binding sites as typically not contributing to enhancer function** (bioRxiv
+  preprint). Directly opposite to the bacterial result above, at a different
+  scale and in a different system.
+
+**Where the proposed mechanism specifically is deflated — and this is the part
+worth absorbing.** The intuition was that a larger database takes longer to scan.
+**A transcription factor does not scan the genome.** Its 1D excursions are
+short — estimates put the inspected segment under 1,000 bp, around 100 bp in
+*E. coli* — with 3D hops between them. A single-molecule study of lambda
+repressor found CI binding *not* dependent on the length of flanking
+non-operator DNA, concluding that 1D searching along nonspecific sequence *"is
+not an important aspect of repressor targeting"* over the lengths tested (arXiv
+preprint, 2008, phage system). And nonspecific DNA is not monotonically bad:
+for Egr-1 it has **both positive and negative** effects on search kinetics
+(`PMC4066804`).
+So genome size plausibly enters not through scan length but through
+**titration** — competition from the enormous number of weak sites — and through
+dilution. **In eukaryotes the length that matters is the nucleosome-free stretch,
+not the raw distance**, which makes chromatin state the variable rather than
+sequence spacing.
+
+**Still not tested: whether the total amount of noncoding DNA is adaptive.** That
+is the C-value and junk-DNA argument and this search did not reach it. It is the
+remaining half of the original question.
+
+**Verdict unchanged: still not an Engpass obstacle.** Nothing clinical is held up.
+But the question is now specific enough to be worth one line if it ever recurs:
+**does conserved binding-site spacing reflect search kinetics or TF–TF contact?**
+One paper has asked and could not tell.
 
 ## Working rule
 
