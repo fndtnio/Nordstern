@@ -244,6 +244,12 @@ Two obstacles, and they came out of the register in opposite conditions:
 needed deflating.** Neither would have come from writing another record, which is
 the case for repeating this occasionally.
 
+**The remaining 89 are in `sampling-backlog.md`**, ranked in five tiers by what
+waits on them rather than by how interesting they are — which puts several of the
+most famous questions in biology in tier 3. The working rule there is the one
+that produced the two good entries above: **add one when a record forces it, not
+when the backlog is long.**
+
 **Next pass:** *Unsolved problems in medicine* and *List of unsolved problems in
 neuroscience* (both linked from the page above and both more on-topic), then
 `questd.ai`'s 32.

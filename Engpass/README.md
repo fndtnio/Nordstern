@@ -247,7 +247,8 @@ own words.
 
 **And the first sample found that where the lists overlap this register, Engpass
 already had the entry** — anaesthesia is `FND-O-0011`, folding is `FND-O-0006`,
-recovery of lost function is `FND-O-0020`, tissue size is `FND-O-0015`. The
+recovery of lost function is `FND-O-0020`, tissue size is `FND-O-0015`. `sampling-backlog.md` holds the remaining 89 in five tiers, with a
+disposition for every one so nothing is silently dropped. The
 exercise is worth repeating occasionally and not often: these lists index puzzles
 that are interesting, and this one indexes what is in the way, so a low hit rate
 is the expected result rather than a failure.
