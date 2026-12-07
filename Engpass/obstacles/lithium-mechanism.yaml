@@ -1,0 +1,159 @@
+slug: lithium-mechanism
+id: FND-O-0029
+name: What does lithium actually do?
+kind: mechanism
+resolution: open
+
+# FOUND BY SAMPLING SOMEBODY ELSE'S LIST, WHICH IS THE POINT OF HAVING DONE IT.
+#
+# Wikipedia's *List of unsolved problems in biology* carries one entry reading
+# "Mechanism of action of drugs: lithium, thalidomide and ketamine not fully
+# understood". Checked against this project on 2026-12-07: **lithium appeared in
+# 7 Nordstern records and 0 obstacles.** See `external-lists.md`.
+#
+# **THIS IS A BOTTOM-UP RECORD THAT HAD BEEN SITTING IN THE PROSE FOR MONTHS.**
+# `bipolar`'s own witness says it outright — *"Lithium works very well in a
+# subset and nobody can identify that subset in advance — seventy-seven years of
+# the most effective drug in the field being prescribed by trial"* — and files
+# that under `unexplained-illness`, which is about not knowing what the disease
+# is. **Not knowing what the drug does is a different hole**, and it is the one
+# that stops a responder test from being designed.
+#
+# So both claims below are `derived` rather than `alleged`: a Nordstern blocker
+# cites this, which is evidence and not an argument.
+
+question: >
+  Lithium is a monovalent cation. It has no receptor, no binding pocket designed
+  for it, and no target in the sense that a modern drug has a target — and it is
+  the most effective agent psychiatry has for bipolar disorder, in use since
+  1949. **Seventy-seven years, and the mechanism is a list of candidates rather
+  than a chain.**
+  The leading candidates, none of which has been shown to be the operative one:
+  **Inositol monophosphatase inhibition**, which lithium does at therapeutic
+  concentrations, depleting inositol and damping phosphoinositide signalling.
+  **GSK-3β inhibition**, direct and via Akt, which touches circadian machinery,
+  neuronal survival and tau phosphorylation — and is the reason lithium keeps
+  being proposed for unrelated diseases.
+  **Sodium and other cation substitution**, since lithium competes with sodium
+  and magnesium at many sites, which makes "the target" an uncomfortable concept.
+  **Mitochondrial and bioenergetic effects**, and effects on neurotrophic
+  signalling, both reported and neither decisive.
+  **The sharper question is not which candidate is correct but why only some
+  patients respond.** Lithium response is substantially heritable, runs in
+  families, and is bimodal rather than graded — the clinical picture is of a
+  drug that is close to curative in a minority and useless in many others.
+  Nothing explains the split, and no test predicts it.
+
+what_it_unblocks: >
+  **A RESPONDER TEST, AND THAT IS A LARGER PRIZE HERE THAN A NEW DRUG.**
+  `bipolar`'s record states the value explicitly: a responder-prediction test
+  would be worth more than another agent, because the agent already exists and
+  works. Every patient started on lithium is currently an experiment that takes
+  months to read, during which the untreated illness continues and the known
+  harms accumulate.
+  **It would also change what the drug costs its users.** Long-term lithium
+  causes hypothyroidism commonly and chronic kidney disease in a meaningful
+  minority — `bipolar` calls it *"a permanent harm inflicted by the field's most
+  effective drug"*. Those harms are currently paid by everybody started on it,
+  including the non-responders, and the monitoring burden is paid for the same
+  reason. **Knowing who will respond would not make lithium safer; it would stop
+  the people it cannot help from paying for it.**
+  And it bears on suicide specifically. `self-harm` rests part of its
+  `intervention` rung on lithium's effect on suicide, where the pooled estimate
+  across randomised evidence is OR 0.39 with a confidence interval touching 1.00
+  on six events against sixteen. **If the effect is real and concentrated in
+  responders, a diluted population is one explanation for an interval that wide**
+  — which is a testable claim and not currently testable.
+  What it probably does **not** unblock is a better mood stabiliser. That is the
+  intuitive payoff and it is the weaker one: the mechanism being unknown has not
+  stopped lithium working for seventy-seven years, and knowing it would not
+  obviously produce something better.
+
+why_hard: >
+  **Because the drug is an ion, and an ion has no handle.**
+  Modern target identification assumes a binding site that can be mutated,
+  deleted, labelled or competed. Lithium substitutes for sodium and magnesium
+  at many sites simultaneously, at concentrations within a factor of two of
+  toxicity, and the therapeutic window is so narrow that dose-response
+  experiments in people are close to impossible.
+  **Every candidate mechanism is real, which is the problem.** Lithium
+  demonstrably inhibits inositol monophosphatase and GSK-3β at clinical
+  concentrations. Showing that a drug does something is not showing that this is
+  why it works, and the field has no clean way to separate the two for a
+  promiscuous cation.
+  **The animal models answer a different question.** Rodent behavioural assays
+  measure acute effects over days; the clinical effect is prophylaxis against
+  episodes over years, in a disease with no animal equivalent. So the assays that
+  are fast enough are not measuring the thing.
+  **And the response split confounds everything.** If lithium works through one
+  pathway in responders and does nothing in the rest, every study that pools them
+  is averaging two populations — the same problem Nordstern's `strata` exists to
+  prevent, operating on the pharmacology.
+
+claims:
+  - unblocks: bipolar
+    standing: derived
+    why: >
+      `bipolar` is `mechanism: correlates` and `intervention: suppressive`, and
+      its knowledge blocker now cites this obstacle. The record's own words:
+      *"Lithium works very well in a subset and nobody can identify that subset
+      in advance — seventy-seven years of the most effective drug in the field
+      being prescribed by trial. ... A responder-prediction test would be worth
+      more here than"* another agent.
+      **This is as close to a pure instance as the register holds**: a working
+      treatment, an unknown mechanism, and the unknown mechanism costing
+      specifically the ability to aim it.
+  - unblocks: self-harm
+    standing: derived
+    why: >
+      `self-harm` (FND-D-0200) rates `intervention: disease-modifying` partly on
+      lithium's effect on completed suicide, and flags that rating in its own
+      `holes` as **the one most likely to be wrong** — the umbrella review pools
+      six events against sixteen for an OR of 0.39 with the interval touching
+      1.00.
+      The claim this obstacle makes is narrow and testable: **if the effect is
+      concentrated in responders, pooling responders with non-responders is one
+      explanation for an interval that wide.** It is not the only explanation —
+      six events is simply very few — and the record says so.
+  - unblocks: chronic-kidney-disease
+    standing: alleged
+    why: >
+      Long-term lithium causes chronic kidney disease in a minority, occasionally
+      reaching end-stage renal failure. **The claim is that knowing the mechanism
+      of benefit would separate it from the mechanism of renal harm**, and that
+      the two might be separable in a molecule or a schedule.
+      `alleged`, and weakly: nephrotoxicity may run through cation handling in
+      the collecting duct and have nothing to do with whatever produces the mood
+      effect, in which case understanding one says nothing about the other.
+      `chronic-kidney-disease`'s own record does not cite this obstacle.
+
+holes:
+  - >
+    **THIS OBSTACLE MAY BE TWO.** *Which molecular action is operative* and *why
+    only some patients respond* are separable, and the second is the one with the
+    clinical payoff. A single `resolution` over both is the flattening
+    `rna-folding`'s last hole complains about, arriving a second time — and in
+    this case the two could plausibly be answered in either order.
+  - >
+    **THE RESPONDER-SPLIT CLAIM ABOUT `self-harm` IS A HYPOTHESIS AND IS LABELLED
+    ONE.** Six events against sixteen is a wide interval for the ordinary reason
+    that six is a small number. Heterogeneity of response is an additional
+    candidate explanation, not a demonstrated one.
+  - >
+    **WIKIPEDIA'S ENTRY NAMES THREE DRUGS AND THIS OBSTACLE HOLDS ONE.**
+    Thalidomide's mechanism was substantially answered — cereblon, 2010 — so it
+    is a poor example and the list is dated there. **Ketamine is a live and
+    arguably larger instance**: it is in `self-harm` as the one agent that lowers
+    suicidal ideation within hours, and its mechanism is contested. Whether
+    ketamine gets its own obstacle is undecided; if it does, this one should
+    probably not be renamed to cover both, because the two drugs are hard for
+    different reasons.
+  - >
+    **NO PRICED SCALE.** The register cannot say what a responder test would be
+    worth, because `bipolar`'s burden is not expressed in a form this obstacle
+    can multiply. Every `scale` in the Nordstern blockers that cite this is about
+    the disease and not about the fraction a test would redirect.
+
+asserted:
+  date: 2026-12-07
+  by: [claude]

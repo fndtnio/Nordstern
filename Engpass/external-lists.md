@@ -209,6 +209,41 @@ that are interesting; Nordstern indexes diseases whose status can be rated. Wher
 they overlap, Engpass already had the entry — which is the pass's best news about
 Engpass and the reason to keep doing this occasionally rather than often.
 
+### What pass 1 produced — 2026-12-07
+
+Two obstacles, and they came out of the register in opposite conditions:
+
+- **`FND-O-0029` `lithium-mechanism`** — *What does lithium actually do?* It is
+  **bottom-up**, which was the surprise: `bipolar` had said the problem in prose
+  since it was written — *"seventy-seven years of the most effective drug in the
+  field being prescribed by trial"* — and filed it under `unexplained-illness`,
+  which is about not knowing what the *disease* is. **Not knowing what the drug
+  does is a different hole.** Both citing records now carry it: `bipolar`'s
+  existing knowledge blocker, and a new one on `self-harm`. The derived table
+  shows it with 2 citations and a 746,000 scale, and both its claims are
+  `derived` rather than `alleged`.
+  The checker refused the `derived` standings until the Nordstern blockers
+  existed — *"a receipt for a link that is not there"* — which is the boundary
+  rule working on the first attempt to lean on it.
+- **`FND-O-0030` `ageing-mechanism`** — *Why does biological ageing occur?* Pure
+  **top-down**, the second after `rna-folding`, and it is admitted **with its
+  payoff claims cut down by the register's own data.** The standard argument is
+  that ageing is upstream of many diseases at once. Tested against the eight
+  age-related records, that splits in half: **four already have
+  `mechanism: established` and fail at delivery** — `osteoporosis` (reach 0.075),
+  `presbyopia` (0.52), `hearing-loss` (0.15), `cataract` (0.315). **Those four
+  are deliberately not claimed, and the omission carries more information than
+  the four claims do.** Only the `partial`-mechanism records are claimed —
+  `alzheimers`, `sarcopenia`, `macular-degeneration`, `osteoarthritis` — all
+  `alleged`.
+  Its derived row reads **0 citations and a scale of "—"**, which is the register
+  displaying honestly that nothing is waiting on it. On `rna-folding`'s own rule
+  that is a reason for suspicion at 201 records, and the record says so.
+
+**So the pass found one hole that was already load-bearing and one claim that
+needed deflating.** Neither would have come from writing another record, which is
+the case for repeating this occasionally.
+
 **Next pass:** *Unsolved problems in medicine* and *List of unsolved problems in
 neuroscience* (both linked from the page above and both more on-topic), then
 `questd.ai`'s 32.

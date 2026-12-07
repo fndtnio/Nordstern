@@ -1188,7 +1188,7 @@ describes no patient. Read the strata, not the row.
 
 | kind | n |
 |---|---|
-| knowledge | 260 |
+| knowledge | 261 |
 | logistics | 141 |
 | diagnosis | 136 |
 | policy | 104 |
@@ -1201,8 +1201,8 @@ describes no patient. Read the strata, not the row.
 | candidate-untested | 11 |
 | manufacturing | 10 |
 
-**875 across 201 records.**
+**876 across 201 records.**
 
-standing: alleged=48 · disputed=10 · documented=816 · refuted=1
+standing: alleged=48 · disputed=10 · documented=817 · refuted=1
 
 knowledge-blocked only (no delivery lever): rhabdomyosarcoma, huntington

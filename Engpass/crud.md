@@ -41,11 +41,12 @@ quietly absorbs records written afterwards stops being the test it was.
 | `animal-translation` | 4 | **?** — unclassified |
 | `microbiome-control` | 2 | **?** — unclassified |
 | `in-silico-physiology` | 2 | **?** — unclassified |
+| `lithium-mechanism` | 2 | **?** — unclassified |
 | `programme-restart` | 1 | **?** — unclassified |
 | `function-restoration` | 1 | **?** — unclassified |
 | `anaesthesia-mechanism` | 1 | **?** — unclassified |
 
-**134 record-citations point at CRUD-shaped obstacles; 100 point at
+**134 record-citations point at CRUD-shaped obstacles; 102 point at
 obstacles the framing cannot touch.**
 
 And the records say it almost in the framing's own words. `hearing-loss`: *"hair
@@ -66,12 +67,12 @@ anything else.
 
 ## Where it breaks
 
-**Of 875 blockers across 201 records, 289 — 33% —
+**Of 876 blockers across 201 records, 290 — 33% —
 are the kind a perfected cell-level capability could clear.**
 
 | blocker kind | n | share | cell-level CRUD? |
 |---|---:|---:|---|
-| `knowledge` | 260 | 29.7% | **yes** |
+| `knowledge` | 261 | 29.8% | **yes** |
 | `logistics` | 141 | 16.1% | no |
 | `diagnosis` | 136 | 15.5% | *splits — see below* |
 | `policy` | 104 | 11.9% | no |
@@ -84,7 +85,7 @@ are the kind a perfected cell-level capability could clear.**
 | `candidate-untested` | 11 | 1.3% | **yes** |
 | `manufacturing` | 10 | 1.1% | no |
 
-**586 of 875 blockers — 67% — are logistics,
+**586 of 876 blockers — 67% — are logistics,
 cost, policy, no-sponsor, manufacturing, regulatory, adherence, absent evidence, or
 a test that exists and is not used.** None of them is a biology problem.
 

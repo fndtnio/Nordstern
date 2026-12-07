@@ -126,7 +126,14 @@ blockers:
     standing: documented
     src: recall
   - kind: knowledge
-    obstacles: [unexplained-illness]
+    # `lithium-mechanism` ADDED 2026-12-07. `unexplained-illness` is about not
+    # knowing what the disease is; **not knowing what the drug does is a separate
+    # hole**, and it is the one that stops a responder test from being designed.
+    # This record has said so in prose since it was written — seventy-seven years
+    # of the field's most effective drug prescribed by trial — and cited no
+    # obstacle for it. Found by sampling Wikipedia's unsolved-problems list, which
+    # named lithium and found 7 records and 0 obstacles here.
+    obstacles: [unexplained-illness, lithium-mechanism]
     blocks: mechanism-based treatment
     what: >
       Seventy-seven years without an account of how the field's most effective

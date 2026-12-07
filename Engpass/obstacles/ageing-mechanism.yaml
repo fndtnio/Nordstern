@@ -1,0 +1,189 @@
+slug: ageing-mechanism
+id: FND-O-0030
+name: Why does biological ageing occur?
+kind: mechanism
+resolution: open
+
+# A TOP-DOWN RECORD, AND THE SECOND ONE IN THIS REGISTER AFTER `rna-folding`.
+#
+# Found by sampling Wikipedia's *List of unsolved problems in biology* on
+# 2026-12-07, which carries it as "Why biological aging occurs: programmed
+# gene-expression change vs accumulated damage, especially DNA damage". Checked
+# against this project: **no Nordstern record and no obstacle held it.** Two
+# records mention senescence in passing. See `external-lists.md`.
+#
+# **IT IS ADMITTED WITH ITS PAYOFF CLAIMS CUT DOWN BY THIS PROJECT'S OWN DATA,
+# WHICH IS THE WHOLE REASON TOP-DOWN ENTRIES CARRY `standing`.** The standard
+# argument for working on ageing is that it is upstream of many diseases at once.
+# Nordstern can test the specific version of that claim, and the answer is mixed:
+# of the eight age-related records examined, **four already have
+# `mechanism: established` and fail at delivery instead** — `osteoporosis`,
+# `presbyopia`, `hearing-loss`, `cataract`. Understanding ageing would not move
+# any of them. They are not claimed below, and the omission is the finding.
+#
+# Marburg is the standing warning: its reservoir WAS identified, everybody
+# expected that to unblock something, and what followed was advice to miners.
+
+question: >
+  Ageing is near-universal in animals, roughly scheduled within a species, and
+  the largest risk factor for most of what this register holds. **What it is, at
+  the causal level, is not known.**
+  The question has a classical two-sided form and the sides are not exclusive:
+  **Accumulated damage.** Ageing is wear — DNA damage and mutation, protein
+  aggregation and failed proteostasis, mitochondrial dysfunction, telomere
+  attrition, cross-linking. On this account nothing is scheduled; entropy
+  arrives and repair capacity loses.
+  **Programmed change.** Ageing is a developmental continuation — a trajectory of
+  gene expression and epigenetic state that runs past maturity because selection
+  stopped maintaining it, not because anything broke. Epigenetic clocks that
+  predict chronological age from methylation are the strongest evidence that
+  *something* is scheduled; what they are reading is unsettled.
+  **The field's organising framework is a list and not a chain.** The "hallmarks
+  of ageing" enumerate processes that change with age and that can be perturbed
+  to shift lifespan in model organisms. A list of correlated, mutually
+  reinforcing processes is exactly what Nordstern's `mechanism: correlates` rung
+  describes, and the reason this obstacle is `open` rather than
+  `partly-answered`: **no account says which hallmark is upstream, or whether the
+  question is well-posed.**
+  Three sharper sub-questions, all live: is there a single rate-limiting process
+  or many in parallel; is the species lifespan set by a programme or by a
+  trade-off; and are the interventions that extend life in short-lived models
+  touching the same thing that limits a human.
+
+what_it_unblocks: >
+  **LESS THAN THE FIELD CLAIMS, AND NORDSTERN CAN SAY WHY.**
+  The standard argument is that ageing is upstream of many diseases, so
+  addressing it addresses them together. Tested against the eight age-related
+  records in the register, that claim splits cleanly in half.
+  **Where it fails: four of the eight already have an established mechanism and
+  fail at delivery.** `osteoporosis` is `mechanism: established`, `suppressive`,
+  reach **0.075**. `presbyopia` is established, suppressive, reach **0.52**.
+  `hearing-loss` is established, suppressive, reach **0.15**. `cataract` is
+  established and **curative**, reach **0.315**. These are not waiting on
+  biology. Nothing learned about ageing reaches a person who cannot get a
+  two-dollar pair of reading glasses or a cataract operation, and a register that
+  claimed otherwise would be the "glasses is solved" error that
+  `stages.md` was written to expose.
+  **Where it might hold: the four whose mechanism is `partial`.** `alzheimers`
+  (reach 0.02, `disease-modifying`), `sarcopenia` (0.105), `macular-degeneration`
+  (0.0875) and `osteoarthritis` (0.1375). Each has a named causal hole and a
+  treatment that does not arrest the course. These are the claims below, all
+  `alleged`.
+  **And one thing it would unblock that is not a disease at all**: the register
+  currently has no way to represent ageing, so a large fraction of its burden is
+  attributed to records that are each one consequence of it. If ageing were a
+  mechanism rather than a context, the attribution problem `self-harm` and
+  `measles` both record — consequences counted elsewhere — would have a third and
+  much larger instance.
+
+why_hard: >
+  **Because there is no unaged control.** Every comparison is confounded by
+  cohort, exposure and survivorship: the eighty-year-olds available to study are
+  the ones who survived to eighty, and the thing being measured is the thing that
+  selected them.
+  **The model organisms may be answering a different question.** Lifespan in
+  yeast, worms and flies is extendable by many interventions, reproducibly; the
+  translation record into mammals is thin and into humans absent. Whether a
+  short-lived organism's lifespan is limited by the same process as a long-lived
+  one is itself the open question, so the tractable systems may be the wrong
+  ones — Engpass's `animal-translation` (`FND-O-0010`) in an unusually severe
+  form.
+  **The readout takes a human lifetime.** Any intervention aimed at the process
+  rather than at a disease has an endpoint decades away, which makes the
+  evidentiary standard close to unmeetable — a `regulatory` obstacle entangled
+  with a `mechanism` one. Surrogate markers exist (epigenetic clocks, frailty
+  indices) and none is validated as a causal intermediate.
+  **And the question may be malformed.** "Why does ageing occur" presumes a
+  single phenomenon. If it is a name for many unrelated failures that happen to
+  correlate with time, the answer is a list and the obstacle `dissolved` rather
+  than answered. **This register has a resolution value for that and should be
+  ready to use it.**
+
+claims:
+  - unblocks: alzheimers
+    standing: alleged
+    why: >
+      `mechanism: partial`, `intervention: disease-modifying`, reach **0.02** —
+      the lowest in the age-related group and among the lowest in the register.
+      Age is by far the dominant risk factor and the amyloid-centred account has
+      produced drugs whose clinical benefit is marginal and contested.
+      **The claim is that the causal hole is upstream of amyloid and is something
+      about the ageing brain itself.** It is the strongest of the four claims here
+      and it is still `alleged` — the competing reading is that Alzheimer's is a
+      specific proteinopathy that happens to take decades, in which case ageing
+      is the clock and not the cause.
+  - unblocks: sarcopenia
+    standing: alleged
+    why: >
+      `mechanism: partial`, `disease-modifying`, reach 0.105. Muscle loss with age
+      is close to a definitional feature of ageing rather than a disease that
+      accompanies it, which makes this the claim where the two are hardest to
+      separate — and therefore the one most at risk of being circular.
+      **The claim is that there is a mechanism here rather than an inevitability.**
+      Resistance training and protein intake modify it, which is evidence for the
+      claim; both are also exactly the sort of intervention that fails at reach
+      rather than at biology, which is evidence against its being the binding
+      constraint.
+  - unblocks: macular-degeneration
+    standing: alleged
+    why: >
+      `mechanism: partial`, `suppressive`, reach 0.0875, and it carries 12 holes —
+      the most of any record in the register. Anti-VEGF treats the neovascular
+      form and the geographic-atrophy form has almost nothing.
+      **The claim is that drusen, complement activation and RPE failure are
+      ageing of a specific post-mitotic tissue**, and that an account of the
+      latter would supply what the record's twelve holes are missing. `alleged`,
+      and the record's own holes should be read before anybody relies on it.
+  - unblocks: osteoarthritis
+    standing: alleged
+    why: >
+      `mechanism: partial` and already `curative` — joint replacement works — at
+      reach 0.1375. **So this is the weakest claim of the four and is included to
+      be argued with.** A mechanism would offer something better than replacing
+      the joint, which is a real prize; it would not touch the reason seven in
+      eight people who need a replacement do not get one.
+      Listed because the honest shape of the ageing argument is visible here:
+      **a mechanism buys a better intervention and does nothing about delivery**,
+      and in this register delivery is the gate that is shut 78% of the time.
+
+holes:
+  - >
+    **NO NORDSTERN RECORD CITES THIS, AND ON THIS REGISTER'S OWN RULE THAT IS A
+    REASON FOR SUSPICION.** `rna-folding`'s first hole says it straight: if a
+    top-down entry is still uncited at a hundred records, that is a finding about
+    the question rather than about the corpus. This register now holds 201 records
+    and none of them is waiting on this. **That is either the strongest evidence
+    that ageing is a context rather than a mechanism, or evidence that the
+    register has no vocabulary for a cause that is upstream of everything** — and
+    this record cannot tell which.
+  - >
+    **FOUR AGE-RELATED RECORDS ARE DELIBERATELY NOT CLAIMED**, and the omission
+    carries more information than the four claims do: `osteoporosis`,
+    `presbyopia`, `hearing-loss` and `cataract` all have `mechanism: established`
+    and all fail at reach. Any future claim that this obstacle unblocks them
+    should be refused with this entry quoted back.
+  - >
+    **WHETHER AGEING SHOULD BE A NORDSTERN RECORD IS UNDECIDED AND IS NOT A
+    QUESTION THIS FILE CAN SETTLE.** It is not a disease on `SCHEMA.md`'s
+    vocabulary, which would make it the third external-cause-shaped entry after
+    `road-injuries` and `self-harm` — both of which sit in `kind: disease` because
+    no better value exists. Filing it here instead was the architectural choice
+    and may be wrong.
+  - >
+    **THE BOOK THIS REGISTER FEEDS HAS AGEING AS ONE OF ITS LIFECYCLE SECTIONS**,
+    so this obstacle is upstream of a chapter and not only of a record. That is a
+    reason to hold it and not a reason to believe its claims.
+  - >
+    **`resolution: open` RATHER THAN `partly-answered`, WHICH IS ARGUABLE.** A
+    great deal is known: the hallmarks are real, epigenetic clocks predict age,
+    many interventions extend life in short-lived models. What is absent is a
+    chain — which hallmark is upstream, and whether the question has one answer.
+    `partly-answered` would credit a list as a partial chain.
+  - >
+    **IF AGEING IS NOT ONE PHENOMENON, THE RIGHT ENDING IS `dissolved` AND NOT
+    `answered`.** This register has that value and has never used it. This may be
+    the record that uses it, and nobody should be surprised or disappointed if so.
+
+asserted:
+  date: 2026-12-07
+  by: [claude]

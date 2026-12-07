@@ -134,4 +134,4 @@ throughput.** `animal-translation` covers a gate that misleads and
 `no-model-system` covers a gate that is absent; a gate that works and is too
 narrow is a third shape and it is not filed anywhere.
 
-**And the register is 201 records chosen for structural diversity, with 269 of its 3446 empirical numbers carrying a citation.** Every count here inherits that.
+**And the register is 201 records chosen for structural diversity, with 269 of its 3447 empirical numbers carrying a citation.** Every count here inherits that.
