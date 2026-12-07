@@ -3,7 +3,7 @@
 From *List of unsolved problems in biology*, revision 1379882679, last edited
 12 October 2026. Protocol and provenance verdicts: `external-lists.md`.
 
-**Status: 7 disposed as already held · 4 filed · 1 captured by extension · 1 split into 3 · 86 open · 1 raised here.**
+**Status: 7 disposed as already held · 5 filed · 1 captured by extension · 1 split into 3 · 1 demoted on evidence · 84 open · 1 raised here.**
 *Last pass 2026-12-07.*
 
 ---
@@ -171,10 +171,28 @@ or more times, and obstacles already touching it:
    So neuroplasticity-as-framed is demoted: `stroke`'s recovery blocker is
    already tagged to `tissue-repair`, and "how plastic is the mature brain" is
    not what any record says it is waiting on.
-5. **Endothelium-derived hyperpolarizing factor — identity unknown.** → Moved up
-   on 11 records. Still carries its own deflation: `hypertension` holds the
-   register's largest `delivery_gap`, so identifying EDHF would not touch what is
-   binding there.
+5. ~~**Endothelium-derived hyperpolarizing factor — identity unknown.**~~ —
+   **FILED 2026-12-07 as `FND-O-0036` `endothelial-hyperpolarization`, on
+   Jeremy's argument and over this register's own objection**, which is kept in
+   the file. His case: *"this sounds like a question that if answered could unlock
+   other things, or a better model of the process."* Both claims are `alleged`
+   accordingly.
+   **Not named `edhf-identity`**, because the literature's own phrase is *"a third
+   factor **or pathway**"* and if the signal crosses through gap junctions there
+   is no factor to identify — naming it after the presumed substance would bake in
+   the answer. `kind: entity`: nobody knows what this is, including what category
+   it is in.
+   Three deflations are recorded in the record rather than left for a critic:
+   it **was already proposed as a drug target in 2004** and has produced nothing
+   in 22 years; **RAS inhibitors may already restore it** without anybody aiming
+   at it, which is `clubfoot`'s shape; and `hypertension`'s constraint is
+   delivery. The strongest version of the argument — that it is the intact
+   compensatory pathway when NO fails — **was weakened by the literature**: in
+   diabetic rats *both* are impaired, so the `type-2-diabetes` claim should be
+   expected to end `refuted`.
+   And `hypertension`'s untagged knowledge blocker was **deliberately not
+   tagged** — it spans sodium handling, RAAS, sympathetic tone and vascular tone,
+   and this obstacle is one candidate inside one of those.
 6. **Cell size — how a cell decides when to divide, and at what size.** →
    **The counts argue it is already held.** Nine obstacles touch cell-cycle and
    proliferation language, `growth-control` (`FND-O-0015`) among them. The
