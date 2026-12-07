@@ -465,6 +465,54 @@ class TestCorpus(unittest.TestCase):
         # other two.
         self.assertEqual(q["copd"], "engineering problem")
 
+    def test_a_duplicate_key_is_an_error(self):
+        """A key written twice in one block must be an error, not a silent loss.
+
+        ADDED 2026-12-07, THE DAY IT HAPPENED. Tagging
+        `peripheral-nerve-injury`'s rate blocker inserted a second `obstacles:`
+        key above an existing `obstacles: []`. **PyYAML keeps the last value and
+        does not complain**, so the file held the tag, the loader returned the
+        empty list, and `check.py` reported `0 errors`. Nothing in Nordstern
+        noticed. It surfaced only because Engpass refused a `derived` claim whose
+        link was missing — a second register happening to look.
+
+        That is the `KeyError: 'mondo'` class again: a checker reporting `ok` on
+        data that is wrong. This test exists so the detector cannot be removed
+        without a failure.
+        """
+        import tempfile
+        good = ("slug: t\nblockers:\n  - kind: knowledge\n"
+                "    blocks: b\n    obstacles: [x]\n    what: w\n")
+        bad = ("slug: t\nblockers:\n  - kind: knowledge\n"
+               "    blocks: b\n    obstacles: [x]\n    obstacles: []\n"
+               "    what: w\n")
+        for text, expect in ((good, False), (bad, True)):
+            f = tempfile.NamedTemporaryFile("w", suffix=".yaml", delete=False,
+                                            encoding="utf-8")
+            f.write(text); f.close()
+            try:
+                hits = check.duplicate_keys(f.name)
+                self.assertEqual(bool(hits), expect,
+                                 f"duplicate_keys returned {hits!r} for "
+                                 f"{'the duplicate' if expect else 'clean'} case")
+                if expect:
+                    self.assertIn("obstacles", hits[0])
+            finally:
+                os.unlink(f.name)
+
+        # A key repeated at the SAME name in DIFFERENT blocks is legal and common
+        # — every blocker has its own `kind:` — so the detector must not fire.
+        two_items = ("slug: t\nblockers:\n  - kind: knowledge\n    blocks: a\n"
+                     "  - kind: policy\n    blocks: b\n")
+        f = tempfile.NamedTemporaryFile("w", suffix=".yaml", delete=False,
+                                        encoding="utf-8")
+        f.write(two_items); f.close()
+        try:
+            self.assertEqual(check.duplicate_keys(f.name), [],
+                             "same key in two sibling list items is legal")
+        finally:
+            os.unlink(f.name)
+
     def test_holes_md_on_disk_is_not_stale(self):
         """`holes.md` must agree with the records it is a view of.
 

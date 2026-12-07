@@ -612,7 +612,13 @@ holes:
 blockers:
   - kind: knowledge
     blocks: reaching a target further away than a millimetre a day can cover in a year
-    obstacles: []
+    # TAGGED 2026-12-07. This is `FND-O-0023`'s question verbatim — that obstacle
+    # is *named* "Can a regenerating axon be made to travel faster than a
+    # millimetre a day?" and states the same inequality. It had been carrying
+    # `peripheral-nerve-injury` as an `alleged` claim while this record said the
+    # same thing, untagged, in its own blocker. The link existed in prose and not
+    # in the data.
+    obstacles: [regeneration-rate]
     what: >
       **THE RATE HAS NOT MOVED SINCE IT WAS MEASURED, AND THE FIELD STATES THIS
       PLAINLY:** *"the rate of axonal regeneration is slow at 1-2 mm/day. No

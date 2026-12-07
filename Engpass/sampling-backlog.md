@@ -151,10 +151,26 @@ or more times, and obstacles already touching it:
    is a plasticity-and-memory question in a disease where the lesion is a single
    identified receptor — **an experiment of nature on memory substrate**, and the
    best bottom-up hook on this list since aggregation.
-4. **Neuroplasticity — how plastic is the mature brain.** → `stroke`,
-   `peripheral-nerve-injury`, gaps.md #266's nerve cluster. **Overlaps
-   `FND-O-0020` and `FND-O-0023` and may be a duplicate** — and it overlaps item 3
-   enough that the two should probably be considered together, not sequentially.
+4. **Neuroplasticity — how plastic is the mature brain.**
+   **CHECKED 2026-12-07 AND IT DOES NOT QUALIFY AS ASKED.** Every knowledge
+   blocker in the nerve cluster was read, and **not one of them is about how
+   plastic the brain is.** They are about two other things, and the check
+   produced one tagging and one genuine gap instead:
+   - **Rate — already has a home, now wired.** `peripheral-nerve-injury`'s
+     blocker *"reaching a target further away than a millimetre a day can cover
+     in a year"* is `FND-O-0023`'s question verbatim and was untagged. Tagged;
+     that claim went `alleged` → **`derived`**.
+   - **Direction — has no home, and two records are waiting.**
+     `peripheral-nerve-injury`'s *"sending the right axon down the right tube"*
+     and `bells-palsy`'s *"making a regrowing axon reach the muscle it came
+     from"*. **`regeneration-rate` mentions direction zero times against 39 for
+     distance/rate/deadline**, so this is genuinely outside it and cannot be
+     another extension. gaps.md #266 already named it: *what is missing is
+     direction, not regrowth.* **This is the open item, and minting it is
+     Jeremy's call.**
+   So neuroplasticity-as-framed is demoted: `stroke`'s recovery blocker is
+   already tagged to `tissue-repair`, and "how plastic is the mature brain" is
+   not what any record says it is waiting on.
 5. **Endothelium-derived hyperpolarizing factor — identity unknown.** → Moved up
    on 11 records. Still carries its own deflation: `hypertension` holds the
    register's largest `delivery_gap`, so identifying EDHF would not touch what is

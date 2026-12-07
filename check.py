@@ -41,6 +41,7 @@ import datetime
 import glob
 import json
 import os
+import re
 import sys
 
 # --------------------------------------------------------------------------
@@ -1303,9 +1304,77 @@ def orphaned(rec) -> bool:
 # --------------------------------------------------------------------------
 
 
+def duplicate_keys(path: str) -> list[str]:
+    """Find a key written twice in the same mapping block. Returns witnesses.
+
+    **ADDED 2026-12-07 BECAUSE THIS SILENTLY ATE A REAL EDIT AND `check.py` SAID
+    `0 errors`.** Tagging `peripheral-nerve-injury`'s rate blocker with
+    `obstacles: [regeneration-rate]` inserted a second `obstacles:` key above an
+    existing `obstacles: []`. **PyYAML does not complain about a duplicate key —
+    it keeps the last one** — so the file contained the tag, the loader returned
+    the empty list, the register reported no errors, and the only thing that
+    caught it was Engpass refusing a `derived` claim whose link was missing.
+
+    That is the `KeyError: 'mondo'` failure class again, from gaps.md and from
+    `flatten()`: **a checker reporting `ok` on data that is wrong.** The nearest
+    miss is the worse one — nothing in Nordstern would have noticed, and the
+    only reason it surfaced is that a second register happened to be looking.
+
+    Scanning the text rather than the parsed object, because by the time it is
+    parsed the evidence is gone. A block is a run of lines at one indent under
+    one parent; a list item (`- key: ...`) opens a new block. Keys inside block
+    scalars (`>` or `|`) are prose and are skipped, which is what the `depth`
+    bookkeeping below is for.
+    """
+    # THIS CHECK READS THE FILE, SO IT CAN ONLY RUN ON ONE. `check()` is also
+    # called from the test suite with synthetic records and a placeholder path
+    # (`t.yaml`), which has no text to scan — a duplicate key cannot exist in a
+    # dict that was built in memory. Returning nothing is the correct answer
+    # there, not a skipped check.
+    if not os.path.exists(path):
+        return []
+    out, stack = [], []          # stack of (indent, {key: lineno})
+    lines = open(path, encoding="utf-8").read().split("\n")
+    block_scalar_indent = None
+    for n, raw in enumerate(lines, 1):
+        if not raw.strip() or raw.lstrip().startswith("#"):
+            continue
+        indent = len(raw) - len(raw.lstrip())
+        # inside a `>` or `|` scalar everything more-indented is prose
+        if block_scalar_indent is not None:
+            if indent > block_scalar_indent:
+                continue
+            block_scalar_indent = None
+        m = re.match(r"(\s*)(-\s+)?([A-Za-z_][\w-]*):(.*)$", raw)
+        if not m:
+            continue
+        lead, dash, key, rest = m.group(1), m.group(2), m.group(3), m.group(4)
+        key_indent = len(lead) + (len(dash) if dash else 0)
+        if dash:                 # a new list item starts a fresh mapping
+            while stack and stack[-1][0] >= key_indent:
+                stack.pop()
+            stack.append((key_indent, {}))
+        else:
+            while stack and stack[-1][0] > key_indent:
+                stack.pop()
+            if not stack or stack[-1][0] < key_indent:
+                stack.append((key_indent, {}))
+        seen = stack[-1][1]
+        if key in seen:
+            out.append(f"{os.path.basename(path)}: key {key!r} appears twice in "
+                       f"one block — line {seen[key]} and line {n}. **PyYAML "
+                       f"keeps the last, so the first is silently discarded.**")
+        seen[key] = n
+        if rest.strip() in (">", "|", ">-", "|-", ">+", "|+"):
+            block_scalar_indent = key_indent
+    return out
+
+
 def check(rec, path) -> tuple[list[str], list[str]]:
     errors, warnings = [], []
     here = os.path.basename(path)
+
+    errors += duplicate_keys(path)
 
     if rec.get("kind") not in KINDS:
         errors.append(f"{here}: kind={rec.get('kind')!r} is not one of {sorted(KINDS)}")

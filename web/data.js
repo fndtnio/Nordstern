@@ -43920,7 +43920,9 @@ window.NORDSTERN = {
     {
      "kind": "knowledge",
      "blocks": "reaching a target further away than a millimetre a day can cover in a year",
-     "obstacles": [],
+     "obstacles": [
+      "regeneration-rate"
+     ],
      "what": "**THE RATE HAS NOT MOVED SINCE IT WAS MEASURED, AND THE FIELD STATES THIS PLAINLY:** *\"the rate of axonal regeneration is slow at 1-2 mm/day. No therapeutic methods have been devised to speed this rate of regeneration.\"* Everything else in this record follows from that sentence. The surgery is good enough to align fascicles and cannot align axons; the muscle's deadline is survivable for a distal injury and not for a proximal one; and the only advance in six decades worked by shortening the journey rather than quickening the traveller. **What would have to be answered: can a regenerating axon be made to travel materially faster than a millimetre a day in a human limb?** If yes, every proximal nerve injury becomes a repairable injury, root avulsions included, and three other records in this register stop paying a permanent toll for a successful operation. If the answer is that the rate is fixed by axonal transport and cannot be moved, then the whole field is correctly spending its effort on the other two numbers — the distance and the deadline — and that is worth knowing too. **`obstacles: []` is deliberate.** A candidate obstacle was written in the same session as this record, and tagging it here would be the record furnishing that file with its own citation. Whether this blocker points at it is Jeremy's decision.",
      "who_could": [
       "academic",

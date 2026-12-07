@@ -41,13 +41,13 @@ quietly absorbs records written afterwards stops being the test it was.
 | `animal-translation` | 4 | **?** — unclassified |
 | `microbiome-control` | 2 | **?** — unclassified |
 | `in-silico-physiology` | 2 | **?** — unclassified |
+| `regeneration-rate` | 2 | **?** — unclassified |
 | `lithium-mechanism` | 2 | **?** — unclassified |
-| `regeneration-rate` | 1 | **?** — unclassified |
 | `programme-restart` | 1 | **?** — unclassified |
 | `function-restoration` | 1 | **?** — unclassified |
 | `anaesthesia-mechanism` | 1 | **?** — unclassified |
 
-**134 record-citations point at CRUD-shaped obstacles; 103 point at
+**134 record-citations point at CRUD-shaped obstacles; 104 point at
 obstacles the framing cannot touch.**
 
 And the records say it almost in the framing's own words. `hearing-loss`: *"hair
