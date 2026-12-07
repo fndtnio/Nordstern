@@ -3,7 +3,8 @@
 From *List of unsolved problems in biology*, revision 1379882679, last edited
 12 October 2026. Protocol and provenance verdicts: `external-lists.md`.
 
-**Status: 7 disposed as already held · 2 filed · 89 open.**
+**Status: 7 disposed as already held · 2 filed · 1 split into 3 · 89 open.**
+*Last pass 2026-12-07.*
 
 ---
 
@@ -25,7 +26,7 @@ ordering below asks *what breaks while this is unknown*, and several of the most
 famous questions in biology rank last here. That is the register working, not a
 judgement about the science.
 
-**The five tiers sum to 98 and are checked:** 7 + 7 + 13 + 25 + 46. An entry
+**The five tiers sum to 98 and are checked:** 7 + 6 + 13 + 26 + 46. (Consciousness moved from tier 1 to tier 3 on 2026-12-07; tier 1's ranked list still shows seven items because its rank 1 is a *sub-bullet* of a tier-0 entry rather than a top-level entry of its own.) An entry
 appears in exactly one tier. Wikipedia's "Neuropsychiatric diseases" entry bundles
 several questions in one bullet, including the recovery-of-lost-function clause
 that `FND-O-0020` holds, and is counted once.
@@ -36,9 +37,9 @@ Tiers:
 |---|---|---:|
 | **0** | already held by an `FND-O` or a record — disposed | 7 |
 | | *(7 entries, 8 rows: the neuropsychiatric entry is listed once and carries two dispositions)* | |
-| **1** | file next: a Nordstern record plausibly waits on it | 7 |
+| **1** | file next: a Nordstern record plausibly waits on it | 6 |
 | **2** | plausible, but needs a citing record before `derived` is honest | 13 |
-| **3** | in scope, nothing held up — admit only top-down, if ever | 25 |
+| **3** | in scope, nothing held up — admit only top-down, if ever | 26 |
 | **4** | out of subject: ecology, palaeontology, ethology, non-human, a-life | 46 |
 
 ---
@@ -48,20 +49,32 @@ Tiers:
 | Wikipedia entry | held by |
 |---|---|
 | General anaesthetic — mechanism of action | `FND-O-0011` *anaesthesia-mechanism* |
-| Protein folding — code and mechanism | `FND-O-0006` *rna-folding* (protein half uncovered; see note) |
-| RNA folding problem | `FND-O-0006` |
+| Protein folding — code and mechanism | **partially disposed** — see note; its *intrinsically disordered proteins* sub-bullet is escalated to tier 1 rank 1 |
+| RNA folding problem | **split 2026-12-07** into `FND-O-0031` tertiary structure, `FND-O-0032` kinetics, `FND-O-0033` structure→function; `FND-O-0006` deprecated |
 | How organs grow to correct shape and size (Hippo) | `FND-O-0015` *growth-control* |
 | Neuropsychiatric diseases — neural bases, **and its sub-clause "whether lost sensory or motor function can be recovered"** | records: `schizophrenia`, `parkinsons`, `alzheimers`, `opioid-use-disorder`, `bipolar`; the sub-clause by `FND-O-0020`, with `FND-O-0002` and `FND-O-0023` |
 | Mechanism of action of drugs — lithium | **`FND-O-0029`** *lithium-mechanism*, filed 2026-12-07 |
 | Why biological ageing occurs | **`FND-O-0030`** *ageing-mechanism*, filed 2026-12-07 |
 
-**One genuine gap inside tier 0.** `FND-O-0006` is *RNA* folding. Wikipedia lists
-protein folding separately, and its sub-bullets — inverse folding, de novo
-design, folding kinetics, intrinsically disordered proteins — are not RNA
-questions. **Protein folding is arguably post-AlphaFold and arguably not**, and
-this project has a standing position that the fold is never computed
-(Strangschrift). Whether that deserves its own obstacle is undecided and is the
-one tier-0 item that is not actually closed.
+**RNA folding was split on 2026-12-07** at Jeremy's reading of the gradient —
+the field grows progressively more helpless as RNA complexity rises, while RNA is
+used everywhere. `FND-O-0006` is deprecated in place (**the first deprecated
+record in either register**, so it exercised machinery that had never run) and
+its own last hole had asked for the split since August. **Secondary structure
+prediction is deliberately not an obstacle**: it works, so nothing is held up by
+it, and that absence is what makes the cliff visible.
+
+**Protein folding is the one tier-0 entry still partly open, and the live part is
+not prediction.** Structure prediction for single structured domains is
+substantially answered; *inverse folding and de novo design* is tier 2 item 8;
+*folding kinetics* has no clinical consumer. **The live sub-bullet is
+intrinsically disordered and aggregating proteins**, and it has better bottom-up
+evidence than anything else on this list: **19 Nordstern records mention
+misfolding or aggregation and no obstacle covers it** — `alzheimers`,
+`parkinsons`, `als`, `multiple-system-atrophy`, `prion-disease`,
+`cystic-fibrosis`, `al-amyloidosis`. It is promoted to tier 1 rank 1 below.
+Note that this project holds a standing position that a fold is never computed
+(Strangschrift), which bears on how any such obstacle would be framed.
 
 ---
 
@@ -69,19 +82,25 @@ one tier-0 item that is not actually closed.
 
 The rank is *what waits on it*. Each line names the records that would cite it.
 
-1. **~20% of human proteins have no established role**, many of them conserved.
+1. **Intrinsically disordered and aggregating proteins** — why they aggregate,
+   what the toxic species is, and whether aggregation can be reversed.
+   *(A sub-bullet of Wikipedia's protein-folding entry, not a top-level one — so
+   it does not change the tier counts above.)*
+   → **The only tier-1 item with real bottom-up evidence: 19 records mention
+   misfolding or aggregation and no obstacle covers it.** `alzheimers` (reach
+   0.02), `parkinsons`, `als`, `multiple-system-atrophy`, `prion-disease`,
+   `al-amyloidosis`, `cystic-fibrosis`. **Rank 1 by a wide margin**, and the
+   first thing to check is whether it is really one obstacle or one per
+   proteinopathy.
+2. **~20% of human proteins have no established role**, many of them conserved.
    → Upstream of every target-discovery blocker in the register. The honest
    objection is that it is a *statement of ignorance* rather than a question, and
-   Engpass has no precedent for one. **Rank 1 because `cell-targeting`
+   Engpass has no precedent for one. **Ranked here because `cell-targeting`
    (`FND-O-0008`) and `function-restoration` (`FND-O-0020`) both presuppose
    knowing what a protein does.**
-2. **Orphan receptors — endogenous ligands unknown.** → A pharmacological gap
+3. **Orphan receptors — endogenous ligands unknown.** → A pharmacological gap
    with a named shape: receptors that are druggable and whose natural signal is
-   unidentified. Cleaner than item 1 and smaller.
-3. **Consciousness — the brain basis of subjective experience.** → `disorders-of-consciousness`
-   **is a record in this register**, which makes this the highest-ranked item with
-   an existing bottom-up candidate. Rank 3 rather than 1 only because the record's
-   blockers would need checking before a `derived` claim is legal.
+   unidentified. Cleaner than item 2 and smaller.
 4. **Learning and memory — where memories are stored and retrieved.** →
    `alzheimers` (reach 0.02, `mechanism: partial`). The claim would be that the
    disease's causal hole is about memory substrate; the counter-claim is that it
@@ -160,7 +179,15 @@ dominates; laughter; yawning; heritable components of homosexuality; human sex
 pheromones; the Gräfenberg spot; love and the evolution of pair bonding;
 development and evolution of the brain; emergence and evolution of intelligence.
 
-**Mind (3):** free will; computational theory of mind; the photic sneeze effect.
+**Mind (4):** free will; computational theory of mind; the photic sneeze effect;
+**consciousness — the brain basis of subjective experience.**
+
+**Consciousness was ranked tier 1 and was moved here on 2026-12-07 by Jeremy's
+call** — *"someone else's problem for now"*. It is the one demotion in this file
+made on priority rather than on the register's own rule, and it is recorded as
+such: `disorders-of-consciousness` **is** a record here, so the bottom-up
+candidate is real and the question would have qualified. **It is parked, not
+disqualified.**
 
 **Unexplained phenomena (2):** star jelly; forest rings.
 

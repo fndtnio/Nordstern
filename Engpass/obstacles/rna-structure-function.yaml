@@ -1,0 +1,135 @@
+slug: rna-structure-function
+id: FND-O-0033
+name: Given an RNA's fold, what does it do?
+kind: mechanism
+resolution: open
+
+# THIRD OF THREE SUCCESSORS TO `FND-O-0006`. Siblings: `FND-O-0031` (tertiary
+# structure) and `FND-O-0032` (kinetics).
+#
+# **THE REASON THIS DESERVED SEPARATING IS THAT IT DOES NOT GO AWAY IF THE OTHER
+# TWO ARE SOLVED.** A correct structure, obtained by any means, still does not
+# say which protein binds it, which splice site is occluded, or how long the
+# transcript survives. Structure prediction and function prediction are different
+# problems and the field's progress on them is not correlated — which is exactly
+# the flattening the predecessor's last hole complained about.
+
+question: >
+  Suppose the fold is known — solved by cryo-EM, or predicted correctly. **What
+  follows is still largely empirical.**
+  A protein has an active site: a pocket, a catalytic residue, a shape that
+  announces what it does. **A folded RNA frequently presents a surface**, and
+  what binds that surface is contingent on which RNA-binding proteins are present
+  in that cell at that moment, how abundant they are, and what else is competing.
+  The functional questions are specific and unanswered from structure alone:
+  which RNA-binding proteins recognise this element; whether a given splice site
+  is accessible to the spliceosome; what sets the transcript's half-life; whether
+  a small molecule can bind this fold with useful selectivity given that the
+  genome contains many similar folds.
+  **Selectivity is the sharpest version.** Secondary structure motifs recur
+  across the transcriptome, so a molecule that binds one hairpin plausibly binds
+  hundreds. Nothing predicts that from structure, and it is the property that
+  decides whether an RNA-targeting drug is a drug or a toxin.
+
+what_it_unblocks: >
+  **THE TWO MODALITIES THAT ALREADY REACHED PATIENTS AT SCALE WERE OPTIMISED BY
+  ITERATION, AND THIS IS WHAT THEY WERE ITERATING ON.**
+  mRNA vaccine potency and stability depend on untranslated-region structure,
+  codon choice and secondary structure in ways that were established empirically.
+  Those are structure-to-function questions: the structure was not the unknown,
+  **what it did was.**
+  And for the oligonucleotide modality, the question that decides whether a
+  candidate is usable is not only whether its site is accessible — that is
+  `FND-O-0031` — but whether binding there produces the intended consequence and
+  not an unintended one elsewhere.
+  **Where this bites hardest is a modality that has barely started**: small
+  molecules that target RNA structure. Risdiplam is an approved instance, found
+  by screening. Whether that becomes a general class depends on predicting
+  selectivity across a transcriptome of similar folds, and nothing does.
+
+why_hard: >
+  **Function is contextual in a way structure is not.** The same element in two
+  cell types does different things because the available binding partners differ.
+  So there may be no function to read off the structure — only a function given a
+  cellular context, which makes the target of prediction a moving one.
+  **The recurring-motif problem is structural and unavoidable.** RNA's vocabulary
+  of local shapes is small and heavily reused, so similarity of structure is a
+  weak predictor of similarity of function and a strong predictor of unwanted
+  cross-reactivity. **The property that makes RNA foldable from simple rules is
+  the property that makes its folds non-specific.**
+  **The measurements are indirect.** Binding is assayed in vitro with purified
+  components, or inferred in cells by crosslinking methods with their own biases.
+  Neither gives the quantity a designer wants, which is occupancy in a living
+  cell at a therapeutic dose.
+  **And the negative data is missing.** Which molecules did *not* bind, and which
+  sites produced no effect, is largely unpublished — so the training set for any
+  predictive method is enriched for successes.
+
+claims:
+  - unblocks: covid-19
+    standing: alleged
+    why: >
+      mRNA vaccine potency and stability depend on UTR structure, codon choice and
+      secondary structure, all of which were optimised by iteration rather than
+      predicted. **The claim is that a predictive account would shorten design
+      from months to hours.**
+      Inherited from `FND-O-0006`. `alleged`, and the competing reading is that
+      design was never the bottleneck for COVID — the vaccine existed within
+      weeks of the sequence, and what took time was trials and manufacture.
+  - unblocks: h5n1
+    standing: alleged
+    why: >
+      The same argument with a sharper edge: `h5n1`'s whole record turns on how
+      fast a matched vaccine can be made once a strain is sequenced, and it
+      carries a manufacturing blocker for the six-month window.
+      **If mRNA design is the rate-limiting step, this is upstream of the largest
+      number in that record. If fill-and-finish capacity is the real constraint,
+      this claim is worth nothing** — which is exactly why it is `alleged`, and
+      the register's own `h5n1` record leans toward the second reading.
+  - unblocks: spinal-muscular-atrophy
+    standing: alleged
+    why: >
+      Shared with `FND-O-0031`, and the two obstacles want different things from
+      it. Tertiary structure asks *which site is reachable*; this record asks
+      *what happens when something binds there, and what else does it bind*.
+      Risdiplam is the case: an approved small molecule that shifts *SMN2*
+      splicing, found by screening. **The claim is that selectivity across
+      similar folds is what currently makes this modality a screening exercise
+      rather than a design one.**
+
+holes:
+  - >
+    **THE SAME CLAIM NOW APPEARS ON TWO OBSTACLES** —
+    `spinal-muscular-atrophy` is claimed here and on `FND-O-0031`. That is
+    defensible, because the two ask different things of the same drug, and it is
+    also exactly how a split turns one honest record into two overlapping ones.
+    **If SMA ever files a blocker, it will have to choose, and that choice is the
+    test of whether this split was real.**
+  - >
+    **NO NORDSTERN RECORD CITES THIS.** Inherited from the predecessor, which was
+    uncited for its entire life at 0 citations and 0 scale.
+  - >
+    **THE COVID AND H5N1 CLAIMS ARE PROBABLY THE WEAKEST IN THE REGISTER AND ARE
+    KEPT FOR THAT REASON.** `h5n1`'s own record argues manufacturing is the
+    binding constraint, and COVID's vaccine was designed within weeks. **So this
+    file contains two claims its own sibling records contradict**, which is what
+    `alleged` is for: when the question is answered these become `refuted` and
+    that is a record of whether the field's intuitions about payoff were worth
+    anything.
+  - >
+    **"RNA IS USED EVERYWHERE" IS THE ARGUMENT FOR THIS WHOLE FAMILY AND IT IS
+    NOT AN ARGUMENT THIS REGISTER ACCEPTS ON ITS OWN.** Ubiquity is not
+    consequence. Engpass admits a question when something is held up, and three
+    successors with seven `alleged` claims between them and zero citations is a
+    family held on argument alone. **Recorded plainly so that a future pass can
+    deprecate all three without having to rediscover it.**
+  - >
+    **SELECTIVITY MAY BELONG WITH `cell-targeting` (`FND-O-0008`) RATHER THAN
+    HERE.** That obstacle asks whether a molecule can be made to act on the cells
+    you mean; this asks whether it can be made to act on the *transcripts* you
+    mean. They are the same shape at different scales and one of them is probably
+    redundant.
+
+asserted:
+  date: 2026-12-07
+  by: [claude]

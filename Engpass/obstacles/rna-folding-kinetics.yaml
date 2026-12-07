@@ -1,0 +1,104 @@
+slug: rna-folding-kinetics
+id: FND-O-0032
+name: How does an RNA fold while it is still being made?
+kind: mechanism
+resolution: open
+
+# SECOND OF THREE SUCCESSORS TO `FND-O-0006`. Siblings: `FND-O-0031` (tertiary
+# structure) and `FND-O-0033` (structure to function).
+#
+# **THIS IS THE LEAST DEVELOPED OF THE THREE AND IT IS THE ONE WHERE THE CLAIM
+# "WE ARE CLUELESS AS COMPLEXITY GROWS" IS MOST LITERALLY TRUE.** The other two
+# ask for a better answer to a posed question. This one asks whether the question
+# has been posed correctly at all, because almost every method in the field
+# computes an equilibrium and the cell does not reach one.
+
+question: >
+  RNA is synthesised 5' to 3' and begins folding before the 3' end exists. **The
+  molecule folds on a moving target**: a hairpin that forms early can be stable
+  enough to persist even when a lower-energy structure becomes available later,
+  and transcription speed, pausing and the polymerase itself all participate.
+  So the functional structure is frequently **not the lowest-energy structure**,
+  and predicting a trajectory is a different mathematical problem from finding a
+  minimum. Nearly all usable prediction computes the minimum.
+  Riboswitches are the proof that this is not a technicality: their entire
+  function is to be trapped in one of two structures depending on what they
+  encounter during synthesis. **A method that finds the global minimum is
+  answering a question the cell did not ask**, and for a riboswitch it would
+  return the wrong structure by design.
+  The open questions are concrete and unanswered: how fast does a given RNA fold
+  relative to its own transcription; which intermediate states are occupied and
+  for how long; which of them are functional; and can any of that be computed
+  rather than measured one molecule at a time.
+
+what_it_unblocks: >
+  **HONESTLY: POSSIBLY NOTHING, AND NO DISEASE IS CLAIMED BELOW.** That is the
+  correct entry for this record and it should stay until something cites it.
+  The argument for holding it at all is that it is upstream of the other two
+  successors rather than beside them. If the functional fold is kinetically
+  determined, then **predicting the equilibrium structure correctly would still
+  give the wrong answer** — which would mean `FND-O-0031`'s capability, even if
+  delivered, does not produce what a drug designer needs. That is a claim about
+  another obstacle and not about a patient, and this register has no vocabulary
+  for one obstacle conditioning another.
+  There is a second, weaker argument. mRNA therapeutics are transcribed in vitro
+  under conditions a designer controls, so **co-transcriptional folding is one of
+  the few variables in that modality that is adjustable rather than given** —
+  transcription rate, temperature, ion concentration. Whether anybody would use
+  it is unknown and no record is claimed on it.
+
+why_hard: >
+  **The measurement destroys the thing.** Observing an intermediate requires
+  either stopping the reaction, chemically probing it, or single-molecule methods
+  that work on a few constructs at a time. None of those scales to the sequence
+  space that matters, and each perturbs the kinetics it measures.
+  **The simulation is intractable at the relevant scale.** Folding a large RNA in
+  explicit solvent with correct ion treatment, over the seconds that
+  transcription takes, is many orders of magnitude beyond current molecular
+  dynamics. Coarse-graining loses exactly the ion effects that determine the fold.
+  **There is almost no training data of the right kind.** Deep learning needs
+  examples; the field has structures, which are endpoints, and very few
+  trajectories. **A method cannot be learned from a dataset of destinations when
+  the question is about routes.**
+  **And the right abstraction may not exist.** For proteins the funnel picture
+  organised decades of work. There is no equivalent consensus picture for
+  co-transcriptional RNA folding, so this is less a hard calculation than an
+  under-specified problem.
+
+claims: []
+
+holes:
+  - >
+    **`claims: []` IS DELIBERATE AND IS THE MOST IMPORTANT FIELD IN THIS FILE.**
+    `check.py` requires `what_it_unblocks` and accepts "nothing much" as an
+    answer; it does not require a claim. **An empty claims list is this register
+    saying it cannot name a disease that waits on this**, which is a stronger and
+    more useful statement than four `alleged` entries would have been.
+    Its predecessor `FND-O-0006` carried four claims. Redistributing them gave
+    two to `FND-O-0031`, two to `FND-O-0033`, and none here. **If the split had
+    been done to make the register look busier, this file would have claims.**
+  - >
+    **THIS OBSTACLE MAY CONDITION ANOTHER RATHER THAN BLOCK A DISEASE**, and the
+    register has no way to express that. If the functional fold is kinetically
+    determined, `FND-O-0031` delivering perfect equilibrium prediction would not
+    solve the design problem — so the value of that capability depends on the
+    answer to this one. **A dependency between obstacles is a relation nothing in
+    either register can hold.** `rna-folding`'s hole about weighing a
+    productivity gain against a cure was the first instance of the schema being
+    short a relation; this is the second and a different one.
+  - >
+    **`resolution: open` IS CORRECT AND MAY BE TOO KIND.** Open implies a posed
+    question awaiting an answer. The `why_hard` section argues the abstraction
+    itself is missing, which is closer to `entity`-kind trouble — nobody knows
+    what the right description is — than to `mechanism`. The `kind` was kept as
+    `mechanism` to match its predecessor and is arguable.
+  - >
+    **RIBOSWITCHES ARE THE ONLY WORKED EXAMPLE CITED AND THEY ARE BACTERIAL.**
+    Whether co-transcriptional trapping matters at the same scale in human
+    transcripts is asserted here and not demonstrated. **This record's central
+    premise rests on an example from the wrong kingdom**, which is the kind of
+    thing `animal-translation` (`FND-O-0010`) exists to flag.
+
+asserted:
+  date: 2026-12-07
+  by: [claude]

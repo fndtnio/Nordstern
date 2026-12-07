@@ -1,0 +1,131 @@
+slug: rna-tertiary-structure
+id: FND-O-0031
+name: Can a large RNA's three-dimensional fold be predicted from its sequence?
+kind: capability
+resolution: open
+
+# ONE OF THREE SUCCESSORS TO `FND-O-0006` (`rna-folding`), WHICH IS NOW
+# DEPRECATED AND WHICH ASKED FOR THIS SPLIT ITSELF.
+#
+# Its last hole read: *"`resolution: partly-answered` is doing real work and may
+# be too generous. Secondary structure prediction is genuinely usable; the rest
+# is not; and a single status for three separable gaps is the same flattening
+# Nordstern's `strata` exists to prevent."*
+#
+# `README.md` names this case in the append-only section as one of the reasons
+# deprecation exists — *"an obstacle turns out to have been three obstacles"*.
+# FND-O-0006 had 0 Nordstern citations and only `alleged` claims, so the split
+# cost no derived link. Its siblings are `FND-O-0032` (kinetics) and
+# `FND-O-0033` (structure to function).
+#
+# **SECONDARY STRUCTURE IS DELIBERATELY NOT AN OBSTACLE.** Predicting hairpins
+# and stems from sequence is usable, so nothing is held up by it, and this
+# register admits a question only when something is. That omission is what makes
+# the cliff visible: one rung works, and the rung above it does not.
+
+question: >
+  Fold an RNA and you get hairpins and stems — predictable. Fold it further, into
+  pseudoknots, kissing loops, three-way junctions, coaxial stacks and tertiary
+  contacts across hundreds of nucleotides, and prediction **falls off a cliff.**
+  That is the shape of this gap and the reason it is now its own record: the
+  difficulty does not degrade gradually with length, it collapses at the point
+  where local base-pairing rules stop determining the answer.
+  The comparison that makes it concrete is protein. Structure prediction for
+  proteins was substantially changed by deep learning; **RNA largely was not**,
+  and the gap between the two has widened rather than closed as methods improved.
+  What is being asked for is not a better score on a benchmark but the ability to
+  take a sequence of therapeutic interest and say which parts of it are exposed,
+  which are buried, and what shape the whole presents to a protein or a drug.
+
+what_it_unblocks: >
+  **RNA IS A DRUG MODALITY AND EVERY MOLECULE IN IT IS CURRENTLY FOUND RATHER
+  THAN DESIGNED.** That is the honest statement of what this blocks, and it is a
+  claim about cost and failure rate rather than about any one cure.
+  Antisense oligonucleotides, siRNA, splice-switching oligonucleotides and
+  RNA-binding small molecules all depend on which site on a transcript is
+  accessible. **Accessibility is a three-dimensional property**, and it is
+  currently established by walking a screen across the transcript — synthesise
+  many, test many, keep what binds. A predictive account would make site
+  selection a calculation.
+  The register has no way to weigh that against a disease, which `FND-O-0006`
+  recorded as a hole and which is inherited here unchanged.
+
+why_hard: >
+  **The data is thin and will stay thin.** Structural biology has produced orders
+  of magnitude more protein structures than RNA structures, and the deep-learning
+  methods that transformed protein folding were trained on that abundance. RNA
+  has neither the volume nor the diversity, and the molecules that matter
+  therapeutically are large and flexible — the worst case for the available
+  methods.
+  **Magnesium is not a spectator.** Large RNA folds depend on where divalent
+  cations sit, and ion placement is itself hard to predict. A protein fold is
+  largely determined by the chain; an RNA fold is determined by the chain and its
+  ionic environment together.
+  **Ensembles, not structures.** A large RNA frequently occupies several
+  conformations rather than one, so the correct answer to "what is the fold" may
+  be a distribution. Methods that return a single best structure are answering a
+  question the molecule does not have — and a scoring function that rewards one
+  answer will keep hiding this.
+  **And the benchmark may be misleading.** Prediction quality is assessed against
+  crystal and cryo-EM structures, which are the molecules that could be made to
+  sit still. That is a biased sample of exactly the property in question.
+
+claims:
+  - unblocks: spinal-muscular-atrophy
+    standing: alleged
+    why: >
+      SMA is the modality's best case and its clearest illustration of the gap.
+      **Two approved drugs act on the same transcript and neither was designed
+      from a structure.** Nusinersen is a splice-switching antisense
+      oligonucleotide that binds an intronic site in *SMN2*; risdiplam is a
+      small molecule that shifts the same splicing event. Both were found by
+      screening rather than predicted.
+      **The claim is that predicting accessible sites would make splice
+      modulation designable rather than discoverable.** It is `alleged`, and the
+      competing reading is strong: two drugs already work here, so the screen was
+      adequate for this target and the gap costs time rather than outcomes.
+  - unblocks: duchenne
+    standing: alleged
+    why: >
+      Exon-skipping oligonucleotides for Duchenne are the same modality with a
+      much worse record: several approved on surrogate endpoints with contested
+      clinical benefit, and low dystrophin restoration.
+      **The claim is that part of that failure is a design problem — wrong sites,
+      poorly accessed — rather than a biology problem.** Inherited from
+      `FND-O-0006` with its caveat intact: the competing explanation, that the
+      modality reaches muscle badly whatever the site, is at least as plausible
+      and possibly more so.
+
+holes:
+  - >
+    **NO NORDSTERN RECORD CITES THIS, AND NEITHER DID ITS PREDECESSOR.**
+    `FND-O-0006` was uncited for its whole life — 0 citations, 0 scale — and
+    splitting it into three does not create evidence. On this register's own rule
+    that is a reason for suspicion about all three successors, not a reason to
+    believe them more because they are now specific.
+  - >
+    **SPLITTING MAY HAVE MADE THREE WEAK RECORDS OUT OF ONE.** The case for the
+    split is that the gaps have different resolutions and different difficulty;
+    the case against is that the claims are the same claims, redistributed. **If
+    all three are still uncited in a year, the right move is probably to
+    deprecate all three rather than to keep subdividing.**
+  - >
+    **THE SMA CLAIM CUTS BOTH WAYS AND THE RECORD SHOULD NOT PRETEND
+    OTHERWISE.** Two drugs reached approval for this target without any of this
+    capability. That is the strongest available evidence that screening is
+    sufficient when the target matters enough, and it is filed here rather than
+    buried.
+  - >
+    **PROTEIN FOLDING IS NOT COVERED BY THIS RECORD OR ITS SIBLINGS**, and
+    Wikipedia lists it separately with sub-bullets — inverse folding, de novo
+    design, kinetics, intrinsically disordered proteins — that are not RNA
+    questions. The undecided one is **intrinsically disordered and aggregating
+    proteins**, where 19 Nordstern records mention misfolding or aggregation and
+    **no obstacle covers it**: `alzheimers`, `parkinsons`, `als`,
+    `multiple-system-atrophy` and `prion-disease` are all downstream of it. That
+    is a stronger bottom-up candidate than anything in this file and it is
+    recorded here because this is where it was noticed.
+
+asserted:
+  date: 2026-12-07
+  by: [claude]
