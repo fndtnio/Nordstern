@@ -3,7 +3,7 @@
 From *List of unsolved problems in biology*, revision 1379882679, last edited
 12 October 2026. Protocol and provenance verdicts: `external-lists.md`.
 
-**Status: 7 disposed as already held · 4 filed · 1 split into 3 · 87 open · 1 raised here.**
+**Status: 7 disposed as already held · 4 filed · 1 captured by extension · 1 split into 3 · 86 open · 1 raised here.**
 *Last pass 2026-12-07.*
 
 ---
@@ -120,7 +120,23 @@ or more times, and obstacles already touching it:
 | orphan receptors | **1** | **0** | **0** | 3 | **demoted to tier 2** |
 
 3. **Learning and memory — where memories are stored and retrieved.**
-   → **The strongest remaining candidate, and the counts are genuinely cognitive
+   **PARTIALLY CAPTURED 2026-12-07 BY EXTENSION, NOT BY A NEW OBSTACLE.** On
+   Jeremy's standing instruction to extend before minting, the specific question
+   he wanted held — *why does recovery take months to years after the antibody is
+   gone* — went to **`FND-O-0023` `regeneration-rate`**, whose own framing is
+   *"None of that is the problem. All of it works. The problem is the speed."*
+   `anti-nmda-receptor-encephalitis`'s untagged knowledge blocker now cites it,
+   making it that obstacle's **first `derived` claim and first non-axonal one**,
+   and taking untagged knowledge blockers from 96 to 95.
+   **The general question is still open and is deliberately not filed.** Where
+   memories are stored and retrieved is not what any record is waiting on;
+   `alzheimers` at reach 0.02 would be the claimant and its causal hole is
+   contested between memory substrate and proteinopathy, which is an argument and
+   not a blocker. **The cost of the extension is recorded in two holes on the host
+   record**: its name is now narrower than its contents, and renaming it — to
+   something like *What sets the rate at which function returns?* — is available
+   and is Jeremy's call.
+   → *(original note)* **The strongest remaining candidate, and the counts are genuinely cognitive
    rather than immunological** — checked, because "memory cell" would have
    inflated this badly. `alzheimers` 13 mentions (reach 0.02, `mechanism:
    partial`), `anti-nmda-receptor-encephalitis` 10, `schizophrenia` 9 (`partial`,
