@@ -1,0 +1,239 @@
+slug: protein-aggregation
+id: FND-O-0034
+name: Why do proteins aggregate, which species is toxic, and can it be undone?
+kind: mechanism
+resolution: partly-answered
+
+# **THE BEST-EVIDENCED TOP-DOWN ENTRY IN THIS REGISTER, AND THE ONLY ONE THAT
+# ARRIVED WITH ITS CENTRAL THERAPEUTIC TEST ALREADY RUN AND MOSTLY FAILED.**
+#
+# Found by sampling Wikipedia's *List of unsolved problems in biology* on
+# 2026-12-07 — as a sub-bullet of its protein-folding entry, not a top-level one.
+# Checked against this project: **19 Nordstern records mention misfolding or
+# aggregation and no obstacle covered it.** Eight of them mention it more than
+# once. That is better bottom-up evidence than anything else on that list, and
+# better than `rna-folding`'s three successors have between them.
+#
+# **ONE OBSTACLE FOR NOW, WHICH IS JEREMY'S CALL AND IS THE ARGUABLE PART.** The
+# alternative was one per proteinopathy, and the case for that is in `holes`:
+# the strains are different, the cells that die are different, and the only
+# property reliably shared across them is the cross-β fold. If this record ever
+# has to be split, `rna-folding`'s deprecation is the precedent and the machinery
+# now works.
+#
+# **NOT CLAIMED BELOW: `cystic-fibrosis` AND `cataract`**, both of which are
+# aggregation or misfolding diseases and both of which are substantially dealt
+# with. Those two omissions are the most informative thing in this file.
+
+question: >
+  Many unrelated proteins, with no sequence or fold in common, converge on the
+  same end state: **an ordered cross-β fibril.** Amyloid-β and tau in
+  `alzheimers`, α-synuclein in `parkinsons` and `multiple-system-atrophy`,
+  TDP-43 and SOD1 in `als`, PrP in `prion-disease`, immunoglobulin light chains
+  in `al-amyloidosis`, crystallins in `cataract`. **That convergence is the
+  striking fact and it is not explained.**
+  What is now genuinely known — see `resolution` — is a great deal about the end
+  state. Cryo-EM has resolved fibril structures at near-atomic detail, and has
+  shown that **one protein adopts several distinct folds**, that the fold differs
+  between diseases, and that fibrils template their own conformation onto
+  monomers. The synucleinopathies are the clearest case: a review of α-synuclein
+  polymorphs across Parkinson's disease, dementia with Lewy bodies and multiple
+  system atrophy (`10.1016/j.bbadva.2025.100179`) treats the distinct fibril
+  structures as the organising fact of the field.
+  **What is not known is what any of it does to a cell.** Three questions, in
+  ascending order of how much they cost:
+  **Which species is toxic.** Mature fibrils, soluble oligomers, protofibrils, or
+  the depletion of the normal protein from its normal job. Argued for thirty
+  years, unsettled, and the therapeutic programmes of several diseases rest on
+  the answer.
+  **Why these cells.** Each proteinopathy kills a specific and largely
+  predictable population of neurons while the protein is expressed everywhere.
+  Selective vulnerability is the single hardest fact in this area and nothing
+  explains it.
+  **Whether it can be undone.** Aggregates can be cleared — see below — and
+  whether clearing them restores anything is a separate question with a partial
+  and discouraging answer.
+
+what_it_unblocks: >
+  **THE FORWARD TEST HAS BEEN RUN IN ALZHEIMER'S AND THE RESULT IS THE MOST
+  IMPORTANT NUMBER IN THIS FILE.**
+  Anti-amyloid monoclonal antibodies remove amyloid from the brain. They were
+  the clean test of the hypothesis that the aggregate is the disease. From a
+  2026 review of the pivotal trials (`10.3390/neurolint18090171`): *"Pivotal
+  trials demonstrated statistically significant but modest average slowing of
+  decline: Clarity AD showed a **0.45-point** between-group difference in CDR-SB
+  worsening at 18 months, and TRAILBLAZER-ALZ 2 showed a 3.25-point iADRS
+  difference in the low/medium-tau population at 76 weeks."* And the cost:
+  *"ARIA-E occurred in **12.6%** of lecanemab-treated and **24.0%** of
+  donanemab-treated participants."*
+  **The plaque came out and the patient barely changed, and between one in eight
+  and one in four got brain oedema for it.** `alzheimers` sits at reach 0.02 with
+  `intervention: disease-modifying` for this reason.
+  So what this obstacle unblocks is **not** "remove the aggregate". That was
+  tried. What it would unblock is the question the result raises: whether the
+  fibril is a tombstone rather than a cause, whether the toxic species is
+  something soluble that the antibodies do not touch, or whether the intervention
+  simply arrives decades late. **Those are three different research programmes
+  and nothing currently chooses between them.**
+  For the diseases where nothing at all works — `prion-disease` at **reach 0.0**,
+  `multiple-system-atrophy`, `als` at 0.07 — the claim is more straightforward
+  and correspondingly less tested.
+
+why_hard: >
+  **The toxic species may not be isolable.** Oligomers are transient, heterogeneous
+  and interconverting; the act of purifying one changes the ensemble. So the
+  central question — which species does the damage — is asked about entities that
+  cannot be held still, and every assay for them measures something slightly
+  different.
+  **The structures that were solved are the stable endpoint**, for the same
+  reason RNA's structures are the molecules that would sit still
+  (`FND-O-0031`). Cryo-EM gave the field the fibril because the fibril is
+  orderly. If the fibril is not the culprit, the spectacular progress was on the
+  wrong object.
+  **The time course is decades and the models are months.** Aggregation in a human
+  proceeds for twenty years before symptoms; mouse models over-express the
+  protein to compress that, which changes concentrations by orders of magnitude
+  and may change the species formed. `animal-translation` (`FND-O-0010`) in an
+  acute form.
+  **Selective vulnerability has no handle at all.** The protein is ubiquitous and
+  the cell death is specific. Candidate explanations — local concentration,
+  cell-type proteostasis capacity, connectivity and spread, metabolic demand —
+  are all plausible, none decisive, and they are not even mutually exclusive.
+  **And strains make a single answer unlikely.** If one protein's different folds
+  cause different diseases, then "why do proteins aggregate" may have as many
+  answers as there are polymorphs. See `holes`.
+
+claims:
+  - unblocks: alzheimers
+    standing: alleged
+    why: >
+      `mechanism: partial`, `disease-modifying`, **reach 0.02** — the lowest in
+      the neurodegenerative group. The amyloid-centred programme produced drugs
+      that clear plaque for a 0.45-point CDR-SB difference at 18 months and ARIA-E
+      in 12.6-24%.
+      **This claim is weaker than it looks and the weakening is the finding.** The
+      obvious version — understand aggregation, clear it, treat the disease — has
+      been tested and mostly failed. The surviving version is that understanding
+      *which species* and *when* would redirect a programme that has spent
+      decades on the wrong object or the wrong time window. `alleged`, and the
+      competing reading is that Alzheimer's is not primarily a proteinopathy.
+  - unblocks: parkinsons
+    standing: alleged
+    why: >
+      `mechanism: partial`, `unsolved`, reach 0.36 — the highest reach here,
+      because levodopa works well on symptoms and alters nothing. α-synuclein
+      aggregation is the central pathological fact and no treatment touches it.
+      **The claim is that the synucleinopathies are where the strain evidence is
+      strongest**, so this is the disease where distinguishing polymorphs might
+      actually select patients. It is `alleged` and has not had its forward test:
+      unlike amyloid, no approved drug clears α-synuclein, so the Alzheimer's
+      disappointment is a warning here rather than a result.
+  - unblocks: multiple-system-atrophy
+    standing: alleged
+    why: >
+      `unsolved`, `mechanism: partial`, reach 0.125. MSA and `parkinsons` are both
+      α-synucleinopathies **and they are different diseases with different
+      courses**, which on current evidence comes down to a different fibril fold
+      in a different cell type — oligodendroglial rather than neuronal.
+      **This is the sharpest instance in the register of one protein, two
+      diseases**, and therefore the cleanest test of whether the strain account
+      explains anything. If it does, these two records diverge for a structural
+      reason; if it does not, the account is description.
+  - unblocks: als
+    standing: alleged
+    why: >
+      `partial`, `mechanism: partial`, **reach 0.07.** TDP-43 mislocalisation and
+      aggregation is present in the large majority of cases regardless of cause,
+      which makes it the best candidate for a convergent mechanism in a disease
+      with many genetic entry points.
+      **The claim is that TDP-43 is where loss-of-function and gain-of-toxicity
+      are hardest to separate** — the protein leaves the nucleus, where it has a
+      job, and arrives in the cytoplasm, where it aggregates. Both could kill the
+      cell and the field cannot currently say which.
+  - unblocks: prion-disease
+    standing: alleged
+    why: >
+      `unsolved` at **reach 0.0 — nothing works at all** — and yet
+      `mechanism: established`, which is the combination that makes this record
+      valuable here. **The templated-propagation mechanism was worked out in
+      prion disease and then found to apply, in weaker form, to tau, α-synuclein
+      and TDP-43.**
+      So the register holds a disease where the aggregation mechanism is the
+      best-understood of any proteinopathy and the capability is zero. **That is
+      direct evidence against this obstacle's own premise** — understanding
+      aggregation did not produce a treatment here — and it is filed as a claim
+      rather than hidden because the honest reading is that it cuts both ways.
+  - unblocks: al-amyloidosis
+    standing: alleged
+    why: >
+      `partial`, `mechanism: established`, reach 0.125. **The instructive case:
+      the only effective treatment works upstream of the aggregate**, by killing
+      the plasma cell clone that secretes the light chain, so the fibril is never
+      formed rather than removed.
+      **The claim is that nothing available reverses the organ damage already
+      done**, which is where the residue sits — and that is an aggregation
+      question rather than a haematology one.
+
+holes:
+  - >
+    **ONE OBSTACLE OR ONE PER PROTEINOPATHY — HELD AS ONE ON 2026-12-07, AND THE
+    CASE AGAINST IS STRONG ENOUGH TO WRITE DOWN NOW.** The fibril structures
+    differ between diseases, one protein adopts several folds, the vulnerable
+    cells differ, and the only thing reliably shared is the cross-β architecture.
+    **A shared end state is not a shared mechanism** — which is the same error
+    `ageing-mechanism` is written to avoid, where the hallmarks are a list and
+    not a chain.
+    If this is split, `FND-O-0006`'s deprecation is the precedent and the
+    machinery is now proven. **The test is whether any Nordstern record ever
+    files a blocker citing this**: if two records cite it for incompatible
+    reasons, it was always two obstacles.
+  - >
+    **THE CENTRAL THERAPEUTIC TEST HAS BEEN RUN AND MOSTLY FAILED, AND THIS
+    RECORD IS WEAKER FOR IT RATHER THAN STRONGER.** Clearing amyloid produced
+    0.45 CDR-SB points and 12.6-24% ARIA-E. A register that cited this obstacle
+    as the thing standing between us and Alzheimer's would be ignoring its own
+    best evidence. **Marburg's warning applies with unusual force**: the
+    mechanism here is better understood than most, and the capability did not
+    follow.
+  - >
+    **`cystic-fibrosis` IS NOT CLAIMED, AND THE OMISSION IS DELIBERATE.**
+    F508del CFTR is a folding and trafficking defect — squarely within this
+    obstacle's subject — and **small-molecule correctors fixed it.** `mechanism:
+    established`, `managed`, reach 0.28. So a misfolding disease was made
+    tractable without answering any of the questions above, by chaperoning one
+    named protein to the membrane. **That is the strongest single argument that
+    this obstacle is not on the critical path**, and any future claim over
+    `cystic-fibrosis` should be refused with this entry quoted back.
+  - >
+    **`cataract` IS NOT CLAIMED EITHER, FOR A DIFFERENT AND MORE UNCOMFORTABLE
+    REASON.** Crystallin aggregation is the mechanism, it is `mechanism:
+    established` and `curable` at reach 0.315 — **and the cure is to remove the
+    lens.** The aggregation was never addressed; it was bypassed surgically.
+    `FND-O-0002` and `FND-O-0020` are the register's entries for replacing what
+    cannot be repaired, and `cataract` says that sometimes replacement is simply
+    the answer. **An obstacle should not claim a disease that was solved by going
+    around it.**
+  - >
+    **NO NORDSTERN RECORD CITES THIS**, in common with every top-down entry here.
+    It has the best bottom-up *evidence* — 19 records mention the subject — and
+    **a mention is not a blocker.** Until one of those records files a `knowledge`
+    blocker pointing here, this is held on argument.
+  - >
+    **`resolution: partly-answered` IS A JUDGEMENT AND IS DEFENDED RATHER THAN
+    ASSUMED.** Genuinely answered: the fibril structures, at near-atomic
+    resolution; the existence of polymorphs; templated propagation. Genuinely
+    open: which species is toxic, why these cells, whether clearance restores
+    function. That is a chain with a named hole — Nordstern's `partial` — rather
+    than a list of correlates, which is why this is not `open`.
+    **The risk in the rating is crediting cryo-EM's success on the endpoint for
+    progress on the question**, and if the fibril turns out to be a tombstone
+    that credit was misplaced.
+  - >
+    **SELECTIVE VULNERABILITY MAY DESERVE ITS OWN ENTRY AND IS THE PART WITH NO
+    HANDLE.** Why a ubiquitous protein kills one nucleus of neurons is arguably a
+    different question from why it aggregates, and it overlaps `who-progresses`
+    (`FND-O-0001`) at the cellular rather than the patient scale.
+
+asserted:
+  date: 2026-12-07
+  by: [claude]

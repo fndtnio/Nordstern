@@ -3,7 +3,7 @@
 From *List of unsolved problems in biology*, revision 1379882679, last edited
 12 October 2026. Protocol and provenance verdicts: `external-lists.md`.
 
-**Status: 7 disposed as already held · 2 filed · 1 split into 3 · 89 open.**
+**Status: 7 disposed as already held · 3 filed · 1 split into 3 · 88 open.**
 *Last pass 2026-12-07.*
 
 ---
@@ -82,16 +82,18 @@ Note that this project holds a standing position that a fold is never computed
 
 The rank is *what waits on it*. Each line names the records that would cite it.
 
-1. **Intrinsically disordered and aggregating proteins** — why they aggregate,
-   what the toxic species is, and whether aggregation can be reversed.
-   *(A sub-bullet of Wikipedia's protein-folding entry, not a top-level one — so
-   it does not change the tier counts above.)*
-   → **The only tier-1 item with real bottom-up evidence: 19 records mention
-   misfolding or aggregation and no obstacle covers it.** `alzheimers` (reach
-   0.02), `parkinsons`, `als`, `multiple-system-atrophy`, `prion-disease`,
-   `al-amyloidosis`, `cystic-fibrosis`. **Rank 1 by a wide margin**, and the
-   first thing to check is whether it is really one obstacle or one per
-   proteinopathy.
+1. ~~**Intrinsically disordered and aggregating proteins**~~ — **FILED
+   2026-12-07 as `FND-O-0034` `protein-aggregation`**, held as **one** obstacle
+   rather than one per proteinopathy, which was Jeremy's call and is the arguable
+   part. *(It was a sub-bullet of Wikipedia's protein-folding entry, not a
+   top-level one, so filing it does not change the tier counts above.)*
+   It went in with the best bottom-up evidence of anything on this list — 19
+   records mention the subject — **and with its own central therapeutic test
+   already run and mostly failed**: clearing amyloid produced a 0.45-point
+   CDR-SB difference at 18 months and ARIA-E in 12.6-24%. The record is weaker
+   for that, not stronger, and says so. It also **declines to claim
+   `cystic-fibrosis` and `cataract`**, the two aggregation diseases the register
+   already deals with — by chaperoning one protein and by removing the lens.
 2. **~20% of human proteins have no established role**, many of them conserved.
    → Upstream of every target-discovery blocker in the register. The honest
    objection is that it is a *statement of ignorance* rather than a question, and
