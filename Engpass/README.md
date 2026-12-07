@@ -232,6 +232,26 @@ missing progression biomarker, sepsis's absent endotype partition,
 schizophrenia's unmeasurable negative-symptom endpoint. See Nordstern gaps.md
 #193.
 
+## External lists, and why most of them are not imported
+
+`external-lists.md` documents what else exists — Wikipedia's *List of unsolved
+problems in biology*, `ulamai/UnsolvedBiology` on Hugging Face,
+`questd.ai/biology`, the Royal Society *Open Biology* open-questions collection —
+with a provenance verdict on each and a repeatable sampling protocol.
+
+**The headline is that the good ones are small and the big ones cannot say where
+their entries came from.** The 18,200-row dataset expands 100 questions from one
+2013 ecology paper by a factor of 182, and the field it calls
+`original_statement` is itself a paraphrase, so nothing in it holds the source's
+own words.
+
+**And the first sample found that where the lists overlap this register, Engpass
+already had the entry** — anaesthesia is `FND-O-0011`, folding is `FND-O-0006`,
+recovery of lost function is `FND-O-0020`, tissue size is `FND-O-0015`. The
+exercise is worth repeating occasionally and not often: these lists index puzzles
+that are interesting, and this one indexes what is in the way, so a low hit rate
+is the expected result rather than a failure.
+
 ## Open decisions
 
 - ~~**The name.**~~ **Settled 2026-08-26: Engpass.** See above.

@@ -33,6 +33,7 @@ open another.**
 from __future__ import annotations
 
 import json
+import re
 import os
 from collections import Counter
 
@@ -121,6 +122,30 @@ def shut_gates(r) -> list:
 
 def main() -> int:
     recs = load()
+    # `cited`/`scalars` feed the closing caveat, AND THEY ARE NOT COUNTED HERE
+    # ON PURPOSE. The first version of this fix reimplemented the count and got
+    # 72 of 2,214 where `check.py --build` reports 269 of 3,446 — two counters
+    # for one quantity, disagreeing, which is worse than the hardcoded number
+    # this was meant to replace. `check.py` owns the definition of a scalar and
+    # of what makes one verified; this file reads its answer out of the newest
+    # frozen snapshot and never recomputes it.
+    #
+    # If no snapshot is on disk the clause is dropped rather than guessed.
+    scalars = cited = None
+    snapdir = os.path.join(NORDSTERN, "web", "snapshots", "nordstern")
+    if os.path.isdir(snapdir):
+        # DATE-SHAPED NAMES ONLY. `sorted()` over "*.json" picks `index.json`,
+        # because "i" sorts after "2" — which is how the first version of this
+        # read a file with no `provenance` block and silently took the fallback
+        # branch. The fallback is why that produced a vaguer sentence instead of
+        # a wrong number, and the lesson is to name what you want rather than
+        # to take the last thing in a directory.
+        snaps = sorted(f for f in os.listdir(snapdir)
+                       if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", f))
+        if snaps:
+            with open(os.path.join(snapdir, snaps[-1]), encoding="utf-8") as fh:
+                prov = (json.load(fh) or {}).get("provenance") or {}
+            scalars, cited = prov.get("scalars"), prov.get("cited")
     n = len(recs)
     pct = lambda x: f"{100 * x / n:.0f}%"
     closed = {k: [r["slug"] for r in recs if f(r) is False] for k, _, f in GATES}
@@ -293,8 +318,20 @@ def main() -> int:
         "`no-model-system` covers a gate that is absent; a gate that works and is too",
         "narrow is a third shape and it is not filed anywhere.",
         "",
-        "**And the register is 143 records chosen for structural diversity, with 0 of its",
-        "sourceable numbers carrying a citation.** Every count here inherits that.",
+        # WAS TWO HARDCODED NUMBERS IN A FILE WHOSE OWN STANDFIRST SAYS "a framing
+        # typed by hand goes stale the moment a record is added". It said 143
+        # records and 0 citations; by 2026-12-07 the register held 201 and the
+        # computed gates above had moved to 14/46/60/157 while this sentence had
+        # not. Caught because `test_the_report_on_disk_is_not_stale` had never
+        # been run after a record was added, not because anybody noticed the
+        # prose. Both numbers now come from the payload.
+        (f"**And the register is {len(recs)} records chosen for structural diversity, "
+         f"with {cited} of its {scalars} empirical numbers carrying a citation.** "
+         "Every count here inherits that."
+         if scalars and cited is not None else
+         f"**And the register is {len(recs)} records chosen for structural "
+         "diversity, most of whose empirical numbers are rated from memory.** "
+         "Every count here inherits that."),
     ]
 
     with open(REPORT, "w", encoding="utf-8") as fh:
