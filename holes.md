@@ -3,7 +3,7 @@
 > **Generated. Do not edit.** `python3 check.py --holes > holes.md`
 > The holes live in `entities/*.yaml`; this file is a view of them.
 
-**1205 entries across 201 of 201 records.**
+**1219 entries across 203 of 203 records.**
 
 Each one was written while rating a specific disease, by somebody who
 had just declined to fill that field with a plausible guess. So every
@@ -1049,6 +1049,18 @@ and this view cannot tell you which.
 - > Seasonal and pandemic influenza are split between this record and `h5n1`, which is defensible and means neither holds the thing that actually matters most — that the same surveillance, manufacturing base and antiviral class serve both, so the seasonal programme is the pandemic programme's standing capability.
 - > Every scalar is `recall` or `reasoning`. Influenza has better public surveillance data than almost anything else in this register and none of it is cited here.
 
+### chronic insomnia disorder
+
+`insomnia` · `FND-D-0203` · curable · 7 holes
+
+- > **`kind: disease` RATHER THAN `complaint`, AND THE DECISION IS ARGUABLE.** `SCHEMA.md` reserves `complaint` for a presentation and notes that rating the mechanism of one is a category error — and `diagnostic: complaint` is exactly what this record carries. **What tips it to `disease` is that a drug designed from a mechanism treats it**, which `low-back-pain` and `tinnitus` cannot say, and that chronic insomnia disorder has criteria requiring persistence and daytime consequence. If the register ever makes `complaint` the default for symptom-defined entities, this record should move and `mechanism` should become `n/a`.
+- > **`intervention: curative` IS THE RATING TO CHALLENGE FIRST.** It rests on CBT-I being finite with durable benefit, and the durability evidence runs to 48 weeks, not years. If recurrence is the norm rather than the exception the honest rung is `disease-modifying`, and `capability` and the quadrant move with it.
+- > **MOST OF THE TREATED POPULATION RECEIVES THE WRONG TREATMENT AND NO AXIS SHOWS IT.** `efficacy` is rated on CBT-I; most patients get a hypnotic. `access: 0.15` carries this, but `reach` then reads as *the fraction getting an effective treatment* while in most records it reads as *the fraction getting the treatment*. **Fourth record to hit the missing field for "a treatment in common use that the evidence does not support"** — after `bells-palsy` (aciclovir), `low-back-pain` (opioids, imaging) and `mitochondrial-disease` (the vitamin cocktail).
+- > **THE SCALABLE SUBSTITUTE EXISTS AND IS NOT DEPLOYED, WHICH MAKES THIS A HARDER ACCESS FAILURE TO EXCUSE.** Digital CBT-I matches face-to-face delivery and needs no therapist per patient. **So the binding constraint is not the supply of clinicians** — it is that nobody is responsible for getting a digital programme to one adult in ten. That is a `logistics` and `policy` failure in a condition where the technology problem is already solved.
+- > **NO `ylds`, AND THIS RECORD IS NEARLY ALL DISABILITY.** With no deaths and no YLD figure it is invisible to both burden operators, and is the 55th such record. `ylds_ingest.py` is the fix; GBD's cause naming for insomnia was not checked and may not exist, in which case it will stay invisible.
+- > **SECONDARY INSOMNIA IS NOT PARTITIONED OUT.** A large share of the 10% belongs to `depression`, chronic pain, `sleep-apnoea`, menopause or substances. **The register has no way to mark a prevalence that overlaps another record's population**, and summing prevalences across this corpus would double-count here badly.
+- > **THE INSOMNIA-TO-DEPRESSION DIRECTION IS UNRESOLVED AND BEARS ON TWO RECORDS.** Insomnia predicts later depression prospectively over 20 years. If it is causal, treating insomnia is depression prevention and `depression`'s `prevention` axis is understated. If it is prodrome, neither record changes. Nothing here settles it and the claim is not made.
+
 ### invasive aspergillosis
 
 `invasive-aspergillosis` · `FND-D-0110` · curable · 7 holes
@@ -1896,6 +1908,18 @@ and this view cannot tell you which.
 - Durability of gene-therapy benefit beyond the current follow-up is unknown, as is the long-term malignancy risk from myeloablative conditioning.
 - Whether any curative approach can be delivered without transplant infrastructure — an in vivo editing route — is the question that decides whether `access` ever moves.
 - Why clinical severity varies so widely among patients with identical genotypes is still not fully explained.
+
+### obstructive sleep apnoea
+
+`sleep-apnoea` · `FND-D-0202` · managed · 7 holes
+
+- > **THE CENTRAL AMBIGUITY, AND IT IS A CAUSAL-INFERENCE PROBLEM RATHER THAN A MISSING EXPERIMENT.** The same meta-analysis reports HR 1.01 by intention to treat and HR 0.69 in the adherent. **An on-treatment analysis of an adherence-limited treatment is the hardest inference in clinical epidemiology**: patients who use CPAP for six hours differ from those who use it for one in almost every way that predicts cardiovascular outcome — comorbidity, deprivation, depression, conscientiousness, partner support. A marginal structural model adjusts for measured confounders and cannot adjust for the unmeasured ones, and **healthy-adherer bias is known to produce hazard ratios of roughly this size for placebo adherence.** So the honest statement is that **CPAP may work and be undelivered, or may not work, and the available evidence is consistent with both.** This record rates `efficacy: 0.6` as a compromise and that scalar should be read as an admission rather than a measurement. **It is the single most consequential unresolved question in this file.**
+- > **`efficacy` AND `access` ARE NOT INDEPENDENT HERE AND THE SCHEMA ASSUMES THEY ARE.** `efficacy` is defined as what the treatment does when given; `access` as whether it reaches the patient. CPAP reaches the patient and is worn for a third of the night, so the quantity the trials measured is neither. **No other record in the corpus has this structure**, and `reach` — their product — is therefore measuring something subtly different here than elsewhere.
+- > **THE AHI MAY BE THE WRONG ENDPOINT AND EVERY TRIAL WAS POWERED ON IT.** It counts events without weighting duration, desaturation depth or arousal. If hypoxic burden is the harmful quantity, then a treatment selected and titrated to minimise AHI was optimised against the wrong target, and the outcome trials tested the wrong hypothesis rather than refuting the right one. **Nothing in this register's `measurement` axes can express "the test is accurate and measures the wrong thing"** — `diagnostic: objective` reads as a strength.
+- > **NO `strata`, AND THE ENDOTYPE LITERATURE SAYS THERE SHOULD BE.** Patients separate by anatomy, dilator muscle responsiveness, arousal threshold and loop gain, and those predict differential response. A sleepy patient and an asymptomatic patient with the same AHI are also different records in every way that matters — **SAVE deliberately excluded severely sleepy patients**, which means the trial that defines this record's `efficacy` was run in the group least likely to benefit symptomatically. The fractions were not located.
+- > **`residue: minor` IS PROBABLY TOO KIND AND IS CHOSEN FOR A STATED REASON.** If untreated OSA causes vascular damage the rating should be `catastrophic`. The record declines to assert that because asserting it would contradict the trial evidence it is built on. **A register that rated the residue on the conventional belief would be using this record to smuggle in the chain its own `mechanism` rating says is unproven.**
+- > **PREVENTION AND TREATMENT ARE THE SAME DRUG AND THE SCHEMA SEPARATES THEM.** Weight loss is the prevention lever and tirzepatide is now a treatment; `SCHEMA.md` states the two axes are independent. Related to `obesity`'s own record, and nothing links them.
+- > **CENTRAL SLEEP APNOEA IS NOT IN THIS RECORD.** A different mechanism — absent respiratory drive rather than a blocked airway — with different treatment and a well-documented harm from one of them. It belongs in its own record or in `strata`, and is excluded here rather than silently folded in.
 
 ### smallpox
 

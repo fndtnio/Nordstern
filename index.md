@@ -96,6 +96,7 @@
 | lung-cancer ⚑ ⧗ ⧉ | established | obje·part·good | curative | **curable** | **costly** | 0.0875 | barely |
 | strongyloidiasis ⚑ ⧗ | established | obje·none·none | curative | **curable** | clean | 0.085 | barely |
 | bells-palsy ⚑ ⧗ | correlates | clin·part·none | curative | **curable** | clean | 0.076 | barely |
+| insomnia ⚑ ⧗ | correlates | comp·none·none | curative | **curable** | clean | 0.075 | barely |
 | pancreatic-cancer ⚑ ⧗ ⧉ | established | obje·part·part | curative | **curable** | **costly** | 0.066 | barely |
 | type-2-diabetes ⚑ ⧗ ⧉ | established | obje·part·part | curative | **curable** | **costly** | 0.035 | undelivered |
 | chagas ⚑ ⧗ ⧉ | partial | obje·none·none | curative | **curable** | clean | 0.03 | undelivered |
@@ -156,6 +157,7 @@
 | hearing-loss ⚑ ⧗ ⧉ | established | obje·part·part | suppressive | **managed** | clean | 0.15 | barely |
 | depression | correlates | clin·none·none | symptomatic | **unsolved** | clean | 0.15 | — |
 | marburg ⧗ | established | obje·part·n/a | symptomatic | **unsolved** | clean | 0.15 | — |
+| sleep-apnoea ⚑ ⧗ | partial | obje·none·part | suppressive | **managed** | clean | 0.15 | barely |
 | duchenne ⚑ ⧗ | established | obje·part·part | disease-modifying | **partial** | **costly** | 0.14 | barely |
 | spinal-muscular-atrophy ⚑ ⧗ | established | obje·good·part | suppressive | **managed** | **costly** | 0.14 | barely |
 | peripheral-nerve-injury ⚑ ⧗ ⧉ | established | obje·part·none | disease-modifying | **partial** | clean | 0.135 | barely |
@@ -255,7 +257,7 @@
   - self-harm (toll major, predictive none)
   - dipg (toll major, predictive none)
 
-187/201 records carry a prognostic or predictive gap.
+189/203 records carry a prognostic or predictive gap.
 predictive question with no answer needed: pleomorphic-adenoma, botulism, genital-chlamydia, syphilis, schistosomiasis, buruli-ulcer, yaws, hepatitis-c, noma, hashimotos-thyroiditis, cholera, presbyopia, celiac-disease
   three different reasons, indistinguishable in the schema: abolished by a
   good-enough treatment, nothing course-altering to predict, or only one
@@ -515,11 +517,13 @@ predictive question with no answer needed: pleomorphic-adenoma, botulism, genita
 | **h-pylori-ulcer** | `restored` | clean | minor | 0.3 |
 | **hiv** | `restored` | clean | minor | 0.2 |
 | **hpv-infection** | `restored` | clean | minor | 0.02 |
+| **insomnia** | `restored` | clean | minor | 0.1 |
 | **mycoplasma-genitalium** | `restored` | clean | minor | 0.02 |
 | **non-typhoidal-salmonellosis** | `restored` | clean | minor | 0.05 |
 | **pku** | `restored` | clean | minor | 0.5 |
 | **presbyopia** | `restored` | clean | minor | 1 |
 | **scabies** | `restored` | clean | minor | 0.1 |
+| **sleep-apnoea** | `restored` | clean | minor | 0.1 |
 | **soil-transmitted-helminths** | `restored` | clean | minor | 0.05 |
 | **strongyloidiasis** | `restored` | clean | minor | 0.02 |
 | **trichomoniasis** | `restored` | clean | minor | 0.02 |
@@ -943,6 +947,7 @@ describes no patient. Read the strata, not the row.
 - **lung-cancer** — closes on local invasion and metastatic spread, which occur before any symptom in roughly half of cases; 0.2 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **strongyloidiasis** — closes on initiation of corticosteroids or other immunosuppression; HTLV-1 co-infection; transplantation; haematological malignancy; 0.15 caught in time
 - **bells-palsy** — closes on roughly 72 hours from the onset of weakness, after which the corticosteroid benefit is not established; 0.45 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
+- **insomnia** — closes on the weeks to months in which insomnia is still reactive rather than self-sustaining; 0.1 caught in time
 - **pancreatic-cancer** — closes on dissemination beyond the pancreas — **which may occur before the tumour is detectable**, and that is the open question rather than a stated fact; 0.2 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **type-2-diabetes** — closes on irreversible beta cell loss, and the accumulation of vascular complications — a few years from onset; 0.1 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **chagas** — closes on established cardiomyopathy or megaviscera — conduction tissue and enteric nerve loss, structural and irreversible; 0.1 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
@@ -984,6 +989,7 @@ describes no patient. Read the strata, not the row.
 - **chronic-kidney-disease** — closes on irreversible nephron loss and progression to kidney failure — years, and silent throughout; 0.3 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **hearing-loss** — closes on the critical period for language acquisition in early childhood — a few years, and it closes on language rather than on hearing; and in adults, progressive central auditory deprivation; 0.3 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
 - **marburg** — closes on progression to hypovolaemic shock, electrolyte derangement and multi-organ failure — days, and continuously worse rather than at a threshold; 0.25 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
+- **sleep-apnoea** — closes on nothing demonstrated for the patient; for third parties, each untreated day of driving or operating machinery while sleepy; 0.5 caught in time
 - **duchenne** — closes on progressive irreversible replacement of muscle by fat and fibrous tissue — continuous from birth, and well advanced by the usual age of diagnosis; 0.3 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **spinal-muscular-atrophy** — closes on irreversible loss of anterior horn cells, which is largely complete around the time symptoms appear — weeks to a few months in type 1; 0.25 caught in time · **the toll is the price of missing it → `diagnosis` is the cheap lever**
 - **peripheral-nerve-injury** — closes on the target, at roughly 12–18 months from denervation — but for a proximal injury the window was already shut when the injury happened, because the distance exceeds what a millimetre a day can cover in that time; 0.6 caught in time · **the residue is the price of missing it → `diagnosis` is the cheap lever**
@@ -1103,6 +1109,7 @@ describes no patient. Read the strata, not the row.
 - **lung-cancer** — curable, barely (reach 0.0875) · blockers: cost,diagnosis,knowledge,policy · from ~$4e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, payer, philanthropy, sponsor
 - **strongyloidiasis** — curable, barely (reach 0.085) · blockers: diagnosis,knowledge,logistics,policy,regulatory · from ~$2e+07 · academic, government, health-system, manufacturer, nonprofit, philanthropy, regulator, software, sponsor
 - **bells-palsy** — curable, barely (reach 0.076) · blockers: knowledge,logistics · from ~$1e+06 · academic, government, health-system, patient-org, philanthropy, sponsor
+- **insomnia** — curable, barely (reach 0.075) · blockers: adherence,knowledge,logistics,policy · from ~$1e+08 · academic, government, health-system, manufacturer, patient-org, payer, sponsor
 - **pancreatic-cancer** — curable, barely (reach 0.066) · blockers: diagnosis,knowledge,logistics,no-sponsor · from ~$1e+09 · academic, government, health-system, manufacturer, patient-org, payer, philanthropy, regulator, software, sponsor
 - **type-2-diabetes** — curable, undelivered (reach 0.035) · blockers: cost,diagnosis,knowledge,logistics,policy · from ~$5e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, payer, philanthropy, regulator, sponsor
 - **chagas** — curable, undelivered (reach 0.03) · blockers: diagnosis,knowledge,logistics,no-sponsor · from ~$5e+07 · academic, government, health-system, nonprofit, patient-org, philanthropy, sponsor
@@ -1144,6 +1151,7 @@ describes no patient. Read the strata, not the row.
 - **chronic-kidney-disease** — managed, barely (reach 0.163) · blockers: cost,diagnosis,knowledge,logistics,policy · from ~$2e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, payer, philanthropy, regulator, sponsor
 - **cmv-infection** — partial, barely (reach 0.158) · blockers: diagnosis,knowledge,policy · from ~$5e+07 · academic, government, health-system, manufacturer, nonprofit, patient-org, payer, philanthropy, sponsor
 - **hearing-loss** — managed, barely (reach 0.15) · blockers: adherence,cost,knowledge,logistics,policy · from ~$1e+09 · academic, government, health-system, legislator, manufacturer, nonprofit, patient-org, payer, philanthropy, regulator, sponsor
+- **sleep-apnoea** — managed, barely (reach 0.15) · blockers: adherence,diagnosis,knowledge · from ~$4e+08 · academic, government, health-system, manufacturer, patient-org, sponsor
 - **duchenne** — partial, barely (reach 0.14) · blockers: cost,diagnosis,knowledge,logistics,regulatory · from ~$5e+08 · academic, government, health-system, legislator, manufacturer, nonprofit, patient-org, payer, philanthropy, regulator, sponsor
 - **spinal-muscular-atrophy** — managed, barely (reach 0.14) · blockers: cost,diagnosis,evidence-incomplete,knowledge,logistics · from ~$5e+08 · academic, government, health-system, manufacturer, nonprofit, patient-org, payer, philanthropy, regulator, sponsor
 - **peripheral-nerve-injury** — partial, barely (reach 0.135) · blockers: candidate-untested,diagnosis,knowledge,logistics · from ~$5e+07 · academic, government, health-system, manufacturer, patient-org, philanthropy, sponsor
@@ -1181,28 +1189,28 @@ describes no patient. Read the strata, not the row.
 
 | mechanism | a treatment that works | alters the course | nothing yet |
 |---|---|---|---|
-| **known** | **known & treatable**<br>abdominal-aortic-aneurysm · amr-infection · anaemia · anal-cancer · anca-associated-vasculitis · anti-nmda-receptor-encephalitis · asthma · atrial-fibrillation · bacterial-meningitis · benign-prostatic-hyperplasia · bladder-cancer · botulism · breast-cancer · burns · buruli-ulcer · candidaemia · cataract · celiac-disease · cellulitis · cervical-cancer · chagas · childhood-all · childhood-pneumonia · chronic-kidney-disease · cirrhosis · clubfoot · cml · coccidioidomycosis · colorectal-cancer · congenital-heart-disease · covid-19 · cre · crohns · cryptococcal-meningitis · cystic-fibrosis · dengue · dental-caries · diarrhoeal-disease · ebola · echinococcosis · endometriosis · eosinophilic-oesophagitis · epilepsy · ewing-sarcoma · familial-hypercholesterolaemia · gastric-cancer · genital-chlamydia · genital-herpes · giant-cell-arteritis · gist · glaucoma · gonorrhoea · graves-disease · h-pylori-infection · h-pylori-ulcer · hashimotos-thyroiditis · hat · head-neck-cancer · hearing-loss · hepatitis-b · hepatitis-c · hiv · hpv-infection · hypertension · influenza · invasive-aspergillosis · leprosy · listeriosis · liver-cancer · lung-cancer · lupus · lymphatic-filariasis · macular-degeneration · malaria · maternal-haemorrhage · mcas · measles · melanoma · migraine · migraine-with-aura · mitochondrial-disease · mrsa · multiple-sclerosis · myasthenia-gravis · mycetoma · mycoplasma-genitalium · narcolepsy-type-1 · nasopharyngeal-carcinoma · neonatal-conditions · neonatal-diabetes · nmosd · noma · non-hodgkin-lymphoma · non-typhoidal-salmonellosis · obesity · obstetric-fistula · onchocerciasis · opioid-use-disorder · osteoarthritis · osteoporosis · osteosarcoma · pancreatic-cancer · penile-cancer · periodontitis · pku · pleomorphic-adenoma · polycythaemia-vera · pots · presbyopia · prostate-cancer · psoriasis · rabies · refractive-error · renal-cell-carcinoma · retinopathy-of-prematurity · rhabdomyosarcoma · rheumatoid-arthritis · road-injuries · scabies · schistosomiasis · schizophrenia · sepsis · sickle-cell · smallpox · snakebite · soft-tissue-sarcoma · soil-transmitted-helminths · spinal-muscular-atrophy · strongyloidiasis · syphilis · taeniasis-cysticercosis · testicular-cancer · thoracic-aortic-aneurysm · thyroid-cancer · trachoma · trichomoniasis · tuberculosis · type-1-diabetes · type-2-diabetes · typhoid · ulcerative-colitis · uterine-cancer · uterine-fibroids · uveal-melanoma · vaginal-cancer · varicella-zoster · visceral-leishmaniasis · vulvar-cancer · wilsons-disease · yaws | **known & modifiable**<br>acute-myeloid-leukaemia · al-amyloidosis · als · alzheimers · cholera · cmv-infection · dipg · duchenne · glioblastoma · h5n1 · heart-failure · idiopathic-pulmonary-fibrosis · ischaemic-heart-disease · mesothelioma · peripheral-nerve-injury · rheumatic-heart-disease · sarcopenia · stroke · toxoplasmosis | **engineering problem**<br>acute-bronchitis · cerebral-palsy · copd · cryptosporidiosis · disorders-of-consciousness · dracunculiasis · ebv-infection · food-allergy · huntington · marburg · msl-partial-lipodystrophy · msmds · multiple-system-atrophy · parkinsons · patau-syndrome · prion-disease · tay-sachs · usher-syndrome |
-| **not known** | **empirical foothold**<br>self-harm | **empirical luck**<br>anxiety-disorders · bells-palsy · bipolar · idiopathic-hypersomnia · kawasaki-disease | **frontier**<br>depression · heds · keloid · kleine-levin-syndrome · low-back-pain · me-cfs · multiple-symmetric-lipomatosis · tinnitus |
+| **known** | **known & treatable**<br>abdominal-aortic-aneurysm · amr-infection · anaemia · anal-cancer · anca-associated-vasculitis · anti-nmda-receptor-encephalitis · asthma · atrial-fibrillation · bacterial-meningitis · benign-prostatic-hyperplasia · bladder-cancer · botulism · breast-cancer · burns · buruli-ulcer · candidaemia · cataract · celiac-disease · cellulitis · cervical-cancer · chagas · childhood-all · childhood-pneumonia · chronic-kidney-disease · cirrhosis · clubfoot · cml · coccidioidomycosis · colorectal-cancer · congenital-heart-disease · covid-19 · cre · crohns · cryptococcal-meningitis · cystic-fibrosis · dengue · dental-caries · diarrhoeal-disease · ebola · echinococcosis · endometriosis · eosinophilic-oesophagitis · epilepsy · ewing-sarcoma · familial-hypercholesterolaemia · gastric-cancer · genital-chlamydia · genital-herpes · giant-cell-arteritis · gist · glaucoma · gonorrhoea · graves-disease · h-pylori-infection · h-pylori-ulcer · hashimotos-thyroiditis · hat · head-neck-cancer · hearing-loss · hepatitis-b · hepatitis-c · hiv · hpv-infection · hypertension · influenza · invasive-aspergillosis · leprosy · listeriosis · liver-cancer · lung-cancer · lupus · lymphatic-filariasis · macular-degeneration · malaria · maternal-haemorrhage · mcas · measles · melanoma · migraine · migraine-with-aura · mitochondrial-disease · mrsa · multiple-sclerosis · myasthenia-gravis · mycetoma · mycoplasma-genitalium · narcolepsy-type-1 · nasopharyngeal-carcinoma · neonatal-conditions · neonatal-diabetes · nmosd · noma · non-hodgkin-lymphoma · non-typhoidal-salmonellosis · obesity · obstetric-fistula · onchocerciasis · opioid-use-disorder · osteoarthritis · osteoporosis · osteosarcoma · pancreatic-cancer · penile-cancer · periodontitis · pku · pleomorphic-adenoma · polycythaemia-vera · pots · presbyopia · prostate-cancer · psoriasis · rabies · refractive-error · renal-cell-carcinoma · retinopathy-of-prematurity · rhabdomyosarcoma · rheumatoid-arthritis · road-injuries · scabies · schistosomiasis · schizophrenia · sepsis · sickle-cell · sleep-apnoea · smallpox · snakebite · soft-tissue-sarcoma · soil-transmitted-helminths · spinal-muscular-atrophy · strongyloidiasis · syphilis · taeniasis-cysticercosis · testicular-cancer · thoracic-aortic-aneurysm · thyroid-cancer · trachoma · trichomoniasis · tuberculosis · type-1-diabetes · type-2-diabetes · typhoid · ulcerative-colitis · uterine-cancer · uterine-fibroids · uveal-melanoma · vaginal-cancer · varicella-zoster · visceral-leishmaniasis · vulvar-cancer · wilsons-disease · yaws | **known & modifiable**<br>acute-myeloid-leukaemia · al-amyloidosis · als · alzheimers · cholera · cmv-infection · dipg · duchenne · glioblastoma · h5n1 · heart-failure · idiopathic-pulmonary-fibrosis · ischaemic-heart-disease · mesothelioma · peripheral-nerve-injury · rheumatic-heart-disease · sarcopenia · stroke · toxoplasmosis | **engineering problem**<br>acute-bronchitis · cerebral-palsy · copd · cryptosporidiosis · disorders-of-consciousness · dracunculiasis · ebv-infection · food-allergy · huntington · marburg · msl-partial-lipodystrophy · msmds · multiple-system-atrophy · parkinsons · patau-syndrome · prion-disease · tay-sachs · usher-syndrome |
+| **not known** | **empirical foothold**<br>self-harm | **empirical luck**<br>anxiety-disorders · bells-palsy · bipolar · idiopathic-hypersomnia · insomnia · kawasaki-disease | **frontier**<br>depression · heds · keloid · kleine-levin-syndrome · low-back-pain · me-cfs · multiple-symmetric-lipomatosis · tinnitus |
 
 ## Blocker census
 
 | kind | n |
 |---|---|
-| knowledge | 261 |
-| logistics | 141 |
-| diagnosis | 136 |
-| policy | 104 |
+| knowledge | 264 |
+| logistics | 142 |
+| diagnosis | 137 |
+| policy | 105 |
 | cost | 77 |
 | evidence-incomplete | 51 |
 | no-sponsor | 34 |
-| adherence | 21 |
+| adherence | 23 |
 | tooling | 18 |
 | regulatory | 12 |
 | candidate-untested | 11 |
 | manufacturing | 10 |
 
-**876 across 201 records.**
+**884 across 203 records.**
 
-standing: alleged=48 · disputed=10 · documented=817 · refuted=1
+standing: alleged=48 · disputed=10 · documented=825 · refuted=1
 
 knowledge-blocked only (no delivery lever): rhabdomyosarcoma, huntington

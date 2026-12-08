@@ -1,0 +1,371 @@
+slug: insomnia
+id: FND-D-0203
+name: chronic insomnia disorder
+also: [insomnia, chronic insomnia, primary insomnia, insomnia disorder, sleep-onset insomnia]
+mondo: MONDO:0013600
+kind: disease
+residual: false
+contested: false
+
+# **THE FIRST-LINE TREATMENT IS NOT A DRUG, IT WORKS, IT IS FINITE, AND ALMOST
+# NOBODY GETS IT. THAT IS THE WHOLE RECORD.**
+#
+# Added 2026-12-08 alongside `sleep-apnoea`, both named in the 2026-12-06 gap
+# list. Admitted under the widened scope — a database of major problems rather
+# than deadly ones — and it earns the place on a sharper ground than burden:
+# **the gap between what the guidelines recommend and what patients receive is
+# wider here than in almost any record in the corpus**, and unlike most access
+# failures the cheap scalable substitute has already been built and tested.
+#
+# **AND IT CARRIES THE REGISTER'S BEST STORY ABOUT WHY RARE DISEASES MATTER.**
+# The one genuinely mechanism-designed drug class for insomnia — the orexin
+# receptor antagonists — exists because orexin was discovered through
+# `narcolepsy-type-1`, where its loss is the disease. A rare condition supplied
+# the mechanism and a common one got the drug. The register complains constantly
+# that mechanism does not deliver; this is the counter-example and it should be
+# held on to.
+
+burden:
+  prevalence:
+    value: 0.10
+    units: >
+      fraction of the adult population with an insomnia **disorder** — distinct
+      from symptoms. The source puts another 20% at occasional insomnia symptoms,
+      and the difference between those two numbers is the whole difficulty of
+      this record: the disorder requires daytime consequence and persistence, the
+      symptom requires neither, and most published "insomnia" figures do not say
+      which they counted
+    src:
+      id: 10.1016/j.jsmc.2022.03.003
+      retrieved: 2026-12-08
+      quote: >
+        Approximately 10% of the adult population suffers from an insomnia
+        disorder and another 20% experiences occasional insomnia symptoms.
+  note: >
+    **NO `deaths`, NO `ylds`, AND THE SECOND ABSENCE IS THE ONE THAT MATTERS.**
+    Insomnia does not kill directly. What it does is disable, and `ylds` is the
+    axis built for that — unrated here as on 196 of 203 records. **This is a
+    record that exists almost entirely to be weighed by an operator the register
+    cannot yet compute**, which is the clearest single argument for running the
+    GBD export (`ylds_ingest.py`).
+    A large share of insomnia is **secondary** — to `depression`, chronic pain,
+    `sleep-apnoea`, menopause, alcohol, stimulants, shift work — and this record
+    does not attempt to partition it. So the 10% overlaps other records'
+    populations in a way the register has no way to express, and double-counting
+    is a real risk if these prevalences are ever summed.
+
+axes:
+  mechanism: correlates
+  intervention: curative
+  prevention: risk-reduction
+  ongoing: low
+  efficacy:
+    value: 0.5
+    units: >
+      fraction-of-patients (course altered by cognitive behavioural therapy for
+      insomnia) — anchored on digital delivery because that is where the effect
+      sizes are reported as a range: Hedges's g **0.21 to 1.09** across insomnia
+      severity, sleep efficiency, sleep quality, wake after sleep onset, onset
+      latency, total sleep time and awakenings, *"comparable to those found for
+      face-to-face CBT-I"* and generally maintained to 48 weeks. **A moderate
+      effect that persists after treatment stops is a different and better thing
+      than a large effect that requires a nightly tablet**, and this scalar is
+      rated on the former
+    src:
+      id: 10.1016/j.smrv.2015.10.004
+      retrieved: 2026-12-08
+      quote: >
+        eCBT-I improved insomnia severity, sleep efficiency, subjective sleep
+        quality, wake after sleep onset, sleep onset latency, total sleep time,
+        and number of nocturnal awakenings at post-treatment, with effect sizes
+        (Hedges's g) ranging from 0.21 to 1.09. The effects were comparable to
+        those found for face-to-face CBT-I, and were generally maintained at 4-48
+        wk follow-up.
+  access:
+    value: 0.15
+    units: >
+      fraction-of-patients (receiving the first-line treatment) — reasoned, and
+      the number this record is about. Chronic insomnia affects roughly one adult
+      in ten; the supply of clinicians trained to deliver CBT-I is smaller than
+      that by orders of magnitude. **What most patients receive instead is a
+      hypnotic**, which is not first-line in any current guideline
+    src: reasoning
+
+measurement:
+  diagnostic: complaint
+  prognostic: none
+  predictive: none
+  witness: >
+    **`diagnostic: complaint` AND IT IS THE CORRECT RATING EVEN THOUGH `kind` IS
+    `disease`.** The diagnosis is made from what the patient reports:
+    dissatisfaction with sleep, difficulty initiating or maintaining it, and
+    daytime consequence, persisting months. **Polysomnography is not indicated and
+    is actively unhelpful** — it is used to exclude `sleep-apnoea` and other
+    disorders, not to confirm this one, and objectively measured sleep correlates
+    only loosely with the complaint.
+    That mismatch is real and under-appreciated: a patient may sleep six hours by
+    the recording and experience the night as sleepless, and the register has no
+    way to say which is the disease. **Sleep-state misperception is the extreme
+    form and it is not an error by the patient** — it is the thing that needs
+    explaining.
+    `prognostic: none` and `predictive: none`: nothing says who will become
+    chronic, and nothing selects between CBT-I, an orexin antagonist and a
+    Z-drug for a given patient. Choice is made by availability, which is to say
+    by `access`.
+
+toll:
+  severity: minor
+  permanent: false
+  what: >
+    **THE TREATMENT WITH NO TOLL IS THE ONE PEOPLE CANNOT GET, AND THE ONE THEY
+    GET HAS THE TOLL.**
+    CBT-I's price is effort and short-term discomfort: sleep restriction makes
+    patients sleepier before it makes them better, which is why dropout is a real
+    problem and why it cannot be delivered as advice.
+    The hypnotics are where the harm is. Benzodiazepines and Z-drugs cause
+    tolerance, dependence and a withdrawal syndrome; next-morning impairment with
+    falls and road-traffic risk, concentrated in older patients — `road-injuries`
+    holds the crashes; long-term use is associated with cognitive effects whose
+    causality is argued over. **Orexin antagonists appear better tolerated** over
+    a year of treatment, with adverse events in 69% against 64% on placebo and
+    serious adverse events in 5% against 7% (`10.1016/s1474-4422(14)70053-5`) —
+    numbers that are unremarkable in both arms, which is the point.
+    `severity: minor` is rated across the whole treated population and **hides a
+    genuine dependence problem in the long-term hypnotic minority.**
+  incidence:
+    value: 0.05
+    units: >
+      fraction-of-treated (persistent harm, dominated by hypnotic dependence and
+      withdrawal) — reasoned
+    src: reasoning
+
+residue:
+  severity: minor
+  permanent: false
+  what: >
+    Treated insomnia largely resolves and leaves little physically. What persists
+    in the untreated is harder to attribute: insomnia predicts later
+    `depression` prospectively, and whether that is a residue of insomnia, a
+    prodrome of depression, or a shared cause is unresolved — a 20-year
+    prospective study of the pair exists (`10.1093/sleep/31.4.473`) and
+    association is not direction.
+    The social residue is the part with no field: years of unrefreshing sleep
+    cost work, relationships and driving safety, and are invisible to every
+    scalar in this schema.
+  incidence:
+    value: 0.1
+    units: fraction-of-patients (persistent sequelae) — reasoned, and weakly held
+    src: reasoning
+
+window:
+  what: >
+    **ACUTE INSOMNIA BECOMES CHRONIC, AND THE TRANSITION IS THE WINDOW NOBODY
+    TREATS.** Most episodes start with an identifiable precipitant — bereavement,
+    illness, a new baby, shift work — and resolve. In a minority the behaviours
+    adopted to cope with it, chiefly spending longer in bed awake, become the
+    thing that sustains it after the precipitant is gone. That is the one
+    mechanistic claim in this record with real support, and it is what CBT-I acts
+    on.
+    **So the window is the weeks to months during which an episode is still
+    reactive**, and essentially nothing is delivered in it: patients present after
+    months or years, by which time the conditioning is established. A brief
+    behavioural intervention at onset is the obvious move and is not routine care.
+  closes_on: >
+    the weeks to months in which insomnia is still reactive rather than
+    self-sustaining
+  recurs: true
+  caught_in_time:
+    value: 0.1
+    units: >
+      fraction-of-patients (reached while the episode is still acute) — reasoned,
+      low, and low for a structural reason: nothing in primary care is organised
+      to find a patient who is not yet chronic
+    src: reasoning
+
+witness:
+  mechanism: >
+    `correlates`, and the rating survives the existence of a mechanism-designed
+    drug, which needs explaining.
+    **WHAT IS ESTABLISHED IS A MODEL, NOT A CHAIN.** The hyperarousal account —
+    that insomnia is a state of elevated cognitive and physiological arousal
+    rather than a deficit of sleep drive — is supported by reproducible findings
+    across autonomic, metabolic and EEG measures. The behavioural account of
+    chronification, in which time spent awake in bed conditions wakefulness to the
+    sleep environment, is supported by the fact that reversing it works. **Neither
+    tells you why this person and not that one**, and no molecular lesion is
+    known.
+    **AND THE DRUG CLASS THAT LOOKS LIKE A MECHANISM IS BORROWED.** The orexin
+    receptor antagonists are genuinely mechanism-derived — but the mechanism came
+    from `narcolepsy-type-1`, where orexin-neuron loss causes the disease.
+    Blocking the wake-promoting system to produce sleep is rational pharmacology
+    and **it is not a theory of what is wrong in insomnia.** Suvorexant has Class
+    I evidence for improving sleep efficiency over four weeks
+    (`10.1212/wnl.0b013e31827688ee`), and that establishes the drug works, not
+    that orexin signalling is the lesion.
+    This is the inverse of the register's usual complaint. Elsewhere mechanism is
+    understood and nothing follows; here **a mechanism from a neighbouring disease
+    delivered a drug for a disease whose own mechanism is still a model.**
+  intervention: >
+    `curative`, and it is the rung most likely to be argued with in this file.
+    **CBT-I is finite — typically four to eight sessions — and its benefit
+    outlasts it.** The canonical meta-analysis states the rationale that makes
+    this a ladder question rather than a scalar one: psychological approaches
+    *"are likely to produce sustained benefits without the risk for tolerance or
+    adverse effects associated with pharmacologic approaches"*, and CBT-I *"is now
+    commonly recommended as first-line treatment for chronic insomnia"*
+    (`10.7326/m14-2841`). Digital delivery holds its effect to 48 weeks.
+    `SCHEMA.md`'s definition is *a finite intervention ends the disease*, and a
+    course of therapy whose gains persist a year later meets it on the wording.
+    **The objection is recurrence**, which is common, and `recurs: true` records
+    it — as it does for several cancers filed `curative`.
+    **AND THE RUNG IS WHY `ongoing` IS `low` RATHER THAN HIGH**, which is the
+    opposite of `sleep-apnoea` next door: the effective treatment here stops, and
+    the effective treatment there never does. Two sleep disorders, adjacent
+    records, inverse shapes.
+    The hypnotics are `symptomatic` taken alone — they produce sleep while taken
+    and change nothing — and this record is deliberately **not** rated on them,
+    because rating a record on the treatment most patients receive rather than
+    the one that works would make `efficacy` a measure of practice instead of
+    possibility.
+  prevention: >
+    `risk-reduction`, weakly. Sleep hygiene advice is the standard answer and is
+    close to useless as a treatment; as prevention it is untested at the
+    population level. **The real preventive act is brief behavioural
+    intervention at the onset of an acute episode**, before the conditioning sets
+    — see `window` — and it is not delivered.
+    Shift-work scheduling and reducing late-evening alcohol and caffeine are
+    genuine levers that nobody owns. Nothing reaches `prophylaxis`.
+  ongoing: >
+    `low`. CBT-I is a finite course with homework and then nothing; a patient who
+    responds has no device, no monitoring and no daily obligation. That places
+    this record near the floor of the axis and makes it a useful anchor: **the
+    same axis holds `sleep-apnoea`'s nightly mask at `high` and this at `low`,
+    which is the comparison that makes the axis mean something.**
+    Rated `low` rather than `none` because a substantial minority are on long-term
+    hypnotics with the monitoring and dependence that implies.
+
+holes:
+  - >
+    **`kind: disease` RATHER THAN `complaint`, AND THE DECISION IS ARGUABLE.**
+    `SCHEMA.md` reserves `complaint` for a presentation and notes that rating the
+    mechanism of one is a category error — and `diagnostic: complaint` is exactly
+    what this record carries. **What tips it to `disease` is that a drug designed
+    from a mechanism treats it**, which `low-back-pain` and `tinnitus` cannot
+    say, and that chronic insomnia disorder has criteria requiring persistence
+    and daytime consequence. If the register ever makes `complaint` the default
+    for symptom-defined entities, this record should move and `mechanism` should
+    become `n/a`.
+  - >
+    **`intervention: curative` IS THE RATING TO CHALLENGE FIRST.** It rests on
+    CBT-I being finite with durable benefit, and the durability evidence runs to
+    48 weeks, not years. If recurrence is the norm rather than the exception the
+    honest rung is `disease-modifying`, and `capability` and the quadrant move
+    with it.
+  - >
+    **MOST OF THE TREATED POPULATION RECEIVES THE WRONG TREATMENT AND NO AXIS
+    SHOWS IT.** `efficacy` is rated on CBT-I; most patients get a hypnotic.
+    `access: 0.15` carries this, but `reach` then reads as *the fraction getting
+    an effective treatment* while in most records it reads as *the fraction
+    getting the treatment*. **Fourth record to hit the missing field for "a
+    treatment in common use that the evidence does not support"** — after
+    `bells-palsy` (aciclovir), `low-back-pain` (opioids, imaging) and
+    `mitochondrial-disease` (the vitamin cocktail).
+  - >
+    **THE SCALABLE SUBSTITUTE EXISTS AND IS NOT DEPLOYED, WHICH MAKES THIS A
+    HARDER ACCESS FAILURE TO EXCUSE.** Digital CBT-I matches face-to-face
+    delivery and needs no therapist per patient. **So the binding constraint is
+    not the supply of clinicians** — it is that nobody is responsible for getting
+    a digital programme to one adult in ten. That is a `logistics` and `policy`
+    failure in a condition where the technology problem is already solved.
+  - >
+    **NO `ylds`, AND THIS RECORD IS NEARLY ALL DISABILITY.** With no deaths and
+    no YLD figure it is invisible to both burden operators, and is the 55th such
+    record. `ylds_ingest.py` is the fix; GBD's cause naming for insomnia was not
+    checked and may not exist, in which case it will stay invisible.
+  - >
+    **SECONDARY INSOMNIA IS NOT PARTITIONED OUT.** A large share of the 10%
+    belongs to `depression`, chronic pain, `sleep-apnoea`, menopause or
+    substances. **The register has no way to mark a prevalence that overlaps
+    another record's population**, and summing prevalences across this corpus
+    would double-count here badly.
+  - >
+    **THE INSOMNIA-TO-DEPRESSION DIRECTION IS UNRESOLVED AND BEARS ON TWO
+    RECORDS.** Insomnia predicts later depression prospectively over 20 years. If
+    it is causal, treating insomnia is depression prevention and `depression`'s
+    `prevention` axis is understated. If it is prodrome, neither record changes.
+    Nothing here settles it and the claim is not made.
+
+blockers:
+  - kind: logistics
+    blocks: the first-line treatment reaching one adult in ten
+    obstacles: []
+    what: >
+      **THE BINDING CONSTRAINT, AND IT IS NOT THE SUPPLY OF THERAPISTS.** CBT-I
+      is recommended first-line in current guidelines and delivered to a small
+      fraction of patients. The clinician-per-patient arithmetic cannot work at a
+      10% prevalence — **and it does not have to, because digital CBT-I performs
+      comparably to face-to-face and scales without clinicians.**
+      So the failure is that no actor owns deployment. Health systems do not
+      commission it at scale, the programmes that exist are fragmented between
+      apps of wildly varying quality and evidence, and the default pathway in
+      primary care remains a prescription. **A solved technology problem and an
+      unsolved delivery problem**, which is the shape this register was built to
+      count.
+    who_could: [health-system, government, payer, manufacturer]
+    scale: 5.0e8
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    blocks: saying what is actually wrong
+    obstacles: [unexplained-illness]
+    what: >
+      Hyperarousal is a model and the behavioural account of chronification is a
+      description of what reversing it achieves. Neither identifies a lesion, and
+      nothing explains why one person's acute insomnia becomes chronic and
+      another's resolves.
+      Cites `unexplained-illness` (`FND-O-0004`) — *What is actually wrong in
+      these people?* — which is the right home: a symptom-defined condition with
+      no identified pathology. **Note what this blocker does not block:** CBT-I
+      works anyway, and the orexin antagonists work on a mechanism borrowed from
+      another disease. `clubfoot`'s shape again.
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: adherence
+    blocks: completing a treatment that makes you sleepier first
+    obstacles: []
+    what: >
+      Sleep restriction is the active component of CBT-I and it works by
+      increasing sleep pressure, which means the patient feels worse for one to
+      two weeks before improving. Dropout is substantial and concentrated early.
+      **This is an adherence problem created by the mechanism of the treatment
+      rather than by the patient**, which is the distinction
+      `opioid-use-disorder` argued the taxonomy lacks — there it was conditions
+      imposed on the drug, here it is the therapeutic action itself. Two records
+      now want a kind for *the treatment's design is the obstacle.*
+    who_could: [health-system, academic, patient-org]
+    scale: 1.0e8
+    standing: documented
+    src: recall
+
+  - kind: policy
+    blocks: stopping the prescription being the default
+    obstacles: []
+    what: >
+      Hypnotics are not first-line in any current guideline and remain the usual
+      answer, particularly for older patients in whom next-morning impairment and
+      fall risk are highest. Deprescribing programmes exist and work modestly.
+      Filed `policy` rather than `knowledge` because nothing needs to be
+      discovered: the guidance already says what to do.
+    who_could: [health-system, government, payer]
+    scale: 1.0e8
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0204
+  rated: 2026-12-08
+  by: [claude]

@@ -27101,6 +27101,232 @@ window.NORDSTERN = {
    }
   },
   {
+   "slug": "insomnia",
+   "id": "FND-D-0203",
+   "name": "chronic insomnia disorder",
+   "also": [
+    "insomnia",
+    "chronic insomnia",
+    "primary insomnia",
+    "insomnia disorder",
+    "sleep-onset insomnia"
+   ],
+   "mondo": "MONDO:0013600",
+   "kind": "disease",
+   "residual": false,
+   "contested": false,
+   "burden": {
+    "prevalence": {
+     "value": 0.1,
+     "units": "fraction of the adult population with an insomnia **disorder** — distinct from symptoms. The source puts another 20% at occasional insomnia symptoms, and the difference between those two numbers is the whole difficulty of this record: the disorder requires daytime consequence and persistence, the symptom requires neither, and most published \"insomnia\" figures do not say which they counted",
+     "src": {
+      "id": "10.1016/j.jsmc.2022.03.003",
+      "retrieved": "2026-12-08",
+      "quote": "Approximately 10% of the adult population suffers from an insomnia disorder and another 20% experiences occasional insomnia symptoms."
+     }
+    },
+    "note": "**NO `deaths`, NO `ylds`, AND THE SECOND ABSENCE IS THE ONE THAT MATTERS.** Insomnia does not kill directly. What it does is disable, and `ylds` is the axis built for that — unrated here as on 196 of 203 records. **This is a record that exists almost entirely to be weighed by an operator the register cannot yet compute**, which is the clearest single argument for running the GBD export (`ylds_ingest.py`). A large share of insomnia is **secondary** — to `depression`, chronic pain, `sleep-apnoea`, menopause, alcohol, stimulants, shift work — and this record does not attempt to partition it. So the 10% overlaps other records' populations in a way the register has no way to express, and double-counting is a real risk if these prevalences are ever summed."
+   },
+   "axes": {
+    "mechanism": "correlates",
+    "intervention": "curative",
+    "prevention": "risk-reduction",
+    "ongoing": "low",
+    "efficacy": {
+     "value": 0.5,
+     "units": "fraction-of-patients (course altered by cognitive behavioural therapy for insomnia) — anchored on digital delivery because that is where the effect sizes are reported as a range: Hedges's g **0.21 to 1.09** across insomnia severity, sleep efficiency, sleep quality, wake after sleep onset, onset latency, total sleep time and awakenings, *\"comparable to those found for face-to-face CBT-I\"* and generally maintained to 48 weeks. **A moderate effect that persists after treatment stops is a different and better thing than a large effect that requires a nightly tablet**, and this scalar is rated on the former",
+     "src": {
+      "id": "10.1016/j.smrv.2015.10.004",
+      "retrieved": "2026-12-08",
+      "quote": "eCBT-I improved insomnia severity, sleep efficiency, subjective sleep quality, wake after sleep onset, sleep onset latency, total sleep time, and number of nocturnal awakenings at post-treatment, with effect sizes (Hedges's g) ranging from 0.21 to 1.09. The effects were comparable to those found for face-to-face CBT-I, and were generally maintained at 4-48 wk follow-up."
+     }
+    },
+    "access": {
+     "value": 0.15,
+     "units": "fraction-of-patients (receiving the first-line treatment) — reasoned, and the number this record is about. Chronic insomnia affects roughly one adult in ten; the supply of clinicians trained to deliver CBT-I is smaller than that by orders of magnitude. **What most patients receive instead is a hypnotic**, which is not first-line in any current guideline",
+     "src": "reasoning"
+    }
+   },
+   "measurement": {
+    "diagnostic": "complaint",
+    "prognostic": "none",
+    "predictive": "none",
+    "witness": "**`diagnostic: complaint` AND IT IS THE CORRECT RATING EVEN THOUGH `kind` IS `disease`.** The diagnosis is made from what the patient reports: dissatisfaction with sleep, difficulty initiating or maintaining it, and daytime consequence, persisting months. **Polysomnography is not indicated and is actively unhelpful** — it is used to exclude `sleep-apnoea` and other disorders, not to confirm this one, and objectively measured sleep correlates only loosely with the complaint. That mismatch is real and under-appreciated: a patient may sleep six hours by the recording and experience the night as sleepless, and the register has no way to say which is the disease. **Sleep-state misperception is the extreme form and it is not an error by the patient** — it is the thing that needs explaining. `prognostic: none` and `predictive: none`: nothing says who will become chronic, and nothing selects between CBT-I, an orexin antagonist and a Z-drug for a given patient. Choice is made by availability, which is to say by `access`."
+   },
+   "toll": {
+    "severity": "minor",
+    "permanent": false,
+    "what": "**THE TREATMENT WITH NO TOLL IS THE ONE PEOPLE CANNOT GET, AND THE ONE THEY GET HAS THE TOLL.** CBT-I's price is effort and short-term discomfort: sleep restriction makes patients sleepier before it makes them better, which is why dropout is a real problem and why it cannot be delivered as advice. The hypnotics are where the harm is. Benzodiazepines and Z-drugs cause tolerance, dependence and a withdrawal syndrome; next-morning impairment with falls and road-traffic risk, concentrated in older patients — `road-injuries` holds the crashes; long-term use is associated with cognitive effects whose causality is argued over. **Orexin antagonists appear better tolerated** over a year of treatment, with adverse events in 69% against 64% on placebo and serious adverse events in 5% against 7% (`10.1016/s1474-4422(14)70053-5`) — numbers that are unremarkable in both arms, which is the point. `severity: minor` is rated across the whole treated population and **hides a genuine dependence problem in the long-term hypnotic minority.**",
+    "incidence": {
+     "value": 0.05,
+     "units": "fraction-of-treated (persistent harm, dominated by hypnotic dependence and withdrawal) — reasoned",
+     "src": "reasoning"
+    }
+   },
+   "residue": {
+    "severity": "minor",
+    "permanent": false,
+    "what": "Treated insomnia largely resolves and leaves little physically. What persists in the untreated is harder to attribute: insomnia predicts later `depression` prospectively, and whether that is a residue of insomnia, a prodrome of depression, or a shared cause is unresolved — a 20-year prospective study of the pair exists (`10.1093/sleep/31.4.473`) and association is not direction. The social residue is the part with no field: years of unrefreshing sleep cost work, relationships and driving safety, and are invisible to every scalar in this schema.",
+    "incidence": {
+     "value": 0.1,
+     "units": "fraction-of-patients (persistent sequelae) — reasoned, and weakly held",
+     "src": "reasoning"
+    }
+   },
+   "window": {
+    "what": "**ACUTE INSOMNIA BECOMES CHRONIC, AND THE TRANSITION IS THE WINDOW NOBODY TREATS.** Most episodes start with an identifiable precipitant — bereavement, illness, a new baby, shift work — and resolve. In a minority the behaviours adopted to cope with it, chiefly spending longer in bed awake, become the thing that sustains it after the precipitant is gone. That is the one mechanistic claim in this record with real support, and it is what CBT-I acts on. **So the window is the weeks to months during which an episode is still reactive**, and essentially nothing is delivered in it: patients present after months or years, by which time the conditioning is established. A brief behavioural intervention at onset is the obvious move and is not routine care.",
+    "closes_on": "the weeks to months in which insomnia is still reactive rather than self-sustaining",
+    "recurs": true,
+    "caught_in_time": {
+     "value": 0.1,
+     "units": "fraction-of-patients (reached while the episode is still acute) — reasoned, low, and low for a structural reason: nothing in primary care is organised to find a patient who is not yet chronic",
+     "src": "reasoning"
+    }
+   },
+   "witness": {
+    "mechanism": "`correlates`, and the rating survives the existence of a mechanism-designed drug, which needs explaining. **WHAT IS ESTABLISHED IS A MODEL, NOT A CHAIN.** The hyperarousal account — that insomnia is a state of elevated cognitive and physiological arousal rather than a deficit of sleep drive — is supported by reproducible findings across autonomic, metabolic and EEG measures. The behavioural account of chronification, in which time spent awake in bed conditions wakefulness to the sleep environment, is supported by the fact that reversing it works. **Neither tells you why this person and not that one**, and no molecular lesion is known. **AND THE DRUG CLASS THAT LOOKS LIKE A MECHANISM IS BORROWED.** The orexin receptor antagonists are genuinely mechanism-derived — but the mechanism came from `narcolepsy-type-1`, where orexin-neuron loss causes the disease. Blocking the wake-promoting system to produce sleep is rational pharmacology and **it is not a theory of what is wrong in insomnia.** Suvorexant has Class I evidence for improving sleep efficiency over four weeks (`10.1212/wnl.0b013e31827688ee`), and that establishes the drug works, not that orexin signalling is the lesion. This is the inverse of the register's usual complaint. Elsewhere mechanism is understood and nothing follows; here **a mechanism from a neighbouring disease delivered a drug for a disease whose own mechanism is still a model.**",
+    "intervention": "`curative`, and it is the rung most likely to be argued with in this file. **CBT-I is finite — typically four to eight sessions — and its benefit outlasts it.** The canonical meta-analysis states the rationale that makes this a ladder question rather than a scalar one: psychological approaches *\"are likely to produce sustained benefits without the risk for tolerance or adverse effects associated with pharmacologic approaches\"*, and CBT-I *\"is now commonly recommended as first-line treatment for chronic insomnia\"* (`10.7326/m14-2841`). Digital delivery holds its effect to 48 weeks. `SCHEMA.md`'s definition is *a finite intervention ends the disease*, and a course of therapy whose gains persist a year later meets it on the wording. **The objection is recurrence**, which is common, and `recurs: true` records it — as it does for several cancers filed `curative`. **AND THE RUNG IS WHY `ongoing` IS `low` RATHER THAN HIGH**, which is the opposite of `sleep-apnoea` next door: the effective treatment here stops, and the effective treatment there never does. Two sleep disorders, adjacent records, inverse shapes. The hypnotics are `symptomatic` taken alone — they produce sleep while taken and change nothing — and this record is deliberately **not** rated on them, because rating a record on the treatment most patients receive rather than the one that works would make `efficacy` a measure of practice instead of possibility.",
+    "prevention": "`risk-reduction`, weakly. Sleep hygiene advice is the standard answer and is close to useless as a treatment; as prevention it is untested at the population level. **The real preventive act is brief behavioural intervention at the onset of an acute episode**, before the conditioning sets — see `window` — and it is not delivered. Shift-work scheduling and reducing late-evening alcohol and caffeine are genuine levers that nobody owns. Nothing reaches `prophylaxis`.",
+    "ongoing": "`low`. CBT-I is a finite course with homework and then nothing; a patient who responds has no device, no monitoring and no daily obligation. That places this record near the floor of the axis and makes it a useful anchor: **the same axis holds `sleep-apnoea`'s nightly mask at `high` and this at `low`, which is the comparison that makes the axis mean something.** Rated `low` rather than `none` because a substantial minority are on long-term hypnotics with the monitoring and dependence that implies."
+   },
+   "holes": [
+    "> **`kind: disease` RATHER THAN `complaint`, AND THE DECISION IS ARGUABLE.** `SCHEMA.md` reserves `complaint` for a presentation and notes that rating the mechanism of one is a category error — and `diagnostic: complaint` is exactly what this record carries. **What tips it to `disease` is that a drug designed from a mechanism treats it**, which `low-back-pain` and `tinnitus` cannot say, and that chronic insomnia disorder has criteria requiring persistence and daytime consequence. If the register ever makes `complaint` the default for symptom-defined entities, this record should move and `mechanism` should become `n/a`.",
+    "> **`intervention: curative` IS THE RATING TO CHALLENGE FIRST.** It rests on CBT-I being finite with durable benefit, and the durability evidence runs to 48 weeks, not years. If recurrence is the norm rather than the exception the honest rung is `disease-modifying`, and `capability` and the quadrant move with it.",
+    "> **MOST OF THE TREATED POPULATION RECEIVES THE WRONG TREATMENT AND NO AXIS SHOWS IT.** `efficacy` is rated on CBT-I; most patients get a hypnotic. `access: 0.15` carries this, but `reach` then reads as *the fraction getting an effective treatment* while in most records it reads as *the fraction getting the treatment*. **Fourth record to hit the missing field for \"a treatment in common use that the evidence does not support\"** — after `bells-palsy` (aciclovir), `low-back-pain` (opioids, imaging) and `mitochondrial-disease` (the vitamin cocktail).",
+    "> **THE SCALABLE SUBSTITUTE EXISTS AND IS NOT DEPLOYED, WHICH MAKES THIS A HARDER ACCESS FAILURE TO EXCUSE.** Digital CBT-I matches face-to-face delivery and needs no therapist per patient. **So the binding constraint is not the supply of clinicians** — it is that nobody is responsible for getting a digital programme to one adult in ten. That is a `logistics` and `policy` failure in a condition where the technology problem is already solved.",
+    "> **NO `ylds`, AND THIS RECORD IS NEARLY ALL DISABILITY.** With no deaths and no YLD figure it is invisible to both burden operators, and is the 55th such record. `ylds_ingest.py` is the fix; GBD's cause naming for insomnia was not checked and may not exist, in which case it will stay invisible.",
+    "> **SECONDARY INSOMNIA IS NOT PARTITIONED OUT.** A large share of the 10% belongs to `depression`, chronic pain, `sleep-apnoea`, menopause or substances. **The register has no way to mark a prevalence that overlaps another record's population**, and summing prevalences across this corpus would double-count here badly.",
+    "> **THE INSOMNIA-TO-DEPRESSION DIRECTION IS UNRESOLVED AND BEARS ON TWO RECORDS.** Insomnia predicts later depression prospectively over 20 years. If it is causal, treating insomnia is depression prevention and `depression`'s `prevention` axis is understated. If it is prodrome, neither record changes. Nothing here settles it and the claim is not made."
+   ],
+   "blockers": [
+    {
+     "kind": "logistics",
+     "blocks": "the first-line treatment reaching one adult in ten",
+     "obstacles": [],
+     "what": "**THE BINDING CONSTRAINT, AND IT IS NOT THE SUPPLY OF THERAPISTS.** CBT-I is recommended first-line in current guidelines and delivered to a small fraction of patients. The clinician-per-patient arithmetic cannot work at a 10% prevalence — **and it does not have to, because digital CBT-I performs comparably to face-to-face and scales without clinicians.** So the failure is that no actor owns deployment. Health systems do not commission it at scale, the programmes that exist are fragmented between apps of wildly varying quality and evidence, and the default pathway in primary care remains a prescription. **A solved technology problem and an unsolved delivery problem**, which is the shape this register was built to count.",
+     "who_could": [
+      "health-system",
+      "government",
+      "payer",
+      "manufacturer"
+     ],
+     "scale": 500000000.0,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "knowledge",
+     "blocks": "saying what is actually wrong",
+     "obstacles": [
+      "unexplained-illness"
+     ],
+     "what": "Hyperarousal is a model and the behavioural account of chronification is a description of what reversing it achieves. Neither identifies a lesion, and nothing explains why one person's acute insomnia becomes chronic and another's resolves. Cites `unexplained-illness` (`FND-O-0004`) — *What is actually wrong in these people?* — which is the right home: a symptom-defined condition with no identified pathology. **Note what this blocker does not block:** CBT-I works anyway, and the orexin antagonists work on a mechanism borrowed from another disease. `clubfoot`'s shape again.",
+     "who_could": [
+      "academic",
+      "sponsor"
+     ],
+     "scale": null,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "adherence",
+     "blocks": "completing a treatment that makes you sleepier first",
+     "obstacles": [],
+     "what": "Sleep restriction is the active component of CBT-I and it works by increasing sleep pressure, which means the patient feels worse for one to two weeks before improving. Dropout is substantial and concentrated early. **This is an adherence problem created by the mechanism of the treatment rather than by the patient**, which is the distinction `opioid-use-disorder` argued the taxonomy lacks — there it was conditions imposed on the drug, here it is the therapeutic action itself. Two records now want a kind for *the treatment's design is the obstacle.*",
+     "who_could": [
+      "health-system",
+      "academic",
+      "patient-org"
+     ],
+     "scale": 100000000.0,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "policy",
+     "blocks": "stopping the prescription being the default",
+     "obstacles": [],
+     "what": "Hypnotics are not first-line in any current guideline and remain the usual answer, particularly for older patients in whom next-morning impairment and fall risk are highest. Deprescribing programmes exist and work modestly. Filed `policy` rather than `knowledge` because nothing needs to be discovered: the guidance already says what to do.",
+     "who_could": [
+      "health-system",
+      "government",
+      "payer"
+     ],
+     "scale": 100000000.0,
+     "standing": "documented",
+     "src": "recall"
+    }
+   ],
+   "assertion": {
+    "id": "FND-A-0204",
+    "rated": "2026-12-08",
+    "by": [
+     "claude"
+    ]
+   },
+   "mondo_term": {
+    "label": "insomnia",
+    "definition": "A sleep disorder characterized by difficulty in falling asleep and/or remaining asleep.",
+    "release": "2026-12-01"
+   },
+   "derived": {
+    "status": "active",
+    "superseded_by": null,
+    "capability": "curable",
+    "terms": "clean",
+    "residue_terms": "clean",
+    "restored": "restored",
+    "has_residue": true,
+    "reach": 0.075,
+    "delivery": "barely",
+    "knowledge_gap": null,
+    "delivery_gap": null,
+    "bucket": "back-to-normal",
+    "bucket_tags": [
+     "no-starting-point",
+     "cannot-reach-people"
+    ],
+    "solved": false,
+    "solved_step": 1,
+    "knowledge_yld": null,
+    "delivery_yld": null,
+    "quadrant": "empirical luck",
+    "orphaned": true,
+    "survival_band": "n/a",
+    "survival_outcome": "n/a",
+    "survival_sentence": "",
+    "survival_gain": null,
+    "was_uniformly_fatal": false,
+    "no_longer_terminal": false,
+    "spans_ladder": false,
+    "has_window": true,
+    "overtreatment_risk": false,
+    "futile_treatment_risk": false,
+    "cured_at_a_price": false,
+    "harm_without_benefit": false,
+    "cheapest_priced_blocker": 100000000.0,
+    "only_knowledge_blockers": false,
+    "measurement_gap": false,
+    "blocker_kinds": [
+     "adherence",
+     "knowledge",
+     "logistics",
+     "policy"
+    ],
+    "actors": [
+     "academic",
+     "government",
+     "health-system",
+     "manufacturer",
+     "patient-org",
+     "payer",
+     "sponsor"
+    ],
+    "unsourced_scalars": 0
+   }
+  },
+  {
    "slug": "pancreatic-cancer",
    "id": "FND-D-0060",
    "name": "pancreatic cancer",
@@ -43043,6 +43269,239 @@ window.NORDSTERN = {
      "nonprofit",
      "philanthropy",
      "regulator",
+     "sponsor"
+    ],
+    "unsourced_scalars": 0
+   }
+  },
+  {
+   "slug": "sleep-apnoea",
+   "id": "FND-D-0202",
+   "name": "obstructive sleep apnoea",
+   "also": [
+    "OSA",
+    "OSAS",
+    "obstructive sleep apnea",
+    "sleep-disordered breathing",
+    "obstructive sleep apnoea syndrome"
+   ],
+   "mondo": "MONDO:0007147",
+   "kind": "disease",
+   "residual": false,
+   "contested": false,
+   "burden": {
+    "prevalence": {
+     "value": 936000000.0,
+     "units": "adults aged 30-69 with mild to severe obstructive sleep apnoea, by AASM 2012 criteria at AHI >= 5. **425 million have moderate to severe disease (AHI >= 15)**, which is the group in which treatment is usually offered and is the more useful denominator for this register. The age band excludes everybody under 30 and over 69, so the true total is higher",
+     "src": {
+      "id": "10.1016/s2213-2600(19)30198-5",
+      "retrieved": "2026-12-08",
+      "quote": "we estimated that 936 million (95% CI 903-970) adults aged 30-69 years (men and women) have mild to severe obstructive sleep apnoea and 425 million (399-450) adults aged 30-69 years have moderate to severe obstructive sleep apnoea globally"
+     }
+    },
+    "note": "**THE PREVALENCE ESTIMATE RESTS ON 16 COUNTRIES AND THE SOURCE SAYS SO.** *\"Reliable prevalence data for obstructive sleep apnoea were available for 16 countries, from 17 studies.\"* Everything else is extrapolation, and the extrapolation is to a condition whose definition — which AHI threshold, which scoring rule for hypopnoea — changes the count by a large factor. A different threshold is a different disease here in a way it is not for most records. **NO `deaths` FIGURE AND THAT IS A DELIBERATE REFUSAL.** OSA is widely described as raising cardiovascular mortality, and attributing deaths to it would mean accepting the causal chain that the trials below put in doubt. **A deaths figure here would be the register asserting the thing this record says is unresolved.** `knowledge_gap` will therefore be `None`, and that is correct rather than missing. No `ylds` either; GBD does not obviously carry this as its own cause."
+   },
+   "axes": {
+    "mechanism": "partial",
+    "intervention": "suppressive",
+    "prevention": "risk-reduction",
+    "ongoing": "high",
+    "efficacy": {
+     "value": 0.6,
+     "units": "fraction-of-patients (course altered) — **and this number is a compromise between two defensible readings that differ by a lot.** On the apnoeas themselves and on daytime sleepiness and function in symptomatic patients, CPAP is close to definitive: AHI 29.0 to 3.7. On cardiovascular outcomes, the intention-to-treat answer across 4,186 randomised participants is **HR 1.01 (95% CI 0.87-1.17)** — nothing. Rated at 0.6 because the symptomatic benefit is real and uncontested and the outcome benefit is not established; a register that rated 0.9 would be scoring the surrogate",
+     "src": "reasoning"
+    },
+    "access": {
+     "value": 0.25,
+     "units": "fraction-of-patients (diagnosed, treated, and actually using the device) — reasoned, and a product of three failures rather than one. Most people with OSA are undiagnosed; of those diagnosed and prescribed CPAP, mean use in trial populations is **3.1 hours a night**; and a large minority abandon the device altogether. **The figure is low not because the device is scarce but because wearing it is hard**",
+     "src": "reasoning"
+    }
+   },
+   "measurement": {
+    "diagnostic": "objective",
+    "prognostic": "none",
+    "predictive": "partial",
+    "witness": "**`diagnostic: objective` AND THE OBJECT IT MEASURES MAY BE THE WRONG ONE.** Polysomnography counts apnoeas and hypopnoeas per hour and returns the AHI, which is a real number from a real recording. Home testing has made it cheaper. Nothing about the measurement is subjective. **But the AHI is a count of events, not a measure of harm**, and the register should say so plainly: it weights a ten-second pause the same as a sixty-second one, ignores how far the oxygen fell, ignores whether the patient woke, and is the number every trial was powered on. The failure of outcome trials in a disease whose treatment reliably crushes its defining index is exactly what you would expect if the index were a poor proxy for the harm. Alternative metrics — hypoxic burden, arousal intensity — exist and no trial has been powered on one. **`prognostic: none` IS THE HARSH RATING AND IT IS THE DEFENSIBLE ONE.** Nothing identifies which patient with an AHI of 30 will have a cardiovascular event and which will not, and the trials are the evidence: if AHI predicted harm reliably, lowering it would have helped reliably. `predictive: partial` is genuinely useful — the endotype literature separates patients by anatomy, upper-airway muscle responsiveness, arousal threshold and loop gain, and those do predict who responds to what. That work has not reached routine care."
+   },
+   "toll": {
+    "severity": "minor",
+    "permanent": false,
+    "what": "**THE TREATMENT'S TOLL IS TRIVIAL IN KIND AND RELENTLESS IN FREQUENCY, AND ONLY THE FIRST FITS THIS FIELD.** A mask, a pressurised airflow, every night, indefinitely. Nasal dryness, skin pressure marks, aerophagia, claustrophobia, noise for a partner, and a machine that must travel wherever the patient does. Nothing permanent, which is why `severity: minor`. What actually costs is in `ongoing`, and surgical options carry a different kind of price: uvulopalatopharyngoplasty can leave permanent velopharyngeal insufficiency and swallowing change, and hypoglossal nerve stimulation is an implanted device with the revision risk that implies. **Those tolls are real and are borne by a small minority**, so rating the axis on CPAP is right and hides them.",
+    "incidence": {
+     "value": 0.02,
+     "units": "fraction-of-treated (permanent harm from treatment) — reasoned, low, and dominated by the surgical minority rather than by CPAP",
+     "src": "reasoning"
+    }
+   },
+   "residue": {
+    "severity": "minor",
+    "permanent": false,
+    "what": "**THE HONEST ANSWER IS THAT THE REGISTER CANNOT SAY, AND `minor` IS THE CONSERVATIVE CHOICE RATHER THAN THE CONFIDENT ONE.** If untreated OSA causes vascular damage, then the residue is hypertension, atrial fibrillation, stroke and heart failure, and `severity` should be `catastrophic`. **The outcome trials are the reason this record will not write that down.** Treating the apnoeas for years did not change event rates in randomised comparison, which is evidence — not proof — that the association is substantially confounded by obesity and its companions. What is not in doubt: years of unrefreshing sleep and daytime sleepiness, with the occupational and road-traffic consequences that follow — `road-injuries` holds the crashes and this record holds one of their causes, with nothing linking them. Treated patients recover alertness, which is why `permanent: false`. **This rating is the one most likely to be wrong in this file**, in the direction of being far too kind.",
+    "incidence": {
+     "value": 0.1,
+     "units": "fraction-of-patients (permanent sequelae) — reasoned, low, and low *because* the causal chain to vascular damage is unresolved. If that chain is real this figure is badly wrong",
+     "src": "reasoning"
+    }
+   },
+   "window": {
+    "what": "**THERE IS NO SHARP WINDOW, AND THE ABSENCE IS ITSELF THE FINDING.** Nothing about CPAP works better if started earlier in any demonstrated way, and nothing is lost irreversibly by waiting a year — which is unusual in this register and is a consequence of the same uncertainty that runs through the rest of the file. If untreated OSA accumulates vascular damage then every year is a closing window and the field cannot say so; if it does not, there is nothing to be early for. The one real window is other people's: an undiagnosed driver or operator is a hazard until treated, and that risk is acute and not the patient's.",
+    "closes_on": "nothing demonstrated for the patient; for third parties, each untreated day of driving or operating machinery while sleepy",
+    "recurs": true,
+    "caught_in_time": {
+     "value": 0.5,
+     "units": "fraction-of-patients (treated before any irreversible consequence) — reasoned, and close to meaningless given that the record cannot establish what the irreversible consequence is. **Recorded as a judged placeholder, not as a finding**",
+     "src": "reasoning"
+    }
+   },
+   "witness": {
+    "mechanism": "`partial`, and the hole is not where it would be in most records. **THE PROXIMATE CHAIN IS ABOUT AS ESTABLISHED AS ANYTHING IN THIS REGISTER.** During sleep, pharyngeal dilator muscle tone falls; in an airway that is anatomically narrow, or in a patient whose dilator muscles respond poorly or whose arousal threshold is low, the airway collapses. Airflow stops despite continued effort, oxygen falls, carbon dioxide rises, the patient arouses briefly, tone returns, the airway opens. This repeats, by definition, at least five and often fifty times an hour. **It is directly observable on a polysomnogram and directly abolished by splinting the airway open with pressure.** A mechanism that yields a device this effective is not a guess. **THE HOLE IS THE CHAIN FROM THE APNOEAS TO THE HARM**, and it is a hole with a failed forward test in it. From a meta-analysis of individual participant data across 4,186 randomised patients (`10.1001/jama.2023.17465`): the first major adverse cardiovascular or cerebrovascular event *\"was similar for the CPAP and no CPAP groups (hazard ratio, 1.01 [95% CI, 0.87-1.17])\"*. The SAVE trial, the largest single contributor, had reduced AHI from *\"29.0 events per hour at baseline to 3.7 events per hour during follow-up\"* (`10.1056/nejmoa1606599`). **SO THE REGISTER IS LOOKING AT A DISEASE WHOSE DEFINING ABNORMALITY WAS ALMOST ABOLISHED WITHOUT THE EXPECTED BENEFIT.** Three readings compete and nothing settles between them: the association with vascular disease is confounded by obesity; the AHI is the wrong measure of harm; or the treatment was never actually delivered — see `intervention`. `partial` is the rating that holds all three open. `established` would assert a chain that has been tested and did not survive.",
+    "intervention": "`suppressive`, and it is the textbook instance of the rung: continuous positive airway pressure restores normal breathing and normal sleep architecture **for as long as it is worn, and confers nothing once it is stopped.** No finite course exists. Stop the device and the apnoeas return that night. **AND THE ADHERENCE NUMBER IS THE MOST IMPORTANT NUMBER IN THIS FILE.** Mean use was *\"3.1 [2.4] hours per day\"* in the pooled analysis and 3.3 hours a night in SAVE — against a night of seven or eight hours. **A patient on CPAP for three hours is untreated for the rest of the night**, including the later REM-heavy portion when apnoeas are typically worst. **Which is why the same meta-analysis reports a second and opposite result:** *\"an on-treatment analysis by marginal structural model revealed a reduced risk of MACCEs associated with good adherence to CPAP (hazard ratio, 0.69 [95% CI, 0.52-0.92])\"*, concluding that *\"treatment adherence is a key factor in secondary cardiovascular prevention\"*. **A 31% risk reduction in the adherent, and nothing overall.** Both numbers are in the same paper. See `holes` for why this cannot simply be read as proof that CPAP works. **A SECOND ROUTE NOW EXISTS AND IT IS PHARMACOLOGICAL.** Tirzepatide reduced AHI substantially across every baseline subgroup examined — *\"reductions in AHI across subgroups, regardless of baseline age (-27.7 to -34.1 events/h), sex (-19.8 to -32.6 events/h), AHI severity (-12.1 to -52.2 events/h)\"* (`10.1007/s44470-026-00162-z`). That is a drug acting on the disease through weight, and a drug nobody has to wear. It does not change the rung — stopping it returns the weight and the apnoeas — but it changes `ongoing` for whoever takes it, and it is the first intervention here with a plausible route around the adherence problem. Surgery, mandibular advancement devices and hypoglossal nerve stimulation serve selected anatomies and do not generalise.",
+    "prevention": "`risk-reduction`, and the lever is `obesity`. Weight is the dominant modifiable risk factor; weight loss reduces AHI and sometimes resolves the disease. **So this record's prevention axis and its newest treatment are the same intervention**, which the schema has no way to express: `SCHEMA.md` says prevention is independent of intervention, and here a GLP-1/GIP agonist is both. Nothing reaches `prophylaxis`. Avoiding alcohol and sedatives before sleep, and sleeping off the back, reduce severity in some patients and prevent nothing.",
+    "ongoing": "`high`, and the argument is the one `opioid-use-disorder` made: **count what the patient must do, not what the drug costs.** Every night, for life: fit a mask, tolerate pressurised air, sleep in a position the mask allows, clean the equipment, replace consumables, and carry a machine on every journey. There is no holiday from it and no dose that lasts a week. `SCHEMA.md`'s benchmark for the top of this axis is thrice-weekly dialysis; **nightly device use is more frequent than that**, though far less burdensome per episode — which is the axis conflating two different things for the third time in this register, after `opioid-use-disorder` and `self-harm`. And the burden is the mechanism of the failure: `access` is 0.25 largely because `ongoing` is `high`. **In no other record in this corpus are those two axes this tightly coupled.**"
+   },
+   "moved": [
+    {
+     "date": 2016,
+     "axis": "efficacy",
+     "from": 0.85,
+     "to": 0.6,
+     "why": "**A DOWNGRADE, AND THE REGISTER SHOULD HAVE MORE OF THEM.** Before the outcome trials, CPAP was reasonably rated on what it does to the AHI and to sleepiness, and the cardiovascular benefit was widely assumed. SAVE randomised 2,717 patients with moderate-to-severe OSA and established cardiovascular disease, cut the AHI by 87%, and found no reduction in events over 3.7 years. The `from` value is a reconstruction of how this register would have rated it beforehand and is not sourced. The date marks the trial.",
+     "src": {
+      "id": "10.1056/nejmoa1606599",
+      "retrieved": "2026-12-08",
+      "quote": "In the CPAP group, the mean duration of adherence to CPAP therapy was 3.3 hours per night, and the mean apnea-hypopnea index (the number of apnea or hypopnea events per hour of recording) decreased from 29.0 events per hour at baseline to 3.7 events per hour during follow-up."
+     }
+    }
+   ],
+   "holes": [
+    "> **THE CENTRAL AMBIGUITY, AND IT IS A CAUSAL-INFERENCE PROBLEM RATHER THAN A MISSING EXPERIMENT.** The same meta-analysis reports HR 1.01 by intention to treat and HR 0.69 in the adherent. **An on-treatment analysis of an adherence-limited treatment is the hardest inference in clinical epidemiology**: patients who use CPAP for six hours differ from those who use it for one in almost every way that predicts cardiovascular outcome — comorbidity, deprivation, depression, conscientiousness, partner support. A marginal structural model adjusts for measured confounders and cannot adjust for the unmeasured ones, and **healthy-adherer bias is known to produce hazard ratios of roughly this size for placebo adherence.** So the honest statement is that **CPAP may work and be undelivered, or may not work, and the available evidence is consistent with both.** This record rates `efficacy: 0.6` as a compromise and that scalar should be read as an admission rather than a measurement. **It is the single most consequential unresolved question in this file.**",
+    "> **`efficacy` AND `access` ARE NOT INDEPENDENT HERE AND THE SCHEMA ASSUMES THEY ARE.** `efficacy` is defined as what the treatment does when given; `access` as whether it reaches the patient. CPAP reaches the patient and is worn for a third of the night, so the quantity the trials measured is neither. **No other record in the corpus has this structure**, and `reach` — their product — is therefore measuring something subtly different here than elsewhere.",
+    "> **THE AHI MAY BE THE WRONG ENDPOINT AND EVERY TRIAL WAS POWERED ON IT.** It counts events without weighting duration, desaturation depth or arousal. If hypoxic burden is the harmful quantity, then a treatment selected and titrated to minimise AHI was optimised against the wrong target, and the outcome trials tested the wrong hypothesis rather than refuting the right one. **Nothing in this register's `measurement` axes can express \"the test is accurate and measures the wrong thing\"** — `diagnostic: objective` reads as a strength.",
+    "> **NO `strata`, AND THE ENDOTYPE LITERATURE SAYS THERE SHOULD BE.** Patients separate by anatomy, dilator muscle responsiveness, arousal threshold and loop gain, and those predict differential response. A sleepy patient and an asymptomatic patient with the same AHI are also different records in every way that matters — **SAVE deliberately excluded severely sleepy patients**, which means the trial that defines this record's `efficacy` was run in the group least likely to benefit symptomatically. The fractions were not located.",
+    "> **`residue: minor` IS PROBABLY TOO KIND AND IS CHOSEN FOR A STATED REASON.** If untreated OSA causes vascular damage the rating should be `catastrophic`. The record declines to assert that because asserting it would contradict the trial evidence it is built on. **A register that rated the residue on the conventional belief would be using this record to smuggle in the chain its own `mechanism` rating says is unproven.**",
+    "> **PREVENTION AND TREATMENT ARE THE SAME DRUG AND THE SCHEMA SEPARATES THEM.** Weight loss is the prevention lever and tirzepatide is now a treatment; `SCHEMA.md` states the two axes are independent. Related to `obesity`'s own record, and nothing links them.",
+    "> **CENTRAL SLEEP APNOEA IS NOT IN THIS RECORD.** A different mechanism — absent respiratory drive rather than a blocked airway — with different treatment and a well-documented harm from one of them. It belongs in its own record or in `strata`, and is excluded here rather than silently folded in."
+   ],
+   "blockers": [
+    {
+     "kind": "adherence",
+     "blocks": "the treatment working for longer than three hours a night",
+     "obstacles": [],
+     "what": "**MEAN USE IS 3.1 TO 3.3 HOURS A NIGHT AND THE DEVICE IS NOT SCARCE.** This is the record's binding constraint and it is not a knowledge problem, a cost problem in most systems, or a supply problem. It is that sleeping with a mask strapped to the face, every night, for decades, is hard. Mask variety, auto-titrating pressure, humidification, telemonitoring and behavioural support all improve adherence somewhat and none solves it. **And the consequence is measurable rather than rhetorical**: the same dataset that shows no overall benefit shows a 31% reduction in the adherent, so whatever the resolution of that ambiguity, **the quantity standing between this disease and its treatment is hours of use.**",
+     "who_could": [
+      "health-system",
+      "manufacturer",
+      "academic",
+      "patient-org"
+     ],
+     "scale": 425000000.0,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "diagnosis",
+     "blocks": "most people with the disease knowing they have it",
+     "obstacles": [],
+     "what": "The large majority of the 936 million are undiagnosed. The symptom that brings people in — snoring with witnessed pauses — is reported by a bed partner or by nobody, and daytime sleepiness is attributed to work, age or low mood. Home testing has made confirmation cheap and has not been deployed at anything like the scale of the condition. **Filed `diagnosis` rather than `logistics` because the test now exists and is inexpensive**; what is missing is the question being asked.",
+     "who_could": [
+      "health-system",
+      "government",
+      "academic"
+     ],
+     "scale": 900000000.0,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "knowledge",
+     "blocks": "saying whether treating the apnoeas prevents anything",
+     "obstacles": [],
+     "what": "The chain from apnoea to vascular harm is the open question, and it has had its forward test: AHI reduced by 87%, events unchanged, HR 1.01. **Until this is settled, the field cannot say whether it is treating a disease or a measurement**, and cannot design a trial that would settle it without first solving the adherence problem — which makes this blocker downstream of the first one. Two tractable versions: power a trial on hypoxic burden rather than AHI, or run one in patients selected for high adherence from the outset. Neither has been done at scale.",
+     "who_could": [
+      "academic",
+      "sponsor",
+      "health-system"
+     ],
+     "scale": null,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "knowledge",
+     "blocks": "predicting which patient is harmed by their apnoeas",
+     "obstacles": [
+      "who-progresses"
+     ],
+     "what": "`prognostic: none`. Two patients with an AHI of 30 have different futures and nothing distinguishes them in advance. The endotype work — anatomy, muscle responsiveness, arousal threshold, loop gain — is the most promising route and has not reached routine care. Cites `who-progresses` (`FND-O-0001`), which 77 records now share.",
+     "who_could": [
+      "academic",
+      "sponsor"
+     ],
+     "scale": null,
+     "standing": "documented",
+     "src": "recall"
+    }
+   ],
+   "assertion": {
+    "id": "FND-A-0203",
+    "rated": "2026-12-08",
+    "by": [
+     "claude"
+    ]
+   },
+   "mondo_term": {
+    "label": "obstructive sleep apnea syndrome",
+    "definition": "Cessation of air flow during sleep due to upper airway obstruction.",
+    "release": "2026-12-01"
+   },
+   "derived": {
+    "status": "active",
+    "superseded_by": null,
+    "capability": "managed",
+    "terms": "clean",
+    "residue_terms": "clean",
+    "restored": "restored",
+    "has_residue": true,
+    "reach": 0.15,
+    "delivery": "barely",
+    "knowledge_gap": null,
+    "delivery_gap": null,
+    "bucket": "held-off",
+    "bucket_tags": [
+     "cannot-reach-people"
+    ],
+    "solved": false,
+    "solved_step": 0,
+    "knowledge_yld": null,
+    "delivery_yld": null,
+    "quadrant": "known & treatable",
+    "orphaned": true,
+    "survival_band": "n/a",
+    "survival_outcome": "n/a",
+    "survival_sentence": "",
+    "survival_gain": null,
+    "was_uniformly_fatal": false,
+    "no_longer_terminal": false,
+    "spans_ladder": false,
+    "has_window": true,
+    "overtreatment_risk": false,
+    "futile_treatment_risk": false,
+    "cured_at_a_price": false,
+    "harm_without_benefit": false,
+    "cheapest_priced_blocker": 425000000.0,
+    "only_knowledge_blockers": false,
+    "measurement_gap": false,
+    "blocker_kinds": [
+     "adherence",
+     "diagnosis",
+     "knowledge"
+    ],
+    "actors": [
+     "academic",
+     "government",
+     "health-system",
+     "manufacturer",
+     "patient-org",
      "sponsor"
     ],
     "unsourced_scalars": 0

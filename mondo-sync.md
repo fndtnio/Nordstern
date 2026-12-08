@@ -4,9 +4,9 @@
 identifier once; this checks that it is still true and reports what Mondo
 knows that the register does not. Re-run after a Mondo release.
 
-- Mondo release: **2026-12-01** · checked 2026-12-06
-- 159 identifiers checked
-- 0 dead · 2 scope warnings · 120 import proposals
+- Mondo release: **2026-12-01** · checked 2026-12-08
+- 161 identifiers checked
+- 0 dead · 2 scope warnings · 122 import proposals
 
 ## Dead join keys
 
@@ -90,6 +90,7 @@ reproducible in the first place.
 - **hpv-infection** — Mondo exact synonyms not in `also`: `anogenital Human Papillomavirus infection`, `anogenital Human papilloma Virus infection`
 - **hypertension** — Mondo exact synonyms not in `also`: `hypertensive disease`, `vascular hypertensive disorder`
 - **influenza** — Mondo exact synonyms not in `also`: `Influenza with other manifestations`, `influenza infection`, `orthomyxoviridae caused disease or disorder`, `orthomyxoviridae infectious disease`
+- **insomnia** — Mondo exact synonyms not in `also`: `insomnia (disease)`
 - **ischaemic-heart-disease** — Mondo exact synonyms not in `also`: `coronary artery disease or disorder`, `coronary disease`, `disease of coronary artery`, `disorder of coronary artery`
 - **kawasaki-disease** — Mondo exact synonyms not in `also`: `acute febrile mucocutaneous lymph node syndrome`, `acute febrile mucocutaneous lymph node syndrome [MCLS]`, `infantile polyarteritis nodosa`
 - **leprosy** — Mondo exact synonyms not in `also`: `Mycobacterium leprae caused disease or disorder`
@@ -130,6 +131,7 @@ reproducible in the first place.
 - **schistosomiasis** — Mondo exact synonyms not in `also`: `bilharziasis`
 - **schizophrenia** — Mondo exact synonyms not in `also`: `schizophrenia (disease)`
 - **sickle-cell** — Mondo exact synonyms not in `also`: `Haemoglobin S disease without crisis`, `Hb-S/Hb-C disease`, `sickle cell anemia`, `sickle-cell/Hb-C disease without crisis`, `sickling disorder due to Haemoglobin S`, `sickling disorder due to Hemoglobin S`
+- **sleep-apnoea** — Mondo exact synonyms not in `also`: `obstructive sleep apnea syndrome`
 - **smallpox** — Mondo exact synonyms not in `also`: `Variola virus caused disease or disorder`
 - **stroke** — Mondo exact synonyms not in `also`: `stroke syndrome`
 - **strongyloidiasis** — Mondo exact synonyms not in `also`: `Anguilluliasis`, `Anguillulosis`
@@ -178,6 +180,7 @@ several diseases after their sequela rather than their cause.
 - **neonatal-conditions** — we call it **neonatal conditions**; Mondo's label is **perinatal disease**
 - **nmosd** — we call it **neuromyelitis optica spectrum disorder**; Mondo's label is **neuromyelitis optica spectrum disorder with anti-AQP4 antibodies**
 - **polycythaemia-vera** — we call it **polycythaemia vera**; Mondo's label is **acquired polycythemia vera**
+- **sleep-apnoea** — we call it **obstructive sleep apnoea**; Mondo's label is **obstructive sleep apnea syndrome**
 - **snakebite** — we call it **snakebite envenoming**; Mondo's label is **snakebite envenomation**
 - **stroke** — we call it **stroke**; Mondo's label is **stroke disorder**
 
@@ -188,31 +191,31 @@ is a join key into a dataset the register cannot currently reach.
 
 | source | records | what it unlocks |
 |---|---|---|
-| `MEDGEN` | 150/159 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
-| `UMLS` | 150/159 | concept mapping across vocabularies |
-| `DOID` | 134/159 | disease ontology |
-| `NCIT` | 131/159 | cancer and biomedical terminology |
-| `SCTID` | 130/159 | clinical coding (SNOMED CT) |
-| `MESH` | 124/159 | literature search |
-| `ICD9` | 114/159 | burden — historical coding, still the key for older series |
-| `icd11.foundation` | 99/159 | burden — current WHO classification |
-| `EFO` | 86/159 | experimental factor ontology — the key into GWAS and biobank data |
-| `ICD10CM` | 85/159 | burden — the route into GBD cause mappings |
-| `Orphanet` | 77/159 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
-| `GARD` | 75/159 | rare disease information |
-| `MedDRA` | 48/159 | adverse event and regulatory coding |
-| `NANDO` | 38/159 | Japanese intractable disease designations |
-| `ICD10WHO` | 35/159 | burden — the route into GBD cause mappings |
-| `OMIM` | 32/159 | genetic — gene and variant level |
-| `NORD` | 27/159 | rare disease information |
-| `HP` | 19/159 | — |
-| `ONCOTREE` | 10/159 | — |
-| `OMIMPS` | 9/159 | OMIM phenotypic series |
-| `birnlex` | 8/159 | neuroscience terminology |
-| `ICDO` | 7/159 | oncology morphology coding |
-| `CSP` | 3/159 | — |
-| `MFOMD` | 1/159 | mental functioning ontology |
-| `Wikipedia` | 1/159 | — |
+| `MEDGEN` | 152/161 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
+| `UMLS` | 152/161 | concept mapping across vocabularies |
+| `DOID` | 135/161 | disease ontology |
+| `NCIT` | 133/161 | cancer and biomedical terminology |
+| `SCTID` | 132/161 | clinical coding (SNOMED CT) |
+| `MESH` | 126/161 | literature search |
+| `ICD9` | 116/161 | burden — historical coding, still the key for older series |
+| `icd11.foundation` | 99/161 | burden — current WHO classification |
+| `EFO` | 88/161 | experimental factor ontology — the key into GWAS and biobank data |
+| `ICD10CM` | 87/161 | burden — the route into GBD cause mappings |
+| `Orphanet` | 77/161 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
+| `GARD` | 75/161 | rare disease information |
+| `MedDRA` | 48/161 | adverse event and regulatory coding |
+| `NANDO` | 38/161 | Japanese intractable disease designations |
+| `ICD10WHO` | 36/161 | burden — the route into GBD cause mappings |
+| `OMIM` | 33/161 | genetic — gene and variant level |
+| `NORD` | 27/161 | rare disease information |
+| `HP` | 21/161 | — |
+| `ONCOTREE` | 10/161 | — |
+| `OMIMPS` | 9/161 | OMIM phenotypic series |
+| `birnlex` | 8/161 | neuroscience terminology |
+| `ICDO` | 7/161 | oncology morphology coding |
+| `CSP` | 3/161 | — |
+| `MFOMD` | 1/161 | mental functioning ontology |
+| `Wikipedia` | 1/161 | — |
 
 Per record:
 
@@ -292,6 +295,7 @@ Per record:
 - **hypertension** — `DOID:10763` · `EFO:0000537` · `HP:0000822` · `ICD10CM:I10-I16,I15` · `ICD9:401-405,997.91` · `MEDGEN:6969` · `MESH:D006973` · `NCIT:C3117` · `SCTID:38341003` · `UMLS:C0020538`
 - **idiopathic-pulmonary-fibrosis** — `DOID:0050156` · `GARD:0028067` · `ICD10CM:J84.112` · `MEDGEN:321462` · `MESH:D054990` · `NCIT:C35716` · `Orphanet:2032` · `UMLS:C1800706` · `icd11.foundation:1074069640`
 - **influenza** — `DOID:8469` · `EFO:0007328` · `ICD9:487,487.8` · `MEDGEN:9466` · `MESH:D007251,D009976` · `NCIT:C53482` · `SCTID:61700007` · `UMLS:C0021400` · `icd11.foundation:145723401`
+- **insomnia** — `EFO:0004698` · `HP:0100785` · `ICD10CM:G47.0` · `ICD10WHO:G47.0` · `ICD9:780.52` · `MEDGEN:214589` · `MESH:D007319` · `NCIT:C28286` · `SCTID:193462001` · `UMLS:C0917801`
 - **invasive-aspergillosis** — `DOID:0050073` · `GARD:0022735` · `MEDGEN:922866` · `SCTID:721798004` · `UMLS:C0238013` · `icd11.foundation:1314810340`
 - **ischaemic-heart-disease** — `DOID:3393` · `EFO:0001645` · `ICD9:410-414,414.0,414.9` · `MEDGEN:365486` · `MESH:D003324` · `NCIT:C26732` · `SCTID:414024009` · `UMLS:C1956346` · `icd11.foundation:1059873720`
 - **kawasaki-disease** — `DOID:13378` · `EFO:0004246` · `GARD:0006816` · `ICD10CM:M30.3` · `ICD9:446.1` · `MEDGEN:10118` · `MESH:D009080` · `MedDRA:10023320` · `NCIT:C34825` · `NORD:186` · `OMIM:611775` · `Orphanet:2331` · `SCTID:75053002` · `UMLS:C0026691` · `icd11.foundation:540285662`
@@ -349,6 +353,7 @@ Per record:
 - **schistosomiasis** — `DOID:1395` · `EFO:1001475` · `GARD:0009687` · `ICD10CM:B65` · `ICD9:120.8,120.9` · `MEDGEN:48573` · `MESH:D012552` · `MedDRA:10039603` · `NCIT:C35000` · `Orphanet:1247` · `SCTID:10087007` · `UMLS:C0036323` · `icd11.foundation:1194562592`
 - **schizophrenia** — `DOID:5419` · `HP:0100753` · `ICD10CM:F20` · `ICD10WHO:F20` · `ICD9:295,295.8,295.80,295.85,295.9,295.90` · `MEDGEN:48574` · `NCIT:C3362` · `OMIM:181500` · `Orphanet:3140` · `SCTID:58214004` · `UMLS:C0036341` · `birnlex:2104` · `icd11.foundation:1683919430`
 - **sickle-cell** — `DOID:0081445,10923` · `GARD:0008614` · `ICD10CM:D57.2` · `ICD9:282.6,282.60,282.63` · `MEDGEN:287` · `MESH:D000755` · `MedDRA:10040641` · `NANDO:2200624` · `NCIT:C34383` · `NORD:1714` · `OMIM:603903` · `Orphanet:232` · `UMLS:C0002895`
+- **sleep-apnoea** — `DOID:0050848` · `EFO:0003918` · `HP:0002870` · `ICD10CM:G47.33` · `ICD9:327.23` · `MEDGEN:101045` · `MESH:D020181` · `NCIT:C27168` · `OMIM:107650` · `SCTID:78275009` · `UMLS:C0520679`
 - **smallpox** — `DOID:8736` · `ICD10CM:B03` · `ICD10WHO:B03` · `ICD9:050,050.9` · `MEDGEN:20785` · `MESH:D012899` · `NCIT:C35027` · `SCTID:67924001` · `UMLS:C0037354` · `icd11.foundation:2054716425`
 - **snakebite** — `GARD:0021881` · `Orphanet:449285` · `SCTID:61288004`
 - **spinal-muscular-atrophy** — `GARD:0004531` · `MEDGEN:870510` · `NANDO:2100231` · `NORD:1729` · `Orphanet:70` · `UMLS:C4024957`
@@ -407,6 +412,7 @@ then the register carries a distinction nobody outside can cite.
 - **h-pylori-ulcer** — **peptic ulcer disease caused by Helicobacter pylori** has no Mondo term; the record points at the parent `MONDO:0004247` **peptic ulcer disease**. The ontology cannot hold a distinction this register makes (gaps.md #227)
 - **h5n1** — **H5N1 avian influenza** has no Mondo term; the record points at the parent `MONDO:0018695` **avian influenza**. The ontology cannot hold a distinction this register makes (gaps.md #227)
 - **influenza** — **seasonal influenza** has no Mondo term; the record points at the parent `MONDO:0005812` **influenza**. The ontology cannot hold a distinction this register makes (gaps.md #227)
+- **insomnia** — **chronic insomnia disorder** has no Mondo term; the record points at the parent `MONDO:0013600` **insomnia**. The ontology cannot hold a distinction this register makes (gaps.md #227)
 
 ### Aliases the ontology holds as entities — candidate sub-records
 
@@ -553,4 +559,5 @@ which are one word and genuine — so it is left visible and named here.
 
 ## Changes since the last snapshot
 
-- `MONDO:0044970` **new** — first time this identifier has been snapshotted
+- `MONDO:0007147` **new** — first time this identifier has been snapshotted
+- `MONDO:0013600` **new** — first time this identifier has been snapshotted

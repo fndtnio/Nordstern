@@ -14,10 +14,10 @@ without it the framing calls a two-dollar pair of glasses solved.
 
 | | gate | records where it is SHUT | |
 |---|---|---:|---:|
-| **1** | do we know what it is doing? | 14 | 7% |
+| **1** | do we know what it is doing? | 15 | 7% |
 | **2** | can we do anything about it? | 46 | 23% |
 | **3** | can we prove it works? | 60 | 30% |
-| **4** | does it reach the person? | 157 | 78% |
+| **4** | does it reach the person? | 159 | 78% |
 
 **Each gate is tighter than the one before it, and the tightest is not a science
 gate at all.** That ordering is the framing's main result and it is the opposite
@@ -35,17 +35,17 @@ from *nothing can be done* by a vaccine has no treatment those numbers are about
 A stage model claims precedence: pass one, then the next. **The corpus denies it
 in both directions.**
 
-### 48 records (24%) reached a treatment without a complete causal account
+### 50 records (25%) reached a treatment without a complete causal account
 
 Curable, managed or preventable, on a mechanism that is only `partial` or a set of
 correlations:
 
-> `abdominal-aortic-aneurysm` · `anaemia` · `anca-associated-vasculitis` · `anxiety-disorders` · `asthma` · `bells-palsy` · `benign-prostatic-hyperplasia` · `bipolar` · `breast-cancer` · `buruli-ulcer` · `chagas` · `clubfoot` · `congenital-heart-disease` · `crohns` · `endometriosis` · `eosinophilic-oesophagitis` · `epilepsy` · `giant-cell-arteritis` · `glaucoma` · `hypertension` · `idiopathic-hypersomnia` · `kawasaki-disease` · `lupus` · `macular-degeneration` · `mcas` · `migraine` · `migraine-with-aura` · `mitochondrial-disease` · `mycoplasma-genitalium` · `neonatal-conditions` · `noma` · `opioid-use-disorder` · `osteoarthritis` · `osteosarcoma` · `periodontitis` · `pleomorphic-adenoma` · `pots` · `rhabdomyosarcoma` · `rheumatoid-arthritis` · `schizophrenia` · `sepsis` · `soft-tissue-sarcoma` · `soil-transmitted-helminths` · `testicular-cancer` · `thoracic-aortic-aneurysm` · `ulcerative-colitis` · `uterine-fibroids` · `uveal-melanoma`
+> `abdominal-aortic-aneurysm` · `anaemia` · `anca-associated-vasculitis` · `anxiety-disorders` · `asthma` · `bells-palsy` · `benign-prostatic-hyperplasia` · `bipolar` · `breast-cancer` · `buruli-ulcer` · `chagas` · `clubfoot` · `congenital-heart-disease` · `crohns` · `endometriosis` · `eosinophilic-oesophagitis` · `epilepsy` · `giant-cell-arteritis` · `glaucoma` · `hypertension` · `idiopathic-hypersomnia` · `insomnia` · `kawasaki-disease` · `lupus` · `macular-degeneration` · `mcas` · `migraine` · `migraine-with-aura` · `mitochondrial-disease` · `mycoplasma-genitalium` · `neonatal-conditions` · `noma` · `opioid-use-disorder` · `osteoarthritis` · `osteosarcoma` · `periodontitis` · `pleomorphic-adenoma` · `pots` · `rhabdomyosarcoma` · `rheumatoid-arthritis` · `schizophrenia` · `sepsis` · `sleep-apnoea` · `soft-tissue-sarcoma` · `soil-transmitted-helminths` · `testicular-cancer` · `thoracic-aortic-aneurysm` · `ulcerative-colitis` · `uterine-fibroids` · `uveal-melanoma`
 
 **THE SIZE OF THIS FINDING DEPENDS ENTIRELY ON WHAT GATE 1 IS ASKING, AND THE
 DOCUMENT SHOULD NOT HIDE THAT.** Read strictly — did anybody have a complete
-mechanism — it is 48 records. Read loosely — was there any causal
-account at all — it is **5**.
+mechanism — it is 50 records. Read loosely — was there any causal
+account at all — it is **6**.
 The strict reading is the one that matters for the sequential claim, because
 `partial` is exactly the state a stage model says you must leave before
 proceeding, and a fifth of the register proceeded anyway.
@@ -71,7 +71,7 @@ the gates fail roughly independently, so the union is nearly everything.
 
 ## The finding the framing was missing
 
-**97 records — 48% — have all three science gates open and still do
+**98 records — 48% — have all three science gates open and still do
 not arrive.**
 
 > `abdominal-aortic-aneurysm` · `amr-infection` · `anaemia` · `anal-cancer` · `anca-associated-vasculitis` · `anti-nmda-receptor-encephalitis` · `asthma` · `bacterial-meningitis` · `benign-prostatic-hyperplasia` · `bladder-cancer` · `botulism` · `breast-cancer` · `burns` · `candidaemia` · `cataract` · `cervical-cancer` · `chagas` · `childhood-all` · `childhood-pneumonia` · `chronic-kidney-disease` · `cirrhosis` · `clubfoot` · `cml` · `colorectal-cancer` · `congenital-heart-disease` · `cre` · `cryptococcal-meningitis` · `dental-caries` · `diarrhoeal-disease` · `ebola` · `endometriosis` · `epilepsy` · `gastric-cancer` · `genital-herpes` · `giant-cell-arteritis` · `gist` · `glaucoma` · `gonorrhoea` · `graves-disease` · `h-pylori-ulcer` · …
@@ -86,8 +86,8 @@ third of the people who need it.
 | gates shut | records |
 |---:|---:|
 | 0 | 16 |
-| 1 | 109 |
-| 2 | 60 |
+| 1 | 110 |
+| 2 | 61 |
 | 3 | 16 |
 
 **16 records pass all four**: `dengue` · `hashimotos-thyroiditis` · `hat` · `hiv` · `hpv-infection` · `listeriosis` · `lymphatic-filariasis` · `measles` · `mitochondrial-disease` · `onchocerciasis` · `pku` · `pleomorphic-adenoma` · `rabies` · `testicular-cancer` · `tuberculosis` · `varicella-zoster`.
@@ -101,10 +101,10 @@ diseases where all four gates happen to be open **at once, somewhere**.
 
 | first shut gate | records |
 |---|---:|
-| know — do we know what it is doing | 14 |
+| know — do we know what it is doing | 15 |
 | do — can we do anything about it | 37 |
 | prove — can we prove it works | 37 |
-| reach — does it reach the person | 97 |
+| reach — does it reach the person | 98 |
 | none | 16 |
 
 **Read this table with care.** It says where a record is blocked *earliest*, not
@@ -117,12 +117,12 @@ sequential reading is the natural one and this is what it produces.
 **Two thresholds are choices and both are reported.**
 
 - **Gate 1** counts `partial` as open, which is generous. Requiring `established`
-  would shut it on **74 records (37%)** instead of
-  14. The funnel's ordering survives either reading: gate 1 stays
+  would shut it on **76 records (37%)** instead of
+  15. The funnel's ordering survives either reading: gate 1 stays
   the loosest of the four.
 - **Gate 4** uses Nordstern's `delivery` bands, so open means `delivered` or
   `mostly`. On the loosest possible reading — only `barely` and `undelivered`
-  count as shut — it is still **102 records (51%)**,
+  count as shut — it is still **104 records (51%)**,
   which is more than gates 1, 2 and 3 combined.
 
 **Gate 3 is a lower bound and probably a large one.** It counts records where
@@ -134,4 +134,4 @@ throughput.** `animal-translation` covers a gate that misleads and
 `no-model-system` covers a gate that is absent; a gate that works and is too
 narrow is a third shape and it is not filed anywhere.
 
-**And the register is 201 records chosen for structural diversity, with 269 of its 3447 empirical numbers carrying a citation.** Every count here inherits that.
+**And the register is 203 records chosen for structural diversity, with 273 of its 3468 empirical numbers carrying a citation.** Every count here inherits that.
