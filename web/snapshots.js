@@ -31826,18 +31826,18 @@ window.NORDSTERN_SNAPSHOTS = [
   "date": "2026-12-08",
   "register": "nordstern",
   "records": {
-   "active": 205,
+   "active": 206,
    "deprecated": 0
   },
   "capability": {
    "curable": 99,
-   "managed": 53,
+   "managed": 54,
    "unsolved": 26,
    "partial": 20,
    "preventable": 7
   },
   "solved": {
-   "of": 205,
+   "of": 206,
    "can_end": 106,
    "reaches_most": 13,
    "solved": 11,
@@ -31852,13 +31852,13 @@ window.NORDSTERN_SNAPSHOTS = [
   "survival": {
    "bands": {
     "good chance": 101,
-    "n/a": 86,
+    "n/a": 87,
     "a chance": 10,
     "terminal": 8
    },
    "rated": 119,
    "outcomes": {
-    "n/a": 86,
+    "n/a": 87,
     "cured": 71,
     "delayed": 22,
     "held": 20,
@@ -32030,7 +32030,7 @@ window.NORDSTERN_SNAPSHOTS = [
    },
    "a": {
     "changes-you": 81,
-    "held-off": 53,
+    "held-off": 54,
     "defines-your-life": 22,
     "back-to-normal": 21,
     "ends-it-later": 21,
@@ -32039,7 +32039,7 @@ window.NORDSTERN_SNAPSHOTS = [
     "never-safe": 1
    },
    "b": {
-    "cannot-reach-people": 88,
+    "cannot-reach-people": 89,
     "needs-more-evidence": 60,
     "nobody-makes-it": 35,
     "cannot-aim-it": 33,
@@ -32913,6 +32913,13 @@ window.NORDSTERN_SNAPSHOTS = [
       "needs-more-evidence"
      ]
     },
+    "diabetic-retinopathy": {
+     "id": "FND-D-0206",
+     "a": "held-off",
+     "b": [
+      "cannot-reach-people"
+     ]
+    },
     "mcas": {
      "id": "FND-D-0021",
      "a": "held-off",
@@ -33478,7 +33485,7 @@ window.NORDSTERN_SNAPSHOTS = [
    }
   },
   "quadrant": {
-   "known & treatable": 153,
+   "known & treatable": 154,
    "known & modifiable": 19,
    "engineering problem": 18,
    "frontier": 8,
@@ -33486,7 +33493,7 @@ window.NORDSTERN_SNAPSHOTS = [
    "empirical foothold": 1
   },
   "delivery": {
-   "barely": 99,
+   "barely": 100,
    "partly": 56,
    "—": 33,
    "mostly": 11,
@@ -33534,25 +33541,25 @@ window.NORDSTERN_SNAPSHOTS = [
   },
   "terms": {
    "clean": 107,
-   "costly": 91,
+   "costly": 92,
    "harsh": 7
   },
   "axes": {
    "mechanism": {
-    "established": 129,
+    "established": 130,
     "partial": 61,
     "correlates": 13,
     "none": 2
    },
    "intervention": {
     "curative": 98,
-    "suppressive": 53,
+    "suppressive": 54,
     "symptomatic": 31,
     "disease-modifying": 20,
     "none": 3
    },
    "prevention": {
-    "risk-reduction": 109,
+    "risk-reduction": 110,
     "none": 55,
     "prophylaxis": 40,
     "eradicated": 1
@@ -33560,23 +33567,23 @@ window.NORDSTERN_SNAPSHOTS = [
    "ongoing": {
     "moderate": 76,
     "low": 63,
-    "high": 44,
+    "high": 45,
     "none": 22
    }
   },
   "measurement": {
    "diagnostic": {
-    "objective": 159,
+    "objective": 160,
     "clinical": 42,
     "complaint": 4
    },
    "prognostic": {
     "partial": 126,
-    "good": 41,
+    "good": 42,
     "none": 38
    },
    "predictive": {
-    "partial": 90,
+    "partial": 91,
     "none": 73,
     "n/a": 27,
     "good": 15
@@ -33586,27 +33593,27 @@ window.NORDSTERN_SNAPSHOTS = [
    "measurement_gap": 36,
    "overtreatment_risk": 11,
    "futile_treatment_risk": 33,
-   "cured_at_a_price": 88,
+   "cured_at_a_price": 89,
    "harm_without_benefit": 10,
-   "orphaned": 159,
+   "orphaned": 160,
    "spans_ladder": 73,
-   "has_window": 143,
-   "has_residue": 131,
+   "has_window": 144,
+   "has_residue": 132,
    "only_knowledge_blockers": 2
   },
   "contested": 23,
   "reach": {
-   "mean": 0.2548,
+   "mean": 0.2549,
    "median": 0.2275
   },
   "blockers": {
-   "total": 891,
+   "total": 895,
    "by_kind": {
-    "knowledge": 266,
-    "logistics": 144,
+    "knowledge": 268,
+    "logistics": 145,
     "diagnosis": 139,
     "policy": 106,
-    "cost": 77,
+    "cost": 78,
     "evidence-incomplete": 51,
     "no-sponsor": 34,
     "adherence": 23,
@@ -33616,12 +33623,12 @@ window.NORDSTERN_SNAPSHOTS = [
     "manufacturing": 10
    },
    "by_standing": {
-    "documented": 832,
+    "documented": 836,
     "alleged": 48,
     "disputed": 10,
     "refuted": 1
    },
-   "priced": 621,
+   "priced": 623,
    "by_kind_priced": {
     "adherence": {
      "total": 23,
@@ -33632,8 +33639,8 @@ window.NORDSTERN_SNAPSHOTS = [
      "priced": 11
     },
     "cost": {
-     "total": 77,
-     "priced": 76
+     "total": 78,
+     "priced": 77
     },
     "diagnosis": {
      "total": 139,
@@ -33644,12 +33651,12 @@ window.NORDSTERN_SNAPSHOTS = [
      "priced": 51
     },
     "knowledge": {
-     "total": 266,
+     "total": 268,
      "priced": 13
     },
     "logistics": {
-     "total": 144,
-     "priced": 142
+     "total": 145,
+     "priced": 143
     },
     "manufacturing": {
      "total": 10,
@@ -33673,14 +33680,14 @@ window.NORDSTERN_SNAPSHOTS = [
     }
    },
    "actors": {
-    "academic": 529,
-    "government": 523,
-    "health-system": 493,
+    "academic": 531,
+    "government": 525,
+    "health-system": 495,
     "nonprofit": 377,
-    "sponsor": 347,
-    "philanthropy": 334,
-    "manufacturer": 285,
-    "payer": 237,
+    "sponsor": 349,
+    "philanthropy": 335,
+    "manufacturer": 286,
+    "payer": 239,
     "patient-org": 137,
     "regulator": 125,
     "legislator": 84,
@@ -33721,37 +33728,37 @@ window.NORDSTERN_SNAPSHOTS = [
    }
   },
   "provenance": {
-   "scalars": 3487,
+   "scalars": 3497,
    "by_src": {
-    "reasoning": 1788,
-    "recall": 1411,
-    "cited": 275,
+    "reasoning": 1793,
+    "recall": 1415,
+    "cited": 276,
     "unknown": 13
    },
-   "cited": 275,
+   "cited": 276,
    "by_tier": {
     "sourceable": {
-     "total": 635,
-     "cited": 50
+     "total": 636,
+     "cited": 51
     },
     "supportable": {
-     "total": 1050,
+     "total": 1052,
      "cited": 164
     },
     "judged": {
-     "total": 1802,
+     "total": 1809,
      "cited": 61
     }
    },
-   "verified": 275,
+   "verified": 276,
    "unknown": 13,
-   "mondo_resolved": 163,
+   "mondo_resolved": 164,
    "mondo_unresolved": 42,
    "note": "Every empirical scalar carries a src. `recall` is the model's memory, `reasoning` is its arithmetic, and `unknown` means nobody has the number — none of the three is a citation. `by_tier` is the honest denominator: a citation SETTLES a sourceable scalar, SUPPORTS a supportable one, and cannot touch a judged one, because no dataset holds a quantity this register defines. Blockers are judged and carry their evidential status in `standing` instead."
   },
   "burden": {
    "records_with_deaths": 114,
-   "records_without_deaths": 91,
+   "records_without_deaths": 92,
    "attributed_deaths_sum": 78325469.0,
    "note": "An UPPER BOUND, not a total. Records overlap — TB deaths in people with HIV are in both, sepsis is the mode of death for several others — and the sum exceeds annual global mortality. Do not chart this as a total."
   }
@@ -35805,6 +35812,11 @@ window.NORDSTERN_BUCKET_DIFFS = [
     "id": "FND-D-0205",
     "slug": "alpha-gal-syndrome",
     "bucket": "held-off"
+   },
+   {
+    "id": "FND-D-0206",
+    "slug": "diabetic-retinopathy",
+    "bucket": "held-off"
    }
   ],
   "departures": [],
@@ -35840,13 +35852,13 @@ window.NORDSTERN_BUCKET_DIFFS = [
     "now": 21
    },
    "held-off": {
-    "arrived": 2,
+    "arrived": 3,
     "left": 0,
     "moved_in": 0,
     "moved_out": 0,
-    "net": 2,
+    "net": 3,
     "was": 51,
-    "now": 53
+    "now": 54
    },
    "never-safe": {
     "arrived": 0,

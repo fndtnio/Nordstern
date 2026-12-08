@@ -17,7 +17,7 @@ without it the framing calls a two-dollar pair of glasses solved.
 | **1** | do we know what it is doing? | 15 | 7% |
 | **2** | can we do anything about it? | 46 | 22% |
 | **3** | can we prove it works? | 60 | 29% |
-| **4** | does it reach the person? | 161 | 79% |
+| **4** | does it reach the person? | 162 | 79% |
 
 **Each gate is tighter than the one before it, and the tightest is not a science
 gate at all.** That ordering is the framing's main result and it is the opposite
@@ -71,10 +71,10 @@ the gates fail roughly independently, so the union is nearly everything.
 
 ## The finding the framing was missing
 
-**100 records — 49% — have all three science gates open and still do
+**101 records — 49% — have all three science gates open and still do
 not arrive.**
 
-> `abdominal-aortic-aneurysm` · `alpha-gal-syndrome` · `amr-infection` · `anaemia` · `anal-cancer` · `anca-associated-vasculitis` · `anti-nmda-receptor-encephalitis` · `asthma` · `bacterial-meningitis` · `benign-prostatic-hyperplasia` · `bladder-cancer` · `botulism` · `breast-cancer` · `burns` · `candidaemia` · `cataract` · `cervical-cancer` · `chagas` · `childhood-all` · `childhood-pneumonia` · `chronic-kidney-disease` · `cirrhosis` · `clubfoot` · `cml` · `colorectal-cancer` · `congenital-heart-disease` · `cre` · `cryptococcal-meningitis` · `dental-caries` · `diarrhoeal-disease` · `ebola` · `endometriosis` · `epilepsy` · `gastric-cancer` · `genital-herpes` · `giant-cell-arteritis` · `gist` · `glaucoma` · `gonorrhoea` · `graves-disease` · …
+> `abdominal-aortic-aneurysm` · `alpha-gal-syndrome` · `amr-infection` · `anaemia` · `anal-cancer` · `anca-associated-vasculitis` · `anti-nmda-receptor-encephalitis` · `asthma` · `bacterial-meningitis` · `benign-prostatic-hyperplasia` · `bladder-cancer` · `botulism` · `breast-cancer` · `burns` · `candidaemia` · `cataract` · `cervical-cancer` · `chagas` · `childhood-all` · `childhood-pneumonia` · `chronic-kidney-disease` · `cirrhosis` · `clubfoot` · `cml` · `colorectal-cancer` · `congenital-heart-disease` · `cre` · `cryptococcal-meningitis` · `dental-caries` · `diabetic-retinopathy` · `diarrhoeal-disease` · `ebola` · `endometriosis` · `epilepsy` · `gastric-cancer` · `genital-herpes` · `giant-cell-arteritis` · `gist` · `glaucoma` · `gonorrhoea` · …
 
 Glasses passes every scientific test this framing can pose: the mechanism is
 optics, the intervention costs two dollars, the efficacy is 0.98 and nobody
@@ -86,7 +86,7 @@ third of the people who need it.
 | gates shut | records |
 |---:|---:|
 | 0 | 16 |
-| 1 | 112 |
+| 1 | 113 |
 | 2 | 61 |
 | 3 | 16 |
 
@@ -104,7 +104,7 @@ diseases where all four gates happen to be open **at once, somewhere**.
 | know — do we know what it is doing | 15 |
 | do — can we do anything about it | 37 |
 | prove — can we prove it works | 37 |
-| reach — does it reach the person | 100 |
+| reach — does it reach the person | 101 |
 | none | 16 |
 
 **Read this table with care.** It says where a record is blocked *earliest*, not
@@ -122,7 +122,7 @@ sequential reading is the natural one and this is what it produces.
   the loosest of the four.
 - **Gate 4** uses Nordstern's `delivery` bands, so open means `delivered` or
   `mostly`. On the loosest possible reading — only `barely` and `undelivered`
-  count as shut — it is still **105 records (51%)**,
+  count as shut — it is still **106 records (51%)**,
   which is more than gates 1, 2 and 3 combined.
 
 **Gate 3 is a lower bound and probably a large one.** It counts records where
@@ -134,4 +134,4 @@ throughput.** `animal-translation` covers a gate that misleads and
 `no-model-system` covers a gate that is absent; a gate that works and is too
 narrow is a third shape and it is not filed anywhere.
 
-**And the register is 205 records chosen for structural diversity, with 275 of its 3487 empirical numbers carrying a citation.** Every count here inherits that.
+**And the register is 206 records chosen for structural diversity, with 276 of its 3497 empirical numbers carrying a citation.** Every count here inherits that.

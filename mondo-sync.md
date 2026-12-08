@@ -5,7 +5,7 @@ identifier once; this checks that it is still true and reports what Mondo
 knows that the register does not. Re-run after a Mondo release.
 
 - Mondo release: **2026-12-01** · checked 2026-12-08
-- 163 identifiers checked
+- 164 identifiers checked
 - 0 dead · 2 scope warnings · 124 import proposals
 
 ## Dead join keys
@@ -193,31 +193,31 @@ is a join key into a dataset the register cannot currently reach.
 
 | source | records | what it unlocks |
 |---|---|---|
-| `MEDGEN` | 154/163 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
-| `UMLS` | 154/163 | concept mapping across vocabularies |
-| `DOID` | 137/163 | disease ontology |
-| `NCIT` | 134/163 | cancer and biomedical terminology |
-| `SCTID` | 133/163 | clinical coding (SNOMED CT) |
-| `MESH` | 127/163 | literature search |
-| `ICD9` | 117/163 | burden — historical coding, still the key for older series |
-| `icd11.foundation` | 100/163 | burden — current WHO classification |
-| `EFO` | 89/163 | experimental factor ontology — the key into GWAS and biobank data |
-| `ICD10CM` | 88/163 | burden — the route into GBD cause mappings |
-| `Orphanet` | 78/163 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
-| `GARD` | 76/163 | rare disease information |
-| `MedDRA` | 49/163 | adverse event and regulatory coding |
-| `NANDO` | 38/163 | Japanese intractable disease designations |
-| `ICD10WHO` | 36/163 | burden — the route into GBD cause mappings |
-| `OMIM` | 33/163 | genetic — gene and variant level |
-| `NORD` | 27/163 | rare disease information |
-| `HP` | 21/163 | — |
-| `ONCOTREE` | 10/163 | — |
-| `OMIMPS` | 9/163 | OMIM phenotypic series |
-| `birnlex` | 8/163 | neuroscience terminology |
-| `ICDO` | 7/163 | oncology morphology coding |
-| `CSP` | 3/163 | — |
-| `MFOMD` | 1/163 | mental functioning ontology |
-| `Wikipedia` | 1/163 | — |
+| `MEDGEN` | 155/164 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
+| `UMLS` | 155/164 | concept mapping across vocabularies |
+| `DOID` | 138/164 | disease ontology |
+| `NCIT` | 135/164 | cancer and biomedical terminology |
+| `SCTID` | 134/164 | clinical coding (SNOMED CT) |
+| `MESH` | 128/164 | literature search |
+| `ICD9` | 118/164 | burden — historical coding, still the key for older series |
+| `icd11.foundation` | 101/164 | burden — current WHO classification |
+| `EFO` | 90/164 | experimental factor ontology — the key into GWAS and biobank data |
+| `ICD10CM` | 88/164 | burden — the route into GBD cause mappings |
+| `Orphanet` | 78/164 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
+| `GARD` | 76/164 | rare disease information |
+| `MedDRA` | 49/164 | adverse event and regulatory coding |
+| `NANDO` | 38/164 | Japanese intractable disease designations |
+| `ICD10WHO` | 36/164 | burden — the route into GBD cause mappings |
+| `OMIM` | 33/164 | genetic — gene and variant level |
+| `NORD` | 27/164 | rare disease information |
+| `HP` | 21/164 | — |
+| `ONCOTREE` | 10/164 | — |
+| `OMIMPS` | 9/164 | OMIM phenotypic series |
+| `birnlex` | 8/164 | neuroscience terminology |
+| `ICDO` | 7/164 | oncology morphology coding |
+| `CSP` | 3/164 | — |
+| `MFOMD` | 1/164 | mental functioning ontology |
+| `Wikipedia` | 1/164 | — |
 
 Per record:
 
@@ -266,6 +266,7 @@ Per record:
 - **cystic-fibrosis** — `DOID:1485` · `GARD:0006233` · `ICD10CM:E84` · `ICD10WHO:E84` · `ICD9:277.0` · `MEDGEN:41393` · `MESH:D003550` · `MedDRA:10011762` · `NANDO:1200922,1201021,2100035,2200205` · `NCIT:C2975` · `NORD:1026` · `OMIM:219700` · `Orphanet:586` · `SCTID:190905008` · `UMLS:C0010674` · `icd11.foundation:514403112`
 - **dengue** — `DOID:12205` · `EFO:0005547` · `GARD:0006254` · `ICD10CM:A90` · `ICD9:061` · `MEDGEN:3721` · `MESH:D003715` · `MedDRA:10012310` · `NCIT:C34528` · `Orphanet:99828` · `SCTID:38362002` · `UMLS:C0011311`
 - **depression** — `DOID:1470` · `EFO:0003761` · `ICD9:296.2,296.20,296.3,296.30` · `MEDGEN:266123` · `MESH:D003865` · `MFOMD:0000143` · `NCIT:C35094` · `OMIM:608516` · `SCTID:370143000` · `UMLS:C1269683`
+- **diabetic-retinopathy** — `DOID:8947` · `EFO:0003770` · `ICD9:362.0` · `MEDGEN:3786` · `MESH:D003930` · `NCIT:C34538` · `SCTID:4855003` · `UMLS:C0011884` · `icd11.foundation:1006882070`
 - **diarrhoeal-disease** — `DOID:13250` · `HP:0002014` · `ICD9:009.2` · `MEDGEN:713159` · `MESH:D003967` · `NCIT:C2987` · `SCTID:128333008` · `UMLS:C1290807` · `icd11.foundation:116759077`
 - **dracunculiasis** — `DOID:14418` · `EFO:0007241` · `GARD:0006286` · `ICD10CM:B72` · `ICD10WHO:B72` · `ICD9:125.7` · `MEDGEN:41653` · `MESH:D004320` · `MedDRA:10013618` · `NCIT:C84677` · `NORD:1060` · `Orphanet:231` · `SCTID:396334002` · `UMLS:C0013100` · `icd11.foundation:1662537619`
 - **duchenne** — `DOID:11723` · `GARD:0006291` · `MEDGEN:3925` · `MESH:D020388` · `MedDRA:10013801` · `NANDO:1200488,2200856` · `NCIT:C75482` · `NORD:1065` · `OMIM:310200` · `Orphanet:98896` · `SCTID:76670001` · `UMLS:C0013264` · `icd11.foundation:1479561744`
@@ -460,6 +461,7 @@ work. Same question as the strata section, asked from the other side.
 - **congenital-heart-disease** — `also: congenital heart malformation` is the label of `MONDO:0019512` **congenital heart malformation** — the ontology holds it as its own entity, which the register currently folds into this record
 - **copd** — `also: chronic bronchitis` is the label of `MONDO:0005607` **chronic bronchitis** — the ontology holds it as its own entity, which the register currently folds into this record
 - **cryptococcal-meningitis** — `also: cryptococcosis` is the label of `MONDO:0005724` **cryptococcosis** — the ontology holds it as its own entity, which the register currently folds into this record
+- **diabetic-retinopathy** — `also: proliferative diabetic retinopathy` is the label of `MONDO:0001660` **proliferative diabetic retinopathy** — the ontology holds it as its own entity, which the register currently folds into this record
 - **diarrhoeal-disease** — `also: dysentery` is the label of `MONDO:0001517` **dysentery** — the ontology holds it as its own entity, which the register currently folds into this record
 - **echinococcosis** — `also: cystic echinococcosis` is the label of `MONDO:0018408` **cystic echinococcosis** — the ontology holds it as its own entity, which the register currently folds into this record
 - **echinococcosis** — `also: alveolar echinococcosis` is the label of `MONDO:0017282` **alveolar echinococcosis** — the ontology holds it as its own entity, which the register currently folds into this record
@@ -563,5 +565,4 @@ which are one word and genuine — so it is left visible and named here.
 
 ## Changes since the last snapshot
 
-- `MONDO:0019632` **new** — first time this identifier has been snapshotted
-- `MONDO:0100001` **new** — first time this identifier has been snapshotted
+- `MONDO:0005266` **new** — first time this identifier has been snapshotted

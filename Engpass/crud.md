@@ -26,10 +26,10 @@ quietly absorbs records written afterwards stops being the test it was.
 
 | obstacle | records | maps to |
 |---|---:|---|
-| `who-progresses` | 79 | **READ** — which one, in whom — the largest obstacle in the register |
+| `who-progresses` | 80 | **READ** — which one, in whom — the largest obstacle in the register |
 | `protective-immunity` | 25 | **—** — instruct an immune system BEFORE the cell event; not an operation on cells |
 | `burden-unknown` | 24 | **—** — epidemiology; nobody counted |
-| `tissue-repair` | 21 | **CREATE** — replace what was lost |
+| `tissue-repair` | 22 | **CREATE** — replace what was lost |
 | `cell-targeting` | 15 | **ADDRESS** — not an operation — the precondition all four need |
 | `pathogen-persistence` | 14 | **DELETE** — a reservoir no drug reaches |
 | `no-model-system` | 11 | **?** — unclassified |
@@ -42,12 +42,12 @@ quietly absorbs records written afterwards stops being the test it was.
 | `microbiome-control` | 2 | **?** — unclassified |
 | `in-silico-physiology` | 2 | **?** — unclassified |
 | `regeneration-rate` | 2 | **?** — unclassified |
+| `function-restoration` | 2 | **?** — unclassified |
 | `lithium-mechanism` | 2 | **?** — unclassified |
 | `programme-restart` | 1 | **?** — unclassified |
-| `function-restoration` | 1 | **?** — unclassified |
 | `anaesthesia-mechanism` | 1 | **?** — unclassified |
 
-**136 record-citations point at CRUD-shaped obstacles; 106 point at
+**138 record-citations point at CRUD-shaped obstacles; 107 point at
 obstacles the framing cannot touch.**
 
 And the records say it almost in the framing's own words. `hearing-loss`: *"hair
@@ -68,16 +68,16 @@ anything else.
 
 ## Where it breaks
 
-**Of 891 blockers across 205 records, 295 — 33% —
+**Of 895 blockers across 206 records, 297 — 33% —
 are the kind a perfected cell-level capability could clear.**
 
 | blocker kind | n | share | cell-level CRUD? |
 |---|---:|---:|---|
-| `knowledge` | 266 | 29.9% | **yes** |
-| `logistics` | 144 | 16.2% | no |
-| `diagnosis` | 139 | 15.6% | *splits — see below* |
-| `policy` | 106 | 11.9% | no |
-| `cost` | 77 | 8.6% | no |
+| `knowledge` | 268 | 29.9% | **yes** |
+| `logistics` | 145 | 16.2% | no |
+| `diagnosis` | 139 | 15.5% | *splits — see below* |
+| `policy` | 106 | 11.8% | no |
+| `cost` | 78 | 8.7% | no |
 | `evidence-incomplete` | 51 | 5.7% | no |
 | `no-sponsor` | 34 | 3.8% | no |
 | `adherence` | 23 | 2.6% | no |
@@ -86,7 +86,7 @@ are the kind a perfected cell-level capability could clear.**
 | `candidate-untested` | 11 | 1.2% | **yes** |
 | `manufacturing` | 10 | 1.1% | no |
 
-**596 of 891 blockers — 67% — are logistics,
+**598 of 895 blockers — 67% — are logistics,
 cost, policy, no-sponsor, manufacturing, regulatory, adherence, absent evidence, or
 a test that exists and is not used.** None of them is a biology problem.
 
@@ -131,7 +131,7 @@ three million dollars, and reaches almost nobody.
 If the theory is right, the records blocked **only** by knowledge should be clean
 CRUD statements — nothing else is in the way, so what remains must be an operation.
 
-**2 of 205 records qualify: `huntington`, `rhabdomyosarcoma`.**
+**2 of 206 records qualify: `huntington`, `rhabdomyosarcoma`.**
 
 That is the whole test set, and it is the register's most-repeated finding arriving
 from a new direction: **almost nothing in medicine is held up by biology alone.**
@@ -160,7 +160,7 @@ The link was added on 2026-08-28, and the record states that this test is why.
 
 ### The weaker test, and why it proves nothing yet
 
-Relaxing to records where knowledge is at least half the blockers gives 31:
+Relaxing to records where knowledge is at least half the blockers gives 32:
 
 - `rhabdomyosarcoma` — 5/5
 - `huntington` — 1/1
@@ -188,6 +188,7 @@ Relaxing to records where knowledge is at least half the blockers gives 31:
 - `invasive-aspergillosis` — 3/6
 - `ulcerative-colitis` — 2/4
 - `hpv-infection` — 2/4
+- `diabetic-retinopathy` — 2/4
 - `nmosd` — 2/4
 - `sleep-apnoea` — 2/4
 - `cryptosporidiosis` — 3/6

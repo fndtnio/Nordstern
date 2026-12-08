@@ -3,7 +3,7 @@
 > **Generated. Do not edit.** `python3 check.py --holes > holes.md`
 > The holes live in `entities/*.yaml`; this file is a view of them.
 
-**1233 entries across 205 of 205 records.**
+**1240 entries across 206 of 206 records.**
 
 Each one was written while rating a specific disease, by somebody who
 had just declined to fill that field with a plausible guess. So every
@@ -609,6 +609,18 @@ and this view cannot tell you which.
 - Whether MDD is one entity is unresolved, and if it is not, every number in this file is an average over unlike things. This is the register's most consequential open question about a high-burden entry.
 - No objective diagnostic marker, so treatment allocation is trial and error.
 - The mechanism of every effective treatment, including the fast-acting ones and ECT, is unknown. `intervention` improving without `mechanism` moving is the definition of this quadrant and should be watched as a pattern.
+
+### diabetic retinopathy
+
+`diabetic-retinopathy` · `FND-D-0206` · managed · 7 holes
+
+- > **NO `ylds`, AND THIS IS THE RECORD THAT MOST DESERVES THEM.** No deaths and 103 million people with a blinding disease means both burden operators return nothing. `records-queue.md`'s demand for `ylds` was triggered by exactly this class of record — `glaucoma`, `refractive-error`, `retinopathy-of-prematurity`, `migraine` — and this is the largest of them. **Running the GBD export would change this record's standing more than any new fact about the disease.**
+- > **`toll: major` IS RATED ON DELIBERATE DESTRUCTION AND THE SCHEMA CANNOT MARK THAT.** Panretinal photocoagulation's harm is its mechanism of action, not a complication: the field loss is how the treatment works. `cataract` is the other record of this kind and is `toll: minor` because the lens is replaceable. **A field for *the harm is the mechanism* would catch both**, and nothing in `SCHEMA.md` distinguishes an intended sacrifice from an adverse effect.
+- > **`intervention: suppressive` UNDER-RATES PHOTOCOAGULATION AND THE RECORD CHOSE THAT DELIBERATELY.** PRP is a finite intervention that ends proliferative disease, which is the literal `curative` definition. It is not rated so because the disease ends by removing the organ's periphery. **If the register ever gets a rung for a cure that costs function, this record and `cataract` are the two that need it.**
+- > **NO `strata`, AND THE DISEASE IS DEFINED BY ITS STAGES.** Non-proliferative, proliferative, and macular oedema have different treatments, different efficacy and different residues, and the grading scales that separate them are the best-validated in the register. **This is the record where `strata` would be easiest to populate and it is empty**, because the fractions by stage were not sourced.
+- > **THE EARLY-WORSENING FIGURES ARE FROM TYPE 1 DIABETES AND INSULIN, AND ARE APPLIED HERE TO A TYPE 2 AND GLP-1 QUESTION.** The DCCT was type 1. The mechanism argument — that rate of change is the exposure — is supported by the pancreas-transplant and bariatric-surgery observations, but **the quantitative transfer to semaglutide in type 2 diabetes is reasoning rather than measurement**, and this record should not be cited as though it were the latter.
+- > **NAION IS NOT THIS DISEASE AND THE PUBLIC DISCUSSION CONFLATES THEM.** The FDA's November 2026 class-wide GLP-1 warning concerns non-arteritic anterior ischaemic optic neuropathy — optic nerve, not retina; occurring in non-diabetics; usually permanent; mechanism unknown. **It has nothing to do with early worsening of retinopathy** and is filed as a separate Engpass obstacle. Two different eye problems attached to one drug class is exactly the situation in which a register earns its keep.
+- > **THE `access: 0.3` AND `caught_in_time: 0.35` FIGURES ARE REASONED AND CARRY THE RECORD'S ARGUMENT.** Screening coverage data exist by country and none was sourced. Given that this record's entire claim is that the failure is attendance rather than medicine, **those two numbers are the ones a critic should attack first.**
 
 ### diarrhoeal disease
 

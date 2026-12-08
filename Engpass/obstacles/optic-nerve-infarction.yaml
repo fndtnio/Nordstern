@@ -1,0 +1,204 @@
+slug: optic-nerve-infarction
+id: FND-O-0037
+name: Why does the optic nerve head infarct, and do the GLP-1 drugs make it happen?
+kind: mechanism
+resolution: open
+
+# **THE FIRST OBSTACLE IN THIS REGISTER THAT BLOCKS KNOWING A TREATMENT'S HARM
+# RATHER THAN A DISEASE'S CAUSE, AND THAT IS WORTH FLAGGING BEFORE ANYTHING
+# ELSE.**
+#
+# All 35 existing entries ask what is wrong, what we cannot do, or what we cannot
+# measure about an illness. This one asks **what a drug three Nordstern records
+# now depend on might be doing to people's eyes** — and it qualifies on Engpass's
+# own test, because `obesity`, `type-2-diabetes` and `sleep-apnoea` all lean on
+# GLP-1 receptor agonists and not one of them can state the toll.
+#
+# Raised 2026-12-08 after the FDA required a class-wide NAION warning. **It is
+# deliberately two questions in one name**, because the public discussion has
+# merged them and they have different answers: *what causes NAION at all*, which
+# has been open for decades, and *whether these drugs cause it*, which is two
+# years old and currently contradicted.
+#
+# **AND IT IS NOT DIABETIC RETINOPATHY.** `diabetic-retinopathy` (FND-D-0206) was
+# written the same day and holds the other GLP-1 eye story — early worsening after
+# abrupt glycaemic correction, which is a rate-of-change effect with a thirty-year
+# literature and is **not** this. Optic nerve, not retina. Non-diabetics included.
+# Usually permanent. Separate record, separate obstacle, on purpose.
+
+question: >
+  **NAION is an infarction of the front of the optic nerve, and nobody knows what
+  causes it — including in the great majority of cases where no drug is
+  involved.** A patient wakes with painless vision loss in one eye, the disc is
+  swollen, and within weeks the swelling resolves into permanent pallor and a
+  permanent field defect. There is no effective treatment.
+  **What constrains any explanation is anatomy, and the anatomy is unusual.**
+  The axons of the retinal ganglion cells leave the eye through a hole in the
+  sclera. That hole does not expand. So anything that swells inside it compresses
+  its own blood supply — **a compartment syndrome in a space the width of a
+  pencil lead** — which is why the process is self-amplifying once started and why
+  the principal anatomical risk factor is a small, crowded disc with little or no
+  physiological cup. Less room to begin with.
+  **And the timing is the other clue.** NAION characteristically begins overnight
+  and is noticed on waking, which is what the FDA's own description of the
+  reported cases says. That points at perfusion pressure during nocturnal
+  blood-pressure dipping, in a circulation supplied by the posterior ciliary
+  arteries with little collateral — a watershed.
+  So a mechanism must act through **perfusion, crowding, or both**. That is a real
+  constraint and it is not an answer: nothing establishes what tips an at-risk
+  disc into infarction on one particular night.
+  **The second question is whether a drug class now taken by tens of millions of
+  people for weight does it.** On 9 November 2026 the FDA required every GLP-1
+  receptor agonist — semaglutide, tirzepatide, liraglutide, dulaglutide and the
+  rest — to add NAION to Warnings and Precautions, class-wide, irrespective of
+  indication, stating that cases have been reported for all marketed drugs in the
+  class. **It is not a boxed warning.** *(The label text itself was not read for
+  this record; this is from coverage of the safety communication.)*
+
+what_it_unblocks: >
+  **PRESCRIBING A DRUG CLASS TO TENS OF MILLIONS OF PEOPLE WITH A QUANTIFIED
+  RATHER THAN AN UNQUANTIFIED BLINDNESS RISK.** That is the whole of it, and it is
+  a different kind of payoff from anything else in this register: not a cure, not
+  a capability, but **the ability to state a toll.**
+  Three Nordstern records depend on these drugs. `obesity` is `managed` at reach
+  0.06 and GLP-1 agonists are the first intervention to move it. `type-2-diabetes`
+  is `curable` at reach 0.035. `sleep-apnoea` (FND-D-0202) records tirzepatide
+  reducing the apnoea-hypopnoea index by 12 to 52 events an hour and calls it the
+  first route around that disease's adherence problem. **None of those three
+  records can say what the eye risk is**, because nobody can.
+  A mechanism would do more than settle the association. **It would identify who
+  should not take the drug** — if crowding and nocturnal perfusion are the
+  substrate, then a dilated fundus examination finding a disc at risk is a cheap
+  test that already exists, and the question becomes screening rather than
+  avoidance. That is the actionable version and it is unavailable without the
+  mechanism.
+  It would also serve `glaucoma`, the register's other optic neuropathy, where
+  retinal ganglion cell death is the shared endpoint and perfusion is one of the
+  contested contributors.
+
+why_hard: >
+  **The event is rare, sudden, unilateral and unwitnessed.** Population incidence
+  of NAION runs in the single-digit-to-low-tens per 100,000 per year, it happens
+  during sleep, and the patient presents after the fact. There is no prodrome to
+  catch and nothing to measure during the event.
+  **There is no animal model worth the name.** The human optic nerve head's
+  geometry — the crowded scleral canal, the cup, the specific vascular supply — is
+  what the hypothesis is about, and it is not reproduced in the species available.
+  `animal-translation` (`FND-O-0010`) and `no-model-system` (`FND-O-0013`) both
+  apply, and the second more than the first.
+  **The drug question is confounded in both directions and the two published
+  studies demonstrate it.** The alarming result came from a neuro-ophthalmology
+  referral centre, where patients arrive *because* they have optic nerve disease;
+  the reassuring one came from a claims database, where NAION is identified by
+  diagnostic code and milder cases never reach a code at all. **One design
+  over-ascertains and the other under-ascertains, and neither error is
+  measurable.**
+  **And the comparator is sick.** People prescribed GLP-1 agonists have diabetes,
+  obesity, hypertension and sleep apnoea — every one of them a candidate risk
+  factor for optic nerve ischaemia. Disentangling the drug from the reason for the
+  drug is the whole problem, and randomisation is the only clean answer for an
+  outcome too rare for any feasible trial to power.
+
+claims:
+  - unblocks: obesity
+    standing: alleged
+    why: >
+      `managed` at reach 0.06 — among the lowest in the register — and the GLP-1
+      agonists are the first intervention with a real prospect of moving it. The
+      drugs are being taken by people who are not ill in the conventional sense,
+      at enormous scale, for years.
+      **The claim is that an unquantified risk of irreversible monocular blindness
+      is a different thing in that population than in a diabetic one**, because
+      the benefit per patient is smaller and the number exposed is far larger.
+      Quantifying it is what lets the trade be made rather than guessed.
+      `alleged`, and the honest counter-argument is that the risk may turn out to
+      be zero, in which case this obstacle unblocks nothing and resolves to
+      `refuted`.
+  - unblocks: type-2-diabetes
+    standing: alleged
+    why: >
+      `curable` at reach 0.035, with GLP-1 agonists central to current practice.
+      Patients here have the underlying vascular disease that is itself the
+      competing explanation for optic nerve ischaemia, which makes this the
+      population in which the question is hardest to answer and most often asked.
+      **The claim is narrow: a mechanism would separate the drug's contribution
+      from the disease's**, which no observational design can do.
+  - unblocks: sleep-apnoea
+    standing: alleged
+    why: >
+      FND-D-0202 rates tirzepatide as the first intervention with a plausible
+      route around CPAP's adherence problem — **the binding constraint in that
+      whole record.** If a GLP-1 agonist is going to be offered to a large share
+      of 425 million people with moderate-to-severe disease, its ophthalmic safety
+      stops being a footnote.
+      Worth noting the irony this register should record rather than smooth over:
+      **obstructive sleep apnoea is itself a suspected risk factor for NAION**,
+      through nocturnal hypoxia and blood-pressure swings. So the drug and the
+      disease it treats are both candidate causes of the same injury, and nothing
+      currently separates them. `alleged`, and the most confounded of the three.
+
+holes:
+  - >
+    **THE TWO PUBLISHED STUDIES DISAGREE BY A FACTOR THE REGISTER SHOULD STATE
+    NUMERICALLY RATHER THAN CALL "MIXED EVIDENCE".** A single-centre matched
+    cohort reported a 36-month cumulative NAION incidence of **8.9% (95% CI
+    4.5-13.1)** in semaglutide-prescribed patients with type 2 diabetes against
+    1.8% in comparators, hazard ratio **4.28 (95% CI 1.62-11.29)**, on **17 events
+    against 6** (`10.1001/jamaophthalmol.2024.2296`). A claims-database study of
+    **37.1 million people with type 2 diabetes including 810,390 new semaglutide
+    users** found an incidence of **14.5 per 100,000 person-years** and a hazard
+    ratio *"not different"* from comparator (`10.1001/jamaophthalmol.2024.6555`).
+    **8.9% over three years is roughly three percent a year. 14.5 per 100,000
+    person-years is 0.0145 percent a year.** Those differ by a factor of
+    approximately two hundred. The first cannot be a population risk; it is what
+    counting optic neuropathy in a neuro-ophthalmology clinic produces. **The
+    whole alarming signal is seventeen events.**
+  - >
+    **THE FDA ACTED ANYWAY, AND THIS OBSTACLE SHOULD NOT TREAT THAT AS A
+    CONTRADICTION.** A Warnings and Precautions addition is not a finding of
+    causation. The standard is case reports across a class, biological
+    plausibility, a serious irreversible outcome, and a cheap mitigation — tell
+    patients that sudden painless monocular vision loss needs same-day
+    ophthalmology. Under that asymmetry, warning is correct while causation is
+    unproven. **The error is reading "FDA added a warning" as "FDA concluded the
+    drug causes this", and a register that made that error would be inventing a
+    toll.** No Nordstern record has had its `toll` changed on the strength of this.
+  - >
+    **THE TWO QUESTIONS IN THIS RECORD'S NAME MAY NEED SPLITTING AND ARE HELD
+    TOGETHER DELIBERATELY FOR NOW.** *What causes NAION* is a decades-old
+    mechanism question with no drug in it. *Whether GLP-1 agonists cause NAION* is
+    a pharmacovigilance question that could be resolved by epidemiology without
+    any mechanism at all. **They are kept in one entry because the mechanism is
+    what would make the second question answerable rather than merely
+    arbitrated** — and because `FND-O-0006` was split the previous day and the
+    machinery is proven if this needs it.
+  - >
+    **AN OUTCOME THIS RARE MAY NOT BE RANDOMISABLE, WHICH IS A REAL AND POSSIBLY
+    PERMANENT LIMIT.** At 14.5 per 100,000 person-years, a trial powered to detect
+    a doubling would need a population and a duration nobody will fund for a
+    safety endpoint. **So this may be a question that epidemiology cannot settle
+    and only mechanism can**, which is unusual and is the strongest argument for
+    holding it as a mechanism obstacle rather than as a safety signal.
+  - >
+    **NO NORDSTERN RECORD CITES THIS AND ALL THREE CLAIMS ARE `alleged`.** Like
+    `ageing-mechanism` and `endothelial-hyperpolarization` before it, this is held
+    on argument. **The difference is that here the argument is about a harm**, and
+    the register has no precedent for how long to wait before concluding that an
+    unquantified toll was not worth filing.
+  - >
+    **`glaucoma` IS THE ADJACENT RECORD AND IS NOT CLAIMED.** Both are optic
+    neuropathies ending in retinal ganglion cell death, and perfusion is a
+    contested contributor in both. It is left unclaimed because glaucoma's
+    pressure-lowering treatment works and its blockers are elsewhere —
+    **but if a mechanism of optic nerve ischaemia is found, that record should be
+    re-examined against it.**
+  - >
+    **THE FDA LABEL TEXT WAS NOT READ.** Everything about the regulatory action
+    here comes from coverage of the November 2026 safety communication, not from
+    the label or the communication itself. The scope, the section and the
+    class-wide extent are consistently reported and **the exact wording is not
+    established in this record.**
+
+asserted:
+  date: 2026-12-08
+  by: [claude, jeremy]

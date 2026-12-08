@@ -35743,6 +35743,230 @@
    }
   },
   {
+   "slug": "diabetic-retinopathy",
+   "id": "FND-D-0206",
+   "name": "diabetic retinopathy",
+   "also": [
+    "DR",
+    "proliferative diabetic retinopathy",
+    "PDR",
+    "diabetic macular oedema",
+    "DME",
+    "diabetic eye disease"
+   ],
+   "mondo": "MONDO:0005266",
+   "kind": "disease",
+   "residual": false,
+   "contested": false,
+   "burden": {
+    "prevalence": {
+     "value": 103120000.0,
+     "units": "adults worldwide with diabetic retinopathy in 2020. **The clinically decisive subsets are smaller and are the ones to use**: 28.54 million with vision-threatening DR and 18.83 million with clinically significant macular oedema. Among people with diabetes, 22.27% have DR and 6.17% have vision-threatening disease — so roughly **one diabetic in sixteen already has sight at risk**, which is the number that should drive screening policy",
+     "src": {
+      "id": "10.1016/j.ophtha.2021.04.027",
+      "retrieved": "2026-12-08",
+      "quote": "Among individuals with diabetes, global prevalence was 22.27% (95% confidence interval [CI], 19.73%-25.03%) for DR, 6.17% (95% CI, 5.43%-6.98%) for VTDR, and 4.07% (95% CI, 3.42%-4.82%) for CSME. In 2020, the number of adults worldwide with DR, VTDR, and CSME was estimated to be 103.12 million, 28.54 million, and 18.83 million, respectively"
+     }
+    },
+    "note": "**NO `deaths` AND NO `ylds`, WHICH IS THE WRONG WAY ROUND FOR THIS RECORD.** Diabetic retinopathy does not kill and it blinds at scale, so `knowledge_gap` returns `None` and the register can rank it on nothing. **This is the 57th such record and among the worst-served by the omission** — vision loss is precisely what the disability metric exists to capture, and `refractive-error`, `glaucoma` and `retinopathy-of-prematurity` were the four records whose invisibility started `records-queue.md`'s demand for `ylds` in the first place. This record joins them. The prevalence figure is 2020 and the source projects growth to 2045. It tracks diabetes prevalence, so `obesity` and `type-2-diabetes` are upstream of this number in a way the schema cannot express."
+   },
+   "axes": {
+    "mechanism": "established",
+    "intervention": "suppressive",
+    "prevention": "risk-reduction",
+    "ongoing": "high",
+    "efficacy": {
+     "value": 0.9,
+     "units": "fraction-of-patients (sight preserved by timely treatment) — reasoned, high, and **rated on preventing blindness rather than on restoring vision, which are very different claims.** Panretinal photocoagulation and anti-VEGF agents reliably halt or reverse the processes that destroy central vision when applied in time. **What is already lost is largely not recoverable**, which is why `caught_in_time` matters more here than `efficacy`",
+     "src": "reasoning"
+    },
+    "access": {
+     "value": 0.3,
+     "units": "fraction-of-patients (screened and treated in time) — reasoned, and limited by screening rather than by treatment. A dilated retinal photograph is cheap; repeated intravitreal injections by an ophthalmologist are not, and most of the world's diabetics live where neither is routine",
+     "src": "reasoning"
+    }
+   },
+   "measurement": {
+    "diagnostic": "objective",
+    "prognostic": "good",
+    "predictive": "partial",
+    "witness": "**THIS IS THE BEST-MEASURED DISEASE IN THE REGISTER AND IT IS WORTH SAYING SO PLAINLY.** The retina is the only part of the body you can photograph directly. Fundus imaging, optical coherence tomography and angiography grade severity on standardised scales with real prognostic content: the grade predicts progression well enough to set the screening interval, which is why `prognostic: good` — a rating almost nothing else here earns. **AND IT IS THE DISEASE WHERE MACHINE DIAGNOSIS ARRIVED FIRST**, for the same reason: a labelled image dataset and a gradeable output. Autonomous AI screening is in routine use, and the economics have been measured rather than asserted — in a Singaporean health system, semi-automated screening cost **US$62 per patient per year against $77 for human assessment**, saving about 20% of the screening budget (`10.1016/s2589-7500(20)30060-1`). **So this record's measurement problem is not accuracy, cost or automation. It is attendance.** A screening programme that works, costs little and can run without an ophthalmologist still requires the patient to come, which makes this the cleanest instance in the corpus of a solved measurement and an unsolved delivery. `predictive: partial`: grade and OCT findings guide the choice between laser, injection and surgery, imperfectly."
+   },
+   "toll": {
+    "severity": "major",
+    "permanent": true,
+    "what": "**THE OLDEST EFFECTIVE TREATMENT WORKS BY DESTROYING RETINA, DELIBERATELY, AND THAT IS NOT A SIDE EFFECT.** Panretinal photocoagulation burns the peripheral retina to remove the ischaemic tissue driving neovascularisation. It saves central vision by sacrificing peripheral and night vision — permanently, by design. Patients lose visual field and dark adaptation and keep the ability to read. **`cataract` is this register's other record where the cure is destruction — remove the lens — and that one is `curable` at `toll: minor` because the lens is replaceable. Retina is not.** So this is the same therapeutic logic with a permanent price, and it is the clearest case in the corpus of a treatment whose mechanism *is* a harm. The newer route has a different toll: intravitreal injection carries endophthalmitis risk per injection — small, and multiplied by a schedule that may run monthly for years. Retinal detachment and cataract from the needle. Vitrectomy carries its own. `severity: major` and `permanent: true` are rated on photocoagulation, because that is what a large share of patients with proliferative disease still receive.",
+    "incidence": {
+     "value": 0.35,
+     "units": "fraction-of-treated (permanent visual field or night-vision loss from photocoagulation, plus the rarer injection and surgical harms) — reasoned, and high because the principal harm is intended rather than accidental",
+     "src": "reasoning"
+    }
+   },
+   "residue": {
+    "severity": "catastrophic",
+    "permanent": true,
+    "what": "**WHAT IS LOST IS NOT RECOVERED, AND THAT IS THE WHOLE ARGUMENT FOR SCREENING.** Photoreceptors and retinal ganglion cells do not regenerate. Treatment halts progression; it does not rebuild. A patient who presents with macular ischaemia or a long-standing tractional detachment keeps what vision remains and no more. So the residue is permanent visual impairment up to blindness, with everything that follows: loss of driving, of employment, of independent living, and the fall risk that `osteoporosis` and the missing `falls` record hold. **Diabetic retinopathy is routinely described as a leading cause of blindness in working-age adults**, which is a statement about years of disability rather than about numbers of eyes. `catastrophic` is correct on `SCHEMA.md`'s definition — permanently disabling in its own right — and this is one of the few records where that rating is uncontroversial. **It is also the record where `FND-O-0002` *Can destroyed tissue be repaired?* and `FND-O-0020` *Can a function that is gone be put back?* bite hardest**, because the tissue in question is photographable and nobody can regrow it.",
+    "incidence": {
+     "value": 0.15,
+     "units": "fraction-of-patients (permanent visual impairment among those with diabetic retinopathy) — reasoned, and dominated by the vision-threatening subset rather than by the 103 million total",
+     "src": "reasoning"
+    }
+   },
+   "window": {
+    "what": "**THE WINDOW IS YEARS WIDE, PAINLESS, AND SILENT, WHICH IS THE WORST POSSIBLE COMBINATION.** Retinopathy progresses from microaneurysms through non-proliferative stages to neovascularisation without symptoms. **By the time a patient notices anything, the disease is usually advanced** — central vision is the last thing to go, so the patient's own experience is a lagging indicator of a decade of damage. That is why screening works and why it is the whole game: a photograph taken annually finds the disease in the years when treatment preserves sight, and the patient has no reason to attend. **AND THERE IS A SECOND, PERVERSE WINDOW — THE THREE TO SIX MONTHS AFTER GLUCOSE CONTROL IS ABRUPTLY IMPROVED**, when retinopathy transiently worsens. It is the only window in this register that is **opened by effective treatment of the underlying disease.** See `witness.prevention`.",
+    "closes_on": "the years of asymptomatic progression before central vision is involved; and separately, the 3-6 months after an abrupt improvement in glycaemic control, during which existing retinopathy may transiently worsen",
+    "recurs": true,
+    "caught_in_time": {
+     "value": 0.35,
+     "units": "fraction-of-patients (found by screening while treatment still preserves sight) — reasoned, and **the most important number in this record**: it is what separates a treatable disease from a blinding one, and it is low for reasons that have nothing to do with ophthalmology",
+     "src": "reasoning"
+    }
+   },
+   "witness": {
+    "mechanism": "`established`, and comfortably so. Chronic hyperglycaemia damages the retinal microvasculature through mechanisms that are individually well characterised — polyol flux, advanced glycation end-products, protein kinase C activation, hexosamine pathway flux, oxidative stress — producing pericyte loss, basement membrane thickening, capillary occlusion and increased permeability. Occlusion makes the retina ischaemic; ischaemic retina releases **vascular endothelial growth factor**; VEGF drives both the leakage that causes macular oedema and the fragile new vessels that bleed and contract into tractional detachment. **AND THE CHAIN PASSED ITS FORWARD TEST TWICE, WHICH IS RARE IN THIS REGISTER.** Blocking VEGF treats both the oedema and the neovascularisation — a drug designed from the mechanism, working on the phenotype the mechanism predicts. And destroying ischaemic peripheral retina removes the VEGF source and halts proliferation, which is the same mechanism exploited by subtraction. **Two therapeutic strategies from one chain, both effective.** `obesity`'s and `type-2-diabetes`'s records should be read against this one: the complication is better explained than the disease that causes it. What is not explained: why two patients with the same HbA1c for the same twenty years have different retinas. Genetic and haemodynamic modifiers are suspected and the question is `who-progresses` (`FND-O-0001`) again.",
+    "intervention": "`suppressive`, rated on anti-VEGF, which restores and preserves vision **for as long as injections continue** and confers little once they stop. Monthly to quarterly intravitreal injection, indefinitely, is the modern standard for diabetic macular oedema. **Panretinal photocoagulation is finite and arguably `curative` for proliferative disease, and this record does not rate it that way for a reason**: it ends the proliferation by destroying the tissue that drives it, so the disease stops and the retina is permanently smaller. Calling that a cure would let the ladder score a trade as a win. It is in `toll` instead. Vitrectomy clears non-clearing haemorrhage and repairs tractional detachment — mechanical repair of damage already done. **AND THE PRICE FINDING HERE IS AMONG THE MOST EXTREME IN MEDICINE.** In a head-to-head randomised comparison of the three anti-VEGF agents for diabetic macular oedema, the incremental cost-effectiveness ratios against bevacizumab were **$1,110,000 per QALY for aflibercept and $1,730,000 per QALY for ranibizumab** (`10.1001/jamaophthalmol.2016.1669`). Bevacizumab is the cheap off-label option. **A register that holds `sickle-cell` at reach 0.001 for want of money should note that this is what the money buys elsewhere.**",
+    "prevention": "`risk-reduction`, and **this axis is where the paradox lives, so read it before quoting anything about glycaemic control and eyes.** Glycaemic control prevents retinopathy over years — that is the DCCT's central result and it is not in doubt. Blood pressure control and lipid control contribute. **BUT IMPROVING CONTROL ABRUPTLY TRANSIENTLY WORSENS EXISTING RETINOPATHY.** From the DCCT: *\"Early worsening was observed at the 6- and/or 12-month visit in 13.1% of 711 patients assigned to intensive treatment and in 7.6% of 728 patients assigned to conventional treatment (odds ratio, 2.06)\"* — with the conclusion that *\"the long-term benefits of intensive insulin treatment greatly outweighed the risks of early worsening\"* and that no case led to serious visual loss (`10.1001/archopht.116.7.874`). **AND IT IS NOT A PROPERTY OF ANY DRUG.** A review puts it at *\"10-20% of patients within 3-6 months after abrupt improvement of glucose control, and in nearly two times that proportion in patients with advanced baseline diabetic retinopathy\"*, and records it *\"after pancreas transplantation or bariatric surgery\"* as well as with intensive insulin (`10.1016/j.diabet.2017.10.014`). **Nobody is giving a transplanted pancreas a pharmacological side effect. The rate of change is the exposure.** **WHICH IS HOW THIS RECORD READS THE GLP-1 RETINOPATHY SIGNAL.** A semaglutide analysis said as much in 2018 — *\"Guidance regarding the early worsening of DR is recommended with insulin. Similar recommendations may be appropriate for semaglutide\"* (`10.1111/dom.13172`) — and across 23 randomised trials and 22,096 patients the pooled retinopathy risk was **RR 1.14 (95% CI 0.98-1.33)**, not significant (`10.1007/s40261-021-01110-w`). **The register's position is that this is the insulin phenomenon under a new name**, and that the actionable consequence is a retinal examination before starting rapid correction in anybody with established retinopathy — not avoiding the drug. `prevention` stays `risk-reduction` and not `prophylaxis`: control reduces incidence substantially and eliminates nothing.",
+    "ongoing": "`high`, and on two counts that compound. Everyone with diabetes needs lifelong retinal screening at intervals set by their grade — an appointment that produces information and, for most, no treatment. Everyone with macular oedema on anti-VEGF needs an injection into the eye every one to three months, indefinitely, each requiring a clinic visit, a procedure and a recovery. **A needle in the eye every month for years is at the top of this axis by any reading**, and it sits alongside `sleep-apnoea`'s nightly mask and `opioid-use-disorder`'s daily supervised dose as the three records arguing that `ongoing` is measuring at least two different things — frequency and dread — and reports one number."
+   },
+   "holes": [
+    "> **NO `ylds`, AND THIS IS THE RECORD THAT MOST DESERVES THEM.** No deaths and 103 million people with a blinding disease means both burden operators return nothing. `records-queue.md`'s demand for `ylds` was triggered by exactly this class of record — `glaucoma`, `refractive-error`, `retinopathy-of-prematurity`, `migraine` — and this is the largest of them. **Running the GBD export would change this record's standing more than any new fact about the disease.**",
+    "> **`toll: major` IS RATED ON DELIBERATE DESTRUCTION AND THE SCHEMA CANNOT MARK THAT.** Panretinal photocoagulation's harm is its mechanism of action, not a complication: the field loss is how the treatment works. `cataract` is the other record of this kind and is `toll: minor` because the lens is replaceable. **A field for *the harm is the mechanism* would catch both**, and nothing in `SCHEMA.md` distinguishes an intended sacrifice from an adverse effect.",
+    "> **`intervention: suppressive` UNDER-RATES PHOTOCOAGULATION AND THE RECORD CHOSE THAT DELIBERATELY.** PRP is a finite intervention that ends proliferative disease, which is the literal `curative` definition. It is not rated so because the disease ends by removing the organ's periphery. **If the register ever gets a rung for a cure that costs function, this record and `cataract` are the two that need it.**",
+    "> **NO `strata`, AND THE DISEASE IS DEFINED BY ITS STAGES.** Non-proliferative, proliferative, and macular oedema have different treatments, different efficacy and different residues, and the grading scales that separate them are the best-validated in the register. **This is the record where `strata` would be easiest to populate and it is empty**, because the fractions by stage were not sourced.",
+    "> **THE EARLY-WORSENING FIGURES ARE FROM TYPE 1 DIABETES AND INSULIN, AND ARE APPLIED HERE TO A TYPE 2 AND GLP-1 QUESTION.** The DCCT was type 1. The mechanism argument — that rate of change is the exposure — is supported by the pancreas-transplant and bariatric-surgery observations, but **the quantitative transfer to semaglutide in type 2 diabetes is reasoning rather than measurement**, and this record should not be cited as though it were the latter.",
+    "> **NAION IS NOT THIS DISEASE AND THE PUBLIC DISCUSSION CONFLATES THEM.** The FDA's November 2026 class-wide GLP-1 warning concerns non-arteritic anterior ischaemic optic neuropathy — optic nerve, not retina; occurring in non-diabetics; usually permanent; mechanism unknown. **It has nothing to do with early worsening of retinopathy** and is filed as a separate Engpass obstacle. Two different eye problems attached to one drug class is exactly the situation in which a register earns its keep.",
+    "> **THE `access: 0.3` AND `caught_in_time: 0.35` FIGURES ARE REASONED AND CARRY THE RECORD'S ARGUMENT.** Screening coverage data exist by country and none was sourced. Given that this record's entire claim is that the failure is attendance rather than medicine, **those two numbers are the ones a critic should attack first.**"
+   ],
+   "blockers": [
+    {
+     "kind": "logistics",
+     "blocks": "a photograph being taken of an eye that cannot feel the disease",
+     "obstacles": [],
+     "what": "**THE BINDING CONSTRAINT, AND IT IS AN ATTENDANCE PROBLEM WITH A SOLVED TECHNOLOGY BEHIND IT.** Retinal screening finds treatable disease years before symptoms. The image is cheap, the grading can be automated, and autonomous AI screening has been costed at **US$62 per patient per year against $77 for human assessment** in a real health system. So nothing scientific or economic stands in the way. What stands in the way is a person with no symptoms attending an annual appointment that will usually find nothing — **and a disease whose first symptom arrives a decade after treatment would have worked.** Compare `insomnia`'s digital CBT-I: a solved technology problem and an unsolved delivery problem. Second record this week with that shape.",
+     "who_could": [
+      "health-system",
+      "government",
+      "payer"
+     ],
+     "scale": 28000000.0,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "cost",
+     "blocks": "the affordable drug being the one that is used",
+     "obstacles": [],
+     "what": "**INCREMENTAL COST-EFFECTIVENESS RATIOS OF $1.11 MILLION AND $1.73 MILLION PER QALY, AGAINST A CHEAP OFF-LABEL ALTERNATIVE TESTED HEAD TO HEAD.** Aflibercept and ranibizumab against bevacizumab for diabetic macular oedema (`10.1001/jamaophthalmol.2016.1669`). Conventional willingness-to-pay thresholds sit two orders of magnitude below that. Bevacizumab is unlicensed for the eye and must be compounded, which is the stated reason for preferring the licensed agents and is also a regulatory and liability fact rather than a clinical one. **The register should record this plainly: in a disease that blinds 28 million people, the difference between the cheap option and the licensed one is over a million dollars per quality-adjusted year** — and in most of the world the question is moot because neither is available.",
+     "who_could": [
+      "payer",
+      "government",
+      "manufacturer",
+      "health-system"
+     ],
+     "scale": 18000000.0,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "knowledge",
+     "blocks": "saying whose retina will fail",
+     "obstacles": [
+      "who-progresses"
+     ],
+     "what": "Two patients with the same glycaemic history for twenty years have different retinas, and nothing identifies which one needs intensive screening. Genetic and haemodynamic modifiers are suspected and unestablished. Cites `who-progresses` (`FND-O-0001`). **The practical consequence is that screening must be universal**, which is why the logistics blocker above is as large as it is: a predictive test would let the programme shrink to the people who need it.",
+     "who_could": [
+      "academic",
+      "sponsor"
+     ],
+     "scale": null,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "knowledge",
+     "blocks": "putting back vision that is already gone",
+     "obstacles": [
+      "tissue-repair",
+      "function-restoration"
+     ],
+     "what": "Every available treatment halts progression. None restores a lost photoreceptor or ganglion cell, so the patient who presents late keeps what remains. Cites `FND-O-0002` and `FND-O-0020`. **This is where those two obstacles bite hardest in the whole register**, because the tissue is directly photographable, its loss is quantifiable, and the failure is therefore visible in a way it is not for `stroke` or `cerebral-palsy`.",
+     "who_could": [
+      "academic",
+      "sponsor",
+      "philanthropy"
+     ],
+     "scale": null,
+     "standing": "documented",
+     "src": "recall"
+    }
+   ],
+   "assertion": {
+    "id": "FND-A-0207",
+    "rated": "2026-12-08",
+    "by": [
+     "claude"
+    ]
+   },
+   "mondo_term": {
+    "label": "diabetic retinopathy",
+    "definition": "A chronic, pathological complication associated with diabetes mellitus, where retinal damages are incurred due to microaneurysms in the vasculature of the retina, progressively leading to abnormal blood vessel growth, and swelling and leaking of fluid from blood vessels, resulting in vision loss or blindness.",
+    "release": "2026-12-01"
+   },
+   "derived": {
+    "status": "active",
+    "superseded_by": null,
+    "capability": "managed",
+    "terms": "costly",
+    "residue_terms": "harsh",
+    "restored": "both",
+    "has_residue": true,
+    "reach": 0.27,
+    "delivery": "barely",
+    "knowledge_gap": null,
+    "delivery_gap": null,
+    "bucket": "held-off",
+    "bucket_tags": [
+     "cannot-reach-people"
+    ],
+    "solved": false,
+    "solved_step": 0,
+    "knowledge_yld": null,
+    "delivery_yld": null,
+    "quadrant": "known & treatable",
+    "orphaned": true,
+    "survival_band": "n/a",
+    "survival_outcome": "n/a",
+    "survival_sentence": "",
+    "survival_gain": null,
+    "was_uniformly_fatal": false,
+    "no_longer_terminal": false,
+    "spans_ladder": false,
+    "has_window": true,
+    "overtreatment_risk": false,
+    "futile_treatment_risk": false,
+    "cured_at_a_price": true,
+    "harm_without_benefit": false,
+    "cheapest_priced_blocker": 18000000.0,
+    "only_knowledge_blockers": false,
+    "measurement_gap": false,
+    "blocker_kinds": [
+     "cost",
+     "knowledge",
+     "logistics"
+    ],
+    "actors": [
+     "academic",
+     "government",
+     "health-system",
+     "manufacturer",
+     "payer",
+     "philanthropy",
+     "sponsor"
+    ],
+    "unsourced_scalars": 0
+   }
+  },
+  {
    "slug": "mcas",
    "id": "FND-D-0021",
    "name": "mast cell activation syndrome",
