@@ -3,7 +3,7 @@
 > **Generated. Do not edit.** `python3 check.py --holes > holes.md`
 > The holes live in `entities/*.yaml`; this file is a view of them.
 
-**1219 entries across 203 of 203 records.**
+**1233 entries across 205 of 205 records.**
 
 Each one was written while rating a specific disease, by somebody who
 had just declined to fill that field with a plausible guess. So every
@@ -89,6 +89,18 @@ and this view cannot tell you which.
 - > **MISTYPING IS A SAFETY PROBLEM AND THE SCHEMA HAS NOWHERE TO PUT IT.** AL and ATTR look alike on imaging and are treated completely differently, and the distinction requires mass spectrometry on the deposit or a careful combination of free-light-chain testing, genotyping and scintigraphy. Treating AL as ATTR means the clone is never touched. The register can record `diagnostic: objective`, and cannot record *the objective test distinguishes this entity from the one in the next record and is often not done*. **Proposed as a gaps.md entry rather than written to one.**
 - > `deaths` is absent rather than estimated. See `burden.note`.
 - > **The Mondo term is the parent and includes localized AL, which this record excludes** (MONDO:0019438 against the narrower MONDO:0017816 `primary systemic amyloidosis`). Flagged rather than resolved, because the register's rule is that a wrong identifier is worse than a debatable one and the decision is the owner's.
+
+### alpha-gal syndrome
+
+`alpha-gal-syndrome` · `FND-D-0205` · managed · 7 holes
+
+- > **`intervention: suppressive` MAY UNDERSTATE IT, AND THE WANING SENSITISATION IS THE REASON.** If alpha-gal IgE reliably declines when bites stop, and tolerance reliably returns, the rung is `curative` — a finite intervention ending the disease. **How reliable, how long, and in what fraction of patients was not sourced here**, and it is the most valuable missing number in the file, because it decides a rung and therefore the quadrant.
+- > **THE SEROPREVALENCE FIGURE WAS NOT RETRIEVED** from the blood-donor survey across ten states (`10.15585/mmwr.mm7525a1`), only its framing. **The ratio of sensitised to symptomatic is the number this whole record turns on** — it determines how wrong the 450,000 estimate is and why screening is dominated — and this record quotes the estimate without it.
+- > **WHETHER FATAL CASES ARE ALPHA-GAL OR COMORBID MAST CELL DISEASE IS DISPUTED IN PRINT AND THE EXCHANGE WAS NOT READ.** `10.1016/j.jaip.2026.01.019` is a reply to the argument; neither side's reasoning was retrieved. **The dispute runs between this record and `mcas`**, and the post-mortem tryptase ambiguity described in the witness is this record's own reading, not either party's argument.
+- > **MEDICAL PRODUCTS CONTAINING ALPHA-GAL ARE A HAZARD WITH NO FIELD.** Cetuximab, gelatin-containing products, heparin and bovine or porcine bioprosthetic valves. **A patient could avoid red meat scrupulously and be anaphylactic on the operating table**, and nothing in this schema connects a dietary allergy to an implant or an infusion. `rheumatic-heart-disease` and the valve-replacement pathway are the records this should link to and there is no mechanism to link them.
+- > **THE ONLY RELIABLE PREVENTIVE ACT IS NOT BEING BITTEN, AND IT IS THE SAME UNDELIVERED LEVER AS `lyme-disease`'s.** Two records now share it and neither cites an obstacle for it, because it is not a knowledge problem — it is that nobody owns tick-bite prevention.
+- > **NO `strata`, AND SEVERITY IS THE SPLIT THAT MATTERS.** Patients whose reactions are urticarial and patients who have had anaphylaxis are different records in every practical sense, and the cofactor effect — alcohol, exercise, NSAIDs — means the same patient is two strata on different evenings. No fractions were located.
+- > **GEOGRAPHY IS BAKED INTO THE BURDEN AND NOT INTO THE RECORD.** AGS tracks *Amblyomma americanum*; other tick species elsewhere are implicated and the non-US picture was not examined. A national US estimate stands in for a global record, which is the same flaw `lyme-disease` carries.
 
 ### amyotrophic lateral sclerosis
 
@@ -1179,6 +1191,18 @@ and this view cannot tell you which.
 - > **The damage index cannot separate disease damage from treatment damage**, so `toll.incidence` and `residue.incidence` are partitioned by reasoning rather than measured. They are the two softest numbers in the record and they are the two the record most wants to be right.
 - > `untreated` survival is reconstructed from pre-1950 series and is marked in the field.
 - > **Whether the CAR-T evidence should move `intervention` is the open question** and it is a rating decision, not a fact. See `moved` 2022.
+
+### Lyme disease
+
+`lyme-disease` · `FND-D-0204` · curable · 7 holes
+
+- > **POST-TREATMENT LYME DISEASE SYNDROME PROBABLY WANTS ITS OWN RECORD, WITH `contested: true`, AND MONDO ALREADY HAS THE TERM** (`MONDO:0700280`). This record rates Lyme disease — an infection that is cured — and carries PTLDS only in `residue`, which understates it: those patients are disabled, their condition has no established mechanism, no effective treatment, and the most organised patient community in infectious disease. **Splitting would put the settled half and the contested half in the right places**, and would let the contested record sit beside `me-cfs`, which it resembles. Doing it is Jeremy's call; the argument against is that two records with one name invites exactly the conflation the split is meant to prevent.
+- > **NO AUTHORITATIVE NATIONAL CASE ESTIMATE IS PINNED DOWN AND THE `incidence` FIGURE IS THIS RECORD'S OWN ARITHMETIC** from the source's counts. Widely quoted US figures in the hundreds of thousands per year derive from several different methods — claims data, laboratory testing volumes, surveillance reporting — that are not interchangeable, and none was verified here. **This is the weakest sourced claim in the file.**
+- > **WHY LYMErix WAS WITHDRAWN IS NOT SOURCED AND IS NOT ASSERTED.** A licensed human vaccine for a disease with no vaccine is a remarkable fact and the reasons matter: if it was withdrawn on commercial grounds after advocacy about unproven harms, that is a `policy` blocker of the exact kind the `standing` axis exists to test, and it would be among the register's most important findings. **If it was withdrawn for a real safety signal, the opposite.** Nothing here distinguishes them and a plausible story was not written down. **This is the highest-value unresolved item in the record.**
+- > **THE VLA15 LITERATURE CONTAINS A RETRACTION.** `10.1177/25151355261476385` retracts `10.1177/25151355251387927`, a paper on VLA15 safety and immunogenicity. The booster paper cited above is clean and separate. Recorded because a vaccine candidate's evidence base having a retraction in it is something anybody relying on this record should know.
+- > **FOUR COINFECTING ORGANISMS ARE NAMED IN THE OPPOSING LITERATURE AND THE REGISTER HOLDS NONE OF THEM.** *Babesia*, *Anaplasma*, *Ehrlichia*, *Bartonella*. Whatever the merits of the coinfection argument, the register cannot evaluate it while babesiosis, anaplasmosis and ehrlichiosis are absent — **this record is the first tick-borne entry in 203 and the route needs more than one.**
+- > **`residue.incidence: 0.1` IS THE MOST CONTESTED NUMBER HERE AND VARIES BY AN ORDER OF MAGNITUDE IN THE LITERATURE** depending on whether the denominator is laboratory-confirmed infection or self-reported diagnosis, and on whether a control group is used. It drives `residue_terms` and therefore the quadrant.
+- > **NO `strata`, AND GEOGRAPHY IS THE OBVIOUS SPLIT.** European Lyme borreliosis differs from North American — different *Borrelia* genospecies, more neuroborreliosis and borrelial lymphocytoma, less arthritis — and the record rates a blend. `erythema migrans`-only disease and disseminated disease are a second split with different `efficacy`.
 
 ### lymphatic filariasis
 

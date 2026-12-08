@@ -1,0 +1,368 @@
+slug: alpha-gal-syndrome
+id: FND-D-0205
+name: alpha-gal syndrome
+also: [AGS, alpha-gal allergy, tick-borne red meat allergy, mammalian meat allergy, galactose-alpha-1,3-galactose allergy]
+mondo: MONDO:0100001
+kind: disease
+residual: false
+contested: false
+
+# **A TICK BITE CAUSES A FOOD ALLERGY. NOTHING ELSE IN THIS REGISTER HAS THAT
+# SHAPE.**
+#
+# An arthropod injects a carbohydrate, the immune system makes IgE against it,
+# and months later a meal of mammalian meat causes anaphylaxis — **three to six
+# hours after eating, not minutes.** The vector is in one record's territory, the
+# phenotype is in another's, and the delay means the patient cannot identify
+# their own trigger. Added 2026-12-08 after `lyme-disease`, prompted by a fatality
+# report.
+#
+# **AND IT CARRIES THE SHARPEST FINDING ANY RECENT ARTICLE HAS PRODUCED: THE
+# OBVIOUS RESPONSE TO IT IS HARMFUL.** A news story about a man dying hours after
+# a cheesesteak generates exactly one question — *should I be tested?* — and
+# population screening of asymptomatic people is **dominated**: it costs more and
+# produces fewer quality-adjusted years than not screening. See
+# `witness.prevention`. The register has no other record where the intuitive
+# public-health response has been modelled and found actively worse than nothing.
+
+burden:
+  prevalence:
+    value: 4.5e5
+    units: >
+      people in the United States estimated to have alpha-gal **syndrome** as of
+      2022 — and the word syndrome is load-bearing. **Sensitisation is far
+      commoner than disease**: the source states that diagnosis requires *both*
+      compatible symptoms *and* serologic IgE, and that sensitisation *"may be
+      asymptomatic in a large proportion of individuals"*
+      (`10.1016/j.jaip.2026.03.023`). A seroprevalence survey of blood donors
+      across ten states exists and its figure was not retrieved here.
+      Distribution tracks the lone star tick, so this is a regional disease
+      reported nationally
+    src:
+      id: 10.15585/mmwr.mm7525a1
+      retrieved: 2026-12-08
+      quote: >
+        As of 2022, AGS was estimated to affect up to 450,000 persons in the
+        United States
+  note: >
+    **"UP TO" IS DOING REAL WORK IN THAT FIGURE AND SHOULD NOT BE DROPPED WHEN IT
+    IS QUOTED.** AGS has no notifiable-disease reporting in most of the United
+    States, the estimate derives from testing volumes rather than from
+    ascertained cases, and the gap between sensitisation and syndrome is exactly
+    where an estimate built on antibody tests goes wrong.
+    **NO `deaths` FIGURE, AND THE REASON IS THAT THE DOCUMENTED TOTAL IS TWO.**
+    A fatality was reported in 2026 (`10.1056/nejmc2611002`) and is described in
+    the surrounding reporting as the **second** documented US death, the first
+    being in 2024. **A disease with two recorded deaths and 450,000 cases is not
+    a disease the register should rank on mortality** — and its authors say
+    attribution at post mortem cannot be certain, because no test links a specific
+    exposure to the illness.
+
+axes:
+  mechanism: established
+  intervention: suppressive
+  prevention: risk-reduction
+  ongoing: high
+  efficacy:
+    value: 0.85
+    units: >
+      fraction-of-patients (course altered by avoiding mammalian products) —
+      reasoned, high, and **high for the reason that makes avoidance diseases
+      unusual: the treatment is certain to work if it is followed.** There is no
+      pharmacological uncertainty here. Rated below 0.95 because the exposures
+      are not all identifiable — dairy, gelatin, and a list of medical products
+      most patients do not know to ask about
+    src: reasoning
+  access:
+    value: 0.3
+    units: >
+      fraction-of-patients (diagnosed and successfully avoiding) — reasoned, and
+      limited by diagnosis rather than by anything costing money. The specific
+      IgE test is cheap and widely available; **the problem is that nobody orders
+      it, because a reaction three to six hours after dinner does not look like a
+      food allergy to the patient or the clinician**
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: none
+  predictive: n/a
+  witness: >
+    **`diagnostic: objective` AND UNUSUALLY WELL EARNED — A SPECIFIC IgE TEST FOR
+    A DEFINED CARBOHYDRATE EPITOPE.** Cheap, available, reproducible. By the
+    standards of the rest of allergy this is enviable.
+    **AND IT IS USELESS WITHOUT THE HISTORY, WHICH IS THE WHOLE PROBLEM.** The
+    source is explicit that diagnosis *"requires both the presence of clinically
+    compatible symptoms and the detection of serologic immunoglobulin E (IgE)
+    antibodies against alpha-gal"*. A positive test in somebody with no symptoms
+    is not a diagnosis — it is a risk factor of unknown magnitude, and treating it
+    as a diagnosis is what makes screening harmful.
+    **`prognostic: none`, AND THIS IS THE RATING WITH THE MOST CONSEQUENCE IN THE
+    FILE.** Nothing predicts which sensitised person will react, or how severely,
+    or whether their next reaction will be hives or fatal. Reactions vary within
+    the same patient with cofactors — alcohol, exercise, NSAIDs — which is
+    characteristic of this allergy and makes individual risk close to
+    unforecastable. **The screening analysis is downstream of exactly this**: you
+    cannot target a preventive intervention on a test that does not stratify risk.
+
+toll:
+  severity: none
+  permanent: false
+  what: >
+    **THE TREATMENT IS A DIET, SO THERE IS NO PHARMACOLOGICAL TOLL AT ALL — AND
+    THAT IS WHY `toll` IS THE WRONG FIELD FOR WHAT THIS COSTS.**
+    Adrenaline auto-injectors carry essentially no harm and are rescue rather than
+    treatment. What the patient actually pays is in `ongoing`: a permanent dietary
+    restriction covering beef, pork, lamb, venison, and in many patients dairy and
+    gelatin — which removes a large part of most cuisines and makes eating outside
+    the home an interrogation.
+    `severity: none` is literally correct and reads as though this condition is
+    cheap. **Fourth record to show that `toll` measures the pharmacology and
+    nothing else**, after `celiac-disease`, `opioid-use-disorder` and `self-harm`.
+  incidence:
+    value: 0.0
+    units: >
+      fraction-of-treated (permanent harm from treatment) — zero, because the
+      treatment is not eating something
+    src: reasoning
+
+residue:
+  severity: minor
+  permanent: false
+  what: >
+    **UNUSUALLY FOR THIS REGISTER, THE SENSITISATION CAN FADE.** If further tick
+    bites are avoided, alpha-gal IgE declines over months to years and some
+    patients regain tolerance to mammalian meat. That makes this one of very few
+    records where the underlying abnormality is **reversible without treatment** —
+    by not being bitten again.
+    What is left otherwise: anaphylaxis survived leaves little physically, and
+    hypoxic injury after a severe episode is possible and rare. The durable
+    residue is behavioural — hypervigilance about food, and in a patient who has
+    had a severe reaction, a reasonable fear of eating.
+    `permanent: false` rests on the waning sensitisation, which is why that
+    sentence is first.
+  incidence:
+    value: 0.05
+    units: >
+      fraction-of-patients (permanent sequelae) — reasoned, low, and dominated by
+      the rare severe episode rather than by the allergy itself
+    src: reasoning
+
+window:
+  what: >
+    **THE WINDOW IS THREE TO SIX HOURS LONG, IT OPENS AFTER DINNER, AND IT IS
+    USUALLY SPENT ASLEEP. THAT IS THE DISTINCTIVE DANGER OF THIS DISEASE.**
+    Ordinary food anaphylaxis begins within minutes, while the patient is awake,
+    at the table, with the cause obvious. Alpha-gal reactions begin hours later —
+    because the epitope is carried on glycolipids that are absorbed and processed
+    slowly — which means a reaction to an evening meal starts in the middle of the
+    night. **The reported fatality was a man found in his bathroom hours after
+    eating.**
+    So the acute window has all the properties that make a treatable emergency
+    lethal: delayed onset, no obvious trigger, the patient alone and possibly
+    asleep, and a rescue drug that works only if someone administers it. Compare
+    `self-harm`'s naloxone problem — a treatment whose window is minutes cannot be
+    delivered through a clinic, and here it cannot be delivered through a patient
+    who is unconscious.
+    The second window is the diagnostic one and it is years wide: every month
+    undiagnosed is another month of eating the thing.
+  closes_on: >
+    the minutes of an anaphylactic episode beginning three to six hours after a
+    meal, frequently at night and frequently unwitnessed
+  recurs: true
+  caught_in_time:
+    value: 0.5
+    units: >
+      fraction-of-patients (reaching adrenaline or care during a severe episode)
+      — reasoned, and a guess shaped by the fact that the reaction is nocturnal
+      and the patient may be alone
+    src: reasoning
+
+witness:
+  mechanism: >
+    `established`, and the chain is complete and strange.
+    Galactose-α-1,3-galactose is a carbohydrate present on the glycoproteins and
+    glycolipids of non-primate mammals and **absent in humans**, who lost the
+    synthesising enzyme — which is why it can be an allergen at all. Certain
+    ticks, principally *Amblyomma americanum* in the United States, carry
+    alpha-gal in their saliva; the source states that *"bites from this tick
+    introduce alpha-gal through its saliva, which can trigger the allergy"*
+    (`10.15585/mmwr.mm7525a1`). The bite drives an IgE response to a sugar, which
+    is itself unusual — most allergens are proteins.
+    Then eating mammalian meat delivers the same epitope, and **the delay is
+    explained rather than mysterious**: alpha-gal arrives bound to glycolipids,
+    which are absorbed and trafficked through chylomicron processing over hours
+    rather than presented promptly like a soluble protein. That accounts for the
+    three-to-six-hour interval, and it is the part of this mechanism most worth
+    knowing, because the delay is what hides the disease.
+    **THE HOLE IS NOT IN THE CHAIN BUT IN WHO WALKS DOWN IT.** Most sensitised
+    people never react. Nothing explains that, and it is `who-progresses`
+    (`FND-O-0001`) in a form where the exposure, the antibody and the trigger are
+    all identified and the outcome still is not predictable.
+    **AND WHETHER THE FATAL CASES ARE THIS DISEASE IS ARGUED OVER IN PRINT.** The
+    allergy literature carries a published exchange on whether fatal alpha-gal
+    reactions reflect comorbid mast cell disease
+    (`10.1016/j.jaip.2026.01.019` is a reply to that argument; **the exchange
+    itself was not read for this record**). The difficulty is real and worth
+    naming: a post-mortem tryptase establishes that mast cells degranulated
+    massively and **cannot separate an acute spike from a high baseline**, and a
+    high baseline is the marker of clonal mast cell disease. The register holds
+    `mcas` as `contested: true`, and **the dispute runs between these two
+    records.**
+  intervention: >
+    `suppressive`, rated to match `celiac-disease` for consistency: avoidance
+    restores a near-normal life and must be maintained indefinitely. **The
+    `celiac-disease` complaint applies unchanged — `SCHEMA.md` has no rung for an
+    avoidance treatment**, and this is the second record to argue for a sixth one.
+    **AND THERE IS A REAL ARGUMENT FOR `curative` THAT THIS RECORD DECLINES.**
+    Unlike coeliac disease, the sensitisation wanes when tick bites stop, and some
+    patients return to eating meat. A finite period of avoidance ending the
+    disease is the literal definition of the `curative` rung. It is not taken
+    because waning is neither reliable nor quick, and because in an endemic area
+    "stop being bitten" is not an intervention anybody can deliver. **If the
+    waning is better characterised than this record knows, the rung should move.**
+    What avoidance has to cover is wider than patients are told. Beef, pork, lamb
+    and game; dairy and gelatin in many patients; and **a list of medical products
+    that is the genuinely dangerous part** — cetuximab, whose anaphylaxis
+    reactions were how this epitope was identified as an allergen; gelatin-
+    containing products including some vaccines and volume expanders; heparin;
+    and bovine or porcine bioprosthetic heart valves. **A patient who avoids steak
+    and is given a pig valve has not avoided alpha-gal**, and no record in this
+    register links a dietary allergy to a surgical implant.
+    Adrenaline is rescue, not treatment, and belongs to `window`.
+  prevention: >
+    `risk-reduction` — and **the important finding on this axis is a negative one
+    about screening, which this record puts here because nowhere else fits it.**
+    What prevents the disease is not being bitten: permethrin-treated clothing,
+    repellent, habitat avoidance, body checks. Identical to `lyme-disease`'s
+    levers and delivered just as poorly.
+    **AND POPULATION SCREENING OF ASYMPTOMATIC PEOPLE HAS BEEN MODELLED AND IS
+    WORSE THAN DOING NOTHING.** From a health-economic analysis
+    (`10.1016/j.jaip.2026.03.023`), microsimulation of 3,431,477 per arm:
+    *"A no-screening approach was associated with $972,071,904 in savings, while
+    improving health quality by 439,845 QALYs. Extrapolated to the entire US
+    population, not screening (compared with screening) would result in savings
+    that could exceed $90 billion and preserve over 40 million QALYs during the
+    5-year horizon."* The conclusion: *"General screening of asymptomatic
+    populations to prevent fatal AGS would be a **low-value practice**."*
+    **That is not poor value. It is dominated — more cost and fewer good years.**
+    The mechanism of the harm is the disutility of a food-allergy diagnosis
+    imposed on a large number of people who would never have reacted: a
+    restricted diet, an auto-injector, and the anxiety, against a death risk the
+    test cannot stratify. It would only break even above a 50% annual anaphylaxis
+    risk.
+    **So this record's own axis says the obvious thing to do about it is wrong**,
+    which is a sentence the register should want to be able to write more often.
+  ongoing: >
+    `high`, matching `celiac-disease`, and for the same reason: a permanent
+    dietary restriction is a decision at every meal, every shop and every
+    invitation, and it extends to ingredients that are not declared as meat.
+    Harder than coeliac disease in one respect — gelatin and dairy are not
+    intuitive to a patient told they are allergic to red meat — and easier in
+    another, since the sensitisation may fade.
+    `celiac-disease`'s complaint about this axis holds: **it cannot distinguish a
+    burden of attention from a burden of treatment**, and this record is entirely
+    the former.
+
+holes:
+  - >
+    **`intervention: suppressive` MAY UNDERSTATE IT, AND THE WANING SENSITISATION
+    IS THE REASON.** If alpha-gal IgE reliably declines when bites stop, and
+    tolerance reliably returns, the rung is `curative` — a finite intervention
+    ending the disease. **How reliable, how long, and in what fraction of patients
+    was not sourced here**, and it is the most valuable missing number in the
+    file, because it decides a rung and therefore the quadrant.
+  - >
+    **THE SEROPREVALENCE FIGURE WAS NOT RETRIEVED** from the blood-donor survey
+    across ten states (`10.15585/mmwr.mm7525a1`), only its framing. **The ratio of
+    sensitised to symptomatic is the number this whole record turns on** — it
+    determines how wrong the 450,000 estimate is and why screening is dominated —
+    and this record quotes the estimate without it.
+  - >
+    **WHETHER FATAL CASES ARE ALPHA-GAL OR COMORBID MAST CELL DISEASE IS DISPUTED
+    IN PRINT AND THE EXCHANGE WAS NOT READ.** `10.1016/j.jaip.2026.01.019` is a
+    reply to the argument; neither side's reasoning was retrieved. **The dispute
+    runs between this record and `mcas`**, and the post-mortem tryptase
+    ambiguity described in the witness is this record's own reading, not either
+    party's argument.
+  - >
+    **MEDICAL PRODUCTS CONTAINING ALPHA-GAL ARE A HAZARD WITH NO FIELD.**
+    Cetuximab, gelatin-containing products, heparin and bovine or porcine
+    bioprosthetic valves. **A patient could avoid red meat scrupulously and be
+    anaphylactic on the operating table**, and nothing in this schema connects a
+    dietary allergy to an implant or an infusion. `rheumatic-heart-disease` and
+    the valve-replacement pathway are the records this should link to and there is
+    no mechanism to link them.
+  - >
+    **THE ONLY RELIABLE PREVENTIVE ACT IS NOT BEING BITTEN, AND IT IS THE SAME
+    UNDELIVERED LEVER AS `lyme-disease`'s.** Two records now share it and neither
+    cites an obstacle for it, because it is not a knowledge problem — it is that
+    nobody owns tick-bite prevention.
+  - >
+    **NO `strata`, AND SEVERITY IS THE SPLIT THAT MATTERS.** Patients whose
+    reactions are urticarial and patients who have had anaphylaxis are different
+    records in every practical sense, and the cofactor effect — alcohol, exercise,
+    NSAIDs — means the same patient is two strata on different evenings. No
+    fractions were located.
+  - >
+    **GEOGRAPHY IS BAKED INTO THE BURDEN AND NOT INTO THE RECORD.** AGS tracks
+    *Amblyomma americanum*; other tick species elsewhere are implicated and the
+    non-US picture was not examined. A national US estimate stands in for a
+    global record, which is the same flaw `lyme-disease` carries.
+
+blockers:
+  - kind: diagnosis
+    blocks: a reaction three to six hours after dinner being recognised as food allergy
+    obstacles: []
+    what: >
+      **THE DELAY IS THE DISEASE'S DEFENCE AND IT IS A DIAGNOSTIC PROBLEM RATHER
+      THAN A SCIENTIFIC ONE.** Food allergy is taught as minutes. A patient who
+      wakes at two in the morning with hives and abdominal pain does not connect
+      it to the steak at seven, and neither does the clinician they see a week
+      later. The specific IgE test is cheap, available and simply not ordered.
+      **Filed `diagnosis` and not `knowledge`: nothing needs discovering.** What
+      is needed is for *"did you eat mammalian meat in the six hours before this
+      started"* to be a question somebody asks — and for it to be asked of adults
+      with unexplained nocturnal anaphylaxis, which is a small and findable group.
+    who_could: [health-system, academic, patient-org]
+    scale: 4.5e5
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    blocks: saying which sensitised person will react, or how badly
+    obstacles: [who-progresses]
+    what: >
+      Most people with alpha-gal IgE never have a reaction, and nothing
+      distinguishes them from those who die. Cofactors — alcohol, exercise,
+      NSAIDs — change the threshold within a single patient, so the quantity being
+      predicted is not even stable.
+      **This blocker is why screening is harmful rather than merely useless.** A
+      test that identified the 450,000 at risk of anaphylaxis would be worth
+      having; a test that identifies everybody sensitised, with no way to stratify,
+      imposes a diet on a population to prevent a small number of deaths — which
+      is what the modelling found. `scale: null`.
+    who_could: [academic, sponsor]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: logistics
+    blocks: nobody owning tick-bite prevention
+    obstacles: []
+    what: >
+      The only intervention that prevents this disease outright is avoiding tick
+      bites, and it is the same unowned lever as `lyme-disease`'s: permethrin,
+      repellent, habitat awareness, body checks. Cheap, effective, and delivered
+      by nobody at scale.
+      **Two tick-borne records in this register now share one preventive failure**,
+      and it is the kind this project exists to count: no science is missing.
+    who_could: [health-system, government, patient-org]
+    scale: 1.0e6
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0206
+  rated: 2026-12-08
+  by: [claude]

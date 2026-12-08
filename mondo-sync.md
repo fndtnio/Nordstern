@@ -5,8 +5,8 @@ identifier once; this checks that it is still true and reports what Mondo
 knows that the register does not. Re-run after a Mondo release.
 
 - Mondo release: **2026-12-01** · checked 2026-12-08
-- 161 identifiers checked
-- 0 dead · 2 scope warnings · 122 import proposals
+- 163 identifiers checked
+- 0 dead · 2 scope warnings · 124 import proposals
 
 ## Dead join keys
 
@@ -33,6 +33,7 @@ reproducible in the first place.
 
 - **acute-bronchitis** — Mondo exact synonyms not in `also`: `bronchus inflammation`
 - **acute-myeloid-leukaemia** — Mondo exact synonyms not in `also`: `AML - acute myeloid leukaemia`, `AML - acute myeloid leukemia`, `ANLL`, `acute Nonlymphocytic leukaemia`, `acute Nonlymphocytic leukemia`, `acute granulocytic leukaemia`, `acute granulocytic leukemia`, `acute myeloblastic leukemia`, `acute myelocytic leukaemia`, `acute myelocytic leukemia`, `acute myelogenous leukemias`, `acute myeloid leukaemia (AML)`, `acute myeloid leukemia`, `acute myeloid leukemia (AML)`, `acute nonlymphocytic leukaemia`, `acute nonlymphocytic leukemia`, `hematopoeitic - acute Myleogenous leukaemia (AML)`, `hematopoeitic - acute Myleogenous leukemia (AML)`, `leukemia, myelocytic, acute`, `myeloid leukemia, acute`
+- **alpha-gal-syndrome** — Mondo exact synonyms not in `also`: `allergic galactose-alpha-1,3-galactose disease`, `red meat allergy`, `tick bite meat allergy`
 - **alzheimers** — Mondo exact synonyms not in `also`: `Alzheimer's dementia`
 - **anaemia** — Mondo exact synonyms not in `also`: `anaemia (disease)`, `anemia (disease)`
 - **anal-cancer** — Mondo exact synonyms not in `also`: `cancer of anal canal`, `malignant anal canal neoplasm`, `malignant neoplasm of anal canal`
@@ -98,6 +99,7 @@ reproducible in the first place.
 - **liver-cancer** — Mondo exact synonyms not in `also`: `cancer of liver`, `hepatic cancer`, `malignant liver neoplasm`, `malignant neoplasm of liver`, `malignant neoplasm of liver, not specified as primary or secondary`, `malignant neoplasm of liver, primary`, `malignant tumour of liver`, `primary malignant liver neoplasm`, `primary malignant neoplasm of liver`
 - **lung-cancer** — Mondo exact synonyms not in `also`: `cancer of lung`, `malignant lung neoplasm`, `malignant lung tumor`, `malignant lung tumour`, `malignant neoplasm of lung`, `malignant neoplasm of the lung`, `malignant tumor of lung`, `malignant tumor of the lung`, `malignant tumour of lung`, `malignant tumour of the lung`
 - **lupus** — Mondo exact synonyms not in `also`: `SLE - lupus erythematosus, systemic`, `lupus erythematosus, systemic`, `systemic lupus erythematosus (disease)`
+- **lyme-disease** — Mondo exact synonyms not in `also`: `Borrelia`, `Borrelia burgdorferi infection`, `Borreliella burgdorferi caused disease or disorder`
 - **lymphatic-filariasis** — Mondo exact synonyms not in `also`: `eyelid elephantiasis`
 - **macular-degeneration** — Mondo exact synonyms not in `also`: `Senile macular retinal degeneration`, `macular degeneration, age-related`
 - **marburg** — Mondo exact synonyms not in `also`: `MHF`, `Marburg disease`
@@ -191,31 +193,31 @@ is a join key into a dataset the register cannot currently reach.
 
 | source | records | what it unlocks |
 |---|---|---|
-| `MEDGEN` | 152/161 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
-| `UMLS` | 152/161 | concept mapping across vocabularies |
-| `DOID` | 135/161 | disease ontology |
-| `NCIT` | 133/161 | cancer and biomedical terminology |
-| `SCTID` | 132/161 | clinical coding (SNOMED CT) |
-| `MESH` | 126/161 | literature search |
-| `ICD9` | 116/161 | burden — historical coding, still the key for older series |
-| `icd11.foundation` | 99/161 | burden — current WHO classification |
-| `EFO` | 88/161 | experimental factor ontology — the key into GWAS and biobank data |
-| `ICD10CM` | 87/161 | burden — the route into GBD cause mappings |
-| `Orphanet` | 77/161 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
-| `GARD` | 75/161 | rare disease information |
-| `MedDRA` | 48/161 | adverse event and regulatory coding |
-| `NANDO` | 38/161 | Japanese intractable disease designations |
-| `ICD10WHO` | 36/161 | burden — the route into GBD cause mappings |
-| `OMIM` | 33/161 | genetic — gene and variant level |
-| `NORD` | 27/161 | rare disease information |
-| `HP` | 21/161 | — |
-| `ONCOTREE` | 10/161 | — |
-| `OMIMPS` | 9/161 | OMIM phenotypic series |
-| `birnlex` | 8/161 | neuroscience terminology |
-| `ICDO` | 7/161 | oncology morphology coding |
-| `CSP` | 3/161 | — |
-| `MFOMD` | 1/161 | mental functioning ontology |
-| `Wikipedia` | 1/161 | — |
+| `MEDGEN` | 154/163 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
+| `UMLS` | 154/163 | concept mapping across vocabularies |
+| `DOID` | 137/163 | disease ontology |
+| `NCIT` | 134/163 | cancer and biomedical terminology |
+| `SCTID` | 133/163 | clinical coding (SNOMED CT) |
+| `MESH` | 127/163 | literature search |
+| `ICD9` | 117/163 | burden — historical coding, still the key for older series |
+| `icd11.foundation` | 100/163 | burden — current WHO classification |
+| `EFO` | 89/163 | experimental factor ontology — the key into GWAS and biobank data |
+| `ICD10CM` | 88/163 | burden — the route into GBD cause mappings |
+| `Orphanet` | 78/163 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
+| `GARD` | 76/163 | rare disease information |
+| `MedDRA` | 49/163 | adverse event and regulatory coding |
+| `NANDO` | 38/163 | Japanese intractable disease designations |
+| `ICD10WHO` | 36/163 | burden — the route into GBD cause mappings |
+| `OMIM` | 33/163 | genetic — gene and variant level |
+| `NORD` | 27/163 | rare disease information |
+| `HP` | 21/163 | — |
+| `ONCOTREE` | 10/163 | — |
+| `OMIMPS` | 9/163 | OMIM phenotypic series |
+| `birnlex` | 8/163 | neuroscience terminology |
+| `ICDO` | 7/163 | oncology morphology coding |
+| `CSP` | 3/163 | — |
+| `MFOMD` | 1/163 | mental functioning ontology |
+| `Wikipedia` | 1/163 | — |
 
 Per record:
 
@@ -223,6 +225,7 @@ Per record:
 - **acute-bronchitis** — `CSP:2596-1500` · `DOID:6132` · `EFO:0009661` · `ICD9:466.0,490,491` · `MEDGEN:2736` · `MESH:D001991` · `NCIT:C2911` · `SCTID:32398004` · `UMLS:C0006277` · `icd11.foundation:11753425`
 - **acute-myeloid-leukaemia** — `DOID:9119` · `EFO:0000222` · `GARD:0012757` · `ICD10CM:C92.0` · `ICD9:205.0,205.00` · `ICDO:9861/3` · `MEDGEN:9730` · `MESH:D015470` · `MedDRA:10000880` · `NCIT:C3171` · `NORD:1905` · `OMIM:601626` · `ONCOTREE:AML` · `Orphanet:519` · `SCTID:91861009` · `UMLS:C0023467`
 - **al-amyloidosis** — `DOID:0080933` · `GARD:0005797` · `ICD10CM:E85.81` · `MEDGEN:75674` · `MESH:C531616` · `MedDRA:10036673` · `NANDO:1200211` · `NCIT:C158963` · `Orphanet:85443` · `UMLS:C0268381` · `icd11.foundation:1061366491,113043090`
+- **alpha-gal-syndrome** — `DOID:0070659` · `MEDGEN:1778444` · `UMLS:C5442181`
 - **als** — `DOID:332` · `GARD:0005786` · `HP:0007354` · `ICD10CM:G12.21` · `ICD9:335.20` · `MEDGEN:274` · `MESH:D000690` · `MedDRA:10002026` · `NANDO:1200002` · `NCIT:C34373` · `NORD:768` · `Orphanet:803` · `SCTID:86044005` · `UMLS:C0002736` · `birnlex:12566` · `icd11.foundation:1982355687`
 - **alzheimers** — `DOID:10652` · `HP:0002511` · `ICD10CM:G30` · `ICD10WHO:G30` · `ICD9:290.1,331.0` · `MEDGEN:1853` · `MESH:D000544` · `NCIT:C2866` · `Orphanet:238616` · `SCTID:142811000119104` · `UMLS:C0002395` · `birnlex:2092` · `icd11.foundation:1611724421`
 - **anaemia** — `DOID:2355` · `HP:0001903` · `ICD9:285.8,285.9` · `MEDGEN:1526` · `MESH:D000740` · `NCIT:C2869` · `SCTID:271737000` · `UMLS:C0002871`
@@ -304,6 +307,7 @@ Per record:
 - **liver-cancer** — `DOID:3571` · `GARD:0027613` · `ICD9:155.0,155.2` · `MEDGEN:87520` · `NCIT:C34803` · `SCTID:93870000` · `UMLS:C0345904` · `icd11.foundation:1605020868`
 - **lung-cancer** — `DOID:1324` · `ICD9:162.3,162.4,162.5,162.8,162.9` · `MEDGEN:66885` · `NCIT:C7377` · `OMIM:211980` · `SCTID:363358000` · `UMLS:C0242379`
 - **lupus** — `DOID:9074` · `HP:0002725` · `ICD10CM:M32` · `ICD10WHO:M32` · `ICD9:710.0` · `MEDGEN:6146` · `MESH:D008180` · `NANDO:1200272,2200416` · `NCIT:C3201` · `NORD:38` · `OMIM:152700` · `OMIMPS:601744` · `Orphanet:536` · `SCTID:55464009` · `UMLS:C0024141` · `icd11.foundation:749596428`
+- **lyme-disease** — `DOID:11729` · `EFO:0008510` · `GARD:0027870` · `ICD10CM:A69.2` · `ICD9:088.81` · `MEDGEN:44213` · `MESH:D008193` · `MedDRA:10025169` · `NCIT:C45161` · `Orphanet:91546` · `SCTID:48982009` · `UMLS:C0024198` · `icd11.foundation:1600014919`
 - **lymphatic-filariasis** — `DOID:12211` · `EFO:0007272` · `GARD:0003321` · `ICD9:374.83` · `MEDGEN:8583` · `MESH:D004605` · `MedDRA:10016675` · `NCIT:C128360` · `NORD:1082` · `Orphanet:2035` · `SCTID:14100003,240820001` · `UMLS:C0013884` · `icd11.foundation:247221550`
 - **macular-degeneration** — `DOID:10871` · `EFO:0001365` · `GARD:0027715` · `ICD9:362.50` · `MEDGEN:116576` · `NCIT:C84391` · `OMIMPS:603075` · `Orphanet:279` · `SCTID:267718000` · `UMLS:C0242383` · `birnlex:12812` · `icd11.foundation:1514301548`
 - **malaria** — `DOID:12365` · `EFO:0001068` · `GARD:0006961` · `ICD10CM:B53` · `ICD9:084,084.6` · `MEDGEN:7443` · `MESH:D008288` · `MedDRA:10025487` · `NCIT:C34797` · `NORD:1395` · `Orphanet:673` · `SCTID:61462000` · `UMLS:C0024530` · `icd11.foundation:1439886552`
@@ -559,5 +563,5 @@ which are one word and genuine — so it is left visible and named here.
 
 ## Changes since the last snapshot
 
-- `MONDO:0007147` **new** — first time this identifier has been snapshotted
-- `MONDO:0013600` **new** — first time this identifier has been snapshotted
+- `MONDO:0019632` **new** — first time this identifier has been snapshotted
+- `MONDO:0100001` **new** — first time this identifier has been snapshotted

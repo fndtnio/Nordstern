@@ -31826,19 +31826,19 @@ window.NORDSTERN_SNAPSHOTS = [
   "date": "2026-12-08",
   "register": "nordstern",
   "records": {
-   "active": 203,
+   "active": 205,
    "deprecated": 0
   },
   "capability": {
-   "curable": 98,
-   "managed": 52,
+   "curable": 99,
+   "managed": 53,
    "unsolved": 26,
    "partial": 20,
    "preventable": 7
   },
   "solved": {
-   "of": 203,
-   "can_end": 105,
+   "of": 205,
+   "can_end": 106,
    "reaches_most": 13,
    "solved": 11,
    "reach_floor": 0.6,
@@ -31852,13 +31852,13 @@ window.NORDSTERN_SNAPSHOTS = [
   "survival": {
    "bands": {
     "good chance": 101,
-    "n/a": 84,
+    "n/a": 86,
     "a chance": 10,
     "terminal": 8
    },
    "rated": 119,
    "outcomes": {
-    "n/a": 84,
+    "n/a": 86,
     "cured": 71,
     "delayed": 22,
     "held": 20,
@@ -32029,8 +32029,8 @@ window.NORDSTERN_SNAPSHOTS = [
     }
    },
    "a": {
-    "changes-you": 80,
-    "held-off": 52,
+    "changes-you": 81,
+    "held-off": 53,
     "defines-your-life": 22,
     "back-to-normal": 21,
     "ends-it-later": 21,
@@ -32039,14 +32039,14 @@ window.NORDSTERN_SNAPSHOTS = [
     "never-safe": 1
    },
    "b": {
-    "cannot-reach-people": 87,
+    "cannot-reach-people": 88,
     "needs-more-evidence": 60,
     "nobody-makes-it": 35,
     "cannot-aim-it": 33,
     "found-too-late": 16,
     "no-starting-point": 15
    },
-   "b_untagged": 49,
+   "b_untagged": 50,
    "members": {
     "cellulitis": {
      "id": "FND-D-0176",
@@ -32120,6 +32120,11 @@ window.NORDSTERN_SNAPSHOTS = [
      "b": [
       "needs-more-evidence"
      ]
+    },
+    "lyme-disease": {
+     "id": "FND-D-0204",
+     "a": "changes-you",
+     "b": []
     },
     "botulism": {
      "id": "FND-D-0154",
@@ -32916,6 +32921,13 @@ window.NORDSTERN_SNAPSHOTS = [
       "needs-more-evidence"
      ]
     },
+    "alpha-gal-syndrome": {
+     "id": "FND-D-0205",
+     "a": "held-off",
+     "b": [
+      "cannot-reach-people"
+     ]
+    },
     "keloid": {
      "id": "FND-D-0140",
      "a": "changes-you",
@@ -33466,7 +33478,7 @@ window.NORDSTERN_SNAPSHOTS = [
    }
   },
   "quadrant": {
-   "known & treatable": 151,
+   "known & treatable": 153,
    "known & modifiable": 19,
    "engineering problem": 18,
    "frontier": 8,
@@ -33474,8 +33486,8 @@ window.NORDSTERN_SNAPSHOTS = [
    "empirical foothold": 1
   },
   "delivery": {
-   "barely": 98,
-   "partly": 55,
+   "barely": 99,
+   "partly": 56,
    "—": 33,
    "mostly": 11,
    "undelivered": 6
@@ -33521,26 +33533,26 @@ window.NORDSTERN_SNAPSHOTS = [
    ]
   },
   "terms": {
-   "clean": 105,
+   "clean": 107,
    "costly": 91,
    "harsh": 7
   },
   "axes": {
    "mechanism": {
-    "established": 127,
+    "established": 129,
     "partial": 61,
     "correlates": 13,
     "none": 2
    },
    "intervention": {
-    "curative": 97,
-    "suppressive": 52,
+    "curative": 98,
+    "suppressive": 53,
     "symptomatic": 31,
     "disease-modifying": 20,
     "none": 3
    },
    "prevention": {
-    "risk-reduction": 107,
+    "risk-reduction": 109,
     "none": 55,
     "prophylaxis": 40,
     "eradicated": 1
@@ -33548,25 +33560,25 @@ window.NORDSTERN_SNAPSHOTS = [
    "ongoing": {
     "moderate": 76,
     "low": 63,
-    "high": 43,
-    "none": 21
+    "high": 44,
+    "none": 22
    }
   },
   "measurement": {
    "diagnostic": {
-    "objective": 157,
+    "objective": 159,
     "clinical": 42,
     "complaint": 4
    },
    "prognostic": {
-    "partial": 125,
+    "partial": 126,
     "good": 41,
-    "none": 37
+    "none": 38
    },
    "predictive": {
     "partial": 90,
     "none": 73,
-    "n/a": 25,
+    "n/a": 27,
     "good": 15
    }
   },
@@ -33576,24 +33588,24 @@ window.NORDSTERN_SNAPSHOTS = [
    "futile_treatment_risk": 33,
    "cured_at_a_price": 88,
    "harm_without_benefit": 10,
-   "orphaned": 157,
+   "orphaned": 159,
    "spans_ladder": 73,
-   "has_window": 141,
-   "has_residue": 129,
+   "has_window": 143,
+   "has_residue": 131,
    "only_knowledge_blockers": 2
   },
   "contested": 23,
   "reach": {
-   "mean": 0.2534,
-   "median": 0.225
+   "mean": 0.2548,
+   "median": 0.2275
   },
   "blockers": {
-   "total": 884,
+   "total": 891,
    "by_kind": {
-    "knowledge": 264,
-    "logistics": 142,
-    "diagnosis": 137,
-    "policy": 105,
+    "knowledge": 266,
+    "logistics": 144,
+    "diagnosis": 139,
+    "policy": 106,
     "cost": 77,
     "evidence-incomplete": 51,
     "no-sponsor": 34,
@@ -33604,12 +33616,12 @@ window.NORDSTERN_SNAPSHOTS = [
     "manufacturing": 10
    },
    "by_standing": {
-    "documented": 825,
+    "documented": 832,
     "alleged": 48,
     "disputed": 10,
     "refuted": 1
    },
-   "priced": 616,
+   "priced": 621,
    "by_kind_priced": {
     "adherence": {
      "total": 23,
@@ -33624,20 +33636,20 @@ window.NORDSTERN_SNAPSHOTS = [
      "priced": 76
     },
     "diagnosis": {
-     "total": 137,
-     "priced": 134
+     "total": 139,
+     "priced": 136
     },
     "evidence-incomplete": {
      "total": 51,
      "priced": 51
     },
     "knowledge": {
-     "total": 264,
+     "total": 266,
      "priced": 13
     },
     "logistics": {
-     "total": 142,
-     "priced": 140
+     "total": 144,
+     "priced": 142
     },
     "manufacturing": {
      "total": 10,
@@ -33648,8 +33660,8 @@ window.NORDSTERN_SNAPSHOTS = [
      "priced": 33
     },
     "policy": {
-     "total": 105,
-     "priced": 100
+     "total": 106,
+     "priced": 101
     },
     "regulatory": {
      "total": 12,
@@ -33661,15 +33673,15 @@ window.NORDSTERN_SNAPSHOTS = [
     }
    },
    "actors": {
-    "academic": 525,
-    "government": 520,
-    "health-system": 488,
+    "academic": 529,
+    "government": 523,
+    "health-system": 493,
     "nonprofit": 377,
-    "sponsor": 343,
+    "sponsor": 347,
     "philanthropy": 334,
     "manufacturer": 285,
     "payer": 237,
-    "patient-org": 132,
+    "patient-org": 137,
     "regulator": 125,
     "legislator": 84,
     "software": 46
@@ -33709,37 +33721,37 @@ window.NORDSTERN_SNAPSHOTS = [
    }
   },
   "provenance": {
-   "scalars": 3468,
+   "scalars": 3487,
    "by_src": {
-    "reasoning": 1778,
-    "recall": 1404,
-    "cited": 273,
+    "reasoning": 1788,
+    "recall": 1411,
+    "cited": 275,
     "unknown": 13
    },
-   "cited": 273,
+   "cited": 275,
    "by_tier": {
     "sourceable": {
-     "total": 633,
-     "cited": 48
+     "total": 635,
+     "cited": 50
     },
     "supportable": {
-     "total": 1046,
+     "total": 1050,
      "cited": 164
     },
     "judged": {
-     "total": 1789,
+     "total": 1802,
      "cited": 61
     }
    },
-   "verified": 273,
+   "verified": 275,
    "unknown": 13,
-   "mondo_resolved": 161,
+   "mondo_resolved": 163,
    "mondo_unresolved": 42,
    "note": "Every empirical scalar carries a src. `recall` is the model's memory, `reasoning` is its arithmetic, and `unknown` means nobody has the number — none of the three is a citation. `by_tier` is the honest denominator: a citation SETTLES a sourceable scalar, SUPPORTS a supportable one, and cannot touch a judged one, because no dataset holds a quantity this register defines. Blockers are judged and carry their evidential status in `standing` instead."
   },
   "burden": {
    "records_with_deaths": 114,
-   "records_without_deaths": 89,
+   "records_without_deaths": 91,
    "attributed_deaths_sum": 78325469.0,
    "note": "An UPPER BOUND, not a total. Records overlap — TB deaths in people with HIV are in both, sepsis is the mode of death for several others — and the sum exceeds annual global mortality. Do not chart this as a total."
   }
@@ -35783,6 +35795,16 @@ window.NORDSTERN_BUCKET_DIFFS = [
     "id": "FND-D-0203",
     "slug": "insomnia",
     "bucket": "back-to-normal"
+   },
+   {
+    "id": "FND-D-0204",
+    "slug": "lyme-disease",
+    "bucket": "changes-you"
+   },
+   {
+    "id": "FND-D-0205",
+    "slug": "alpha-gal-syndrome",
+    "bucket": "held-off"
    }
   ],
   "departures": [],
@@ -35818,13 +35840,13 @@ window.NORDSTERN_BUCKET_DIFFS = [
     "now": 21
    },
    "held-off": {
-    "arrived": 1,
+    "arrived": 2,
     "left": 0,
     "moved_in": 0,
     "moved_out": 0,
-    "net": 1,
+    "net": 2,
     "was": 51,
-    "now": 52
+    "now": 53
    },
    "never-safe": {
     "arrived": 0,
@@ -35845,13 +35867,13 @@ window.NORDSTERN_BUCKET_DIFFS = [
     "now": 22
    },
    "changes-you": {
-    "arrived": 0,
+    "arrived": 1,
     "left": 0,
     "moved_in": 0,
     "moved_out": 0,
-    "net": 0,
+    "net": 1,
     "was": 80,
-    "now": 80
+    "now": 81
    },
    "back-to-normal": {
     "arrived": 1,

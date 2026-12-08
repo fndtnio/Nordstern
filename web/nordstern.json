@@ -3552,6 +3552,224 @@
    }
   },
   {
+   "slug": "lyme-disease",
+   "id": "FND-D-0204",
+   "name": "Lyme disease",
+   "also": [
+    "Lyme borreliosis",
+    "borreliosis",
+    "erythema migrans",
+    "neuroborreliosis",
+    "Lyme arthritis"
+   ],
+   "mondo": "MONDO:0019632",
+   "kind": "disease",
+   "residual": false,
+   "contested": false,
+   "burden": {
+    "incidence": {
+     "value": 0.000429,
+     "units": "clinician-diagnosed cases per person per year in the United States — **computed here from the source's own counts** (44,445 outpatient diagnoses over 103,647,966 person-years, 2005-2010), which works out at roughly 43 per 100,000 annually. The arithmetic is this record's, not the paper's; the paper's own national extrapolation was not retrieved and **no single authoritative US case estimate is pinned down here** — see `holes`. Incidence is extremely unevenly distributed: the disease tracks the vector, so a national rate is close to meaningless for an individual. Highest in boys aged 5-9 and in both sexes aged 60-64 — a bimodal age pattern that is about who walks in long grass, not about susceptibility",
+     "src": {
+      "id": "10.3201/eid2109.150417",
+      "retrieved": "2026-12-08",
+      "quote": "Of 103,647,966 person-years, 985 inpatient admissions and 44,445 outpatient LD diagnoses were identified. Epidemiologic patterns were similar to US surveillance data overall. Outpatient incidence was highest among boys 5-9 years of age and persons of both sexes 60-64 years of age."
+     }
+    },
+    "note": "**NO `deaths` FIGURE, AND THE REASON IS THAT LYME DISEASE ESSENTIALLY DOES NOT KILL.** Fatal carditis occurs and is very rare. The record is therefore invisible to `knowledge_gap` and will be ranked on nothing until `ylds` is populated — the 56th such record. **AND THE CASE COUNT IS A SURVEILLANCE ARTEFACT IN BOTH DIRECTIONS.** Reported cases undercount because early Lyme is treated clinically without testing or reporting; claims-based counts overcount because the diagnosis code is applied to patients who do not have it, which in this disease is a large and politically live category. The source says plainly that surveillance *\"is subject to underreporting and variations in practice\"*. **Both biases are worse here than for any other infection in the register**, and they point opposite ways."
+   },
+   "axes": {
+    "mechanism": "established",
+    "intervention": "curative",
+    "prevention": "risk-reduction",
+    "ongoing": "none",
+    "efficacy": {
+     "value": 0.9,
+     "units": "fraction-of-patients (cured by a standard antibiotic course in early disease) — reasoned, high, and **rated on early localised infection, which is where almost all patients present.** Doxycycline, amoxicillin or cefuroxime for two to three weeks resolves erythema migrans and prevents dissemination in the large majority. Late manifestations — arthritis, carditis, neuroborreliosis — also respond, less completely and more slowly. **The number excludes patients with persistent symptoms after treatment, who are a separate problem and arguably a separate record**",
+     "src": "reasoning"
+    },
+    "access": {
+     "value": 0.6,
+     "units": "fraction-of-patients (diagnosed and treated adequately) — reasoned, and the highest `access` figure in any record this project has added recently, for an unglamorous reason: **the drug is a generic oral antibiotic costing pennies and the disease occurs mostly in wealthy countries.** What limits it is recognition — a rash that is missed, absent or atypical, in a patient who never saw the tick",
+     "src": "reasoning"
+    }
+   },
+   "measurement": {
+    "diagnostic": "objective",
+    "prognostic": "partial",
+    "predictive": "n/a",
+    "witness": "**`diagnostic: objective` IS CORRECT AND IS THE MOST MISLEADING RATING IN THIS FILE, SO IT NEEDS SAYING OUT LOUD.** Two-tier serology — an immunoassay followed by a confirmatory test — is objective, standardised and reproducible. It is also the wrong instrument for two of the three questions people ask of it. **It is insensitive early**, when treatment matters most: antibodies take weeks to develop, so a patient with a fresh erythema migrans may test negative, and the guideline answer is to treat on the rash and not test at all. **The best-timed test is the one you do not need.** **And it cannot distinguish active infection from past infection**, because IgG persists for years after cure. So a positive test in a patient with chronic symptoms and a treated infection five years ago means nothing about whether anything is currently infected — **which is the single technical fact underneath the entire chronic-Lyme dispute**, and the register has no field that says *the test is accurate and answers a different question than the one being asked.* Second record to want it, after `sleep-apnoea`. `prognostic: partial`: dissemination risk falls with prompt treatment and little else predicts who develops persistent symptoms. `predictive: n/a`: there is no treatment-selection question — the antibiotics are interchangeable in effect."
+   },
+   "toll": {
+    "severity": "minor",
+    "permanent": false,
+    "what": "Two to three weeks of doxycycline. Photosensitivity, gastrointestinal upset, oesophagitis if taken without water, and the tooth-staining concern that historically restricted it in young children and has been substantially revised for short courses. Amoxicillin or cefuroxime where doxycycline is unsuitable. **The toll that belongs here and has no field is the toll of the treatments given OUTSIDE guidelines** — months to years of oral, intravenous or combined antibiotics for persistent symptoms, with line infections, *Clostridioides difficile*, biliary complications and antimicrobial resistance. Those harms are real, documented, and attach to a treatment the evidence does not support (see `witness.intervention`). **Fifth record to need a field for that** — after `bells-palsy`, `low-back-pain`, `mitochondrial-disease` and `insomnia`. `severity: minor` rates guideline treatment and therefore understates what some patients actually receive.",
+    "incidence": {
+     "value": 0.01,
+     "units": "fraction-of-treated (permanent harm from a standard antibiotic course) — reasoned, very low, and excluding the non-guideline treatment above",
+     "src": "reasoning"
+    }
+   },
+   "residue": {
+    "severity": "major",
+    "permanent": true,
+    "what": "**THE HARD PART OF THIS RECORD, AND IT IS A RESIDUE QUESTION RATHER THAN A TREATMENT QUESTION.** What is not disputed: **Lyme arthritis can persist after the spirochete is eradicated**, as an immune-mediated synovitis that responds to anti-inflammatory treatment and not to more antibiotics. Facial palsy can leave incomplete recovery — see `bells-palsy` for the same synkinesis problem. Neuroborreliosis can leave deficits. What is disputed is the rest: a subset of treated patients report persistent fatigue, pain and cognitive difficulty, named **post-treatment Lyme disease syndrome** and carrying its own Mondo term, `MONDO:0700280`. **That these patients are ill is not in question. What causes it is.** Candidates: immune-mediated sequelae, a non-Lyme condition in a patient who happened to have Lyme, persistent non-cultivable organisms, or a distinct post-infectious syndrome of the kind `me-cfs` holds. `severity: major` and `permanent: true` are rated to include PTLDS, because the patients are disabled and the register should not rate a residue as minor on the grounds that its mechanism is argued over.",
+    "incidence": {
+     "value": 0.1,
+     "units": "fraction-of-patients (persistent symptoms or sequelae after guideline treatment) — reasoned, and **the most contested number in this file.** Published estimates vary by an order of magnitude depending on whether the denominator is laboratory-confirmed cases or self-reported diagnoses, and on whether a control group is used. Rated conservatively and held loosely",
+     "src": "reasoning"
+    }
+   },
+   "window": {
+    "what": "**TWO WINDOWS, AND THE FIRST ONE IS THE CHEAPEST PREVENTIVE OPPORTUNITY IN THE RECORD.** A tick must usually be attached for a day or more to transmit *Borrelia*, so **removing it promptly prevents the disease outright** — no drug, no diagnosis, no clinician. That is unusual in this register: a mechanical act, performed by the patient, that prevents an infection. The second: treating early localised disease prevents dissemination to joints, heart and nervous system. Delay converts a two-week antibiotic course into a harder illness with a worse residue. **And the window that may matter most is the one nobody can define** — if PTLDS risk falls with earlier treatment, then every week of delay is irreversible, and that claim is plausible, widely believed and not established.",
+    "closes_on": "for prevention, the roughly 24-48 hours a tick must remain attached; for treatment, the weeks before dissemination",
+    "recurs": true,
+    "caught_in_time": {
+     "value": 0.6,
+     "units": "fraction-of-patients (treated before dissemination) — reasoned, and limited by the patients who never saw a tick and never had a rash",
+     "src": "reasoning"
+    }
+   },
+   "witness": {
+    "mechanism": "`established`, and it is one of the better-established chains in the corpus. *Borrelia burgdorferi sensu lato* is transmitted by *Ixodes* ticks — *I. scapularis* and *I. pacificus* in North America, *I. ricinus* in Europe. The spirochete multiplies locally, producing the expanding erythema migrans lesion, then disseminates via blood and tissue to joints, heart and nervous system. Each step is observable, the organism is cultivable, the geography tracks the vector exactly, and **the antibiotic cures it** — which is the forward test this register asks for, passed. **The hole is not in the chain to the disease. It is in the chain to what some patients have afterwards**, and that is in `residue` and `holes` rather than here, because treating it as a mechanism hole for *Lyme disease* would be rating one entity on another's uncertainty. Worth recording: Lyme arthritis is the clean worked example of **post-infectious immune pathology** — the organism is gone, the synovitis continues, and anti-inflammatory treatment helps where antibiotics do not. That mechanism is established and is the best available model for how a cured infection can leave an ongoing disease. It does not follow that PTLDS works the same way.",
+    "intervention": "`curative`, straightforwardly: a finite two-to-three-week course of a generic oral antibiotic ends the infection in the large majority. `ongoing: none`. **AND THE CONTESTED QUESTION HAS BEEN TESTED FOUR TIMES, WHICH IS MORE THAN MOST DISPUTES IN THIS REGISTER CAN SAY.** Does prolonged antibiotic therapy help patients with persistent symptoms after treatment? The first trials were **stopped early**: *\"the data and safety monitoring board recommended that the studies be discontinued because data from the first 107 patients indicated that it was highly unlikely that a significant difference in treatment efficacy between the groups would be observed with the planned full enrollment of 260 patients\"* (`10.1056/nejm200107123450202`). The best-powered one randomised 281: *\"The SF-36 physical-component summary score did not differ significantly among the three study groups at the end of the treatment period\"* — doxycycline, clarithromycin-hydroxychloroquine, or placebo, all after an initial open ceftriaxone course (`10.1056/nejmoa1505425`). **AND THE OPPOSING CASE IS IN THE LITERATURE RATHER THAN ONLY IN PUBLIC ARGUMENT, WHICH THIS RECORD INSISTS ON NOTING.** A formal counterpoint was published in the Infectious Diseases Society of America's own journal — *\"Counterpoint: long-term antibiotic therapy improves persistent symptoms associated with Lyme disease\"* (`10.1086/518853`) — arguing from *Borrelia*'s capacity to *\"invade diverse tissues, elude the immune response, and establish long-term infection\"*, from commercial test limitations, and from coinfection with *Babesia*, *Anaplasma*, *Ehrlichia* and *Bartonella*. **The register's position is the trials': prolonged antibiotics have been tested and did not work.** But a dispute with a published counterpoint in the opposing society's journal is a different object from a fringe claim, and recording only one side would make this register an advocate. The coinfection argument in particular names four organisms **none of which this register holds a record for.**",
+    "prevention": "`risk-reduction`, and it is the rung with the most headroom in this file. What works now: avoiding tick habitat, permethrin-treated clothing, repellent, checking the body after exposure, and **prompt tick removal**, which prevents transmission outright inside roughly a day. A single prophylactic doxycycline dose after a recognised high-risk bite reduces incidence. **A HUMAN VACCINE EXISTED AND IS NO LONGER AVAILABLE, AND THIS RECORD WILL NOT CHARACTERISE WHY WITHOUT A SOURCE.** LYMErix was licensed in the United States in the late 1990s and withdrawn in 2002. The reasons given in the secondary literature — poor uptake, litigation, advocacy about alleged adverse effects, commercial judgement — were **not sourced for this record**, and the withdrawal of a licensed vaccine is exactly the kind of claim this project must not assert from memory. It is recorded as a hole. A candidate is in development: VLA15, with phase 2 booster data supporting *\"the paradigm of VLA15 primary vaccination followed by yearly boosting\"* (`10.1038/s41467-026-75871-3`). **If it licenses, `prevention` moves to `prophylaxis` and `capability` becomes `preventable`** — which is the single biggest available change to this record's standing.",
+    "ongoing": "`none`. A finite antibiotic course and nothing afterwards for the large majority: no monitoring, no maintenance, no device. The floor of the axis, alongside `bells-palsy`. For patients with Lyme arthritis the picture differs — anti-inflammatory treatment and sometimes synovectomy — and for patients with persistent symptoms the burden can be very high and is not captured here, because this axis rates the treatment of the infection and the infection is over."
+   },
+   "holes": [
+    "> **POST-TREATMENT LYME DISEASE SYNDROME PROBABLY WANTS ITS OWN RECORD, WITH `contested: true`, AND MONDO ALREADY HAS THE TERM** (`MONDO:0700280`). This record rates Lyme disease — an infection that is cured — and carries PTLDS only in `residue`, which understates it: those patients are disabled, their condition has no established mechanism, no effective treatment, and the most organised patient community in infectious disease. **Splitting would put the settled half and the contested half in the right places**, and would let the contested record sit beside `me-cfs`, which it resembles. Doing it is Jeremy's call; the argument against is that two records with one name invites exactly the conflation the split is meant to prevent.",
+    "> **NO AUTHORITATIVE NATIONAL CASE ESTIMATE IS PINNED DOWN AND THE `incidence` FIGURE IS THIS RECORD'S OWN ARITHMETIC** from the source's counts. Widely quoted US figures in the hundreds of thousands per year derive from several different methods — claims data, laboratory testing volumes, surveillance reporting — that are not interchangeable, and none was verified here. **This is the weakest sourced claim in the file.**",
+    "> **WHY LYMErix WAS WITHDRAWN IS NOT SOURCED AND IS NOT ASSERTED.** A licensed human vaccine for a disease with no vaccine is a remarkable fact and the reasons matter: if it was withdrawn on commercial grounds after advocacy about unproven harms, that is a `policy` blocker of the exact kind the `standing` axis exists to test, and it would be among the register's most important findings. **If it was withdrawn for a real safety signal, the opposite.** Nothing here distinguishes them and a plausible story was not written down. **This is the highest-value unresolved item in the record.**",
+    "> **THE VLA15 LITERATURE CONTAINS A RETRACTION.** `10.1177/25151355261476385` retracts `10.1177/25151355251387927`, a paper on VLA15 safety and immunogenicity. The booster paper cited above is clean and separate. Recorded because a vaccine candidate's evidence base having a retraction in it is something anybody relying on this record should know.",
+    "> **FOUR COINFECTING ORGANISMS ARE NAMED IN THE OPPOSING LITERATURE AND THE REGISTER HOLDS NONE OF THEM.** *Babesia*, *Anaplasma*, *Ehrlichia*, *Bartonella*. Whatever the merits of the coinfection argument, the register cannot evaluate it while babesiosis, anaplasmosis and ehrlichiosis are absent — **this record is the first tick-borne entry in 203 and the route needs more than one.**",
+    "> **`residue.incidence: 0.1` IS THE MOST CONTESTED NUMBER HERE AND VARIES BY AN ORDER OF MAGNITUDE IN THE LITERATURE** depending on whether the denominator is laboratory-confirmed infection or self-reported diagnosis, and on whether a control group is used. It drives `residue_terms` and therefore the quadrant.",
+    "> **NO `strata`, AND GEOGRAPHY IS THE OBVIOUS SPLIT.** European Lyme borreliosis differs from North American — different *Borrelia* genospecies, more neuroborreliosis and borrelial lymphocytoma, less arthritis — and the record rates a blend. `erythema migrans`-only disease and disseminated disease are a second split with different `efficacy`."
+   ],
+   "blockers": [
+    {
+     "kind": "diagnosis",
+     "blocks": "telling active infection from a cured one",
+     "obstacles": [],
+     "what": "Serology detects antibodies, and IgG persists for years after cure. **So no available test answers the question a patient with chronic symptoms and a past infection actually has**, and that single technical limitation is the ground on which the entire chronic-Lyme dispute stands. A direct test of active infection — antigen, nucleic acid, or a marker that falls after cure — would settle a twenty-year argument, redirect a large amount of non-guideline antibiotic use, and tell a disabled patient something true. **Filed `diagnosis` rather than `knowledge` because the target is clear: a test of organism presence, not of exposure history.**",
+     "who_could": [
+      "academic",
+      "sponsor",
+      "health-system"
+     ],
+     "scale": 500000.0,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "knowledge",
+     "blocks": "explaining persistent symptoms after cure",
+     "obstacles": [
+      "unexplained-illness"
+     ],
+     "what": "A subset of treated patients remain unwell and nothing explains it. Prolonged antibiotics have been tested four times and do not help, which narrows the hypothesis space without filling it — immune-mediated sequelae, a distinct post-infectious syndrome, or a different illness entirely. Cites `unexplained-illness` (`FND-O-0004`). **The precedent that makes this tractable is in this record**: Lyme arthritis is post-infectious immune pathology with the organism gone, established and treatable. Whether PTLDS is the same kind of thing is the question.",
+     "who_could": [
+      "academic",
+      "sponsor",
+      "patient-org"
+     ],
+     "scale": null,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "policy",
+     "blocks": "a human vaccine existing at all",
+     "obstacles": [],
+     "what": "A licensed human Lyme vaccine was available in the United States and was withdrawn in 2002. For twenty-four years the only vaccinated mammals in endemic areas have been dogs. **This record does not assert why**, and the reasons are the thing worth establishing — see `holes`. Filed `policy` and `documented` on the undisputed fact that a licensed product ceased to be available while the disease continued; **the `standing` records that a barrier existed, not a judgement about who was responsible.** VLA15 is in development.",
+     "who_could": [
+      "sponsor",
+      "government",
+      "health-system",
+      "patient-org"
+     ],
+     "scale": 500000.0,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "logistics",
+     "blocks": "the rash being recognised",
+     "obstacles": [],
+     "what": "Early treatment is a cheap generic antibiotic and depends on somebody identifying an expanding rash, in a patient who often never saw the tick and whose lesion may be atypical, absent, or on a part of the body nobody looks at. Public awareness campaigns in endemic areas are the available lever. **The cheapest intervention in this record is a person looking at their own skin after a walk**, which is also the one no health system delivers.",
+     "who_could": [
+      "health-system",
+      "government",
+      "patient-org"
+     ],
+     "scale": 500000.0,
+     "standing": "documented",
+     "src": "recall"
+    }
+   ],
+   "assertion": {
+    "id": "FND-A-0205",
+    "rated": "2026-12-08",
+    "by": [
+     "claude"
+    ]
+   },
+   "mondo_term": {
+    "label": "Lyme disease",
+    "definition": "Lyme disease (named after the towns in the USA where the disease was first identified) is a bacterial infection caused by Borrelia burgdorferi.",
+    "release": "2026-12-01"
+   },
+   "derived": {
+    "status": "active",
+    "superseded_by": null,
+    "capability": "curable",
+    "terms": "clean",
+    "residue_terms": "costly",
+    "restored": "disease-residue",
+    "has_residue": true,
+    "reach": 0.54,
+    "delivery": "partly",
+    "knowledge_gap": null,
+    "delivery_gap": null,
+    "bucket": "changes-you",
+    "bucket_tags": [],
+    "solved": false,
+    "solved_step": 1,
+    "knowledge_yld": null,
+    "delivery_yld": null,
+    "quadrant": "known & treatable",
+    "orphaned": true,
+    "survival_band": "n/a",
+    "survival_outcome": "n/a",
+    "survival_sentence": "",
+    "survival_gain": null,
+    "was_uniformly_fatal": false,
+    "no_longer_terminal": false,
+    "spans_ladder": false,
+    "has_window": true,
+    "overtreatment_risk": false,
+    "futile_treatment_risk": false,
+    "cured_at_a_price": false,
+    "harm_without_benefit": false,
+    "cheapest_priced_blocker": 500000.0,
+    "only_knowledge_blockers": false,
+    "measurement_gap": false,
+    "blocker_kinds": [
+     "diagnosis",
+     "knowledge",
+     "logistics",
+     "policy"
+    ],
+    "actors": [
+     "academic",
+     "government",
+     "health-system",
+     "patient-org",
+     "sponsor"
+    ],
+    "unsourced_scalars": 0
+   }
+  },
+  {
    "slug": "botulism",
    "id": "FND-D-0154",
    "name": "botulism",
@@ -35703,6 +35921,210 @@
      "health-system",
      "manufacturer",
      "nonprofit",
+     "patient-org",
+     "sponsor"
+    ],
+    "unsourced_scalars": 0
+   }
+  },
+  {
+   "slug": "alpha-gal-syndrome",
+   "id": "FND-D-0205",
+   "name": "alpha-gal syndrome",
+   "also": [
+    "AGS",
+    "alpha-gal allergy",
+    "tick-borne red meat allergy",
+    "mammalian meat allergy",
+    "galactose-alpha-1",
+    "3-galactose allergy"
+   ],
+   "mondo": "MONDO:0100001",
+   "kind": "disease",
+   "residual": false,
+   "contested": false,
+   "burden": {
+    "prevalence": {
+     "value": 450000.0,
+     "units": "people in the United States estimated to have alpha-gal **syndrome** as of 2022 — and the word syndrome is load-bearing. **Sensitisation is far commoner than disease**: the source states that diagnosis requires *both* compatible symptoms *and* serologic IgE, and that sensitisation *\"may be asymptomatic in a large proportion of individuals\"* (`10.1016/j.jaip.2026.03.023`). A seroprevalence survey of blood donors across ten states exists and its figure was not retrieved here. Distribution tracks the lone star tick, so this is a regional disease reported nationally",
+     "src": {
+      "id": "10.15585/mmwr.mm7525a1",
+      "retrieved": "2026-12-08",
+      "quote": "As of 2022, AGS was estimated to affect up to 450,000 persons in the United States"
+     }
+    },
+    "note": "**\"UP TO\" IS DOING REAL WORK IN THAT FIGURE AND SHOULD NOT BE DROPPED WHEN IT IS QUOTED.** AGS has no notifiable-disease reporting in most of the United States, the estimate derives from testing volumes rather than from ascertained cases, and the gap between sensitisation and syndrome is exactly where an estimate built on antibody tests goes wrong. **NO `deaths` FIGURE, AND THE REASON IS THAT THE DOCUMENTED TOTAL IS TWO.** A fatality was reported in 2026 (`10.1056/nejmc2611002`) and is described in the surrounding reporting as the **second** documented US death, the first being in 2024. **A disease with two recorded deaths and 450,000 cases is not a disease the register should rank on mortality** — and its authors say attribution at post mortem cannot be certain, because no test links a specific exposure to the illness."
+   },
+   "axes": {
+    "mechanism": "established",
+    "intervention": "suppressive",
+    "prevention": "risk-reduction",
+    "ongoing": "high",
+    "efficacy": {
+     "value": 0.85,
+     "units": "fraction-of-patients (course altered by avoiding mammalian products) — reasoned, high, and **high for the reason that makes avoidance diseases unusual: the treatment is certain to work if it is followed.** There is no pharmacological uncertainty here. Rated below 0.95 because the exposures are not all identifiable — dairy, gelatin, and a list of medical products most patients do not know to ask about",
+     "src": "reasoning"
+    },
+    "access": {
+     "value": 0.3,
+     "units": "fraction-of-patients (diagnosed and successfully avoiding) — reasoned, and limited by diagnosis rather than by anything costing money. The specific IgE test is cheap and widely available; **the problem is that nobody orders it, because a reaction three to six hours after dinner does not look like a food allergy to the patient or the clinician**",
+     "src": "reasoning"
+    }
+   },
+   "measurement": {
+    "diagnostic": "objective",
+    "prognostic": "none",
+    "predictive": "n/a",
+    "witness": "**`diagnostic: objective` AND UNUSUALLY WELL EARNED — A SPECIFIC IgE TEST FOR A DEFINED CARBOHYDRATE EPITOPE.** Cheap, available, reproducible. By the standards of the rest of allergy this is enviable. **AND IT IS USELESS WITHOUT THE HISTORY, WHICH IS THE WHOLE PROBLEM.** The source is explicit that diagnosis *\"requires both the presence of clinically compatible symptoms and the detection of serologic immunoglobulin E (IgE) antibodies against alpha-gal\"*. A positive test in somebody with no symptoms is not a diagnosis — it is a risk factor of unknown magnitude, and treating it as a diagnosis is what makes screening harmful. **`prognostic: none`, AND THIS IS THE RATING WITH THE MOST CONSEQUENCE IN THE FILE.** Nothing predicts which sensitised person will react, or how severely, or whether their next reaction will be hives or fatal. Reactions vary within the same patient with cofactors — alcohol, exercise, NSAIDs — which is characteristic of this allergy and makes individual risk close to unforecastable. **The screening analysis is downstream of exactly this**: you cannot target a preventive intervention on a test that does not stratify risk."
+   },
+   "toll": {
+    "severity": "none",
+    "permanent": false,
+    "what": "**THE TREATMENT IS A DIET, SO THERE IS NO PHARMACOLOGICAL TOLL AT ALL — AND THAT IS WHY `toll` IS THE WRONG FIELD FOR WHAT THIS COSTS.** Adrenaline auto-injectors carry essentially no harm and are rescue rather than treatment. What the patient actually pays is in `ongoing`: a permanent dietary restriction covering beef, pork, lamb, venison, and in many patients dairy and gelatin — which removes a large part of most cuisines and makes eating outside the home an interrogation. `severity: none` is literally correct and reads as though this condition is cheap. **Fourth record to show that `toll` measures the pharmacology and nothing else**, after `celiac-disease`, `opioid-use-disorder` and `self-harm`.",
+    "incidence": {
+     "value": 0.0,
+     "units": "fraction-of-treated (permanent harm from treatment) — zero, because the treatment is not eating something",
+     "src": "reasoning"
+    }
+   },
+   "residue": {
+    "severity": "minor",
+    "permanent": false,
+    "what": "**UNUSUALLY FOR THIS REGISTER, THE SENSITISATION CAN FADE.** If further tick bites are avoided, alpha-gal IgE declines over months to years and some patients regain tolerance to mammalian meat. That makes this one of very few records where the underlying abnormality is **reversible without treatment** — by not being bitten again. What is left otherwise: anaphylaxis survived leaves little physically, and hypoxic injury after a severe episode is possible and rare. The durable residue is behavioural — hypervigilance about food, and in a patient who has had a severe reaction, a reasonable fear of eating. `permanent: false` rests on the waning sensitisation, which is why that sentence is first.",
+    "incidence": {
+     "value": 0.05,
+     "units": "fraction-of-patients (permanent sequelae) — reasoned, low, and dominated by the rare severe episode rather than by the allergy itself",
+     "src": "reasoning"
+    }
+   },
+   "window": {
+    "what": "**THE WINDOW IS THREE TO SIX HOURS LONG, IT OPENS AFTER DINNER, AND IT IS USUALLY SPENT ASLEEP. THAT IS THE DISTINCTIVE DANGER OF THIS DISEASE.** Ordinary food anaphylaxis begins within minutes, while the patient is awake, at the table, with the cause obvious. Alpha-gal reactions begin hours later — because the epitope is carried on glycolipids that are absorbed and processed slowly — which means a reaction to an evening meal starts in the middle of the night. **The reported fatality was a man found in his bathroom hours after eating.** So the acute window has all the properties that make a treatable emergency lethal: delayed onset, no obvious trigger, the patient alone and possibly asleep, and a rescue drug that works only if someone administers it. Compare `self-harm`'s naloxone problem — a treatment whose window is minutes cannot be delivered through a clinic, and here it cannot be delivered through a patient who is unconscious. The second window is the diagnostic one and it is years wide: every month undiagnosed is another month of eating the thing.",
+    "closes_on": "the minutes of an anaphylactic episode beginning three to six hours after a meal, frequently at night and frequently unwitnessed",
+    "recurs": true,
+    "caught_in_time": {
+     "value": 0.5,
+     "units": "fraction-of-patients (reaching adrenaline or care during a severe episode) — reasoned, and a guess shaped by the fact that the reaction is nocturnal and the patient may be alone",
+     "src": "reasoning"
+    }
+   },
+   "witness": {
+    "mechanism": "`established`, and the chain is complete and strange. Galactose-α-1,3-galactose is a carbohydrate present on the glycoproteins and glycolipids of non-primate mammals and **absent in humans**, who lost the synthesising enzyme — which is why it can be an allergen at all. Certain ticks, principally *Amblyomma americanum* in the United States, carry alpha-gal in their saliva; the source states that *\"bites from this tick introduce alpha-gal through its saliva, which can trigger the allergy\"* (`10.15585/mmwr.mm7525a1`). The bite drives an IgE response to a sugar, which is itself unusual — most allergens are proteins. Then eating mammalian meat delivers the same epitope, and **the delay is explained rather than mysterious**: alpha-gal arrives bound to glycolipids, which are absorbed and trafficked through chylomicron processing over hours rather than presented promptly like a soluble protein. That accounts for the three-to-six-hour interval, and it is the part of this mechanism most worth knowing, because the delay is what hides the disease. **THE HOLE IS NOT IN THE CHAIN BUT IN WHO WALKS DOWN IT.** Most sensitised people never react. Nothing explains that, and it is `who-progresses` (`FND-O-0001`) in a form where the exposure, the antibody and the trigger are all identified and the outcome still is not predictable. **AND WHETHER THE FATAL CASES ARE THIS DISEASE IS ARGUED OVER IN PRINT.** The allergy literature carries a published exchange on whether fatal alpha-gal reactions reflect comorbid mast cell disease (`10.1016/j.jaip.2026.01.019` is a reply to that argument; **the exchange itself was not read for this record**). The difficulty is real and worth naming: a post-mortem tryptase establishes that mast cells degranulated massively and **cannot separate an acute spike from a high baseline**, and a high baseline is the marker of clonal mast cell disease. The register holds `mcas` as `contested: true`, and **the dispute runs between these two records.**",
+    "intervention": "`suppressive`, rated to match `celiac-disease` for consistency: avoidance restores a near-normal life and must be maintained indefinitely. **The `celiac-disease` complaint applies unchanged — `SCHEMA.md` has no rung for an avoidance treatment**, and this is the second record to argue for a sixth one. **AND THERE IS A REAL ARGUMENT FOR `curative` THAT THIS RECORD DECLINES.** Unlike coeliac disease, the sensitisation wanes when tick bites stop, and some patients return to eating meat. A finite period of avoidance ending the disease is the literal definition of the `curative` rung. It is not taken because waning is neither reliable nor quick, and because in an endemic area \"stop being bitten\" is not an intervention anybody can deliver. **If the waning is better characterised than this record knows, the rung should move.** What avoidance has to cover is wider than patients are told. Beef, pork, lamb and game; dairy and gelatin in many patients; and **a list of medical products that is the genuinely dangerous part** — cetuximab, whose anaphylaxis reactions were how this epitope was identified as an allergen; gelatin- containing products including some vaccines and volume expanders; heparin; and bovine or porcine bioprosthetic heart valves. **A patient who avoids steak and is given a pig valve has not avoided alpha-gal**, and no record in this register links a dietary allergy to a surgical implant. Adrenaline is rescue, not treatment, and belongs to `window`.",
+    "prevention": "`risk-reduction` — and **the important finding on this axis is a negative one about screening, which this record puts here because nowhere else fits it.** What prevents the disease is not being bitten: permethrin-treated clothing, repellent, habitat avoidance, body checks. Identical to `lyme-disease`'s levers and delivered just as poorly. **AND POPULATION SCREENING OF ASYMPTOMATIC PEOPLE HAS BEEN MODELLED AND IS WORSE THAN DOING NOTHING.** From a health-economic analysis (`10.1016/j.jaip.2026.03.023`), microsimulation of 3,431,477 per arm: *\"A no-screening approach was associated with $972,071,904 in savings, while improving health quality by 439,845 QALYs. Extrapolated to the entire US population, not screening (compared with screening) would result in savings that could exceed $90 billion and preserve over 40 million QALYs during the 5-year horizon.\"* The conclusion: *\"General screening of asymptomatic populations to prevent fatal AGS would be a **low-value practice**.\"* **That is not poor value. It is dominated — more cost and fewer good years.** The mechanism of the harm is the disutility of a food-allergy diagnosis imposed on a large number of people who would never have reacted: a restricted diet, an auto-injector, and the anxiety, against a death risk the test cannot stratify. It would only break even above a 50% annual anaphylaxis risk. **So this record's own axis says the obvious thing to do about it is wrong**, which is a sentence the register should want to be able to write more often.",
+    "ongoing": "`high`, matching `celiac-disease`, and for the same reason: a permanent dietary restriction is a decision at every meal, every shop and every invitation, and it extends to ingredients that are not declared as meat. Harder than coeliac disease in one respect — gelatin and dairy are not intuitive to a patient told they are allergic to red meat — and easier in another, since the sensitisation may fade. `celiac-disease`'s complaint about this axis holds: **it cannot distinguish a burden of attention from a burden of treatment**, and this record is entirely the former."
+   },
+   "holes": [
+    "> **`intervention: suppressive` MAY UNDERSTATE IT, AND THE WANING SENSITISATION IS THE REASON.** If alpha-gal IgE reliably declines when bites stop, and tolerance reliably returns, the rung is `curative` — a finite intervention ending the disease. **How reliable, how long, and in what fraction of patients was not sourced here**, and it is the most valuable missing number in the file, because it decides a rung and therefore the quadrant.",
+    "> **THE SEROPREVALENCE FIGURE WAS NOT RETRIEVED** from the blood-donor survey across ten states (`10.15585/mmwr.mm7525a1`), only its framing. **The ratio of sensitised to symptomatic is the number this whole record turns on** — it determines how wrong the 450,000 estimate is and why screening is dominated — and this record quotes the estimate without it.",
+    "> **WHETHER FATAL CASES ARE ALPHA-GAL OR COMORBID MAST CELL DISEASE IS DISPUTED IN PRINT AND THE EXCHANGE WAS NOT READ.** `10.1016/j.jaip.2026.01.019` is a reply to the argument; neither side's reasoning was retrieved. **The dispute runs between this record and `mcas`**, and the post-mortem tryptase ambiguity described in the witness is this record's own reading, not either party's argument.",
+    "> **MEDICAL PRODUCTS CONTAINING ALPHA-GAL ARE A HAZARD WITH NO FIELD.** Cetuximab, gelatin-containing products, heparin and bovine or porcine bioprosthetic valves. **A patient could avoid red meat scrupulously and be anaphylactic on the operating table**, and nothing in this schema connects a dietary allergy to an implant or an infusion. `rheumatic-heart-disease` and the valve-replacement pathway are the records this should link to and there is no mechanism to link them.",
+    "> **THE ONLY RELIABLE PREVENTIVE ACT IS NOT BEING BITTEN, AND IT IS THE SAME UNDELIVERED LEVER AS `lyme-disease`'s.** Two records now share it and neither cites an obstacle for it, because it is not a knowledge problem — it is that nobody owns tick-bite prevention.",
+    "> **NO `strata`, AND SEVERITY IS THE SPLIT THAT MATTERS.** Patients whose reactions are urticarial and patients who have had anaphylaxis are different records in every practical sense, and the cofactor effect — alcohol, exercise, NSAIDs — means the same patient is two strata on different evenings. No fractions were located.",
+    "> **GEOGRAPHY IS BAKED INTO THE BURDEN AND NOT INTO THE RECORD.** AGS tracks *Amblyomma americanum*; other tick species elsewhere are implicated and the non-US picture was not examined. A national US estimate stands in for a global record, which is the same flaw `lyme-disease` carries."
+   ],
+   "blockers": [
+    {
+     "kind": "diagnosis",
+     "blocks": "a reaction three to six hours after dinner being recognised as food allergy",
+     "obstacles": [],
+     "what": "**THE DELAY IS THE DISEASE'S DEFENCE AND IT IS A DIAGNOSTIC PROBLEM RATHER THAN A SCIENTIFIC ONE.** Food allergy is taught as minutes. A patient who wakes at two in the morning with hives and abdominal pain does not connect it to the steak at seven, and neither does the clinician they see a week later. The specific IgE test is cheap, available and simply not ordered. **Filed `diagnosis` and not `knowledge`: nothing needs discovering.** What is needed is for *\"did you eat mammalian meat in the six hours before this started\"* to be a question somebody asks — and for it to be asked of adults with unexplained nocturnal anaphylaxis, which is a small and findable group.",
+     "who_could": [
+      "health-system",
+      "academic",
+      "patient-org"
+     ],
+     "scale": 450000.0,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "knowledge",
+     "blocks": "saying which sensitised person will react, or how badly",
+     "obstacles": [
+      "who-progresses"
+     ],
+     "what": "Most people with alpha-gal IgE never have a reaction, and nothing distinguishes them from those who die. Cofactors — alcohol, exercise, NSAIDs — change the threshold within a single patient, so the quantity being predicted is not even stable. **This blocker is why screening is harmful rather than merely useless.** A test that identified the 450,000 at risk of anaphylaxis would be worth having; a test that identifies everybody sensitised, with no way to stratify, imposes a diet on a population to prevent a small number of deaths — which is what the modelling found. `scale: null`.",
+     "who_could": [
+      "academic",
+      "sponsor"
+     ],
+     "scale": null,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "logistics",
+     "blocks": "nobody owning tick-bite prevention",
+     "obstacles": [],
+     "what": "The only intervention that prevents this disease outright is avoiding tick bites, and it is the same unowned lever as `lyme-disease`'s: permethrin, repellent, habitat awareness, body checks. Cheap, effective, and delivered by nobody at scale. **Two tick-borne records in this register now share one preventive failure**, and it is the kind this project exists to count: no science is missing.",
+     "who_could": [
+      "health-system",
+      "government",
+      "patient-org"
+     ],
+     "scale": 1000000.0,
+     "standing": "documented",
+     "src": "recall"
+    }
+   ],
+   "assertion": {
+    "id": "FND-A-0206",
+    "rated": "2026-12-08",
+    "by": [
+     "claude"
+    ]
+   },
+   "mondo_term": {
+    "label": "alpha-gal syndrome",
+    "definition": "An IgE antibody response to a mammalian oligosaccharide epitope, galactose-alpha-1,3-galactose (alpha-gal).",
+    "release": "2026-12-01"
+   },
+   "derived": {
+    "status": "active",
+    "superseded_by": null,
+    "capability": "managed",
+    "terms": "clean",
+    "residue_terms": "clean",
+    "restored": "restored",
+    "has_residue": true,
+    "reach": 0.255,
+    "delivery": "barely",
+    "knowledge_gap": null,
+    "delivery_gap": null,
+    "bucket": "held-off",
+    "bucket_tags": [
+     "cannot-reach-people"
+    ],
+    "solved": false,
+    "solved_step": 0,
+    "knowledge_yld": null,
+    "delivery_yld": null,
+    "quadrant": "known & treatable",
+    "orphaned": true,
+    "survival_band": "n/a",
+    "survival_outcome": "n/a",
+    "survival_sentence": "",
+    "survival_gain": null,
+    "was_uniformly_fatal": false,
+    "no_longer_terminal": false,
+    "spans_ladder": false,
+    "has_window": true,
+    "overtreatment_risk": false,
+    "futile_treatment_risk": false,
+    "cured_at_a_price": false,
+    "harm_without_benefit": false,
+    "cheapest_priced_blocker": 450000.0,
+    "only_knowledge_blockers": false,
+    "measurement_gap": false,
+    "blocker_kinds": [
+     "diagnosis",
+     "knowledge",
+     "logistics"
+    ],
+    "actors": [
+     "academic",
+     "government",
+     "health-system",
      "patient-org",
      "sponsor"
     ],

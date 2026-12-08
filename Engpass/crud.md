@@ -26,14 +26,14 @@ quietly absorbs records written afterwards stops being the test it was.
 
 | obstacle | records | maps to |
 |---|---:|---|
-| `who-progresses` | 78 | **READ** — which one, in whom — the largest obstacle in the register |
+| `who-progresses` | 79 | **READ** — which one, in whom — the largest obstacle in the register |
 | `protective-immunity` | 25 | **—** — instruct an immune system BEFORE the cell event; not an operation on cells |
 | `burden-unknown` | 24 | **—** — epidemiology; nobody counted |
 | `tissue-repair` | 21 | **CREATE** — replace what was lost |
 | `cell-targeting` | 15 | **ADDRESS** — not an operation — the precondition all four need |
 | `pathogen-persistence` | 14 | **DELETE** — a reservoir no drug reaches |
 | `no-model-system` | 11 | **?** — unclassified |
-| `unexplained-illness` | 9 | **—** — the entity is unnamed — there is nothing to operate on |
+| `unexplained-illness` | 10 | **—** — the entity is unnamed — there is nothing to operate on |
 | `cold-chain` | 8 | **?** — unclassified |
 | `validation-throughput` | 7 | **?** — unclassified |
 | `growth-control` | 7 | **CONSTRAINT** — not an operation — how many cells there should be, which CREATE and DELETE both enforce |
@@ -47,7 +47,7 @@ quietly absorbs records written afterwards stops being the test it was.
 | `function-restoration` | 1 | **?** — unclassified |
 | `anaesthesia-mechanism` | 1 | **?** — unclassified |
 
-**135 record-citations point at CRUD-shaped obstacles; 105 point at
+**136 record-citations point at CRUD-shaped obstacles; 106 point at
 obstacles the framing cannot touch.**
 
 And the records say it almost in the framing's own words. `hearing-loss`: *"hair
@@ -68,31 +68,31 @@ anything else.
 
 ## Where it breaks
 
-**Of 884 blockers across 203 records, 293 — 33% —
+**Of 891 blockers across 205 records, 295 — 33% —
 are the kind a perfected cell-level capability could clear.**
 
 | blocker kind | n | share | cell-level CRUD? |
 |---|---:|---:|---|
-| `knowledge` | 264 | 29.9% | **yes** |
-| `logistics` | 142 | 16.1% | no |
-| `diagnosis` | 137 | 15.5% | *splits — see below* |
-| `policy` | 105 | 11.9% | no |
-| `cost` | 77 | 8.7% | no |
-| `evidence-incomplete` | 51 | 5.8% | no |
+| `knowledge` | 266 | 29.9% | **yes** |
+| `logistics` | 144 | 16.2% | no |
+| `diagnosis` | 139 | 15.6% | *splits — see below* |
+| `policy` | 106 | 11.9% | no |
+| `cost` | 77 | 8.6% | no |
+| `evidence-incomplete` | 51 | 5.7% | no |
 | `no-sponsor` | 34 | 3.8% | no |
 | `adherence` | 23 | 2.6% | no |
 | `tooling` | 18 | 2.0% | **yes** |
-| `regulatory` | 12 | 1.4% | no |
+| `regulatory` | 12 | 1.3% | no |
 | `candidate-untested` | 11 | 1.2% | **yes** |
 | `manufacturing` | 10 | 1.1% | no |
 
-**591 of 884 blockers — 67% — are logistics,
+**596 of 891 blockers — 67% — are logistics,
 cost, policy, no-sponsor, manufacturing, regulatory, adherence, absent evidence, or
 a test that exists and is not used.** None of them is a biology problem.
 
-### The `diagnosis` kind is the contested 137, and it mostly is not READ
+### The `diagnosis` kind is the contested 139, and it mostly is not READ
 
-A generous reading counts all 137 `diagnosis` blockers as READ, which would take the total to 49%. **The corpus does not support that reading.** In this
+A generous reading counts all 139 `diagnosis` blockers as READ, which would take the total to 49%. **The corpus does not support that reading.** In this
 register a `diagnosis` blocker is usually *a test that exists and nobody runs*
 rather than *we cannot identify it*:
 
@@ -131,7 +131,7 @@ three million dollars, and reaches almost nobody.
 If the theory is right, the records blocked **only** by knowledge should be clean
 CRUD statements — nothing else is in the way, so what remains must be an operation.
 
-**2 of 203 records qualify: `huntington`, `rhabdomyosarcoma`.**
+**2 of 205 records qualify: `huntington`, `rhabdomyosarcoma`.**
 
 That is the whole test set, and it is the register's most-repeated finding arriving
 from a new direction: **almost nothing in medicine is held up by biology alone.**

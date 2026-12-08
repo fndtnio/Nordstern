@@ -1,0 +1,402 @@
+slug: lyme-disease
+id: FND-D-0204
+name: Lyme disease
+also: [Lyme borreliosis, borreliosis, erythema migrans, neuroborreliosis, Lyme arthritis]
+mondo: MONDO:0019632
+kind: disease
+residual: false
+contested: false
+
+# **THE REGISTER'S FIRST TICK-BORNE RECORD, AND IT HAD NONE AT ALL UNTIL TODAY.**
+#
+# Added 2026-12-08 after an alpha-gal fatality report prompted a check that found
+# **zero tick-borne records in 203** — no Lyme, no babesiosis, no ehrlichiosis,
+# no anaplasmosis. That is a whole transmission route missing from a register
+# that holds 71 infection records.
+#
+# **`contested: false`, AND THAT IS A DELIBERATE AND ARGUABLE CALL.** Lyme disease
+# is the most publicly contested infection in medicine, so the obvious rating is
+# `true`. But this register uses `contested` for entities whose **existence** is
+# disputed — `me-cfs`, `heds`, `pots`, `mcas`. Nobody disputes that *Borrelia
+# burgdorferi* causes Lyme disease: the organism is cultured, the vector is known,
+# the antibiotic works.
+#
+# **What is contested is a different entity, and Mondo agrees** — it carries
+# `MONDO:0700280` *post-treatment Lyme disease syndrome* as a term of its own.
+# Conflating the two is precisely what the public argument does, and a register
+# that did the same would lose the ability to say which half is settled. **PTLDS
+# probably warrants its own record with `contested: true`**; see `holes`.
+
+burden:
+  incidence:
+    value: 4.29e-4
+    units: >
+      clinician-diagnosed cases per person per year in the United States —
+      **computed here from the source's own counts** (44,445 outpatient diagnoses
+      over 103,647,966 person-years, 2005-2010), which works out at roughly 43
+      per 100,000 annually. The arithmetic is this record's, not the paper's; the
+      paper's own national extrapolation was not retrieved and **no single
+      authoritative US case estimate is pinned down here** — see `holes`.
+      Incidence is extremely unevenly distributed: the disease tracks the vector,
+      so a national rate is close to meaningless for an individual. Highest in
+      boys aged 5-9 and in both sexes aged 60-64 — a bimodal age pattern that is
+      about who walks in long grass, not about susceptibility
+    src:
+      id: 10.3201/eid2109.150417
+      retrieved: 2026-12-08
+      quote: >
+        Of 103,647,966 person-years, 985 inpatient admissions and 44,445
+        outpatient LD diagnoses were identified. Epidemiologic patterns were
+        similar to US surveillance data overall. Outpatient incidence was highest
+        among boys 5-9 years of age and persons of both sexes 60-64 years of age.
+  note: >
+    **NO `deaths` FIGURE, AND THE REASON IS THAT LYME DISEASE ESSENTIALLY DOES NOT
+    KILL.** Fatal carditis occurs and is very rare. The record is therefore
+    invisible to `knowledge_gap` and will be ranked on nothing until `ylds` is
+    populated — the 56th such record.
+    **AND THE CASE COUNT IS A SURVEILLANCE ARTEFACT IN BOTH DIRECTIONS.** Reported
+    cases undercount because early Lyme is treated clinically without testing or
+    reporting; claims-based counts overcount because the diagnosis code is applied
+    to patients who do not have it, which in this disease is a large and
+    politically live category. The source says plainly that surveillance *"is
+    subject to underreporting and variations in practice"*. **Both biases are
+    worse here than for any other infection in the register**, and they point
+    opposite ways.
+
+axes:
+  mechanism: established
+  intervention: curative
+  prevention: risk-reduction
+  ongoing: none
+  efficacy:
+    value: 0.9
+    units: >
+      fraction-of-patients (cured by a standard antibiotic course in early
+      disease) — reasoned, high, and **rated on early localised infection, which
+      is where almost all patients present.** Doxycycline, amoxicillin or
+      cefuroxime for two to three weeks resolves erythema migrans and prevents
+      dissemination in the large majority. Late manifestations — arthritis,
+      carditis, neuroborreliosis — also respond, less completely and more slowly.
+      **The number excludes patients with persistent symptoms after treatment,
+      who are a separate problem and arguably a separate record**
+    src: reasoning
+  access:
+    value: 0.6
+    units: >
+      fraction-of-patients (diagnosed and treated adequately) — reasoned, and the
+      highest `access` figure in any record this project has added recently, for
+      an unglamorous reason: **the drug is a generic oral antibiotic costing
+      pennies and the disease occurs mostly in wealthy countries.** What limits it
+      is recognition — a rash that is missed, absent or atypical, in a patient who
+      never saw the tick
+    src: reasoning
+
+measurement:
+  diagnostic: objective
+  prognostic: partial
+  predictive: n/a
+  witness: >
+    **`diagnostic: objective` IS CORRECT AND IS THE MOST MISLEADING RATING IN THIS
+    FILE, SO IT NEEDS SAYING OUT LOUD.**
+    Two-tier serology — an immunoassay followed by a confirmatory test — is
+    objective, standardised and reproducible. It is also the wrong instrument for
+    two of the three questions people ask of it.
+    **It is insensitive early**, when treatment matters most: antibodies take
+    weeks to develop, so a patient with a fresh erythema migrans may test
+    negative, and the guideline answer is to treat on the rash and not test at
+    all. **The best-timed test is the one you do not need.**
+    **And it cannot distinguish active infection from past infection**, because
+    IgG persists for years after cure. So a positive test in a patient with
+    chronic symptoms and a treated infection five years ago means nothing about
+    whether anything is currently infected — **which is the single technical fact
+    underneath the entire chronic-Lyme dispute**, and the register has no field
+    that says *the test is accurate and answers a different question than the one
+    being asked.* Second record to want it, after `sleep-apnoea`.
+    `prognostic: partial`: dissemination risk falls with prompt treatment and
+    little else predicts who develops persistent symptoms. `predictive: n/a`:
+    there is no treatment-selection question — the antibiotics are
+    interchangeable in effect.
+
+toll:
+  severity: minor
+  permanent: false
+  what: >
+    Two to three weeks of doxycycline. Photosensitivity, gastrointestinal upset,
+    oesophagitis if taken without water, and the tooth-staining concern that
+    historically restricted it in young children and has been substantially
+    revised for short courses. Amoxicillin or cefuroxime where doxycycline is
+    unsuitable.
+    **The toll that belongs here and has no field is the toll of the treatments
+    given OUTSIDE guidelines** — months to years of oral, intravenous or combined
+    antibiotics for persistent symptoms, with line infections, *Clostridioides
+    difficile*, biliary complications and antimicrobial resistance. Those harms
+    are real, documented, and attach to a treatment the evidence does not support
+    (see `witness.intervention`). **Fifth record to need a field for that** —
+    after `bells-palsy`, `low-back-pain`, `mitochondrial-disease` and `insomnia`.
+    `severity: minor` rates guideline treatment and therefore understates what
+    some patients actually receive.
+  incidence:
+    value: 0.01
+    units: >
+      fraction-of-treated (permanent harm from a standard antibiotic course) —
+      reasoned, very low, and excluding the non-guideline treatment above
+    src: reasoning
+
+residue:
+  severity: major
+  permanent: true
+  what: >
+    **THE HARD PART OF THIS RECORD, AND IT IS A RESIDUE QUESTION RATHER THAN A
+    TREATMENT QUESTION.**
+    What is not disputed: **Lyme arthritis can persist after the spirochete is
+    eradicated**, as an immune-mediated synovitis that responds to
+    anti-inflammatory treatment and not to more antibiotics. Facial palsy can
+    leave incomplete recovery — see `bells-palsy` for the same synkinesis problem.
+    Neuroborreliosis can leave deficits.
+    What is disputed is the rest: a subset of treated patients report persistent
+    fatigue, pain and cognitive difficulty, named **post-treatment Lyme disease
+    syndrome** and carrying its own Mondo term, `MONDO:0700280`. **That these
+    patients are ill is not in question. What causes it is.** Candidates:
+    immune-mediated sequelae, a non-Lyme condition in a patient who happened to
+    have Lyme, persistent non-cultivable organisms, or a distinct post-infectious
+    syndrome of the kind `me-cfs` holds.
+    `severity: major` and `permanent: true` are rated to include PTLDS, because
+    the patients are disabled and the register should not rate a residue as minor
+    on the grounds that its mechanism is argued over.
+  incidence:
+    value: 0.1
+    units: >
+      fraction-of-patients (persistent symptoms or sequelae after guideline
+      treatment) — reasoned, and **the most contested number in this file.**
+      Published estimates vary by an order of magnitude depending on whether the
+      denominator is laboratory-confirmed cases or self-reported diagnoses, and
+      on whether a control group is used. Rated conservatively and held loosely
+    src: reasoning
+
+window:
+  what: >
+    **TWO WINDOWS, AND THE FIRST ONE IS THE CHEAPEST PREVENTIVE OPPORTUNITY IN
+    THE RECORD.** A tick must usually be attached for a day or more to transmit
+    *Borrelia*, so **removing it promptly prevents the disease outright** — no
+    drug, no diagnosis, no clinician. That is unusual in this register: a
+    mechanical act, performed by the patient, that prevents an infection.
+    The second: treating early localised disease prevents dissemination to joints,
+    heart and nervous system. Delay converts a two-week antibiotic course into a
+    harder illness with a worse residue.
+    **And the window that may matter most is the one nobody can define** — if
+    PTLDS risk falls with earlier treatment, then every week of delay is
+    irreversible, and that claim is plausible, widely believed and not
+    established.
+  closes_on: >
+    for prevention, the roughly 24-48 hours a tick must remain attached; for
+    treatment, the weeks before dissemination
+  recurs: true
+  caught_in_time:
+    value: 0.6
+    units: >
+      fraction-of-patients (treated before dissemination) — reasoned, and limited
+      by the patients who never saw a tick and never had a rash
+    src: reasoning
+
+witness:
+  mechanism: >
+    `established`, and it is one of the better-established chains in the corpus.
+    *Borrelia burgdorferi sensu lato* is transmitted by *Ixodes* ticks — *I.
+    scapularis* and *I. pacificus* in North America, *I. ricinus* in Europe. The
+    spirochete multiplies locally, producing the expanding erythema migrans
+    lesion, then disseminates via blood and tissue to joints, heart and nervous
+    system. Each step is observable, the organism is cultivable, the geography
+    tracks the vector exactly, and **the antibiotic cures it** — which is the
+    forward test this register asks for, passed.
+    **The hole is not in the chain to the disease. It is in the chain to what
+    some patients have afterwards**, and that is in `residue` and `holes` rather
+    than here, because treating it as a mechanism hole for *Lyme disease* would
+    be rating one entity on another's uncertainty.
+    Worth recording: Lyme arthritis is the clean worked example of
+    **post-infectious immune pathology** — the organism is gone, the synovitis
+    continues, and anti-inflammatory treatment helps where antibiotics do not.
+    That mechanism is established and is the best available model for how a cured
+    infection can leave an ongoing disease. It does not follow that PTLDS works
+    the same way.
+  intervention: >
+    `curative`, straightforwardly: a finite two-to-three-week course of a generic
+    oral antibiotic ends the infection in the large majority. `ongoing: none`.
+    **AND THE CONTESTED QUESTION HAS BEEN TESTED FOUR TIMES, WHICH IS MORE THAN
+    MOST DISPUTES IN THIS REGISTER CAN SAY.** Does prolonged antibiotic therapy
+    help patients with persistent symptoms after treatment?
+    The first trials were **stopped early**: *"the data and safety monitoring
+    board recommended that the studies be discontinued because data from the
+    first 107 patients indicated that it was highly unlikely that a significant
+    difference in treatment efficacy between the groups would be observed with
+    the planned full enrollment of 260 patients"* (`10.1056/nejm200107123450202`).
+    The best-powered one randomised 281: *"The SF-36 physical-component summary
+    score did not differ significantly among the three study groups at the end of
+    the treatment period"* — doxycycline, clarithromycin-hydroxychloroquine, or
+    placebo, all after an initial open ceftriaxone course
+    (`10.1056/nejmoa1505425`).
+    **AND THE OPPOSING CASE IS IN THE LITERATURE RATHER THAN ONLY IN PUBLIC
+    ARGUMENT, WHICH THIS RECORD INSISTS ON NOTING.** A formal counterpoint was
+    published in the Infectious Diseases Society of America's own journal —
+    *"Counterpoint: long-term antibiotic therapy improves persistent symptoms
+    associated with Lyme disease"* (`10.1086/518853`) — arguing from *Borrelia*'s
+    capacity to *"invade diverse tissues, elude the immune response, and establish
+    long-term infection"*, from commercial test limitations, and from coinfection
+    with *Babesia*, *Anaplasma*, *Ehrlichia* and *Bartonella*.
+    **The register's position is the trials': prolonged antibiotics have been
+    tested and did not work.** But a dispute with a published counterpoint in the
+    opposing society's journal is a different object from a fringe claim, and
+    recording only one side would make this register an advocate. The
+    coinfection argument in particular names four organisms **none of which this
+    register holds a record for.**
+  prevention: >
+    `risk-reduction`, and it is the rung with the most headroom in this file.
+    What works now: avoiding tick habitat, permethrin-treated clothing, repellent,
+    checking the body after exposure, and **prompt tick removal**, which prevents
+    transmission outright inside roughly a day. A single prophylactic doxycycline
+    dose after a recognised high-risk bite reduces incidence.
+    **A HUMAN VACCINE EXISTED AND IS NO LONGER AVAILABLE, AND THIS RECORD WILL
+    NOT CHARACTERISE WHY WITHOUT A SOURCE.** LYMErix was licensed in the United
+    States in the late 1990s and withdrawn in 2002. The reasons given in the
+    secondary literature — poor uptake, litigation, advocacy about alleged adverse
+    effects, commercial judgement — were **not sourced for this record**, and the
+    withdrawal of a licensed vaccine is exactly the kind of claim this project
+    must not assert from memory. It is recorded as a hole.
+    A candidate is in development: VLA15, with phase 2 booster data supporting
+    *"the paradigm of VLA15 primary vaccination followed by yearly boosting"*
+    (`10.1038/s41467-026-75871-3`). **If it licenses, `prevention` moves to
+    `prophylaxis` and `capability` becomes `preventable`** — which is the single
+    biggest available change to this record's standing.
+  ongoing: >
+    `none`. A finite antibiotic course and nothing afterwards for the large
+    majority: no monitoring, no maintenance, no device. The floor of the axis,
+    alongside `bells-palsy`.
+    For patients with Lyme arthritis the picture differs — anti-inflammatory
+    treatment and sometimes synovectomy — and for patients with persistent
+    symptoms the burden can be very high and is not captured here, because this
+    axis rates the treatment of the infection and the infection is over.
+
+holes:
+  - >
+    **POST-TREATMENT LYME DISEASE SYNDROME PROBABLY WANTS ITS OWN RECORD, WITH
+    `contested: true`, AND MONDO ALREADY HAS THE TERM** (`MONDO:0700280`). This
+    record rates Lyme disease — an infection that is cured — and carries PTLDS
+    only in `residue`, which understates it: those patients are disabled, their
+    condition has no established mechanism, no effective treatment, and the most
+    organised patient community in infectious disease. **Splitting would put the
+    settled half and the contested half in the right places**, and would let the
+    contested record sit beside `me-cfs`, which it resembles. Doing it is
+    Jeremy's call; the argument against is that two records with one name invites
+    exactly the conflation the split is meant to prevent.
+  - >
+    **NO AUTHORITATIVE NATIONAL CASE ESTIMATE IS PINNED DOWN AND THE `incidence`
+    FIGURE IS THIS RECORD'S OWN ARITHMETIC** from the source's counts. Widely
+    quoted US figures in the hundreds of thousands per year derive from several
+    different methods — claims data, laboratory testing volumes, surveillance
+    reporting — that are not interchangeable, and none was verified here.
+    **This is the weakest sourced claim in the file.**
+  - >
+    **WHY LYMErix WAS WITHDRAWN IS NOT SOURCED AND IS NOT ASSERTED.** A licensed
+    human vaccine for a disease with no vaccine is a remarkable fact and the
+    reasons matter: if it was withdrawn on commercial grounds after advocacy about
+    unproven harms, that is a `policy` blocker of the exact kind the `standing`
+    axis exists to test, and it would be among the register's most important
+    findings. **If it was withdrawn for a real safety signal, the opposite.**
+    Nothing here distinguishes them and a plausible story was not written down.
+    **This is the highest-value unresolved item in the record.**
+  - >
+    **THE VLA15 LITERATURE CONTAINS A RETRACTION.** `10.1177/25151355261476385`
+    retracts `10.1177/25151355251387927`, a paper on VLA15 safety and
+    immunogenicity. The booster paper cited above is clean and separate. Recorded
+    because a vaccine candidate's evidence base having a retraction in it is
+    something anybody relying on this record should know.
+  - >
+    **FOUR COINFECTING ORGANISMS ARE NAMED IN THE OPPOSING LITERATURE AND THE
+    REGISTER HOLDS NONE OF THEM.** *Babesia*, *Anaplasma*, *Ehrlichia*,
+    *Bartonella*. Whatever the merits of the coinfection argument, the register
+    cannot evaluate it while babesiosis, anaplasmosis and ehrlichiosis are absent
+    — **this record is the first tick-borne entry in 203 and the route needs
+    more than one.**
+  - >
+    **`residue.incidence: 0.1` IS THE MOST CONTESTED NUMBER HERE AND VARIES BY AN
+    ORDER OF MAGNITUDE IN THE LITERATURE** depending on whether the denominator is
+    laboratory-confirmed infection or self-reported diagnosis, and on whether a
+    control group is used. It drives `residue_terms` and therefore the quadrant.
+  - >
+    **NO `strata`, AND GEOGRAPHY IS THE OBVIOUS SPLIT.** European Lyme borreliosis
+    differs from North American — different *Borrelia* genospecies, more
+    neuroborreliosis and borrelial lymphocytoma, less arthritis — and the record
+    rates a blend. `erythema migrans`-only disease and disseminated disease are a
+    second split with different `efficacy`.
+
+blockers:
+  - kind: diagnosis
+    blocks: telling active infection from a cured one
+    obstacles: []
+    what: >
+      Serology detects antibodies, and IgG persists for years after cure. **So no
+      available test answers the question a patient with chronic symptoms and a
+      past infection actually has**, and that single technical limitation is the
+      ground on which the entire chronic-Lyme dispute stands.
+      A direct test of active infection — antigen, nucleic acid, or a marker that
+      falls after cure — would settle a twenty-year argument, redirect a large
+      amount of non-guideline antibiotic use, and tell a disabled patient
+      something true. **Filed `diagnosis` rather than `knowledge` because the
+      target is clear: a test of organism presence, not of exposure history.**
+    who_could: [academic, sponsor, health-system]
+    scale: 5.0e5
+    standing: documented
+    src: recall
+
+  - kind: knowledge
+    blocks: explaining persistent symptoms after cure
+    obstacles: [unexplained-illness]
+    what: >
+      A subset of treated patients remain unwell and nothing explains it.
+      Prolonged antibiotics have been tested four times and do not help, which
+      narrows the hypothesis space without filling it — immune-mediated sequelae,
+      a distinct post-infectious syndrome, or a different illness entirely.
+      Cites `unexplained-illness` (`FND-O-0004`). **The precedent that makes this
+      tractable is in this record**: Lyme arthritis is post-infectious immune
+      pathology with the organism gone, established and treatable. Whether PTLDS
+      is the same kind of thing is the question.
+    who_could: [academic, sponsor, patient-org]
+    scale: null
+    standing: documented
+    src: recall
+
+  - kind: policy
+    blocks: a human vaccine existing at all
+    obstacles: []
+    what: >
+      A licensed human Lyme vaccine was available in the United States and was
+      withdrawn in 2002. For twenty-four years the only vaccinated mammals in
+      endemic areas have been dogs.
+      **This record does not assert why**, and the reasons are the thing worth
+      establishing — see `holes`. Filed `policy` and `documented` on the
+      undisputed fact that a licensed product ceased to be available while the
+      disease continued; **the `standing` records that a barrier existed, not a
+      judgement about who was responsible.** VLA15 is in development.
+    who_could: [sponsor, government, health-system, patient-org]
+    scale: 5.0e5
+    standing: documented
+    src: recall
+
+  - kind: logistics
+    blocks: the rash being recognised
+    obstacles: []
+    what: >
+      Early treatment is a cheap generic antibiotic and depends on somebody
+      identifying an expanding rash, in a patient who often never saw the tick and
+      whose lesion may be atypical, absent, or on a part of the body nobody looks
+      at. Public awareness campaigns in endemic areas are the available lever.
+      **The cheapest intervention in this record is a person looking at their own
+      skin after a walk**, which is also the one no health system delivers.
+    who_could: [health-system, government, patient-org]
+    scale: 5.0e5
+    standing: documented
+    src: recall
+
+assertion:
+  id: FND-A-0205
+  rated: 2026-12-08
+  by: [claude]
