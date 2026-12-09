@@ -54601,6 +54601,244 @@ window.NORDSTERN = {
    }
   },
   {
+   "slug": "masld",
+   "id": "FND-D-0207",
+   "name": "metabolic dysfunction-associated steatotic liver disease",
+   "also": [
+    "MASLD",
+    "MASH",
+    "NAFLD",
+    "NASH",
+    "fatty liver disease",
+    "metabolic dysfunction-associated steatohepatitis",
+    "hepatic steatosis"
+   ],
+   "mondo": "MONDO:0013209",
+   "kind": "disease",
+   "residual": false,
+   "contested": false,
+   "burden": {
+    "prevalence": {
+     "value": 0.32,
+     "units": "fraction of the world's adults — **which makes this, by prevalence, among the largest records in the register and the one most likely to be over-read.** Higher in men (40%) than women (26%). Global incidence about 47 cases per 1,000 population. **The number counts steatosis, not disease with consequence**: see `note`, because the gap between those two is the whole content of this record",
+     "src": {
+      "id": "10.3350/cmh.2022.0365",
+      "retrieved": "2026-12-09",
+      "quote": "The estimated global incidence of NAFLD is 47 cases per 1,000 population and is higher among males than females. The estimated global prevalence of NAFLD among adults is 32% and is higher among males (40%) compared to females (26%)."
+     }
+    },
+    "note": "**A THIRD OF ADULTS HAVE IT AND THE LARGE MAJORITY WILL NEVER BE HARMED BY IT. READING 32% AS A DISEASE BURDEN IS THE CENTRAL ERROR AVAILABLE HERE.** MASLD is fat in the liver. A minority progress to MASH — steatosis plus inflammation and hepatocyte injury — and a minority of those to fibrosis, cirrhosis and `liver-cancer`. **Fibrosis stage, not steatosis, predicts outcome**, and nothing identifies in advance who will get there. So the honest reading is that this record holds a very large number of people at low individual risk and a much smaller number at high risk, **and the register cannot separate them because the separating test is a liver biopsy.** `strata` would be the right instrument and is absent; see `holes`. **NO `deaths` FIGURE AND THE REASON IS ATTRIBUTION.** Deaths arrive as `cirrhosis` and `liver-cancer`, and as cardiovascular death, which is reportedly the commonest cause of death in this population. **Every one of those is counted in another record or in none** — the same structure `measles`' immune amnesia and `opioid-use-disorder`'s undercount both record, and the third and largest instance. No `ylds` either."
+   },
+   "axes": {
+    "mechanism": "partial",
+    "intervention": "disease-modifying",
+    "prevention": "risk-reduction",
+    "ongoing": "moderate",
+    "efficacy": {
+     "value": 0.3,
+     "units": "fraction-of-patients (course altered) — **anchored on the first and only approved drug, and on its placebo arm, which is the number that matters.** Resmetirom resolved MASH without worsening fibrosis in **25.9%** (80 mg) and **29.9%** (100 mg) against **9.7% on placebo** across 966 patients — an absolute margin of roughly 16 to 20 points. Rated at 0.3 rather than higher because **weight loss outperforms the drug and is not delivered**, so a figure rated on what works would describe a possibility rather than a practice",
+     "src": {
+      "id": "10.1056/nejmoa2309000",
+      "retrieved": "2026-12-09",
+      "quote": "NASH resolution with no worsening of fibrosis was achieved in 25.9% of the patients in the 80-mg resmetirom group and 29.9% of those in the 100-mg resmetirom group, as compared with 9.7% of those in the placebo group"
+     }
+    },
+    "access": {
+     "value": 0.1,
+     "units": "fraction-of-patients (identified and treated) — reasoned, and low for compounding reasons. **Most people with MASLD do not know they have it**, because it is asymptomatic and found incidentally; of those diagnosed, most are not staged; of those staged as needing treatment, the one approved drug is new, expensive and available in few countries. **The denominator is also the problem** — treating 32% of adults is not a plan, and the register has no way to express an `access` figure whose correct value is deliberately far below 1",
+     "src": "reasoning"
+    }
+   },
+   "measurement": {
+    "diagnostic": "objective",
+    "prognostic": "good",
+    "predictive": "none",
+    "witness": "**`diagnostic: objective` IS TRUE OF THE WRONG QUESTION, AND THIS RECORD'S MEASUREMENT PROBLEM IS A BOUNDARY RATHER THAN AN ACCURACY PROBLEM.** Detecting liver fat is easy and objective: ultrasound, controlled attenuation parameter, MRI proton density fat fraction. Any of them will tell you a third of the adult population has steatosis. **What matters is whether there is inflammation and how much fibrosis, and separating MASLD from MASH still requires a liver biopsy** — an invasive procedure with sampling error across an organ the size of a football, used to grade a disease present in a third of adults. **That is a mismatch of scale between the test and the condition unlike anything else in the register.** Non-invasive staging has improved and is why `prognostic: good`: FIB-4 and elastography stratify fibrosis well enough to rule large numbers out, which is the clinically useful direction. Fibrosis stage then predicts hepatic outcomes better than anything else measured here. `predictive: none`: nothing selects a treatment for a given patient, and nothing identifies who will progress — which is the same hole as `prognostic`'s strength is a virtue. A test that stages what you already have is not a test that says where you are going."
+   },
+   "toll": {
+    "severity": "minor",
+    "permanent": false,
+    "what": "Resmetirom is a thyroid hormone receptor-beta agonist taken daily, with diarrhoea and nausea commonly reported early and monitoring required for liver enzymes and, given the target, for thyroid-axis and gallbladder effects. Nothing permanent in the trial population. **The toll that is not in this field belongs to the treatments that work better.** Bariatric surgery reverses MASLD in a large fraction and carries a permanent anatomical alteration, nutritional deficiency and reoperation risk — and it is filed under `obesity`, not here. GLP-1 receptor agonists carry their own, including the ophthalmic question now held as `FND-O-0037`. **So the record rates the toll of the weakest effective option**, because that is the one indicated for this disease specifically, and the better options belong to the disease upstream of it.",
+    "incidence": {
+     "value": 0.02,
+     "units": "fraction-of-treated (permanent harm from resmetirom) — reasoned, low, and covering the licensed drug only",
+     "src": "reasoning"
+    }
+   },
+   "residue": {
+    "severity": "catastrophic",
+    "permanent": true,
+    "what": "**FIBROSIS IS THE RESIDUE AND IT IS THE REASON THIS DISEASE MATTERS AT ALL.** Advanced fibrosis and cirrhosis do not reliably reverse, and from there the record hands over: portal hypertension, decompensation, and hepatocellular carcinoma, which `cirrhosis` and `liver-cancer` hold. MASLD is now a leading indication for liver transplantation. `catastrophic` is rated on that minority. **It is also the rating most likely to mislead**, because the residue is `catastrophic` for a small fraction and `none` for most of the 32%, and the axis reports one value. **This is the clearest case in the register of a severity field that needs a denominator**, and `incidence` below is carrying more weight than it can bear. There is some evidence that fibrosis regresses with sustained metabolic improvement, which would make this partly reversible and is not established enough for the record to claim.",
+    "incidence": {
+     "value": 0.05,
+     "units": "fraction-of-patients (progressing to advanced fibrosis or cirrhosis) — reasoned, low, and **the most consequential estimate in this file**: multiplied by 32% of adults it is the entire public-health case for the disease, and published progression estimates vary widely with the denominator and the follow-up",
+     "src": "reasoning"
+    }
+   },
+   "window": {
+    "what": "**THE WINDOW IS DECADES WIDE AND ENTIRELY SILENT, WHICH IS WHY NOTHING HAPPENS IN IT.** Steatosis is asymptomatic. MASH is asymptomatic. Fibrosis is asymptomatic until it is cirrhosis. The first symptom in a substantial number of patients is decompensation or a tumour — **by which point the record has handed over to `cirrhosis` and `liver-cancer` and nothing here applies.** Within that window the disease is substantially reversible: weight loss of around ten percent resolves steatohepatitis in a large fraction and can regress fibrosis. **So this is a disease with a twenty-year reversible phase and no symptom to prompt anybody to act**, which is as unfavourable a combination as the register holds. **And there is a perverse adjacent window that belongs to another record**: correcting the metabolic state abruptly transiently worsens `diabetic-retinopathy`. Two organs, one intervention, opposite short-term directions.",
+    "closes_on": "the transition from reversible fibrosis to established cirrhosis — a boundary nobody can date in an individual patient",
+    "recurs": true,
+    "caught_in_time": {
+     "value": 0.15,
+     "units": "fraction-of-patients (identified and acted on while still reversible) — reasoned, low, and limited by a disease that produces no reason to look",
+     "src": "reasoning"
+    }
+   },
+   "witness": {
+    "mechanism": "`partial`, and the hole is the one this whole record is organised around. **WHAT IS ESTABLISHED IS THE SEQUENCE.** Insulin resistance and excess caloric intake drive hepatic triglyceride accumulation through increased de novo lipogenesis and delivery of free fatty acids from adipose tissue. Where the lipid load exceeds the liver's capacity to export or oxidise it, lipotoxic species — diacylglycerols, ceramides — accumulate, producing endoplasmic reticulum and mitochondrial stress, hepatocyte injury and death, and the inflammatory and fibrogenic response that defines MASH. Stellate cell activation lays down collagen. That chain is coherent and supported, and the 2023 renaming was a statement that metabolic dysfunction is its cause rather than its company. **WHAT IS NOT ESTABLISHED IS WHY MOST PEOPLE STOP AT STEP ONE.** A third of adults have the steatosis and a small minority get the fibrosis. Genetic modifiers are known — *PNPLA3*, *TM6SF2*, *HSD17B13* among them — and collectively explain a fraction of it. **A disease in which the first step is nearly universal and the last step is rare has its mechanism in the transition, and the transition is what nobody can account for.** This is `who-progresses` (`FND-O-0001`) in its largest instance by headcount: 77 records cite that obstacle and none has a bigger denominator than this one.",
+    "intervention": "`disease-modifying`, and **2024 is the year this rung became true at all.** Before resmetirom there was no approved pharmacotherapy for MASH anywhere — the 2020 nomenclature paper describes the condition as having *\"no approved drug therapy\"* (`10.1053/j.gastro.2019.11.312`). The register would have rated `intervention: none` and `capability: unsolved`. From MAESTRO-NASH, 966 patients: **MASH resolution without worsening fibrosis in 25.9% and 29.9% against 9.7% on placebo** (`10.1056/nejmoa2309000`). A real effect, on a histological endpoint, under accelerated approval — so **the outcome that matters, hepatic decompensation and death, is not yet demonstrated.** That is the correct reading of an accelerated approval and the record should not round it up. **AND THE BEST TREATMENT IS NOT THE DRUG, WHICH IS WHY `efficacy` IS 0.3 RATHER THAN HIGHER.** Roughly ten percent body-weight loss resolves steatohepatitis in a large fraction and can regress fibrosis; bariatric surgery does more. GLP-1 receptor agonists are arriving at this indication from `obesity`. **So the disease is substantially reversible by means that are not drugs and are not delivered**, and the rating reflects what is reached rather than what exists. Note the oddity: the better interventions belong to another record's ladder.",
+    "prevention": "`risk-reduction`, and it is the same lever as `obesity`'s and `type-2-diabetes`' — which is the honest reading of a disease renamed to put metabolic dysfunction in its title. Weight, diet composition, physical activity, alcohol. **Nothing reaches `prophylaxis` and nothing here is specific to the liver.** This record's prevention axis is a pointer at three other records, and `SCHEMA.md` has no way to say *prevention of this disease is identical to prevention of its cause* — which is also true of `diabetic-retinopathy` and `chronic-kidney-disease` and is becoming a pattern among the complication records.",
+    "ongoing": "`moderate`. A daily tablet with periodic liver-enzyme and thyroid-axis monitoring, plus the surveillance that staged fibrosis requires — elastography and, in cirrhosis, six-monthly imaging for hepatocellular carcinoma, which belongs to `cirrhosis`. Below `sleep-apnoea`'s nightly mask and `diabetic-retinopathy`'s monthly injection; above `bells-palsy`'s finite course. **Rated for the treated minority**, which for this record is a small slice of the population the prevalence figure describes."
+   },
+   "moved": [
+    {
+     "date": 2024,
+     "axis": "intervention",
+     "from": "none",
+     "to": "disease-modifying",
+     "why": "**THE FIRST APPROVED DRUG FOR THIS DISEASE, AFTER DECADES WITH NONE.** Resmetirom received accelerated approval on the strength of MAESTRO-NASH's histological endpoints. Before it, management was weight loss and the treatment of comorbidities — the register would have rated `none`, and the 2020 consensus paper says the condition had *\"no approved drug therapy\"*. The `from` value is reconstructed and is not sourced. **The rung moved; the outcome evidence has not arrived** — accelerated approval means hepatic decompensation and mortality remain to be shown, and if the confirmatory data fail this entry should be revisited rather than quietly kept.",
+     "src": {
+      "id": "10.1056/nejmoa2309000",
+      "retrieved": "2026-12-09",
+      "quote": "NASH resolution with no worsening of fibrosis was achieved in 25.9% of the patients in the 80-mg resmetirom group and 29.9% of those in the 100-mg resmetirom group, as compared with 9.7% of those in the placebo group"
+     }
+    }
+   ],
+   "holes": [
+    "> **NO `strata`, AND THIS IS THE RECORD IN THE CORPUS THAT MOST NEEDS THEM.** Steatosis without inflammation, MASH, and MASH with advanced fibrosis have different prognoses, different treatments and different residues, and they are rated here as one entity covering 32% of adults. **Every scalar in this file is an average over populations whose risks differ by orders of magnitude.** The fractions by stage were not sourced. Until they are, `residue.incidence: 0.05` is carrying the entire public-health argument on a reasoned estimate.",
+    "> **`residue: catastrophic` AND `severity` WITHOUT A DENOMINATOR.** The residue is catastrophic for a few percent and absent for most, and the axis reports one word. `SCHEMA.md` separates `severity` from `incidence` precisely so a rare catastrophe is not averaged into a common nuisance — **and here the two fields together still cannot say that the catastrophe and the nuisance are the same disease at different stages.**",
+    "> **RESMETIROM'S APPROVAL IS ACCELERATED AND THE OUTCOME EVIDENCE IS ABSENT.** The endpoint was histological. Whether MASH resolution on biopsy translates into fewer decompensations, transplants and cancers is the question, and it is unanswered. **A register that rated this `disease-modifying` without saying so would be accepting a surrogate** — which is the error `sleep-apnoea` was written to expose, where an 87% reduction in the defining index produced no change in events.",
+    "> **THE EFFECTIVE INTERVENTIONS BELONG TO OTHER RECORDS' LADDERS.** Ten percent weight loss and bariatric surgery outperform the only approved drug, and both are filed under `obesity`. So `intervention` here rates the weakest effective option and `efficacy` is held down to compensate — **a workaround for the schema having no way to say \"treat the upstream record.\"** `diabetic-retinopathy` and `chronic-kidney-disease` have the same problem.",
+    "> **CARDIOVASCULAR DEATH IS REPORTEDLY THE COMMONEST CAUSE OF DEATH IN THIS POPULATION AND IS NOT COUNTED HERE.** Nor are the hepatic deaths, which belong to `cirrhosis` and `liver-cancer`. **So the disease with the largest prevalence in the register has no mortality figure at all**, and the claim is not that it is harmless but that the register cannot attribute it.",
+    "> **THE 2023 RENAMING CHANGED THE DEFINITION AS WELL AS THE NAME, AND THE PREVALENCE FIGURE PREDATES IT.** The 32% is a NAFLD estimate. MASLD requires a positive cardiometabolic criterion rather than the absence of alcohol, and the populations are similar but not identical. **Quoting a pre-2023 prevalence for a post-2023 entity is an inconsistency this record carries knowingly** and should be corrected when a MASLD-defined estimate is sourced.",
+    "> **ENGINEERED LIVE BIOTHERAPEUTICS ARE ARRIVING AT THIS INDICATION AND THE REGISTER HAS NO VOCABULARY FOR THEM.** A 2026 *Cell* pair reports an engineered probiotic, MEc30-SBG, producing stercobilinogen in situ and ameliorating MASH in two mouse models after a single gavage (`10.1016/j.cell.2026.11.007`), acting through a metabolite that selectively enriches *Parabacteroides distasonis* via a bacterial sigma factor (`10.1016/j.cell.2026.11.008`). **Mouse data, a four-link causal chain, and no effect sizes in the abstracts** — recorded as a hole and deliberately not as a `candidate-untested` blocker, because the register should not promote a mouse result to a candidate on a press cycle. **Zero other records mention engineered bacteria**; `microbiome-control` (`FND-O-0018`) is the obstacle it would attach to."
+   ],
+   "blockers": [
+    {
+     "kind": "diagnosis",
+     "blocks": "separating the third of adults who are fine from the few who are not",
+     "obstacles": [
+      "who-progresses"
+     ],
+     "what": "**THE BINDING CONSTRAINT, AND IT IS A TRIAGE PROBLEM AT POPULATION SCALE.** A third of adults have steatosis; a few percent will get cirrhosis; the test that distinguishes MASH from simple steatosis is a liver biopsy. **You cannot biopsy a third of the population**, and the entire clinical pathway depends on a non-invasive route to the same answer. FIB-4 and elastography are good at ruling out and weaker at ruling in, which is the useful direction and leaves a large indeterminate middle. **Until that middle shrinks, treating this disease means either treating almost nobody or treating almost everybody.** Cites `who-progresses` (`FND-O-0001`) — the largest-denominator instance of it in the register.",
+     "who_could": [
+      "academic",
+      "sponsor",
+      "health-system"
+     ],
+     "scale": 2500000000.0,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "knowledge",
+     "blocks": "showing that treating the liver changes what happens to the patient",
+     "obstacles": [],
+     "what": "Resmetirom was approved on histology under accelerated approval. **Whether resolving MASH on a biopsy prevents decompensation, transplantation and hepatocellular carcinoma is not established**, and the confirmatory evidence is pending. This is the `sleep-apnoea` problem in a new disease: a treatment that reliably fixes the measured abnormality, and an outcome that has not been shown to follow. **The register should expect to downgrade this record if the confirmatory trials read out negative**, and `moved:` is where that would go.",
+     "who_could": [
+      "sponsor",
+      "academic",
+      "government"
+     ],
+     "scale": null,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "logistics",
+     "blocks": "the intervention that works best being the one anybody receives",
+     "obstacles": [],
+     "what": "Ten percent body-weight loss resolves steatohepatitis in a large fraction and can regress fibrosis. It is not delivered, for the reasons `obesity`'s record sets out at reach 0.06 — the lowest in the register. **So the most effective treatment for this disease is the least delivered intervention in the corpus**, and the approved drug exists in part because that delivery failure is taken as fixed. Filed `logistics` rather than `adherence` because the failure is upstream of the patient.",
+     "who_could": [
+      "health-system",
+      "government",
+      "payer"
+     ],
+     "scale": 2500000000.0,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "cost",
+     "blocks": "a new branded drug reaching a disease this common",
+     "obstacles": [],
+     "what": "The only approved pharmacotherapy is new, on-patent and priced accordingly, for a condition affecting roughly a third of adults. **No health system can treat that denominator at a branded price**, which makes the triage blocker above an economic problem as much as a clinical one: the cheaper the staging, the smaller the treated population. Filed `documented` on the arithmetic rather than on a sourced price, which is a weakness of this entry.",
+     "who_could": [
+      "payer",
+      "government",
+      "manufacturer"
+     ],
+     "scale": 100000000.0,
+     "standing": "documented",
+     "src": "reasoning"
+    }
+   ],
+   "assertion": {
+    "id": "FND-A-0208",
+    "rated": "2026-12-09",
+    "by": [
+     "claude"
+    ]
+   },
+   "mondo_term": {
+    "label": "metabolic dysfunction-associated steatotic liver disease",
+    "definition": "Metabolic dysfunction-associated steatotic liver disease (MASLD, formerly known as nonalcoholic fatty liver disease or NAFLD) is a type of liver disease that is not caused by alcohol. It typically does not cause symptoms in the early stages, but it can cause health problems due to fat accumulation, inflammation, and scarring in the liver.",
+    "release": "2026-12-01"
+   },
+   "derived": {
+    "status": "active",
+    "superseded_by": null,
+    "capability": "partial",
+    "terms": "clean",
+    "residue_terms": "harsh",
+    "restored": "disease-residue",
+    "has_residue": true,
+    "reach": 0.03,
+    "delivery": "undelivered",
+    "knowledge_gap": null,
+    "delivery_gap": null,
+    "bucket": "defines-your-life",
+    "bucket_tags": [],
+    "solved": false,
+    "solved_step": 0,
+    "knowledge_yld": null,
+    "delivery_yld": null,
+    "quadrant": "known & modifiable",
+    "orphaned": true,
+    "survival_band": "n/a",
+    "survival_outcome": "n/a",
+    "survival_sentence": "",
+    "survival_gain": null,
+    "was_uniformly_fatal": false,
+    "no_longer_terminal": false,
+    "spans_ladder": false,
+    "has_window": true,
+    "overtreatment_risk": false,
+    "futile_treatment_risk": false,
+    "cured_at_a_price": false,
+    "harm_without_benefit": false,
+    "cheapest_priced_blocker": 100000000.0,
+    "only_knowledge_blockers": false,
+    "measurement_gap": false,
+    "blocker_kinds": [
+     "cost",
+     "diagnosis",
+     "knowledge",
+     "logistics"
+    ],
+    "actors": [
+     "academic",
+     "government",
+     "health-system",
+     "manufacturer",
+     "payer",
+     "sponsor"
+    ],
+    "unsourced_scalars": 0
+   }
+  },
+  {
    "slug": "mitochondrial-disease",
    "id": "FND-D-0201",
    "name": "mitochondrial disease",

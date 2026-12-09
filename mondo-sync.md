@@ -4,9 +4,9 @@
 identifier once; this checks that it is still true and reports what Mondo
 knows that the register does not. Re-run after a Mondo release.
 
-- Mondo release: **2026-12-01** · checked 2026-12-08
-- 164 identifiers checked
-- 0 dead · 2 scope warnings · 124 import proposals
+- Mondo release: **2026-12-01** · checked 2026-12-09
+- 165 identifiers checked
+- 0 dead · 2 scope warnings · 125 import proposals
 
 ## Dead join keys
 
@@ -103,6 +103,7 @@ reproducible in the first place.
 - **lymphatic-filariasis** — Mondo exact synonyms not in `also`: `eyelid elephantiasis`
 - **macular-degeneration** — Mondo exact synonyms not in `also`: `Senile macular retinal degeneration`, `macular degeneration, age-related`
 - **marburg** — Mondo exact synonyms not in `also`: `MHF`, `Marburg disease`
+- **masld** — Mondo exact synonyms not in `also`: `NAFLD - nonalcoholic fatty liver disease`, `fatty liver disease, nonalcoholic`, `non-alcoholic fatty liver`, `non-alcoholic fatty liver disease`, `nonalcoholic fatty liver disease`
 - **mcas** — Mondo exact synonyms not in `also`: `MACS`, `disorder of mast cell activation`, `mast cell activation disease`
 - **me-cfs** — Mondo exact synonyms not in `also`: `CFS`, `myalgic encephalitis`, `myalgic encephalomyelitis`, `systemic exertion intolerance disease`
 - **measles** — Mondo exact synonyms not in `also`: `Measles morbillivirus caused disease or disorder`, `rubeola infection`
@@ -193,31 +194,31 @@ is a join key into a dataset the register cannot currently reach.
 
 | source | records | what it unlocks |
 |---|---|---|
-| `MEDGEN` | 155/164 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
-| `UMLS` | 155/164 | concept mapping across vocabularies |
-| `DOID` | 138/164 | disease ontology |
-| `NCIT` | 135/164 | cancer and biomedical terminology |
-| `SCTID` | 134/164 | clinical coding (SNOMED CT) |
-| `MESH` | 128/164 | literature search |
-| `ICD9` | 118/164 | burden — historical coding, still the key for older series |
-| `icd11.foundation` | 101/164 | burden — current WHO classification |
-| `EFO` | 90/164 | experimental factor ontology — the key into GWAS and biobank data |
-| `ICD10CM` | 88/164 | burden — the route into GBD cause mappings |
-| `Orphanet` | 78/164 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
-| `GARD` | 76/164 | rare disease information |
-| `MedDRA` | 49/164 | adverse event and regulatory coding |
-| `NANDO` | 38/164 | Japanese intractable disease designations |
-| `ICD10WHO` | 36/164 | burden — the route into GBD cause mappings |
-| `OMIM` | 33/164 | genetic — gene and variant level |
-| `NORD` | 27/164 | rare disease information |
-| `HP` | 21/164 | — |
-| `ONCOTREE` | 10/164 | — |
-| `OMIMPS` | 9/164 | OMIM phenotypic series |
-| `birnlex` | 8/164 | neuroscience terminology |
-| `ICDO` | 7/164 | oncology morphology coding |
-| `CSP` | 3/164 | — |
-| `MFOMD` | 1/164 | mental functioning ontology |
-| `Wikipedia` | 1/164 | — |
+| `MEDGEN` | 156/165 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
+| `UMLS` | 156/165 | concept mapping across vocabularies |
+| `DOID` | 139/165 | disease ontology |
+| `NCIT` | 136/165 | cancer and biomedical terminology |
+| `SCTID` | 135/165 | clinical coding (SNOMED CT) |
+| `MESH` | 129/165 | literature search |
+| `ICD9` | 119/165 | burden — historical coding, still the key for older series |
+| `icd11.foundation` | 102/165 | burden — current WHO classification |
+| `EFO` | 91/165 | experimental factor ontology — the key into GWAS and biobank data |
+| `ICD10CM` | 88/165 | burden — the route into GBD cause mappings |
+| `Orphanet` | 79/165 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
+| `GARD` | 76/165 | rare disease information |
+| `MedDRA` | 50/165 | adverse event and regulatory coding |
+| `NANDO` | 38/165 | Japanese intractable disease designations |
+| `ICD10WHO` | 36/165 | burden — the route into GBD cause mappings |
+| `OMIM` | 33/165 | genetic — gene and variant level |
+| `NORD` | 27/165 | rare disease information |
+| `HP` | 21/165 | — |
+| `ONCOTREE` | 10/165 | — |
+| `OMIMPS` | 9/165 | OMIM phenotypic series |
+| `birnlex` | 8/165 | neuroscience terminology |
+| `ICDO` | 7/165 | oncology morphology coding |
+| `CSP` | 3/165 | — |
+| `MFOMD` | 1/165 | mental functioning ontology |
+| `Wikipedia` | 1/165 | — |
 
 Per record:
 
@@ -313,6 +314,7 @@ Per record:
 - **macular-degeneration** — `DOID:10871` · `EFO:0001365` · `GARD:0027715` · `ICD9:362.50` · `MEDGEN:116576` · `NCIT:C84391` · `OMIMPS:603075` · `Orphanet:279` · `SCTID:267718000` · `UMLS:C0242383` · `birnlex:12812` · `icd11.foundation:1514301548`
 - **malaria** — `DOID:12365` · `EFO:0001068` · `GARD:0006961` · `ICD10CM:B53` · `ICD9:084,084.6` · `MEDGEN:7443` · `MESH:D008288` · `MedDRA:10025487` · `NCIT:C34797` · `NORD:1395` · `Orphanet:673` · `SCTID:61462000` · `UMLS:C0024530` · `icd11.foundation:1439886552`
 - **marburg** — `DOID:4327` · `EFO:0007358` · `GARD:0009444` · `ICD10CM:A98.3` · `ICD9:078.89` · `MEDGEN:9888` · `MESH:D008379` · `MedDRA:10026822` · `NCIT:C84883` · `Orphanet:99826` · `SCTID:77503002` · `UMLS:C0024788` · `icd11.foundation:696598707`
+- **masld** — `DOID:0080208,0080546` · `EFO:0003095` · `ICD9:571.8` · `MEDGEN:96033` · `MESH:D065626` · `MedDRA:10029530` · `NCIT:C84444` · `Orphanet:33271` · `SCTID:197315008` · `UMLS:C0400966` · `icd11.foundation:1912806631`
 - **mcas** — `GARD:0012981` · `MEDGEN:1698540` · `MESH:D000090267` · `UMLS:C5200989`
 - **me-cfs** — `DOID:8544` · `EFO:0004540` · `ICD9:780.71,780.79` · `MEDGEN:5130` · `MESH:D015673` · `NCIT:C3037` · `Orphanet:1983` · `SCTID:51771007` · `UMLS:C0015674`
 - **measles** — `DOID:8622` · `EFO:1002025` · `GARD:0027345` · `ICD10CM:B05` · `ICD10WHO:B05` · `ICD9:055` · `MEDGEN:6252` · `MESH:D008457` · `NCIT:C96406` · `SCTID:14189004` · `UMLS:C0025007` · `icd11.foundation:1826431497`
@@ -481,6 +483,8 @@ work. Same question as the strata section, asked from the other side.
 - **lung-cancer** — `also: bronchogenic carcinoma` is the label of `MONDO:0002806` **bronchogenic carcinoma** — the ontology holds it as its own entity, which the register currently folds into this record
 - **lupus** — `also: lupus erythematosus` is the label of `MONDO:0004670` **lupus erythematosus** — the ontology holds it as its own entity, which the register currently folds into this record
 - **macular-degeneration** — `also: macular degeneration` is the label of `MONDO:0003004` **macular degeneration** — the ontology holds it as its own entity, which the register currently folds into this record
+- **masld** — `also: fatty liver disease` is the label of `MONDO:0004790` **fatty liver disease** — the ontology holds it as its own entity, which the register currently folds into this record
+- **masld** — `also: metabolic dysfunction-associated steatohepatitis` is the label of `MONDO:0007027` **metabolic dysfunction-associated steatohepatitis** — the ontology holds it as its own entity, which the register currently folds into this record
 - **mcas** — `also: idiopathic mast cell activation syndrome` is the label of `MONDO:0100051` **idiopathic mast cell activation syndrome** — the ontology holds it as its own entity, which the register currently folds into this record
 - **melanoma** — `also: cutaneous melanoma` is the label of `MONDO:0005012` **cutaneous melanoma** — the ontology holds it as its own entity, which the register currently folds into this record
 - **melanoma** — `also: mucosal melanoma` is the label of `MONDO:0000544` **mucosal melanoma** — the ontology holds it as its own entity, which the register currently folds into this record
@@ -565,4 +569,4 @@ which are one word and genuine — so it is left visible and named here.
 
 ## Changes since the last snapshot
 
-- `MONDO:0005266` **new** — first time this identifier has been snapshotted
+- `MONDO:0013209` **new** — first time this identifier has been snapshotted

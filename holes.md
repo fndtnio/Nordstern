@@ -3,7 +3,7 @@
 > **Generated. Do not edit.** `python3 check.py --holes > holes.md`
 > The holes live in `entities/*.yaml`; this file is a view of them.
 
-**1240 entries across 206 of 206 records.**
+**1247 entries across 207 of 207 records.**
 
 Each one was written while rating a specific disease, by somebody who
 had just declined to fill that field with a plausible guess. So every
@@ -1264,6 +1264,18 @@ and this view cannot tell you which.
 - The residue block is carried substantially from Ebola because Marburg's own evidence base is roughly three hundred people, most of them observed before 1980.
 - Recent outbreak details — Equatorial Guinea and Tanzania in 2023, Rwanda in 2024 — are the parts of this record most likely to be wrong in specifics, and the Rwandan case fatality in particular is stated as a range on purpose.
 - Whether Marburg and Ebola should be one record or two remains genuinely open, and this file is the argument for two: **their ratings differ, and the difference is the finding.**
+
+### metabolic dysfunction-associated steatotic liver disease
+
+`masld` · `FND-D-0207` · partial · 7 holes
+
+- > **NO `strata`, AND THIS IS THE RECORD IN THE CORPUS THAT MOST NEEDS THEM.** Steatosis without inflammation, MASH, and MASH with advanced fibrosis have different prognoses, different treatments and different residues, and they are rated here as one entity covering 32% of adults. **Every scalar in this file is an average over populations whose risks differ by orders of magnitude.** The fractions by stage were not sourced. Until they are, `residue.incidence: 0.05` is carrying the entire public-health argument on a reasoned estimate.
+- > **`residue: catastrophic` AND `severity` WITHOUT A DENOMINATOR.** The residue is catastrophic for a few percent and absent for most, and the axis reports one word. `SCHEMA.md` separates `severity` from `incidence` precisely so a rare catastrophe is not averaged into a common nuisance — **and here the two fields together still cannot say that the catastrophe and the nuisance are the same disease at different stages.**
+- > **RESMETIROM'S APPROVAL IS ACCELERATED AND THE OUTCOME EVIDENCE IS ABSENT.** The endpoint was histological. Whether MASH resolution on biopsy translates into fewer decompensations, transplants and cancers is the question, and it is unanswered. **A register that rated this `disease-modifying` without saying so would be accepting a surrogate** — which is the error `sleep-apnoea` was written to expose, where an 87% reduction in the defining index produced no change in events.
+- > **THE EFFECTIVE INTERVENTIONS BELONG TO OTHER RECORDS' LADDERS.** Ten percent weight loss and bariatric surgery outperform the only approved drug, and both are filed under `obesity`. So `intervention` here rates the weakest effective option and `efficacy` is held down to compensate — **a workaround for the schema having no way to say "treat the upstream record."** `diabetic-retinopathy` and `chronic-kidney-disease` have the same problem.
+- > **CARDIOVASCULAR DEATH IS REPORTEDLY THE COMMONEST CAUSE OF DEATH IN THIS POPULATION AND IS NOT COUNTED HERE.** Nor are the hepatic deaths, which belong to `cirrhosis` and `liver-cancer`. **So the disease with the largest prevalence in the register has no mortality figure at all**, and the claim is not that it is harmless but that the register cannot attribute it.
+- > **THE 2023 RENAMING CHANGED THE DEFINITION AS WELL AS THE NAME, AND THE PREVALENCE FIGURE PREDATES IT.** The 32% is a NAFLD estimate. MASLD requires a positive cardiometabolic criterion rather than the absence of alcohol, and the populations are similar but not identical. **Quoting a pre-2023 prevalence for a post-2023 entity is an inconsistency this record carries knowingly** and should be corrected when a MASLD-defined estimate is sourced.
+- > **ENGINEERED LIVE BIOTHERAPEUTICS ARE ARRIVING AT THIS INDICATION AND THE REGISTER HAS NO VOCABULARY FOR THEM.** A 2026 *Cell* pair reports an engineered probiotic, MEc30-SBG, producing stercobilinogen in situ and ameliorating MASH in two mouse models after a single gavage (`10.1016/j.cell.2026.11.007`), acting through a metabolite that selectively enriches *Parabacteroides distasonis* via a bacterial sigma factor (`10.1016/j.cell.2026.11.008`). **Mouse data, a four-link causal chain, and no effect sizes in the abstracts** — recorded as a hole and deliberately not as a `candidate-untested` blocker, because the register should not promote a mouse result to a candidate on a press cycle. **Zero other records mention engineered bacteria**; `microbiome-control` (`FND-O-0018`) is the obstacle it would attach to.
 
 ### obstetric haemorrhage
 

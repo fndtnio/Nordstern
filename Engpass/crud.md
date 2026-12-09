@@ -26,7 +26,7 @@ quietly absorbs records written afterwards stops being the test it was.
 
 | obstacle | records | maps to |
 |---|---:|---|
-| `who-progresses` | 80 | **READ** — which one, in whom — the largest obstacle in the register |
+| `who-progresses` | 81 | **READ** — which one, in whom — the largest obstacle in the register |
 | `protective-immunity` | 25 | **—** — instruct an immune system BEFORE the cell event; not an operation on cells |
 | `burden-unknown` | 24 | **—** — epidemiology; nobody counted |
 | `tissue-repair` | 22 | **CREATE** — replace what was lost |
@@ -47,7 +47,7 @@ quietly absorbs records written afterwards stops being the test it was.
 | `programme-restart` | 1 | **?** — unclassified |
 | `anaesthesia-mechanism` | 1 | **?** — unclassified |
 
-**138 record-citations point at CRUD-shaped obstacles; 107 point at
+**139 record-citations point at CRUD-shaped obstacles; 107 point at
 obstacles the framing cannot touch.**
 
 And the records say it almost in the framing's own words. `hearing-loss`: *"hair
@@ -68,16 +68,16 @@ anything else.
 
 ## Where it breaks
 
-**Of 895 blockers across 206 records, 297 — 33% —
+**Of 899 blockers across 207 records, 298 — 33% —
 are the kind a perfected cell-level capability could clear.**
 
 | blocker kind | n | share | cell-level CRUD? |
 |---|---:|---:|---|
-| `knowledge` | 268 | 29.9% | **yes** |
-| `logistics` | 145 | 16.2% | no |
-| `diagnosis` | 139 | 15.5% | *splits — see below* |
+| `knowledge` | 269 | 29.9% | **yes** |
+| `logistics` | 146 | 16.2% | no |
+| `diagnosis` | 140 | 15.6% | *splits — see below* |
 | `policy` | 106 | 11.8% | no |
-| `cost` | 78 | 8.7% | no |
+| `cost` | 79 | 8.8% | no |
 | `evidence-incomplete` | 51 | 5.7% | no |
 | `no-sponsor` | 34 | 3.8% | no |
 | `adherence` | 23 | 2.6% | no |
@@ -86,13 +86,13 @@ are the kind a perfected cell-level capability could clear.**
 | `candidate-untested` | 11 | 1.2% | **yes** |
 | `manufacturing` | 10 | 1.1% | no |
 
-**598 of 895 blockers — 67% — are logistics,
+**601 of 899 blockers — 67% — are logistics,
 cost, policy, no-sponsor, manufacturing, regulatory, adherence, absent evidence, or
 a test that exists and is not used.** None of them is a biology problem.
 
-### The `diagnosis` kind is the contested 139, and it mostly is not READ
+### The `diagnosis` kind is the contested 140, and it mostly is not READ
 
-A generous reading counts all 139 `diagnosis` blockers as READ, which would take the total to 49%. **The corpus does not support that reading.** In this
+A generous reading counts all 140 `diagnosis` blockers as READ, which would take the total to 49%. **The corpus does not support that reading.** In this
 register a `diagnosis` blocker is usually *a test that exists and nobody runs*
 rather than *we cannot identify it*:
 
@@ -131,7 +131,7 @@ three million dollars, and reaches almost nobody.
 If the theory is right, the records blocked **only** by knowledge should be clean
 CRUD statements — nothing else is in the way, so what remains must be an operation.
 
-**2 of 206 records qualify: `huntington`, `rhabdomyosarcoma`.**
+**2 of 207 records qualify: `huntington`, `rhabdomyosarcoma`.**
 
 That is the whole test set, and it is the register's most-repeated finding arriving
 from a new direction: **almost nothing in medicine is held up by biology alone.**

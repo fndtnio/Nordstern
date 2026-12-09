@@ -1376,6 +1376,33 @@ def check(rec, path) -> tuple[list[str], list[str]]:
 
     errors += duplicate_keys(path)
 
+    # PREVALENCE IS STORED IN TWO INCOMPATIBLE UNITS AND NOTHING NOTICED UNTIL
+    # 2026-12-09. 125 records put a headcount in `burden.prevalence.value`; 20
+    # put a fraction of the population. The `units:` prose says which, and the
+    # value does not — so **`web/query.js` declares the field `type: "num"` with
+    # the help text "people alive with it"**, which means a published query like
+    # `prevalence > 1000000` silently drops `masld` (a third of the world's
+    # adults), `insomnia`, `celiac-disease` and seventeen others, and sorting by
+    # prevalence puts the largest diseases last.
+    #
+    # Third instance this week of the one failure this project is organised
+    # against — a checker reporting `ok` on data that is wrong — after the
+    # `KeyError: 'mondo'` crash and the silently-swallowed duplicate YAML key.
+    #
+    # **THIS IS A WARNING AND NOT AN ERROR, DELIBERATELY.** Which convention is
+    # canonical is a decision about the schema, not a validity question, and the
+    # checker should surface the split rather than pick a side and rewrite
+    # twenty records. Deciding it is Jeremy's call; `SCHEMA.md` currently says
+    # nothing. Until then the field cannot be summed, ranked or filtered across
+    # the corpus, and that is the thing worth knowing.
+    pv = ((rec.get("burden") or {}).get("prevalence") or {}).get("value")
+    if isinstance(pv, (int, float)) and pv <= 1:
+        warnings.append(
+            f"{here}: burden.prevalence={pv} is a FRACTION of population; 125 "
+            f"records store a headcount and `query.js` documents the field as "
+            f"\"people alive with it\". The two are not comparable — see "
+            f"check() for why this is a warning rather than an error")
+
     if rec.get("kind") not in KINDS:
         errors.append(f"{here}: kind={rec.get('kind')!r} is not one of {sorted(KINDS)}")
 

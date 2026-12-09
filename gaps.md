@@ -17627,3 +17627,64 @@ this one cannot be.
   home for the capability — it already holds 158 of the pattern's hits, nine
   times the next record — or whether that conflates a disease with a missing
   technology, which is the mistake `obesity` was nearly filed under.
+
+## 267
+
+**`burden.prevalence` is stored in two incompatible units and the published query
+tool documents only one of them.** Found 2026-12-09 while adding `masld`, whose
+source gives a population fraction.
+
+**125 records store a headcount. 20 store a fraction of the population.** The
+`units:` prose field says which; the `value` does not, and nothing checked.
+
+| convention | n | examples |
+|---|---:|---|
+| headcount | 125 | `ebv-infection` 6.0e9 · `dental-caries` 2.5e9 |
+| fraction | 20 | `masld` 0.32 · `insomnia` 0.1 · `celiac-disease` 0.008 |
+
+**THIS IS LIVE AND USER-FACING, NOT LATENT.** `web/query.js:104` declares the
+field `type: "num"` with the help text **"people alive with it"** — the headcount
+convention, documented to the reader. So:
+
+- `prevalence > 1000000` silently excludes **`masld`, a disease affecting
+  roughly a third of the world's adults**, along with `insomnia`,
+  `celiac-disease` and seventeen others.
+- Sorting by prevalence puts the largest-prevalence diseases **last**.
+- Summing or averaging the field is meaningless and nothing prevents it.
+
+**Third instance this week of the one failure this register is organised
+against** — a checker reporting `ok` on data that is wrong — after the
+`KeyError: 'mondo'` that crashed `--build` while `check.py` reported 0 errors
+(and left the published views stale for a fortnight), and the duplicate YAML key
+that silently swallowed an `obstacles:` tag. **The pattern is the same every
+time: a field with no validation, read by something that assumes a convention.**
+
+**Somebody already half-noticed.** One record's `units:` prose reads *"is not the
+same population as the incidence figure and is not comparable to any other
+prevalence in this register"* — a local warning for a global problem.
+
+### What was done, and what was deliberately not done
+
+`check()` now **warns** on every record storing a fraction, naming the split and
+pointing at `query.js`'s help text. All 20 surface. Warnings went 163 → 183.
+
+**It is a warning and not an error on purpose.** Which convention is canonical is
+a schema decision, not a validity question, and `SCHEMA.md` currently says
+nothing. The checker should not pick a side and rewrite twenty records.
+
+**And `masld` was left as a fraction rather than converted**, because converting
+requires multiplying by a world adult population figure that was not sourced —
+and inventing a denominator to satisfy a convention is the failure this register
+exists to refuse.
+
+### Not decided — Jeremy's
+
+1. **Which convention wins.** Headcount is what `query.js` documents and what 125
+   records use. Fraction is what several sources actually publish, and is the
+   honest unit for a condition defined as a share of a population.
+2. **Whether both should be allowed with a unit discriminator** — e.g. a
+   `prevalence.basis: headcount | fraction` field — which would make the warning
+   an error for anything missing it, and would let `query.js` convert.
+3. **Whether `query.js`'s help text should change first**, as the cheapest
+   immediate fix: "people alive with it, OR a population fraction — check units"
+   is ugly and would stop the tool lying.
