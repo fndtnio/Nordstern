@@ -1,0 +1,256 @@
+slug: initiation-window
+id: FND-O-0040
+name: When did the disease actually start, and can the exposure that started it still be found?
+kind: measurement
+resolution: partly-answered
+
+# **IF THE DISEASE WAS INITIATED DECADES BEFORE ANYBODY COULD MEASURE IT, THEN A
+# WHOLE CLASS OF EVIDENCE IS AIMED AT THE WRONG WINDOW.**
+#
+# That is the claim, and it is methodological rather than biological. Raised
+# 2026-12-10 out of the IARC cannabis evaluation: Group 2A for smoked cannabis on
+# limited human evidence **specifically for testicular germ cell tumours**, with
+# the mechanistic case resting on chronic inflammation and immunosuppression.
+# **But `testicular-cancer` already says the tumour's origin is prenatal** — *"a
+# fetal origin, possibly involving endocrine-disrupting exposures in utero, which
+# would make this a disease whose incidence is set before birth by something
+# nobody has identified."* If the precursor lesion is laid down before birth, an
+# adult exposure cannot have initiated it, and every adult case-control study is
+# measuring the wrong decade.
+#
+# **NOT `who-progresses` (FND-O-0001), AND THE BOUNDARY IS SHARP.** That obstacle
+# asks *which* exposed person progresses and whether it can be told in advance.
+# This one asks **when the clock started and by what.** One is about differential
+# susceptibility among the exposed; this is about whether the exposure being
+# studied is the exposure that mattered. **And it has a harder consequence**: a
+# `who-progresses` failure leaves a question open, while an initiation-window
+# failure makes an answer *wrong* rather than missing.
+#
+# **Not `subclinical-reservoir` (FND-O-0024) either** — that counts people
+# carrying a prion disease that has not started. Counting the silent is a
+# different act from dating the start.
+
+question: >
+  **A great many diseases are decided long before they are detectable, and the
+  register is full of them.** `testicular-cancer`'s precursor lesion is thought to
+  form in fetal life. `masld` runs a twenty-year reversible phase with no symptom.
+  `diabetic-retinopathy` progresses silently until central vision is already
+  involved. `alzheimers`' pathology precedes symptoms by about two decades.
+  `chagas` puts twenty to thirty years between a bug bite and a dilated heart.
+  **The question is not that latency exists. It is that nobody can date the
+  start, which has three consequences and the third is the serious one:**
+  **You cannot attribute.** If initiation was in utero or in childhood, an
+  association measured in adults is at best a promotion signal and at worst a
+  confound. The cannabis and testicular cancer literature is the live case: a
+  2015 meta-analysis of case-control studies found weekly use associated with
+  roughly two and a half times the odds of non-seminoma
+  (`10.1186/s12885-015-1905-6`) — recalled behaviour, stigmatised and then
+  illegal, reported by men who had just been told they had cancer, about a tumour
+  whose precursor may predate them being able to smoke anything.
+  **You cannot intervene at the point that matters.** A preventive act aimed at
+  the window after initiation is a promotion-blocker wearing prevention's
+  clothes.
+  **And you cannot falsify a prenatal hypothesis with adult data.** This is why
+  `testicular-cancer` carries `prevention: none` — not because the disease is
+  unpreventable, but because the cause is thought to sit in a window nobody has
+  measured. **The register's rating is a statement about the evidence's aim, not
+  about the disease.**
+
+what_it_unblocks: >
+  **A PREVENTION AXIS THAT CURRENTLY READS `none` FOR A REASON THAT IS ABOUT
+  MEASUREMENT RATHER THAN BIOLOGY.**
+  `testicular-cancer` is the clean case: `curable` at reach 0.617, one of the
+  highest numbers in the register, and `prevention: none` with the record saying
+  the rating is a direct consequence of not knowing what the prenatal exposure
+  was. **Dating the initiating event is the only route to changing that**, and no
+  improvement in treatment will.
+  More generally it would tell the register **which of its associations are
+  causes**. The corpus is full of adult-exposure associations with
+  decades-latent diseases, and at present nothing distinguishes an initiator from
+  a promoter from a confounder. That is a judgement the register makes constantly
+  and on no evidence.
+  **And it has already been done once, which is why this is not a hope.** See
+  `approaches`: colibactin's mutational signatures dated an exposure to early
+  life in a disease diagnosed in middle age.
+
+why_hard: >
+  **The exposure is gone and the tissue that recorded it has usually been
+  replaced.** Most measurement is a snapshot of now. Asking what happened to a
+  cell forty years ago requires something that was written at the time and has
+  survived — and almost nothing is.
+  **DNA is the exception, and that is the whole reason the one success is a
+  mutational one.** A mutation is a permanent, dated, readable record of a
+  chemical event. Nothing comparable exists for a non-mutagenic exposure: a
+  hormone disruption in utero leaves no signature in the genome, which is
+  precisely the problem for `testicular-cancer`, where the leading hypothesis is
+  endocrine rather than genotoxic.
+  **Prospective cohorts solve it correctly and take a lifetime.** A birth cohort
+  followed to age sixty answers the question and answers it in sixty years, by
+  which time the exposure landscape has changed. **The method that works is
+  slower than the question changes.**
+  **And the retrospective shortcuts invite exactly the bias they need to
+  exclude.** Asking a man with cancer what he did at twenty is the cheapest
+  design and the one most contaminated by recall; and the behaviours of interest
+  are disproportionately the stigmatised ones.
+
+approaches:
+  - name: mutational signatures as a dated record of chemical exposure
+    standing: demonstrated
+    why: >
+      **THE ONE CASE IN THE REGISTER WHERE AN INITIATING EXPOSURE WAS ACTUALLY
+      DATED**, and the reason this obstacle is `partly-answered`. Colibactin, a
+      genotoxin from *pks+ E. coli*, leaves two readable signatures — SBS88 and
+      ID18 — **reproduced in human intestinal organoids against an isogenic
+      *pks*-mutant control.** From `10.1038/s41586-025-09025-8`: the signatures
+      *"were also enriched in early-onset colorectal cancers, being 3.3 times
+      more common in individuals who were diagnosed before 40 years of age than
+      in those over 70 years of age, and were imprinted early during colorectal
+      cancer"* development.
+      **Read what that sentence does.** It places the exposure in childhood, in a
+      cancer diagnosed decades later, from a present-day tumour sample — no
+      cohort, no recall, no questionnaire. `colorectal-cancer.yaml` holds it and
+      `../framing.org` uses it as the worked case for forward-running mechanism.
+      **The limit is that the exposure must be mutagenic.** This method reads
+      chemistry written into DNA and is blind to everything else.
+    decisive_test: >
+      Whether any signature-based method can date a **non-mutagenic** exposure —
+      an endocrine disruption, a nutritional deficit, an infection that left no
+      mutation. If not, the approach is confined to genotoxins and
+      `testicular-cancer`'s endocrine hypothesis stays unreachable by it.
+
+  - name: prospective birth cohorts
+    standing: demonstrated
+    why: >
+      **The method that is correct and too slow.** Measure exposures at birth and
+      in childhood, follow to disease, attribute. It is the only design that
+      observes the initiating window directly rather than reconstructing it, and
+      the developmental-origins literature exists because of it.
+      **Its cost is the thing**: an answer about a disease of the fifties
+      requires fifty years, by which time the exposures have changed and the
+      cohort is not representative of anybody alive. **A method slower than its
+      subject matter.**
+    decisive_test: >
+      Not applicable — it works. The open question is whether archived specimens
+      can substitute for waiting, which is the next entry.
+
+  - name: assaying archived neonatal and childhood biospecimens
+    standing: proposed
+    why: >
+      **The shortcut that would collapse the timeline, if the samples hold what is
+      needed.** Newborn dried blood spots have been stored at population scale for
+      decades in several countries. A person diagnosed at fifty may have a card
+      from 1976 sitting in a freezer.
+      **That turns a fifty-year prospective study into a retrospective assay**
+      without the recall bias, because the specimen was taken before anybody knew
+      the outcome. Whether a dried spot retains a measurable record of a prenatal
+      endocrine exposure forty years on is the unknown, and consent and
+      governance for this use are not settled anywhere.
+    decisive_test: >
+      A single demonstration that an exposure measured on an archived neonatal
+      specimen predicts an adult disease in the same individual. One such result
+      makes this the method; failure to recover any analyte makes the whole route
+      dead.
+
+  - name: adult case-control studies of a decades-latent disease
+    standing: failed
+    why: >
+      **Marked `failed` for this question specifically, and the precision
+      matters** — case-control is a good design that cannot answer *when*. It
+      compares exposure recalled by the diseased against exposure recalled by the
+      well, which identifies a correlate in the measured window and says nothing
+      about whether that window is the one in which the disease began.
+      For a tumour whose precursor may form in utero, an adult case-control study
+      **cannot** detect the initiating exposure, because the initiating exposure
+      happened to someone who did not yet exist as a respondent. The cannabis and
+      testicular-cancer literature is the register's working example: a real
+      association, a plausible magnitude, and no capacity to distinguish
+      initiation from promotion from confounding.
+      **Recorded so the next reader does not treat the absence of a mechanism as
+      a gap in the biology** when it is a limit of the instrument.
+
+claims:
+  - unblocks: testicular-cancer
+    standing: alleged
+    why: >
+      **The cleanest case, and the one that prompted this record.** `curable` at
+      reach 0.617 with `prevention: none`, and the record states the rating is a
+      consequence of the cause being thought prenatal and unidentified — *"a
+      disease whose incidence is set before birth by something nobody has
+      identified."* Incidence has been rising in every racial and ethnic group.
+      **The claim is that `prevention` here is blocked by a measurement problem
+      rather than a biological one**, and dating the prenatal exposure is the only
+      route that changes it. `alleged`, and deliberately not tagged: that record
+      carries six blockers and **not one of them is about the prenatal origin**,
+      which is itself worth noticing — the record knows the fact and has not
+      filed it as an obstacle.
+  - unblocks: colorectal-cancer
+    standing: alleged
+    why: >
+      **The demonstration rather than the complaint.** Colibactin's signatures are
+      *"imprinted early"* and are 3.3 times more common in cancers diagnosed
+      before 40 than after 70 — so for one cancer the initiating window has been
+      located, in childhood, from an adult tumour sample.
+      **The claim is that early-onset colorectal cancer is now preventable in
+      principle and nobody can say by what**: if the exposure is childhood
+      carriage of *pks+ E. coli*, the intervention is a childhood one, and the
+      register has nothing that acts there. `../framing.org` uses this as the
+      worked case for its third category and reaches the same place.
+  - unblocks: alzheimers
+    standing: alleged
+    why: >
+      Pathology precedes symptoms by roughly two decades, and `alzheimers` sits at
+      reach 0.02 with `mechanism: partial`. **Every trial that has treated
+      symptomatic disease has arguably been treating the wrong window**, which is
+      the leading explanation offered for why anti-amyloid antibodies produce a
+      0.45-point CDR-SB difference rather than a reversal.
+      `alleged`, and weaker than it sounds: *that* the window is early is widely
+      accepted; **what this obstacle would add is the ability to date initiation
+      in an individual**, which is a different and harder thing than knowing the
+      population pattern. `FND-O-0034` holds the aggregation half.
+
+holes:
+  - >
+    **`kind: measurement` IS ARGUABLE AND `tooling` MAY BE RIGHT.** The
+    register's `measurement` kind means *we cannot tell, in a specific patient,
+    in time* — and "in time" is literally the issue, which is why it was chosen.
+    But the deeper failure is methodological: **a whole class of study design is
+    aimed at the wrong decade**, which is closer to a missing instrument than to a
+    bedside uncertainty. If this record is ever re-kinded, that is the argument.
+  - >
+    **THE ONE SUCCESS IS GENOTOXIC AND THE PROMPTING CASE IS NOT.** Mutational
+    signatures dated colibactin because colibactin writes into DNA.
+    `testicular-cancer`'s leading hypothesis is endocrine disruption, which leaves
+    no such record. **So the obstacle's best approach cannot reach the disease
+    that raised it**, and that asymmetry should be read before anybody treats
+    signature work as a general solution.
+  - >
+    **NO NORDSTERN RECORD CITES THIS AND ALL THREE CLAIMS ARE `alleged`.** More
+    pointedly, `testicular-cancer` **knows** its origin is thought prenatal, says
+    so in its own `prevention` witness, and carries no blocker for it. **Either
+    the record should file one — making this `derived` — or the prenatal origin is
+    not actually blocking anything, in which case this obstacle is weaker than it
+    reads.** That is a real test and it has not been run.
+  - >
+    **THE VOCABULARY HAS NO VALUE FOR "A GOOD METHOD POINTED AT THE WRONG
+    QUESTION."** Adult case-control studies are marked `failed` above, which is
+    precise for *this* question and misleading in general — they are an excellent
+    design for exposures with short latency. `APPROACH_STANDINGS` has no way to
+    say *valid elsewhere, inapplicable here*, and this is the second record to
+    want a distinction the standing vocabulary cannot make.
+  - >
+    **IT RISKS BECOMING A UNIVERSAL EXCUSE.** Almost every chronic disease has
+    some latency, so "the real exposure was earlier" can be said of anything and
+    is unfalsifiable where no dating method exists. **The guard is `approaches`:
+    an invocation of this obstacle should name which dating method would settle
+    it.** Without that it is a way of dismissing epidemiology rather than
+    improving it, and the register should refuse it on those grounds.
+  - >
+    **ARCHIVED NEONATAL SPECIMENS RAISE A CONSENT QUESTION THIS FILE DOES NOT
+    ADDRESS.** Population-scale newborn blood-spot collections were taken for
+    screening, not research, decades before the people concerned could consent to
+    anything. The approach is recorded as scientifically promising and
+    **governance is not a detail that can be deferred to whoever tries it.**
+
+asserted:
+  date: 2026-12-10
+  by: [claude, jeremy]
