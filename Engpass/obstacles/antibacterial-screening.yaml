@@ -1,0 +1,207 @@
+slug: antibacterial-screening
+id: FND-O-0038
+name: Why does screening half a million compounds against bacteria find nothing?
+kind: tooling
+resolution: open
+
+# **THE FIRST OBSTACLE IN THIS REGISTER WHERE THE METHOD WAS TRIED AT INDUSTRIAL
+# SCALE AND RETURNED ZERO.**
+#
+# That is what makes it a new shape rather than a fourth example of an old one.
+# The register already holds three model-and-method problems and this is none of
+# them:
+#   `animal-translation` (FND-O-0010) — the gate **misleads**.
+#   `no-model-system` (FND-O-0013) — the gate is **absent**.
+#   `validation-throughput` (FND-O-0016) — the gate works and is the **wrong size**.
+# **Here the gate worked, the throughput was enormous, and the answer was no.**
+# A search run properly over the wrong space is a fourth thing, and it is the one
+# shape that cannot be fixed by building more capacity.
+#
+# Raised 2026-12-10 from Brian Potter's *"Why Did Big Pharmaceutical Companies
+# Abandon Antibiotics?"* (Construction Physics, 2026-12-04), read against this
+# register's own blocker data: **34 `no-sponsor` blockers, eight of them
+# antimicrobial development.** Potter gives three causes — science, economics,
+# regulation. This obstacle is the first only.
+#
+# **AND THE SOURCING IS SECONDHAND, WHICH MUST BE SAID FIRST.** The GSK and
+# AstraZeneca figures below are quoted *via* that essay, which attributes them to
+# Shlaes and to the published screening post-mortems. **The primary papers were
+# not read for this record.** They are the obstacle's central evidence and they
+# are, here, a citation of a citation.
+
+question: >
+  **TWO OF THE BEST-RESOURCED SCREENING OPERATIONS IN THE WORLD RAN THE STANDARD
+  METHOD AT FULL SCALE FOR FIFTEEN YEARS AND FOUND NOTHING.**
+  GSK put roughly **500,000 synthetic compounds through 70 antibacterial screens
+  between 1995 and 2001** and got no useful antibiotic out. AstraZeneca ran **65
+  screens between 2001 and 2010** and produced no new drug. That is not a story
+  about diminishing returns or insufficient investment. **It is a documented,
+  expensive, complete failure of a method** — target-based high-throughput
+  screening of synthetic libraries — against one class of target.
+  Set against what the abandoned method did: **ten of the fourteen natural
+  antibiotic classes discovered between 1943 and 1960 came from soil screening**,
+  roughly two-thirds of the 38 classes in clinical use date from the early 1940s
+  to the early 1960s, and **of 52 naturally occurring antibiotics developed into
+  drugs between 1940 and 2000, only two arrived after the 1970s.** Of 85
+  antibiotics introduced between 1960 and 1990, **67 were derivatives of earlier
+  compounds** — the field was redecorating, not discovering.
+  **THE LEADING EXPLANATION IS THAT THE LIBRARY IS THE WRONG LIBRARY, AND IT IS
+  AN EXPLANATION ABOUT PHYSICS RATHER THAN BIOLOGY.** A compound that kills a
+  bacterium must cross a bacterial envelope and survive efflux. For
+  Gram-negatives that means traversing an outer membrane whose porins admit
+  small, polar, charged molecules — close to the opposite of the physicochemical
+  profile that decades of medicinal chemistry optimised for oral absorption and
+  tissue distribution in mammals. **The corporate compound collections were built
+  for human pharmacology and screened against bacteria**, and "drugs into bugs"
+  is the field's own name for the result.
+  So the question has a sharp form: **is there a chemical space that gets into a
+  Gram-negative and kills it, and is it reachable by synthesis at all, or only by
+  organisms that already solved the problem?**
+
+what_it_unblocks: >
+  **NEW ANTIBACTERIAL CLASSES, WHICH IS THE ONLY THING THAT ANSWERS RESISTANCE**,
+  and the register holds the consequences of not having them in eight records.
+  `gonorrhoea`'s blocker states the endpoint plainly: six classes recommended and
+  abandoned, **ceftriaxone is what remains**, resistant isolates reported on
+  several continents, and some guidelines have retreated from dual therapy to
+  monotherapy on the last effective drug. `trichomoniasis` needs *"a second drug
+  class, for an organism with one."* `mycoplasma-genitalium` needs *"a drug class
+  for an organism with two and a half."*
+  **AND THE OBSTACLE IS NOT THE ECONOMIC ONE, WHICH THE REGISTER ALREADY HAS
+  THIRTY-FOUR TIMES.** Those are `no-sponsor` blockers and they say nobody will
+  pay. This says **nobody knows how**, and it would remain true if the money
+  arrived tomorrow: GSK and AstraZeneca had the money and ran the screens.
+  **Note what answering it does NOT unblock, because this is unusual enough to
+  record.** It does not produce a viable company — see `holes`. An answer here is
+  a public good with no obvious owner, which may be why it has not been pursued
+  at the scale its importance would justify.
+
+why_hard: >
+  **THE BOTTLENECK IS NOT SCREENING. IT IS THE COLLECTION, AND COLLECTIONS TAKE
+  A DECADE.**
+  Natural-product screening still works where it is tried. Kim Lewis reports hit
+  rates reaching **50% against Gram-positives and 20% against Gram-negatives** —
+  figures no synthetic library approaches. **But most hits are toxic compounds or
+  antimicrobials already known**, which makes the real work dereplication rather
+  than discovery: distinguishing a new scaffold from the two hundredth
+  rediscovery of streptomycin. And assembling a strain collection of order 10⁵
+  takes **about ten years.**
+  **So the asset is slow, compounding and unglamorous**, which is a poor fit for
+  any funder on a product timeline and the reason the method was dropped rather
+  than refined.
+  **The search space is essentially untouched.** Lewis's estimate is that roughly
+  **one one-trillionth of the earth's soil** has been screened. Most
+  environmental bacteria do not grow in culture, so the organisms most likely to
+  hold unexploited chemistry are the ones hardest to farm — which is the same
+  wall that forced the engineered-probiotic workaround recorded in `masld`.
+  **And the Gram-negative envelope may be a hard physical limit rather than a
+  search problem.** If the intersection of "crosses the outer membrane", "evades
+  efflux", "hits an essential target" and "is not toxic to humans" is very small
+  or empty for synthesisable chemistry, then no library and no screen will find
+  it, and the honest resolution of this obstacle is **`answered` in the
+  negative** — a value this register holds and has used once.
+
+claims:
+  - unblocks: gonorrhoea
+    standing: derived
+    why: >
+      That record's `knowledge` blocker now cites this obstacle, and it is the
+      sharpest statement of the consequence in the corpus: *"the last drug class,
+      against an organism that has taken six."* Sulfonamides, penicillin,
+      tetracyclines, fluoroquinolones, cefixime and azithromycin each recommended
+      and each abandoned.
+      **And the organism makes the discovery problem the only problem.** It is
+      naturally competent — *"it acquires resistance rather than evolving it"*,
+      recombining DNA from commensal *Neisseria* in the pharynx that have met
+      every antibiotic their host ever took for anything. **Stewardship cannot
+      slow that**, because the resistance is not being selected in the
+      gonococcus. So a new class is the only durable answer, and the asymptomatic
+      pharyngeal reservoir means the clock is already running.
+  - unblocks: cre
+    standing: alleged
+    why: >
+      Carbapenem-resistant Enterobacterales is the pure case of the physics
+      problem: a Gram-negative with the outer membrane and the efflux pumps, and
+      the organism class for which **no new antibiotic class has reached the
+      clinic in decades.** Its own blockers are about carriage rather than
+      chemistry — `protective-immunity` and `microbiome-control` — so this claim
+      adds the chemical half.
+      `alleged`, and the record does not cite this obstacle.
+  - unblocks: trichomoniasis
+    standing: alleged
+    why: >
+      *"A second drug class, for an organism with one."* The entire therapeutic
+      armamentarium is the nitroimidazoles, and resistance exists. **A disease
+      with one drug class has no margin at all**, and the discovery failure and
+      the sponsorship failure are both live: its `no-sponsor` blocker says nobody
+      will develop it, and this one says nobody knows how.
+      `alleged`, and the weaker of the two claims because a protozoan is not a
+      bacterium and the envelope argument above does not transfer.
+  - unblocks: amr-infection
+    standing: alleged
+    why: >
+      The umbrella record, carrying *"novel antibiotics"* as a `no-sponsor`
+      blocker. **The claim this obstacle makes against it is specifically that the
+      economic reading is incomplete**: GSK and AstraZeneca were not deterred by
+      market size when they ran 135 screens between them, and they found nothing.
+      Money is necessary and the register's thirty-four `no-sponsor` blockers say
+      it is absent; this says it is not sufficient.
+      `alleged`, and it should be read as a correction to a neighbouring blocker
+      rather than as a separate payoff.
+
+holes:
+  - >
+    **THE EVIDENCE IS A CITATION OF A CITATION AND THAT IS THIS RECORD'S WORST
+    PROBLEM.** The GSK 500,000-compound and AstraZeneca 65-screen figures come
+    from a secondary essay quoting Shlaes and the published screening
+    post-mortems. **The primary papers were not read.** They are the whole
+    foundation of the claim that the method failed rather than was underfunded,
+    and until somebody reads them this obstacle rests on a well-researched
+    blog post. **Reading them is the highest-value thing anybody could do here.**
+  - >
+    **ANSWERING THIS DOES NOT PRODUCE A VIABLE COMPANY, AND THE REGISTER HAS NO
+    WAY TO SAY THAT.** Achaogen spent fifteen years and about $300 million,
+    reached FDA approval in 2018, recorded roughly **$800,000 of sales that
+    year**, and sold its assets for $16 million. Global antibiotic sales are about
+    $31 billion a year against a class where one observer *"could count $1B
+    antibiotics on one hand."* **Over 95% of antibacterials in development already
+    come from small companies and over 70% of those companies are pre-revenue.**
+    So this is an obstacle whose answer is valuable and **uncapturable** — a
+    public good. `rna-folding` recorded that the register cannot weigh a
+    productivity gain against a cure; this is a sharper version: **a capability
+    worth having that no owner can monetise.** First instance, and it bears
+    directly on who should fund the work.
+  - >
+    **GRAM-POSITIVE AND GRAM-NEGATIVE ARE DIFFERENT PROBLEMS AND THIS RECORD
+    BLENDS THEM.** Lewis's hit rates differ by more than twofold between them
+    (50% against 20%), and the outer-membrane argument applies to one and not the
+    other. `mrsa` is Gram-positive and is deliberately not claimed above for that
+    reason. **If this obstacle is ever split, that is the seam** — and
+    `FND-O-0006`'s deprecation three days ago proved the machinery.
+  - >
+    **THE REAL OBSTACLE MAY BE DEREPLICATION RATHER THAN DISCOVERY.** If
+    natural-product hit rates are genuinely 20-50% and the problem is that most
+    hits are already-known compounds, then nothing is missing from the
+    *chemistry* — what is missing is a cheap way to tell a new scaffold from a
+    rediscovery, plus the strain collection to draw from. **That would make this a
+    `tooling` problem about identification rather than about search**, and the
+    name should change.
+  - >
+    **ANTIFUNGALS ARE A RELATED PROBLEM WITH A DIFFERENT ENVELOPE AND ARE NOT
+    CLAIMED.** `invasive-aspergillosis` needs *"a fifth antifungal class"* and
+    already cites `cell-targeting` — a eukaryotic target whose difficulty is
+    selectivity against a host that shares its machinery, which is the opposite
+    difficulty from a bacterium's wall. Excluded on purpose.
+  - >
+    **POTTER NAMES THREE CAUSES AND THIS OBSTACLE TAKES ONLY ONE.** The economic
+    cause is already in the register thirty-four times as `no-sponsor`. **The
+    regulatory cause is the weakest and the register's own count says so** —
+    `regulatory` appears 12 times against `knowledge`'s 269 — and Potter reports
+    the fact that undermines it: the FDA walked some trial requirements back and
+    **most companies did not return.** If regulation had caused the exit,
+    reversing it should have reversed the exit. Recorded here because a future
+    reader will arrive from that essay expecting three obstacles.
+
+asserted:
+  date: 2026-12-10
+  by: [claude, jeremy]

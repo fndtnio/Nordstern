@@ -305,6 +305,12 @@ holes:
 blockers:
   - kind: knowledge
     blocks: the last drug class, against an organism that has taken six
+    # TAGGED 2026-12-10. `antibacterial-screening` (`FND-O-0038`) is the
+    # register's entry for **the method failed, not the funding** — GSK put
+    # 500,000 compounds through 70 antibacterial screens between 1995 and 2001
+    # and found nothing usable. This blocker is its sharpest consequence: six
+    # classes recommended and abandoned, one left.
+    obstacles: [antibacterial-screening]
     what: >
       **THE SEQUENCE IS DOCUMENTED, ONE-DIRECTIONAL AND NEARLY COMPLETE.**
       Sulfonamides, penicillin, tetracyclines, fluoroquinolones, cefixime and

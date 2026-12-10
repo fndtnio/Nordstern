@@ -44,10 +44,11 @@ quietly absorbs records written afterwards stops being the test it was.
 | `regeneration-rate` | 2 | **?** — unclassified |
 | `function-restoration` | 2 | **?** — unclassified |
 | `lithium-mechanism` | 2 | **?** — unclassified |
+| `antibacterial-screening` | 1 | **?** — unclassified |
 | `programme-restart` | 1 | **?** — unclassified |
 | `anaesthesia-mechanism` | 1 | **?** — unclassified |
 
-**139 record-citations point at CRUD-shaped obstacles; 107 point at
+**139 record-citations point at CRUD-shaped obstacles; 108 point at
 obstacles the framing cannot touch.**
 
 And the records say it almost in the framing's own words. `hearing-loss`: *"hair
