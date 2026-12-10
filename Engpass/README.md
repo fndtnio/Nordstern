@@ -72,6 +72,44 @@ this machinery that claim would have been `alleged` in 1970 and `refuted` now.
 `alleged`. `check.py` errors if a claim names a disease that already cites the
 record — that link is derived, not claimed, and storing it twice lets them drift.
 
+## `approaches:` — what has been tried, and how it went
+
+Added 2026-12-10. An obstacle could say what it blocks and **not what anybody had
+done about it** — `intact-tissue-imaging` had to put its candidate route in prose
+inside `why_hard`, while Nordstern had carried `candidate-untested` as a blocker
+kind all along.
+
+| field | |
+|---|---|
+| `name` | required — what the approach is |
+| `standing` | required — `proposed` · `demonstrated` · `scaling` · `failed` · `abandoned` |
+| `why` | required — the argument, and the evidence for the standing |
+| `decisive_test` | what would settle it. **Warned about if a live approach omits it** |
+
+**THE FIRST JOB OF THE FIELD IS FAILURE, NOT CANDIDATES.** An approaches list
+holding only promising routes is a wishlist, and this register already refuses
+that. `FND-O-0038` exists *because* GSK put 500,000 compounds through 70
+antibacterial screens and found nothing — and that entry, marked `failed`, is the
+most valuable thing the field can hold. **It tells the next person which
+direction is already exhausted, which no citation count will.**
+
+So `failed` and `abandoned` are not failure states of the field; they are the
+point of it. They differ: `failed` means tried and it did not work, `abandoned`
+means stopped for reasons that were not results.
+
+**`decisive_test` is the discipline on the live ones.** An approach with no way
+to settle it is a hope, and the register should be able to see which of its
+routes are hopes. A warning rather than an error, because naming a decisive test
+is sometimes genuinely premature.
+
+**And it has a reader and a test from day one, on purpose.** `check.py` prints a
+*What has been tried* table with the dead ends called out separately, and
+`test_check.py` fails if any stored approach stops appearing in it. That is the
+lesson from Nordstern's `burden.ylds`, which sat in the schema for months, was
+carried by four records, read by nothing, and was described by
+`records-queue.md` as *the field the register has been missing without knowing
+it*. **A declaration nothing consults will rot.**
+
 ## Append-only, and why
 
 Both registers are **append-only**. A record is never deleted and its `id` is

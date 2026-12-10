@@ -149,6 +149,79 @@ claims:
       `alleged`, and it should be read as a correction to a neighbouring blocker
       rather than as a separate payoff.
 
+approaches:
+  - name: target-based high-throughput screening of synthetic compound libraries
+    standing: failed
+    why: >
+      **THE ENTRY THIS FIELD WAS BUILT FOR.** Not unpromising, not underfunded —
+      **tried, at the largest scale anyone has tried it, and it did not work.**
+      GSK put roughly 500,000 synthetic compounds through 70 antibacterial
+      screens between 1995 and 2001 and got no usable antibiotic. AstraZeneca ran
+      65 screens between 2001 and 2010 and produced no drug. Two of the
+      best-resourced operations in the world, fifteen years, zero.
+      The leading explanation is that the libraries were the wrong libraries:
+      built and optimised for oral absorption and tissue distribution in mammals,
+      and screened against organisms whose outer membrane admits small, polar,
+      charged molecules. **"Drugs into bugs" is the field's own name for the
+      result.**
+      **Recorded as `failed` so the next person does not spend a decade
+      rediscovering it** — which is the only thing an approaches list can do that
+      a citation count cannot.
+
+  - name: derivatisation of existing classes
+    standing: demonstrated
+    why: >
+      **It works and it is not discovery.** Of 85 antibiotics introduced between
+      1960 and 1990, **67 were derivatives of earlier compounds.** Each
+      generation bought time against resistance to the previous one, and the
+      register should not sneer at that — most of the drugs in clinical use today
+      arrived this way.
+      **What it has never produced is a new class**, so it cannot answer an
+      organism that has exhausted the classes. `gonorrhoea` is the worked case:
+      six classes recommended and abandoned, ceftriaxone remaining.
+    decisive_test: >
+      Whether any derivative has ever restored activity against an organism
+      resistant to every member of its parent class. If not, this approach has a
+      ceiling rather than a frontier.
+
+  - name: natural-product screening revived with modern cultivation
+    standing: proposed
+    why: >
+      **The method that produced the golden age, abandoned rather than
+      exhausted.** Ten of the fourteen natural antibiotic classes discovered
+      between 1943 and 1960 came from soil screening, and roughly one
+      one-trillionth of the earth's soil has been screened. Reported hit rates
+      reach 50% against Gram-positives and 20% against Gram-negatives — figures
+      no synthetic library approaches.
+      **The bottleneck is not screening, it is the collection.** Most hits are
+      toxic or already-known compounds, so the real work is dereplication; and a
+      strain collection of order 10⁵ takes about ten years to assemble. **A slow,
+      capital-light, compounding asset** — which is a poor fit for a product
+      timeline and a good fit for a long-horizon funder.
+    decisive_test: >
+      A new structural class, from an organism not previously cultivated,
+      dereplicated against existing libraries, with activity against a
+      Gram-negative. One such compound settles it; a decade of rediscoveries
+      refutes it.
+
+  - name: paying for antibiotics differently — subscriptions, PASTEUR-style awards, vouchers
+    standing: proposed
+    why: >
+      **Included because it is the approach most often proposed and it does not
+      address this obstacle at all**, and the register should say so rather than
+      let the two problems blur. Pull incentives attack the `no-sponsor` blockers
+      the register holds 34 times. **They do not tell anybody where to look.**
+      GSK and AstraZeneca were not deterred by market size when they ran 135
+      screens between them.
+      The UK's permanent subscription scheme has a £100 million annual budget and
+      has awarded two contracts; the PASTEUR Act is on its fourth introduction and
+      still in committee. **So the money has not arrived either** — but even if it
+      did, this obstacle would be unchanged.
+    decisive_test: >
+      Whether a fully funded pull incentive produces a new structural class. If
+      money alone does it, this obstacle was mis-specified and should be
+      `dissolved`.
+
 holes:
   - >
     **THE EVIDENCE IS A CITATION OF A CITATION AND THAT IS THIS RECORD'S WORST

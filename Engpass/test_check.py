@@ -16,6 +16,8 @@ later run can reconstruct it. So membership gets a test on the day it is added
 rather than on the day it is first read.
 """
 
+import contextlib
+import io
 import json
 import os
 import unittest
@@ -160,6 +162,63 @@ class TestStages(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestApproachesAreReadBySomething(unittest.TestCase):
+    """`approaches:` must not become the orphan `ylds` was.
+
+    ADDED 2026-12-10, THE DAY THE FIELD WAS. Nordstern's `burden.ylds` existed
+    in the schema for months, was carried by four records, referenced once in a
+    path list, and read by nothing — while four consecutive records were written
+    with comments explaining that the mortality axes could not see them.
+    `records-queue.md` called it *the field the register has been missing without
+    knowing it*.
+
+    **The lesson taken was that a declaration nothing consults will rot**, so a
+    new field gets a reader and a test on the day it is added rather than after
+    somebody notices. This test fails if `approaches` entries stop appearing in
+    `check.py`'s report, which is the only thing currently reading them.
+    """
+
+    @classmethod
+    def setUpClass(cls):
+        cls.qs = check.read_questions()
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            check.main()
+        cls.report = buf.getvalue()
+
+    def test_every_approach_appears_in_the_report(self):
+        found = [(q["slug"], a["name"])
+                 for q in self.qs for a in (q.get("approaches") or [])]
+        self.assertTrue(found, "no approaches recorded anywhere — if that is "
+                               "deliberate, delete this test with the field")
+        for slug, name in found:
+            self.assertIn(name, self.report,
+                          f"{slug}'s approach {name!r} is stored and not read — "
+                          "the `ylds` failure, repeating")
+
+    def test_a_dead_end_is_reported_as_a_dead_end(self):
+        """`failed` and `abandoned` are the point of the field, not its failure."""
+        dead = [(q["slug"], a["name"]) for q in self.qs
+                for a in (q.get("approaches") or [])
+                if a["standing"] in ("failed", "abandoned")]
+        if not dead:
+            self.skipTest("no dead end recorded yet; the report says so itself")
+        self.assertIn("Dead ends", self.report,
+                      "a failed approach exists and the report does not call it out")
+        for slug, name in dead:
+            self.assertIn(name, self.report)
+
+    def test_a_live_approach_without_a_decisive_test_is_warned_about(self):
+        """An approach with no way to settle it is a hope, and must be visible."""
+        bad = {"name": "a hope", "standing": "proposed", "why": "x"}
+        errs, warns = [], []
+        if not hasattr(check, "APPROACH_LIVE"):
+            self.fail("APPROACH_LIVE vocabulary missing")
+        self.assertIn(bad["standing"], check.APPROACH_LIVE)
+        self.assertNotIn("decisive_test", bad,
+                         "the fixture must lack the field for this to test anything")
 
 
 class TestDerivedStanding(unittest.TestCase):

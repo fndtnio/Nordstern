@@ -111,6 +111,33 @@ RESOLUTIONS = {"open", "partly-answered", "answered", "dissolved"}
 # of whether the field's intuitions about payoff were any good.
 CLAIM_STANDINGS = {"alleged", "documented", "disputed", "refuted", "derived"}
 
+# WHAT HAS BEEN TRIED, AND HOW IT WENT. Added 2026-12-10 at Jeremy's decision,
+# after `intact-tissue-imaging` had to put its candidate route in prose because
+# there was nowhere to record it — while Nordstern has carried a whole blocker
+# kind for the same thing (`candidate-untested`) all along. Thirty-eight
+# obstacles had used ten fields and not one could say *this is the leading route*
+# or, more importantly, *this was the route and it did not work.*
+#
+# **THE FIRST JOB OF THIS FIELD IS FAILURE, NOT CANDIDATES.** A register that
+# only listed promising approaches would be a wishlist, and this project already
+# refuses that: `FND-O-0038` exists precisely because GSK put 500,000 compounds
+# through 70 antibacterial screens and found nothing. **That is the most valuable
+# entry an approaches list can hold** — it tells the next person which direction
+# is already exhausted, which no citation count will.
+#
+# So `failed` and `abandoned` are not failure states of the field; they are what
+# it is for. They differ: `failed` means it was tried and did not work,
+# `abandoned` means it was stopped for reasons that were not results.
+APPROACH_STANDINGS = {"proposed", "demonstrated", "scaling", "failed", "abandoned"}
+
+# The three live standings carry an obligation the two dead ones do not: an
+# approach that is still alive must say what would settle it. **An approach with
+# no decisive test is a hope**, and the register should be able to see which of
+# its routes are hopes. A warning rather than an error, because naming a decisive
+# test is sometimes genuinely premature and the checker should not force a guess.
+APPROACH_LIVE = {"proposed", "demonstrated", "scaling"}
+
+
 # `derived` IS THE FIFTH AND IT IS NOT A GRADE — IT RECORDS A DIFFERENT EVENT.
 #
 # The other four say how well an assertion about payoff has stood up, and a claim
@@ -194,6 +221,17 @@ def read_questions() -> list[dict]:
                               f"not in {sorted(CLAIM_STANDINGS)}")
             if not c.get("unblocks") or not c.get("why"):
                 errors.append(f"{here}: claim needs `unblocks` and `why`")
+        for ap in q.get("approaches") or []:
+            if ap.get("standing") not in APPROACH_STANDINGS:
+                errors.append(f"{here}: approach standing={ap.get('standing')!r} "
+                              f"not in {sorted(APPROACH_STANDINGS)}")
+            if not ap.get("name") or not ap.get("why"):
+                errors.append(f"{here}: approach needs `name` and `why`")
+            if ap.get("standing") in APPROACH_LIVE and not ap.get("decisive_test"):
+                warnings.append(
+                    f"{here}: approach {ap.get('name','?')!r} is "
+                    f"{ap.get('standing')!r} and names no `decisive_test` — "
+                    f"an approach with no way to settle it is a hope")
         out.append(q)
     return out
 
@@ -578,6 +616,35 @@ def main() -> int:
         print("|---|---|---|")
         for q, c in claimed:
             print(f"| {q['slug']} | {c['unblocks']} | **{c['standing']}** |")
+
+    tried = [(q, a) for q in questions for a in (q.get("approaches") or [])]
+    if tried:
+        dead = [(q, a) for q, a in tried
+                if a["standing"] in ("failed", "abandoned")]
+        print("\n## What has been tried\n")
+        print("`approaches:` was added 2026-12-10 because an obstacle could say")
+        print("what it blocks and not what anybody had done about it. **Its first")
+        print("job is the dead entries, not the live ones** — an approaches list")
+        print("holding only candidates is a wishlist, and the useful thing a")
+        print("register can tell the next person is which direction is already")
+        print("exhausted.\n")
+        print(f"**{len(tried)} approaches recorded across "
+              f"{len({q['slug'] for q, _ in tried})} obstacles, "
+              f"{len(dead)} of them dead.**\n")
+        print("| obstacle | approach | standing | decisive test named |")
+        print("|---|---|---|---|")
+        for q, a in tried:
+            mark = "—" if a["standing"] in ("failed", "abandoned") else (
+                "yes" if a.get("decisive_test") else "**no**")
+            print(f"| {q['slug']} | {a['name']} | **{a['standing']}** | {mark} |")
+        if dead:
+            print("\n**Dead ends, which is the part worth reading:**\n")
+            for q, a in dead:
+                print(f"- `{q['slug']}` — {a['name']} (**{a['standing']}**)")
+        else:
+            print("\n**No approach is marked `failed` or `abandoned`, and that is")
+            print("a reason for suspicion rather than comfort** — it is more likely")
+            print("that nobody has recorded a dead end than that none exists.")
 
     print("\n## Knowledge blockers with no question assigned\n")
     print("Every one of these is either a question nobody has named yet, or —")

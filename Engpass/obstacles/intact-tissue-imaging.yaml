@@ -96,26 +96,70 @@ why_hard: >
   `10.1364/oe.563186` did, which is a sign of a field policing itself rather than
   one with a settled instrument.
 
-  ## The research path, written here because there is nowhere else to put it
 
-  **See `holes`: Engpass has no field for a candidate approach**, and Nordstern
-  has a whole blocker kind (`candidate-untested`) for one. So this is prose.
-  **The path is hard X-ray nanotomography, and the ranked questions are:**
-  **1. Does it get off the synchrotron?** This is the decisive one. The CD-SAXS
-  announcement that prompted this record claims compatibility with *benchtop
-  liquid-metal-jet sources* — a different technique, but the same move, and the
-  move is the interesting part: **take a method that needs a national facility and
-  put it on a bench.** If coherent-imaging nanotomography follows, the capability
-  changes category.
-  **2. Can it trace a single axon through a whole nerve?** The narrowest
-  biologically decisive test, and the one tied to a register finding. A nerve is
-  a tractable geometry — long, thin, with a known start and end.
-  **3. Can it be correlated with molecular identity?** A volume with no labels
-  tells you where things are and not what they are. Pairing it with
-  `expression-state` (`FND-O-0028`) is the obvious combination and the obvious
-  difficulty.
-  **What this path is not:** a route to imaging a living patient. Nothing in it
-  removes the need to take the tissue.
+approaches:
+  - name: X-ray holographic / near-field ptychographic nanotomography at a synchrotron
+    standing: demonstrated
+    why: >
+      **The route that works, and the reason this obstacle is `partly-answered`
+      rather than `open`.** Intact neural tissue has been imaged in three
+      dimensions with isotropic resolution at fourth-generation sources, and the
+      two reconstruction methods have been compared head to head on the same
+      sample at two facilities (`10.1364/oe.563186`) — a field checking its own
+      instrument rather than assuming it. Throughput is actively being worked: a
+      detector upgrade with continuous scanning at the ESRF's ID16A beamline is
+      called *"a critical step in enabling the scaling up"* (`10.1364/boe.559263`).
+      **What it does not do is leave the building.** Six or so facilities on
+      earth, beamtime by competition, months of lead time.
+    decisive_test: >
+      Whether a biologically decisive volume — a whole peripheral nerve from stump
+      to muscle — can be acquired in a single allocation rather than assembled
+      across years of beamtime.
+
+  - name: coherent nanotomography from a benchtop source
+    standing: proposed
+    why: >
+      **The rung that decides whether this is a technique or a tool**, and the
+      only one that changes the capability's category. The prompting CD-SAXS
+      announcement claims compatibility with benchtop liquid-metal-jet sources —
+      a different technique, but **the same move, and the move is the
+      transferable part**: take a method that needs a national facility and put
+      it on a bench.
+      No coherent-imaging nanotomogram from a laboratory source at comparable
+      resolution is known to this record, which is why this is `proposed` and not
+      `demonstrated`.
+    decisive_test: >
+      A published nanotomogram of biological tissue from a non-synchrotron source
+      at resolution within an order of magnitude of ID16A's.
+
+  - name: serial-section electron microscopy — the incumbent
+    standing: demonstrated
+    why: >
+      **Listed because an approaches field that only holds challengers is a
+      wishlist.** Serial-section EM is the method that actually produces
+      connectomes today, at resolution X-rays cannot reach. Its cost is the thing
+      this obstacle exists about: the sample is destroyed, every section is an
+      alignment problem, and a lost section is unrecoverable because the original
+      no longer exists.
+      **It is not failing. It is expensive in a specific way**, and the honest
+      comparison is resolution against survival of the specimen rather than
+      better against worse.
+    decisive_test: >
+      Not applicable — it works. The comparison that matters is whether any
+      question needs isotropic volume more than it needs nanometre resolution,
+      and the axon-targeting question is the candidate.
+
+  - name: correlating a volume with molecular identity
+    standing: proposed
+    why: >
+      **A volume without labels says where and not what.** X-ray contrast is
+      electron density and will not separate two cell types of similar density.
+      Pairing nanotomography with expression data is the obvious combination and
+      `expression-state` (`FND-O-0028`) is the same problem from the other side —
+      **neither obstacle can currently express that it needs the other.**
+    decisive_test: >
+      A single specimen in which a traced structure in the volume is assigned a
+      molecular identity measured on the same tissue.
 
 claims:
   - unblocks: peripheral-nerve-injury
@@ -162,13 +206,14 @@ holes:
     claims above are `alleged` and why none of the three records' blockers was
     tagged.
   - >
-    **ENGPASS HAS NO FIELD FOR A CANDIDATE APPROACH, AND NORDSTERN HAS A WHOLE
-    BLOCKER KIND FOR ONE.** `candidate-untested` appears 11 times on the disease
-    side; on the obstacle side there is nowhere to record *this is the leading
-    route and here is why*. The research path above is therefore prose inside
-    `why_hard`, which is the wrong place for it. **Adding an `approaches:` field
-    is a schema decision and is Jeremy's** — the 37 existing obstacles use ten
-    fields and not one of them carries a candidate.
+    **THIS RECORD IS WHY `approaches:` EXISTS, AND THE HOLE THAT SAID SO IS NOW
+    CLOSED.** It was written with its candidate route in prose inside `why_hard`,
+    because thirty-eight obstacles used ten fields and none could record *this is
+    the leading route* — while Nordstern had carried `candidate-untested` as a
+    blocker kind all along. Jeremy added the field on 2026-12-10 and the prose
+    was migrated into it. **The remaining question is whether four approaches is
+    a useful number or an invitation to pad**, and the answer will come from
+    whether anybody ever marks one `failed`.
   - >
     **NO NORDSTERN RECORD CITES THIS AND ALL THREE CLAIMS ARE `alleged`**, in
     common with `ageing-mechanism` and `endothelial-hyperpolarization`. The
