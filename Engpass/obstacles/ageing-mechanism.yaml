@@ -188,7 +188,115 @@ approaches:
       with existing cohorts and apparently not asked** — which makes it the
       cheapest decisive test anywhere in this register.
 
+  - name: epigenetic clocks — predicting age from DNA methylation
+    standing: demonstrated
+    why: >
+      **They work, and what they are reading is unsettled — which is the whole
+      problem.** Methylation-based predictors estimate chronological age closely,
+      and this record's own witness calls them *"the strongest evidence that
+      something is scheduled."* Migrated here from that prose 2026-12-10.
+      **But a clock that reads age is not a clock that sets it.** The record's
+      `prevention`-adjacent note already says it: surrogate markers exist and
+      **none is validated as a causal intermediate.** A thermometer predicts a
+      fever without causing one, and nothing currently distinguishes a clock that
+      drives aging from one that merely watches it.
+    decisive_test: >
+      **Does resetting the clock change the phenotype, or does changing the
+      phenotype reset the clock?** If an intervention that moves methylation age
+      without otherwise improving the animal extends healthspan, the clock is
+      causal. If every clock reset is downstream of something else that improved,
+      it is a readout — useful as an endpoint and useless as a target.
+
+  - name: lifespan extension in short-lived model organisms
+    standing: demonstrated
+    why: >
+      **Reproducibly works and may be answering a different question**, which is
+      this record's own phrasing: lifespan in yeast, worms and flies is
+      *"extendable by many interventions, reproducibly; the translation record
+      into mammals is thin and into humans absent."* Migrated from that prose
+      2026-12-10.
+      The structural worry is that it is `animal-translation` (`FND-O-0010`) in an
+      unusually severe form: **whether a short-lived organism's lifespan is
+      limited by the same process as a long-lived one is itself the open
+      question**, so the tractable systems may be the wrong ones. A worm that
+      lives twice as long may have had a different thing fixed.
+    decisive_test: >
+      One intervention, discovered in an invertebrate, that extends **maximum**
+      lifespan in a long-lived mammal. Mean lifespan does not count — removing
+      early deaths is not slowing aging.
+
+  - name: the mitochondrial free radical theory, orthodox form — reduce oxidative damage to extend life
+    standing: failed
+    why: >
+      **THE DOMINANT THEORY OF AGING FOR ROUGHLY FIFTY YEARS, FALSIFIED FROM FOUR
+      INDEPENDENT DIRECTIONS**, and the clearest `failed` entry this register
+      holds. From a critical review (`10.2174/1874609810801010010`, Sanz &
+      Stefanatos, *Current Aging Science* 2008): the theory *"remains unproven,
+      because the evidence supporting it is largely correlative."*
+      The counter-evidence it enumerates:
+      **The longest-lived rodent breaks it.** *Heterocephalus glaber*, the naked
+      mole rat, *"produces high levels of free radicals and has significant
+      oxidative damage levels in proteins, lipids and DNA."*
+      **Oxidative damage to mtDNA does not shorten life.** *"In contrast to MFRTA
+      predictions, high levels of oxidative damage in mtDNA do not decrease
+      longevity in mice."*
+      **And the mutator mice are decisive.** Mice with altered polymerase gamma
+      *"accumulate 500 times higher levels of point mutations in mtDNA **without
+      suffering from accelerated aging**."* If mtDNA mutation drove aging, a
+      500-fold increase should do something.
+      **The confound in the one thing that works.** Dietary restriction extends
+      maximum lifespan and does lower mitochondrial ROS — but it also *"decreases
+      insulin signalling"*, so the benefit cannot be attributed to ROS. The clean
+      comparison settles it: **moderate exercise produces similar changes in free
+      radical production and oxidative damage without increasing maximum life
+      span.**
+      Marked `failed` for the orthodox claim only. **The narrow form survives and
+      is the next entry** — see `holes` for why that required two entries rather
+      than one standing.
+
+  - name: the mitochondrial free radical theory, narrow form — mtROS production rate and membrane unsaturation as species-longevity determinants
+    standing: proposed
+    why: >
+      **The retreat to a defensible position, and it is genuinely defensible.**
+      Barja's formulation (`10.1016/b978-0-12-394625-6.00001-5`, 2014) abandons
+      total oxidative damage and keeps two parameters: *"Only two parameters
+      currently correlate with species longevity in the right sense: the
+      mitochondrial rate of reactive oxygen species (mitROS) production and the
+      degree of fatty acid unsaturation of tissue membranes. Both are low in
+      long-liv[ed species]."*
+      **Note what changed.** Not *how much damage has accumulated* but *the rate
+      at which damage is generated*, plus how vulnerable the membrane substrate
+      is. Those are different claims, and the falsifications above do not touch
+      them — the naked mole rat has high damage, which the narrow form does not
+      predict against.
+      **Still `proposed`, because it is correlative across species and has never
+      been tested interventionally.** Correlation across species is the weakest
+      comparative design: species differ in everything.
+    decisive_test: >
+      **Sanz and Stefanatos state it themselves, which is why this entry exists:**
+      *"the only way to test this theory is by specifically decreasing
+      mitochondrial free radical production without altering other physiological
+      parameters (e.g. insulin signalling). If MFRTA is true animals producing
+      fewer mtROS must have the ability to live much longer than their
+      experimental controls."* That experiment is specified, has been specified
+      since 2008, and this record does not know whether it has been done.
+
 holes:
+  - >
+    **THE MFRTA NEEDED TWO ENTRIES BECAUSE `APPROACH_STANDINGS` CANNOT SAY
+    "FALSIFIED IN ITS STRONG FORM, ALIVE IN A NARROW ONE."** The vocabulary is
+    `proposed` · `demonstrated` · `scaling` · `failed` · `abandoned`, and a theory
+    that lost its general claim while keeping a specific one fits none of them.
+    Splitting it was the honest workaround and is arguably better than a single
+    label — it forces the two claims to carry separate decisive tests, which they
+    deserve.
+    **But this is the second standing-gap in two days.** `initiation-window`
+    records that the vocabulary cannot say *a good method pointed at the wrong
+    question*, having had to mark adult case-control studies `failed` when they
+    are excellent for short-latency exposures. **`CLAIM_STANDINGS` already has
+    `disputed` and `APPROACH_STANDINGS` does not** — adding it is the obvious fix
+    and is Jeremy's call, and it should wait for a third case rather than be done
+    on two.
   - >
     **NO NORDSTERN RECORD CITES THIS, AND ON THIS REGISTER'S OWN RULE THAT IS A
     REASON FOR SUSPICION.** `rna-folding`'s first hole says it straight: if a
