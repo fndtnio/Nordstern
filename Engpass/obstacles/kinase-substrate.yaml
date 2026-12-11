@@ -1,0 +1,223 @@
+slug: kinase-substrate
+id: FND-O-0041
+name: Which kinase phosphorylates which site?
+kind: mechanism
+resolution: partly-answered
+
+# **THE REGISTER NAMES A KINASE IN 18 RECORDS AND HAS NEVER ASKED WHO
+# PHOSPHORYLATES WHAT.**
+#
+# Raised 2026-12-11 from a DeepMind announcement of AlphaFold Kinome, whose
+# motivating statistic is the obstacle: **for more than 95% of known protein
+# phosphate sites across species, nobody knows which kinase put them there.**
+# The field holds an enormous catalogue of regulatory events with the actor
+# missing from almost all of them. *(That figure is quoted from a company blog
+# post; see `holes`.)*
+#
+# **NOT `expression-state` (FND-O-0028), AND THE BOUNDARY IS A LAYER RATHER THAN
+# A SCOPE.** That obstacle asks which of 1,626 transcription factors are running
+# — the **transcriptional** state of a cell, assembled over divisions. This asks
+# which of roughly five hundred kinases is acting on a given site right now — the
+# **post-translational** state, which turns over in seconds and is where fast
+# regulation lives. Same question ("what is this cell doing?"), two layers, two
+# enzyme families, two timescales. **A cell can be transcriptionally identical to
+# its neighbour and signalling completely differently.**
+
+question: >
+  Phosphorylation is the cell's fastest and most reused regulatory move: add a
+  phosphate, change a protein's activity, location or lifetime; remove it, change
+  it back. Roughly five hundred human kinases write these marks and the
+  chemistry is not in doubt.
+  **What is missing is the attribution.** Mass spectrometry has catalogued
+  hundreds of thousands of phosphorylation sites across species. For the large
+  majority, **the writer is unknown** — the event is observed and the enzyme
+  responsible is not. A regulatory mechanism with an unnamed actor is not a
+  mechanism; it is a mark.
+  **AND THE REASON IS STRUCTURAL, NOT LAZINESS.** The instrument that finds the
+  sites detects the *mark*, not the *writer*. Phosphoproteomics reads a snapshot
+  of modifications; nothing in the measurement says which of five hundred
+  enzymes made each one. **So the catalogue grows faster than the attribution
+  can, by construction**, and every new proteomics study widens the gap it
+  contributes to.
+  The question therefore has a precise form: **given a site, which kinase acts on
+  it in this cell, under these conditions** — and can that be answered without
+  deleting each of five hundred kinases in turn?
+
+what_it_unblocks: >
+  **A LARGE NUMBER OF WORKING DRUGS WHOSE MECHANISM IS A LIST RATHER THAN A
+  CHAIN.** Kinase inhibitors are one of the most successful drug classes in
+  medicine and several of them are in this register being used without anybody
+  able to say which downstream event matters.
+  `rheumatoid-arthritis` is the clean case: JAK inhibitors work, and that
+  record's own knowledge blocker is *"which of five working mechanisms is the
+  one"* that matters. An inhibitor's effect is the sum of the phosphorylation
+  events it prevents, and **nobody can enumerate them.**
+  `bipolar` is the sharper one. Lithium is the field's most effective agent, its
+  mechanism is unknown (`FND-O-0029`), and GSK-3β inhibition is one of the named
+  candidates. **You cannot say what inhibiting a kinase does without knowing what
+  that kinase acts on** — so this obstacle sits underneath that one. See `holes`.
+  More generally it would convert a correlative signalling literature into a
+  directed graph. **What it would not do is explain allosteric regulation** —
+  which kinase is *switched on* is a different question from which substrate it
+  acts on, and the two are routinely conflated. See `holes`.
+
+why_hard: >
+  **Kinases are promiscuous in a tube and specific in a cell, and the difference
+  is the whole problem.** A purified kinase will phosphorylate many peptides
+  carrying its consensus motif. In vivo it hits a small subset. The specificity
+  therefore does not live in the motif — it lives in scaffolds, co-localisation,
+  priming marks, competing phosphatases and expression timing. **An assay that
+  removes the cell removes the thing being measured.**
+  **The motifs overlap heavily.** Many kinases recognise similar short sequences,
+  so sequence alone cannot assign a site; several hundred candidates remain
+  consistent with any given motif.
+  **The events are transient.** A phosphorylation may last seconds, and the state
+  being attributed is gone before it can be sampled. Fixation catches a
+  distribution, not a sequence of causes.
+  **And the causal experiment is one kinase at a time.** The only method that
+  truly attributes a site is removing or inhibiting a single kinase fast enough
+  to watch the mark disappear — which is `validation-throughput`
+  (`FND-O-0016`) in a 500-wide search space.
+
+approaches:
+  - name: structure-based prediction of kinase-site pairs (AlphaFold Kinome)
+    standing: demonstrated
+    why: >
+      **A SHORTLISTING TOOL, AND THE NUMBERS ARE GOOD ENOUGH TO MATTER.** Built on
+      AlphaFold 3, modelling kinase, full-length target and cofactors together,
+      and ranking all candidate kinases for a given site with a pairwise
+      probability and a five-tier "site trust score". Released as **150 million
+      predictions across six species** in the AlphaFold Database.
+      Reported performance: the true kinase typically appears in the **top 12 of
+      372** active human serine/threonine kinases, against **top 33** for wet-lab
+      peptide screens; **median rank 5** in the highest trust tier; and —
+      the most striking result — **median rank 4 of 109 in yeast, zero-shot,
+      trained only on human and mouse data.** Roughly 80% of catalogued human
+      sites fall in the top four trust tiers, and the lowest tier is explicitly
+      *"flagged for abstention"*, which is a register-friendly thing for a model
+      to do.
+      **It narrows 372 candidates to about 5. It does not answer the question** —
+      the experiment still has to be run, on five instead of three hundred.
+      **Three things keep it at `demonstrated`.** The comparators are unnamed, so
+      the headline "outperforms wet-lab peptide screens and leading sequence-based
+      models" is uncheckable. The only prospective validation is **one kinase in
+      one organism** — fission yeast Ark1 made rapidly switchable, with predicted
+      targets losing their marks within minutes, and **no count of targets and no
+      statistics given.** And it is a **database, not a tool**: precomputed
+      predictions for six species, free for non-commercial use, with no model
+      weights, no API, no licence named and a preprint PDF carrying no DOI, so a
+      protein outside those species cannot be asked about and the method cannot
+      be cited stably.
+    decisive_test: >
+      A prospectively predicted kinase-site pairing confirmed in a system that is
+      **not fission yeast** — ideally in human cells, ideally for a site whose
+      kinase was genuinely unknown beforehand. The retrospective rank metrics
+      cannot distinguish a model that learned structure from one that learned the
+      biases of the phosphosite databases it was trained on.
+
+  - name: in vitro peptide library screens
+    standing: demonstrated
+    why: >
+      **The incumbent, and listed because an approaches field holding only
+      challengers is a wishlist.** Purified kinase against synthetic peptide
+      libraries yields a consensus motif, and motifs have assigned a great many
+      sites. It is the source of most of what is known.
+      **Its ceiling is in its own design.** The comparison above puts the true
+      kinase at a median rank of about 33 of 372 — better than chance and not an
+      answer. And the deeper limit is conceptual: **a purified kinase and a naked
+      peptide have had removed from them exactly the things that create
+      specificity in a cell** — scaffolds, localisation, priming, competition. The
+      assay measures what a kinase *can* do, and the question is what it *does*.
+    decisive_test: >
+      Whether any motif-based assignment has ever been overturned by a cellular
+      experiment at a rate that can be estimated. If in vitro motifs are wrong a
+      known fraction of the time, that fraction is the method's real accuracy and
+      nobody appears to publish it.
+
+  - name: fast chemical-genetic inactivation of a single kinase
+    standing: demonstrated
+    why: >
+      **THE GOLD STANDARD, AND IT ANSWERS ONE KINASE AT A TIME.** Make a single
+      kinase rapidly switchable — analog-sensitive alleles, degron tags,
+      chemical-genetic handles — turn it off, and watch which marks vanish. That
+      is a causal attribution rather than a correlation, and it is what the
+      AlphaFold Kinome validation actually did for yeast Ark1.
+      **Unimpeachable and unscalable.** Each construct is a project; the search
+      space is five hundred kinases crossed with hundreds of thousands of sites;
+      and the readout requires phosphoproteomics at a timepoint chosen correctly.
+      **This is `validation-throughput` (FND-O-0016) — a gate that works and is
+      the wrong size** — which is why prediction is worth having at all: its only
+      job is to decide which construct to build next.
+    decisive_test: >
+      Not applicable — it works. The open question is whether throughput can rise
+      enough to attribute sites at catalogue scale, or whether prediction must
+      permanently carry the triage.
+
+claims:
+  - unblocks: rheumatoid-arthritis
+    standing: alleged
+    why: >
+      JAK inhibitors are established therapy there — five mentions in that record
+      — and its `knowledge` blocker is *"which of five working mechanisms is the
+      one"* that matters. **An inhibitor's effect is the sum of the
+      phosphorylation events it prevents, and nobody can enumerate them.**
+      `alleged`, and honestly weak on its own terms: the record's blocker is about
+      choosing between five *drug classes*, not five phosphosites, and a substrate
+      map would inform that question rather than answer it.
+  - unblocks: bipolar
+    standing: alleged
+    why: >
+      **The strongest claim, and it runs through another obstacle rather than
+      directly.** Lithium is the field's most effective agent, its mechanism is
+      unknown, and GSK-3β inhibition is one of the named candidates
+      (`FND-O-0029`). **You cannot say what inhibiting a kinase does without
+      knowing what it acts on.**
+      So this obstacle is upstream of `lithium-mechanism` rather than of the
+      disease — which the register has no way to express, and which is recorded in
+      `holes` as the third instance of that relation.
+
+holes:
+  - >
+    **IT CONDITIONS ANOTHER OBSTACLE AND NOTHING CAN SAY SO.** `lithium-mechanism`
+    (`FND-O-0029`) cannot be settled for the GSK-3β hypothesis without this
+    obstacle's answer, so the `bipolar` claim above is really a claim about
+    `FND-O-0029`. **Third instance of one obstacle conditioning another** — after
+    `rna-folding-kinetics` conditioning `rna-tertiary-structure`, and
+    `intact-tissue-imaging` needing `expression-state`. **Three is the point at
+    which this should probably become a field** rather than a note repeated in
+    three `holes` sections.
+  - >
+    **THE TWO BEST-UNDERSTOOD KINASE DISEASES IN THE REGISTER DO NOT NEED THIS,
+    AND THAT IS WORTH RECORDING RATHER THAN HIDING.** `polycythaemia-vera` and
+    `cml` both carry `mechanism: established` — JAK2 V617F and BCR-ABL
+    respectively — and both are kinase diseases with working drugs. **So the
+    famous kinase biology is not where this obstacle bites.** It bites where a
+    kinase inhibitor works and the downstream chain is a list, which is a less
+    glamorous and much larger category.
+  - >
+    **IT DOES NOT TOUCH ALLOSTERIC REGULATION, AND THE CONFLATION IS THE MOST
+    LIKELY MISREADING.** *Which substrate a kinase acts on* and *whether that
+    kinase is switched on* are different questions. `polycythaemia-vera`'s
+    mechanism is *"a pseudokinase domain that normally restrains the kinase"* —
+    a geometry — and no substrate map addresses it. AlphaFold Kinome in particular
+    says nothing about active versus inactive states, DFG-in/DFG-out, or
+    autoinhibition; its own framing is *"moving from static structures into
+    network biology."* **A register that cited this obstacle for a conformational
+    problem would be making the error the announcement invites.**
+  - >
+    **THE MOTIVATING 95% FIGURE IS QUOTED FROM A COMPANY BLOG POST.** It is the
+    number this obstacle is built on and it was not verified against a paper. The
+    preprint exists as a PDF with no DOI and was not read. **The obstacle would
+    survive a considerably smaller figure**, but the specific number should not be
+    repeated as though it were established.
+  - >
+    **NO NORDSTERN RECORD CITES THIS AND BOTH CLAIMS ARE `alleged`.** 18 records
+    name a kinase and none files a blocker for substrate attribution — which is
+    either because the question is upstream of what a disease record can see, or
+    because it does not actually block any of them. **The `rheumatoid-arthritis`
+    blocker is the one to watch**: if it is ever tagged here, the claim becomes
+    `derived` and the obstacle earns its place bottom-up.
+
+asserted:
+  date: 2026-12-11
+  by: [claude, jeremy]
