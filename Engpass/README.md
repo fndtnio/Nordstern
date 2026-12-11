@@ -72,6 +72,41 @@ this machinery that claim would have been `alleged` in 1970 and `refuted` now.
 `alleged`. `check.py` errors if a claim names a disease that already cites the
 record — that link is derived, not claimed, and storing it twice lets them drift.
 
+## `conditions:` — one obstacle conditioning another
+
+Added 2026-12-11, after three instances written in prose. The first of them,
+`rna-folding-kinetics`, had recorded in its own holes that **"a dependency
+between obstacles is a relation nothing in either register can hold"** — that
+complaint is what built the field.
+
+| field | |
+|---|---|
+| `obstacle` | required — the slug of the **downstream** obstacle |
+| `why` | required — what is contingent, and why |
+
+**THE SEMANTICS ARE ABOUT VALUE, NOT SOLVABILITY**, and all three instances agree
+on that. Perfect equilibrium RNA structure prediction is still achievable if the
+functional fold turns out to be kinetically determined — it is just **worth much
+less**, because it answers a question nobody needed. Likewise a microbiome
+steering capability with no destination to steer to. **A conditioned obstacle is
+not blocked; it is at risk of being delivered and useless.**
+
+**Direction is upstream-declares-downstream**, because that is how all three were
+found: a new obstacle arrives and knows what it undermines. The downstream record
+usually does not know it has been conditioned.
+
+Validated, and the cycle check is the one that earns its place: **A conditioning
+B conditioning A** asserts that each obstacle's value depends on the other's
+answer, which is not a dependency but a pair of excuses. Dangling targets are
+errors; conditioning a deprecated obstacle is a warning.
+
+**The report prints a union, never a sum.** Two edges can point at one downstream
+obstacle and one disease can cite two downstream obstacles, so adding the
+per-row figures would double-count. It currently surfaces **1,396,000 deaths/yr
+of cited burden sitting behind an obstacle whose value is contingent on an
+unanswered upstream question** — a number that was invisible before the field
+existed, because each downstream obstacle looked fully funded on its own claims.
+
 ## `approaches:` — what has been tried, and how it went
 
 Added 2026-12-10. An obstacle could say what it blocks and **not what anybody had

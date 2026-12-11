@@ -67,6 +67,17 @@ why_hard: >
 
 claims: []
 
+conditions:
+  - obstacle: rna-tertiary-structure
+    why: >
+      **THIS OBSTACLE'S OWN HOLES ASKED FOR THIS FIELD**, and the relation it
+      described is the reason the field exists. If the functional fold is
+      kinetically determined rather than thermodynamic, then **`FND-O-0031`
+      delivering perfect equilibrium structure prediction would still give the
+      wrong answer** to a drug designer — the capability would arrive and not
+      produce what anyone needed it for. So that obstacle's value, not its
+      solvability, depends on the answer here.
+
 holes:
   - >
     **`claims: []` IS DELIBERATE AND IS THE MOST IMPORTANT FIELD IN THIS FILE.**
@@ -82,8 +93,11 @@ holes:
     register has no way to express that. If the functional fold is kinetically
     determined, `FND-O-0031` delivering perfect equilibrium prediction would not
     solve the design problem — so the value of that capability depends on the
-    answer to this one. **A dependency between obstacles is a relation nothing in
-    either register can hold.** `rna-folding`'s hole about weighing a
+    answer to this one. **A dependency between obstacles was a relation nothing in
+    either register could hold — and on 2026-12-11 it became one.** This file's
+    complaint is what built `conditions:`, which now carries this edge as data
+    and validates it for dangling targets and cycles; the relation is declared
+    below. The sentence is kept because the obstacle it names is unchanged. `rna-folding`'s hole about weighing a
     productivity gain against a cure was the first instance of the schema being
     short a relation; this is the second and a different one.
   - >

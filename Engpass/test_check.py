@@ -160,6 +160,79 @@ class TestStages(unittest.TestCase):
                           f"run `python3 stages.py`")
 
 
+
+class TestConditionsAreReadAndResolved(unittest.TestCase):
+    """`conditions:` — one obstacle conditioning another. Added 2026-12-11.
+
+    Same contract as `approaches`: a field gets a reader and a test on the day it
+    is added. **The cycle test is the one that matters.** A conditions B
+    conditioning A asserts that each obstacle's value depends on the other's
+    answer, which is not a dependency but a pair of excuses — and an unresolved
+    graph that validates clean is precisely the failure this register keeps
+    hitting (`KeyError: 'mondo'`, the duplicate YAML key PyYAML ate, the
+    prevalence-units split): **a checker reporting `ok` on data that does not
+    mean anything.**
+    """
+
+    @classmethod
+    def setUpClass(cls):
+        cls.qs = check.read_questions()
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            check.main()
+        cls.report = buf.getvalue()
+
+    def test_every_condition_appears_in_the_report(self):
+        """**ASSERTS AGAINST THE SECTION, NOT THE WHOLE REPORT, AND THE FIRST
+        VERSION OF THIS TEST DID NOT.**
+
+        Written as `assertIn(target_slug, whole_report)`, it passed with the
+        section deleted — because a slug like `lithium-mechanism` appears in the
+        obstacle table, the claims table and the multi-citing list regardless.
+        The `approaches` test gets away with the loose form only because an
+        approach *name* is a long unique sentence. **Caught by sabotaging the
+        reader and seeing the suite stay green**, which is the third time this
+        week a check has reported `ok` on data it was not looking at.
+        """
+        found = [(q["slug"], c["obstacle"])
+                 for q in self.qs for c in (q.get("conditions") or [])]
+        self.assertTrue(found, "no conditions recorded — if that is deliberate, "
+                               "delete this test with the field")
+        head = "## One obstacle conditioning another"
+        self.assertIn(head, self.report, "the conditions section is not printed")
+        section = self.report.split(head, 1)[1].split("\n## ", 1)[0]
+        for slug, tgt in found:
+            self.assertIn(f"`{slug}` | `{tgt}`", section,
+                          f"{slug} conditions {tgt!r} and the section does not "
+                          "carry that row — the `ylds` failure, repeating")
+
+    def test_a_cycle_is_an_error(self):
+        a = {"slug": "a", "conditions": [{"obstacle": "b", "why": "x"}]}
+        b = {"slug": "b", "conditions": [{"obstacle": "a", "why": "x"}]}
+        before = len(check.errors)
+        check.check_conditions([a, b])
+        new = check.errors[before:]
+        del check.errors[before:]
+        self.assertTrue(any("cycle" in e for e in new),
+                        f"a -> b -> a validated clean; errors added: {new}")
+
+    def test_conditioning_an_obstacle_that_does_not_exist_is_an_error(self):
+        a = {"slug": "a", "conditions": [{"obstacle": "nope", "why": "x"}]}
+        before = len(check.errors)
+        check.check_conditions([a])
+        new = check.errors[before:]
+        del check.errors[before:]
+        self.assertTrue(any("not an obstacle" in e for e in new),
+                        f"a dangling condition validated clean; got: {new}")
+
+    def test_the_real_graph_is_acyclic_and_resolves(self):
+        """The live data, not a fixture."""
+        before = len(check.errors)
+        check.check_conditions(self.qs)
+        new = check.errors[before:]
+        del check.errors[before:]
+        self.assertEqual([], new, f"the real conditions graph does not resolve: {new}")
+
 if __name__ == "__main__":
     unittest.main()
 

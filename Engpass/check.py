@@ -232,8 +232,65 @@ def read_questions() -> list[dict]:
                     f"{here}: approach {ap.get('name','?')!r} is "
                     f"{ap.get('standing')!r} and names no `decisive_test` — "
                     f"an approach with no way to settle it is a hope")
+
+        # **ONE OBSTACLE CONDITIONING ANOTHER.** Added 2026-12-11 after three
+        # instances, the first of which — `rna-folding-kinetics` — wrote in its
+        # own holes that "a dependency between obstacles is a relation nothing in
+        # either register can hold". The semantics are the same in all three:
+        # **the listed obstacle's VALUE is contingent on this one's answer**, not
+        # its resolvability. Perfect equilibrium RNA structure prediction is worth
+        # less if the fold is kinetically determined; a microbiome steering
+        # capability is worth less with no destination to steer to. Direction is
+        # upstream-declares-downstream, because that is how the three were found:
+        # the new obstacle knew what it undermined.
+        for cond in q.get("conditions") or []:
+            if not cond.get("obstacle") or not cond.get("why"):
+                errors.append(f"{here}: condition needs `obstacle` and `why`")
+            if cond.get("obstacle") == q.get("slug"):
+                errors.append(f"{here}: conditions itself")
         out.append(q)
     return out
+
+
+def check_conditions(questions) -> None:
+    """Resolve `conditions:` edges: targets must exist, and the graph must be acyclic.
+
+    **THE CYCLE CHECK IS NOT HYPOTHETICAL HOUSEKEEPING.** A conditions B
+    conditioning A says each obstacle's value depends on the other's answer,
+    which is not a dependency but a pair of excuses. It is also exactly the class
+    of bug this register keeps hitting — a checker reporting `ok` on data that
+    does not mean anything — so it is an error, not a warning.
+    """
+    known = {q["slug"]: q for q in questions}
+    edges: dict[str, list[str]] = {}
+    for q in questions:
+        for cond in q.get("conditions") or []:
+            tgt = cond.get("obstacle")
+            if not tgt:
+                continue
+            if tgt not in known:
+                errors.append(f"{q['slug']}: conditions {tgt!r}, which is not an obstacle")
+                continue
+            if known[tgt].get("deprecated"):
+                warnings.append(f"{q['slug']}: conditions {tgt!r}, which is deprecated")
+            edges.setdefault(q["slug"], []).append(tgt)
+
+    WHITE, GREY, BLACK = 0, 1, 2
+    colour = {s: WHITE for s in known}
+
+    def walk(node, trail):
+        colour[node] = GREY
+        for nxt in edges.get(node, []):
+            if colour.get(nxt) == GREY:
+                cycle = " -> ".join(trail[trail.index(nxt):] + [nxt])
+                errors.append(f"conditions cycle: {cycle}")
+            elif colour.get(nxt) == WHITE:
+                walk(nxt, trail + [nxt])
+        colour[node] = BLACK
+
+    for slug in known:
+        if colour[slug] == WHITE:
+            walk(slug, [slug])
 
 
 def read_nordstern() -> list[dict]:
@@ -549,6 +606,7 @@ def deaths(r) -> float:
 
 def main() -> int:
     questions = read_questions()
+    check_conditions(questions)
     ids = [q.get("id") for q in questions]
     for i in sorted({x for x in ids if ids.count(x) > 1}):
         errors.append(f"id {i} is used more than once — ids are never reused")
@@ -641,6 +699,51 @@ def main() -> int:
             print("\n**Dead ends, which is the part worth reading:**\n")
             for q, a in dead:
                 print(f"- `{q['slug']}` — {a['name']} (**{a['standing']}**)")
+
+    # **CONDITIONS IS REPORTED OR IT IS WRITE-ONLY**, the rule `approaches` set.
+    edges = [(q, c) for q in questions for c in (q.get("conditions") or [])]
+    if edges:
+        by_slug = {q["slug"]: q for q in questions}
+        print("\n## One obstacle conditioning another\n")
+        print("`conditions:` was added 2026-12-11 after three instances, the first")
+        print("of which — `rna-folding-kinetics` — recorded in its own holes that")
+        print("**\"a dependency between obstacles is a relation nothing in either")
+        print("register can hold\"**. It now holds it.\n")
+        print("The semantics are the same in all three: **the listed obstacle's")
+        print("VALUE is contingent on this one's answer**, not its resolvability.")
+        print("Perfect equilibrium RNA structure prediction is worth less if the")
+        print("fold is kinetically determined; a steering capability is worth less")
+        print("with nowhere to steer to.\n")
+        print("| upstream | conditions | downstream deaths/yr cited |")
+        print("|---|---|---|")
+        # **THE TOTAL IS A UNION, NOT A SUM**, and that matters as soon as a
+        # fourth edge lands. Two edges can point at one downstream obstacle, and
+        # one disease can cite two different downstream obstacles — summing the
+        # per-row figures would then count the same deaths twice and report a
+        # number larger than the register holds. Deduplicated by record slug.
+        touched: dict[str, dict] = {}
+        for q, c in edges:
+            tgt = by_slug.get(c["obstacle"])
+            rows = (cited.get(c["obstacle"]) or []) if tgt else []
+            for r in rows:
+                touched[r.get("slug") or r.get("name") or id(r)] = r
+            d = sum(deaths(r) for r in rows)
+            shown = f"{round(d):,}" if d else "—"
+            print(f"| `{q['slug']}` | `{c['obstacle']}` | {shown} |")
+        contingent = sum(deaths(r) for r in touched.values())
+        if contingent:
+            print(f"\n**{round(contingent):,} deaths/yr of cited burden sit behind")
+            print("an obstacle whose value is contingent on an unanswered upstream")
+            print(f"question**, across {len(touched)} distinct records. That is the")
+            print("number this field exists to surface: it was previously invisible,")
+            print("because the downstream obstacle looked fully funded on its own")
+            print("claims. Counted as a union of records, never a sum of rows.\n")
+        roots = [q["slug"] for q in questions
+                 if (q.get("conditions") or []) and not any(
+                     c["obstacle"] == q["slug"] for _, c in edges)]
+        if roots:
+            print("**Upstream of everything, conditioned by nothing:** "
+                  + ", ".join(f"`{r}`" for r in sorted(roots)) + ".")
         else:
             print("\n**No approach is marked `failed` or `abandoned`, and that is")
             print("a reason for suspicion rather than comfort** — it is more likely")

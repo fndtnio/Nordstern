@@ -176,6 +176,17 @@ claims:
       disease — which the register has no way to express, and which is recorded in
       `holes` as the third instance of that relation.
 
+conditions:
+  - obstacle: lithium-mechanism
+    why: >
+      GSK-3β inhibition is one of lithium's named candidate mechanisms, and that
+      record states lithium *"demonstrably inhibits inositol monophosphatase and
+      GSK-3β at clinical"* concentrations. **You cannot say what inhibiting a
+      kinase does without knowing what that kinase acts on** — so the GSK-3β
+      branch of `FND-O-0029` cannot be settled while this obstacle stands, and
+      the register's `bipolar` claim here really runs through that obstacle rather
+      than to the disease.
+
 holes:
   - >
     **IT CONDITIONS ANOTHER OBSTACLE AND NOTHING CAN SAY SO.** `lithium-mechanism`
@@ -183,9 +194,12 @@ holes:
     obstacle's answer, so the `bipolar` claim above is really a claim about
     `FND-O-0029`. **Third instance of one obstacle conditioning another** — after
     `rna-folding-kinetics` conditioning `rna-tertiary-structure`, and
-    `intact-tissue-imaging` needing `expression-state`. **Three is the point at
-    which this should probably become a field** rather than a note repeated in
-    three `holes` sections.
+    `intact-tissue-imaging` needing `expression-state`. **It became a field on 2026-12-11**
+    — `conditions:`, validated for dangling targets and cycles — so this relation
+    is declared in data below rather than described here. Note that the count in
+    the original version of this hole was off: `intact-tissue-imaging` and
+    `expression-state` are **siblings, not a dependency**, so there were three
+    real instances rather than four.
   - >
     **THE TWO BEST-UNDERSTOOD KINASE DISEASES IN THE REGISTER DO NOT NEED THIS,
     AND THAT IS WORTH RECORDING RATHER THAN HIDING.** `polycythaemia-vera` and

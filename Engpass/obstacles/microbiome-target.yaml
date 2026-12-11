@@ -128,6 +128,17 @@ approaches:
 
 claims: []
 
+conditions:
+  - obstacle: microbiome-control
+    why: >
+      **A STEERING CAPABILITY CANNOT BE AIMED WITHOUT A DESTINATION.**
+      `FND-O-0018` asks whether a community can be moved to a named state and
+      held there, and carries eight claims and 650,000 deaths on that question.
+      **It never asks which state to name**, and the field's default answer —
+      higher diversity — is falsified in the vaginal niche. So the whole value of
+      moving a community is contingent on knowing where to move it, which is this
+      obstacle.
+
 holes:
   - >
     **NO NORDSTERN RECORD CITES THIS, AND NOT ONE OF THE 207 EVEN INVOKES
@@ -137,13 +148,18 @@ holes:
     weaker warrant than every other obstacle here has. **If no record ever needs
     it, it should be deprecated rather than defended.**
   - >
-    **FOURTH INSTANCE OF ONE OBSTACLE CONDITIONING ANOTHER, AND THE THRESHOLD IS
-    NOW PASSED.** `kinase-substrate` recorded three and said three was probably
-    the point at which this should become a field rather than a note. This is the
-    fourth — and the first where the conditioning relation is the obstacle's
-    *entire* content, since it has no Nordstern claims at all. **A `conditions:`
-    field pointing at other obstacle ids is now clearly warranted**, and it is
-    Jeremy's call.
+    **THIS IS THE THIRD INSTANCE OF ONE OBSTACLE CONDITIONING ANOTHER, AND IT IS
+    THE ONE THAT BUILT THE FIELD.** `conditions:` was added 2026-12-11 — see
+    `check.py` — so this relation is now declared in data rather than described
+    in prose, and it is validated: targets must exist and the graph must be
+    acyclic.
+    **Filed first as the "fourth" instance, which was wrong.** The count included
+    `intact-tissue-imaging` and `expression-state`, which that record describes as
+    *"the same problem from the other side"* — **a sibling relation, not a
+    dependency**, and the two are not interchangeable. The three real ones are
+    `rna-folding-kinetics` → `rna-tertiary-structure`,
+    `kinase-substrate` → `lithium-mechanism`, and this one. Recorded because a
+    schema field built on a miscount is worth admitting to.
   - >
     **THE VAGINAL COUNTEREXAMPLE IS VERIFIED; THE GUT CASE IS NOT.** This obstacle
     asserts that the *universal* diversity claim is false. **It does not assert
