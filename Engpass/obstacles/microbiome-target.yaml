@@ -1,0 +1,163 @@
+slug: microbiome-target
+id: FND-O-0042
+name: Which state should a microbial community be moved to?
+kind: mechanism
+resolution: partly-answered
+
+# **`microbiome-control` (FND-O-0018) ASKS WHETHER A COMMUNITY CAN BE MOVED TO A
+# NAMED STATE AND HELD THERE. IT DOES NOT ASK WHICH STATE TO NAME.** A steering
+# capability with no destination, and this is the destination question.
+#
+# Raised 2026-12-11 by Jeremy, from a fermented-food reading list: if an
+# intervention raises microbiome diversity, **is that good?** The field's default
+# answer is yes and more is better — diversity is used as a trial endpoint, as a
+# marker of health in reviews, and as the thing a dietary intervention is said to
+# improve. **The general form of that claim is false, and one niche falsifies it
+# cleanly.**
+
+question: >
+  Nearly every microbiome finding in this register has the same shape: a
+  community differs between people who get a disease and people who do not. Any
+  attempt to act on that requires naming a target state — **and the field's
+  answer is almost always a single number, alpha diversity, with the convention
+  that higher is healthier.**
+  **The vagina refutes the general claim.** A healthy vaginal microbiome is
+  **low-diversity and *Lactobacillus*-dominated**; bacterial vaginosis is the
+  **high-diversity** state, with reduced lactobacilli and an expanded anaerobe
+  community. **In that niche, diversity is the disease.** So the same number means
+  opposite things in two organs of the same person, and "improve your diversity"
+  is niche-dependent advice delivered as though it were general.
+  The question therefore has two faces and they are the same question:
+  **which state is the healthy one for a given community, and what does that
+  community actually do that makes it so?** Nothing can currently answer the
+  first without the second, and the second is mostly unmeasured.
+
+what_it_unblocks: >
+  **`microbiome-control` (FND-O-0018), primarily — and that is a relation this
+  register cannot express.** That obstacle carries eight claims and 650,000
+  deaths, and it is a *capability* question: can a community be moved and held.
+  **A steering mechanism cannot be aimed without a destination**, so its value
+  is conditional on this.
+  Also every trial in this literature that takes diversity as its endpoint. The
+  fermented-food RCT that prompted this (`10.1016/j.cell.2021.06.019`, Wastyk et
+  al., *Cell* 2021, n=18/arm) **missed its pre-registered primary outcome — the
+  cytokine response score was unchanged — and reported increased microbiota
+  diversity as its positive finding.** Whether that finding is good news depends
+  entirely on this obstacle, and the trial could not say.
+
+why_hard: >
+  **DIVERSITY IS A CENSUS AND HEALTH IS A FUNCTION.** Counting how many species
+  are present says nothing about what they produce. A 2026 multi-omics study of
+  bacterial vaginosis found that **symptomatic disease tracked metabolite changes
+  — the loss of *Lactobacillus*-derived metabolites — rather than composition**,
+  and that high-diversity communities occurred both with and without symptoms.
+  **It misclassifies inside the one niche where it does correlate.** Roughly
+  **27% of asymptomatic women carry a high-diversity, anaerobe-dominated
+  community.** A marker that calls a quarter of healthy people diseased is a
+  correlate, not a target.
+  **The causal direction is unestablished, and the shape is familiar.** This is
+  the epigenetic-clock problem from `ageing-mechanism` (`FND-O-0030`) in another
+  domain: **a number that predicts a state and may not cause it.** Does changing
+  a community's diversity change health, or does health change the community?
+  Nothing distinguishes a community that drives a state from one that reflects
+  it, and a thermometer predicts a fever without causing one.
+  **And function is many-to-one onto composition.** Many unrelated taxa produce
+  the same metabolite, so two communities sharing no species can do the same job.
+  **That is a reason to suspect taxonomy is the wrong coordinate system
+  altogether**, and that the target should be named in metabolites or functions
+  rather than organisms — which no current clinical measurement reports.
+
+approaches:
+  - name: alpha diversity as a universal health target
+    standing: failed
+    why: >
+      **THE FIELD'S DEFAULT, AND FALSIFIED IN THE GENERAL FORM.** Used as a trial
+      endpoint, a review's marker of health, and the stated goal of dietary
+      intervention. **The vaginal niche kills the universal claim**: health there
+      is low diversity with a single dominant genus, and the high-diversity state
+      is the disease. A quantity whose good direction reverses between two organs
+      is not a health target; it is a per-niche observation.
+      **Marked `failed` for the universal claim only, and the distinction
+      matters.** This does not establish that gut diversity is unimportant — it
+      may well be good there. **It establishes that the field applies generally a
+      claim that holds locally at best**, and that the local version has not been
+      shown causal in any niche.
+    decisive_test: >
+      In a single named niche, an intervention that raises diversity and nothing
+      else, with a measured clinical outcome. Every existing demonstration raises
+      diversity alongside diet, metabolites and immune changes, so **diversity has
+      never been isolated as the active variable anywhere.**
+
+  - name: metabolite and functional readouts as the target
+    standing: proposed
+    why: >
+      **Name the target in what the community makes rather than who is in it.**
+      The 2026 bacterial-vaginosis multi-omics result points this way: symptoms
+      tracked the loss of *Lactobacillus*-derived metabolites more closely than
+      they tracked composition. It also fits the many-to-one problem above — if
+      unrelated taxa do the same job, the job is the better coordinate.
+      **`proposed`, because it is one niche, one study as read here, and the
+      measurement is not clinically available.** Metabolomics of a body site is a
+      research assay, not a test a doctor orders.
+    decisive_test: >
+      A metabolite or functional target that predicts clinical outcome better than
+      composition **in a niche other than the vagina** — the gut being the one
+      that matters most and is hardest. If function wins in two niches, taxonomy
+      is the wrong coordinate system and the field's main instrument is pointed at
+      the wrong variable.
+
+  - name: keystone-organism targets
+    standing: demonstrated
+    why: >
+      **It works in exactly one place, which is why it is worth recording.**
+      *Lactobacillus* dominance — specifically *L. crispatus* — is a nameable,
+      low-diversity, single-organism target with outcomes attached, and in one
+      pregnancy study *L. crispatus*-dominated communities had the **lowest**
+      overall diversity. That is a destination stated precisely enough to steer
+      toward, and `microbiome-control`'s own successes have the same shape:
+      **remove or install one organism in a shallow niche.**
+      **The limitation is that nobody has found a second one.** The gut has no
+      agreed keystone, no agreed dominant genus, and no agreed healthy
+      configuration.
+    decisive_test: >
+      Whether any body site other than the vagina has an identifiable keystone
+      organism whose dominance predicts health. If the vagina is unique — a
+      shallow, low-diversity, single-genus niche — then the one place with a
+      clear target is the place least like the gut, and the approach does not
+      generalise.
+
+claims: []
+
+holes:
+  - >
+    **NO NORDSTERN RECORD CITES THIS, AND NOT ONE OF THE 207 EVEN INVOKES
+    MICROBIOME DIVERSITY.** Checked at filing. So this obstacle carries **zero
+    claims** — a shape the register has not had before. It is raised because **the
+    literature** leans on diversity, not because any record does, and that is a
+    weaker warrant than every other obstacle here has. **If no record ever needs
+    it, it should be deprecated rather than defended.**
+  - >
+    **FOURTH INSTANCE OF ONE OBSTACLE CONDITIONING ANOTHER, AND THE THRESHOLD IS
+    NOW PASSED.** `kinase-substrate` recorded three and said three was probably
+    the point at which this should become a field rather than a note. This is the
+    fourth — and the first where the conditioning relation is the obstacle's
+    *entire* content, since it has no Nordstern claims at all. **A `conditions:`
+    field pointing at other obstacle ids is now clearly warranted**, and it is
+    Jeremy's call.
+  - >
+    **THE VAGINAL COUNTEREXAMPLE IS VERIFIED; THE GUT CASE IS NOT.** This obstacle
+    asserts that the *universal* diversity claim is false. **It does not assert
+    that gut diversity is unimportant**, and nothing here establishes that it is.
+    The honest position is that the gut version is untested rather than wrong, and
+    a reader should not take this record as licence to dismiss it.
+  - >
+    **TWO LOAD-BEARING FIGURES WERE FOUND BY WEB SEARCH AND NOT READ IN FULL** —
+    the ~27% asymptomatic high-diversity figure (from a 2021 review) and the 2026
+    multi-omics metabolite finding. Europe PMC's search endpoint was returning 503
+    at filing, so these could not be checked the usual way. **Both should be read
+    before either is quoted again**, and the 27% in particular is the kind of
+    number that drifts between reviews.
+
+asserted:
+  date: 2026-12-11
+  by: [jeremy, claude]
