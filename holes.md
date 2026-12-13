@@ -3,7 +3,7 @@
 > **Generated. Do not edit.** `python3 check.py --holes > holes.md`
 > The holes live in `entities/*.yaml`; this file is a view of them.
 
-**1247 entries across 207 of 207 records.**
+**1252 entries across 208 of 208 records.**
 
 Each one was written while rating a specific disease, by somebody who
 had just declined to fill that field with a plausible guess. So every
@@ -268,6 +268,16 @@ and this view cannot tell you which.
 - > **Nothing reverses established paralysis and nobody is seriously trying.** The light chain persists inside the terminal for weeks to months and continues to cleave its target; small-molecule inhibitors of the metalloprotease have been pursued largely as biodefence countermeasures and none has reached clinical use. **A drug that cleared or inhibited internalised light chain would convert months of intensive care into days**, and it is the single highest-value unmet need in this record.
 - > `course` is not stated. Botulism is acute and self-limiting, but the recovery is measured in months, and the register's `acute | chronic` distinction has no value for an illness that is over in one sense and not in another for a year.
 - > **The `efficacy` move of 1960 has no therapeutic behind it**, and the register has no way to attribute an improvement to supportive care, infrastructure or a machine. Noted in that entry and not resolved here.
+
+### brain metastases
+
+`brain-metastases` · `FND-D-0208` · partial · 5 holes
+
+- > **THE REGISTER HAS NO GLOBAL INCIDENCE FIGURE FOR THIS CONDITION AND THE ONE IN `burden` IS UNITED STATES ONLY.** A global number would require applying per-primary brain-metastasis rates to global cancer incidence, which is arithmetic this record declines to do and present as a measurement. **The world figure is certainly many times the US one and no cited source for it was found**, which makes this the register's largest unquantified record by likely true burden.
+- > **BOTH SURVIVAL FIGURES ARE `recall`.** The month-level comparisons in `survival.witness` were read from a search summary of US registry data and a Canadian population study, and **the specific papers were not opened**, so attaching a DOI to them would be a fabricated citation of the kind `check_src` exists to refuse. The incidence range is properly cited; the survival numbers are not, and should be before either is quoted.
+- > **THE `deaths` OMISSION IS A SCHEMA PROBLEM, NOT A DATA GAP.** This condition kills and its deaths belong, by convention, to five other records. The register can express *a cause with no condition* (now seven times) and *a condition with no attributable mortality* only by leaving the field empty and explaining in prose. **A field for deaths-this-record-contributes-to, distinct from deaths-attributed-to, would hold it** — and would also serve `self-harm`, `falls` and `opioid-use-disorder`. Jeremy's call; this is the clearest instance so far.
+- > **`prevention: prophylaxis` RESTS ON A CONTESTED INTERVENTION.** Prophylactic cranial irradiation genuinely reduces the incidence of brain metastases in small cell lung cancer, which is what the axis records. **Whether it improves survival once MRI surveillance is routine is disputed**, and a Japanese trial found no survival benefit under surveillance. The rating describes a demonstrated reduction in the event this record is about, and should not be read as a recommendation.
+- > **NO OBSTACLE IS TAGGED FOR THE ORGANOTROPISM QUESTION AND ONE PROBABLY BELONGS.** *Why this organ, for this primary* is a mechanism question of the kind Engpass holds, it is upstream of any attempt at prevention, and it is not `who-progresses` — that obstacle is about which patients progress, not which organ receives. Left untagged deliberately: **minting an obstacle to give a record I have just written something to cite is the failure mode the tagging rule exists to prevent.**
 
 ### breast cancer
 

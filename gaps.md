@@ -17688,3 +17688,51 @@ exists to refuse.
 3. **Whether `query.js`'s help text should change first**, as the cheapest
    immediate fix: "people alive with it, OR a population fraction — check units"
    is ugly and would stop the tool lying.
+
+## 268
+
+**A condition that kills can have no mortality the register can attribute, and
+nothing in the schema says so.** Found 2026-12-13 while adding `brain-metastases`
+(`FND-D-0208`) — the **seventh** cause-in / condition-out instance, and the one
+where the pattern finally produced a field request rather than just a record.
+
+The register held `glioblastoma` and `dipg` — both the lethal extreme of
+*primary* brain tumour — and nothing on **the commonest intracranial tumour
+there is.** Metastases outnumber all primary brain tumours combined, malignant
+and benign together.
+
+**Why it stayed invisible for 207 records: the deaths belong to five other
+records.** `lung-cancer`, `breast-cancer`, `melanoma`, `colorectal-cancer` and
+`renal-cell-carcinoma` were all present, and anyone dying with brain metastases
+is recorded as dying of one of those. So:
+
+- Putting a `deaths` figure on the new record **double-counts the register's own
+  mortality total**, which the bucket framing depends on.
+- Leaving it empty — which is what the record does — makes the record
+  **invisible to every death-weighted view in the register.**
+
+**And the condition is not marginal to the outcome. It decides it.** US registry
+data for 2010–2015, median survival among patients *who already have metastatic
+cancer*, with versus without brain involvement:
+
+| primary | with brain mets | without |
+|---|---:|---:|
+| lung | ~4 months | ~10 |
+| melanoma | ~5 | ~12 |
+| breast | **~9** | **~28** |
+
+Breast is the starkest: **28 months down to 9.** The brain is the site that
+determines when these patients die, and the register can say so only in prose.
+
+**THE FIELD THIS ASKS FOR:** `deaths_contributed_to`, distinct from
+`burden.deaths`. Summable for a *view* and excluded from the register's mortality
+total. It would also serve `self-harm`, `falls` and `opioid-use-disorder`, all of
+which sit awkwardly for the same reason — and note that `burden` already carries
+`deaths_attributable` and `deaths_associated`, so the vocabulary for
+*mortality-by-a-different-relation* exists and does not cover this case.
+
+**Count of the parent pattern, for the record.** Cause present, condition absent:
+eye records without inflammatory eye disease (#264), vasculitis causes without
+vasculitis (#265), thyroid, `opioid-use-disorder`, `bells-palsy`, `self-harm`,
+`masld`, and now this. **It has stopped being a coincidence and is a selection
+artefact of rating by primary site.**

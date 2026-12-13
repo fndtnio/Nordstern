@@ -52438,6 +52438,244 @@ window.NORDSTERN = {
    }
   },
   {
+   "slug": "brain-metastases",
+   "id": "FND-D-0208",
+   "name": "brain metastases",
+   "also": [
+    "metastatic brain tumours",
+    "secondary brain tumours",
+    "intracranial metastatic disease"
+   ],
+   "mondo": "MONDO:1040026",
+   "kind": "disease",
+   "residual": false,
+   "contested": false,
+   "burden": {
+    "incidence": {
+     "value": 134000.0,
+     "units": "new cases/year, **UNITED STATES ONLY** — the midpoint of a cited 98,000 to 170,000 range. **This is not a global figure and the register has no global figure for this condition**; see `holes`. For comparison, all primary malignant brain tumours in the US run to roughly a quarter of the low end of this range.",
+     "src": {
+      "id": "NBK470246",
+      "retrieved": "2026-12-13",
+      "quote": "98,000 to 170,000 cases occur each year in the United States"
+     }
+    },
+    "note": "**THERE IS NO `deaths` FIGURE HERE AND THAT IS DELIBERATE.** Almost everyone who dies with brain metastases is recorded as dying of lung, breast, melanoma, colorectal or renal cancer, and **those deaths are already counted in five records of this register.** Putting a number here would double-count the register's own mortality total, which the bucket framing depends on. **So this record carries incidence and no mortality, and is invisible to every death-weighted view** — which is precisely the defect that let it go unwritten for 207 records. The condition is not less lethal for being unattributable; it is the event that converts a survivable metastatic cancer into a fatal one. See `witness` for what the survival data actually show."
+   },
+   "survival": {
+    "horizon": "5 years from diagnosis of brain involvement",
+    "untreated": {
+     "value": 0.0,
+     "units": "fraction alive with no treatment of the brain disease. **Untreated brain metastases are measured in weeks**, and the figure is zero at any horizon this register uses",
+     "src": "recall"
+    },
+    "treated": {
+     "value": 0.03,
+     "units": "fraction alive on best available care — radiosurgery or resection of limited lesions, whole-brain radiotherapy beyond that, and a CNS-penetrant systemic agent where the primary's molecular status allows one. **The figure is carried almost entirely by the oligometastatic minority with a targetable driver and a controlled primary**; median survival across primaries is measured in months",
+     "src": "recall"
+    },
+    "witness": "**THE FIVE-YEAR FRAME UNDERSTATES THE PROBLEM AND IS KEPT FOR COMPARABILITY** with `glioblastoma` and `dipg`. The real signal is in months, and it is the most important number in this record: among patients **who already have metastatic cancer**, brain involvement roughly halves survival. US registry data for 2010–2015 give median survival with versus without brain involvement as approximately **4 versus 10 months for lung**, **5 versus 12 for melanoma**, and **9 versus 28 for breast.** A Canadian population study gives median survival after diagnosis of intracranial metastatic disease as **3.7 months** across primaries. **Breast is the starkest and the most instructive**: 28 months down to 9. These are patients whose disease is already incurable and already being treated, and the brain is the site that decides when they die. **It is not one metastatic site among several.** The 0.03 at five years is for the oligometastatic minority with a targetable driver and a controlled primary. Both figures are `recall` rather than cited; see `holes`."
+   },
+   "axes": {
+    "mechanism": "partial",
+    "intervention": "disease-modifying",
+    "prevention": "prophylaxis",
+    "ongoing": "high",
+    "efficacy": {
+     "value": 0.25,
+     "units": "fraction-of-patients (meaningful survival or neurological benefit from best available care) — radiosurgery controls treated lesions reliably, and the molecularly selected minority with a CNS-penetrant drug do substantially better; most patients get radiation, steroids and months",
+     "src": "reasoning"
+    },
+    "access": {
+     "value": 0.25,
+     "units": "fraction-of-patients (identified and treated with best available) — needs MRI rather than CT to find, a radiosurgery service to treat well, **and molecular testing of the primary to know whether a CNS-penetrant drug exists**. Three services, and the pathway fails if any is missing",
+     "src": "reasoning"
+    }
+   },
+   "measurement": {
+    "diagnostic": "objective",
+    "prognostic": "partial",
+    "predictive": "partial",
+    "witness": "**`diagnostic: objective` and it is the one part of this that works.** Contrast MRI finds brain metastases reliably and distinguishes them from most primary tumours on pattern alone — multiple lesions at the grey-white junction in someone with a known cancer is close to diagnostic. `prognostic: partial`: graded prognostic assessment indices using age, performance status, lesion count and primary do stratify survival usefully, and are far from precise for an individual. **`predictive: partial` is the axis that moved this decade.** Molecular status of the *primary* predicts intracranial response — EGFR and ALK in lung, HER2 in breast, BRAF in melanoma all have agents with demonstrated CNS activity. **The prediction is about the drug, not about the brain**, and no measurement says which patient's brain will be seeded in the first place."
+   },
+   "toll": {
+    "severity": "major",
+    "permanent": true,
+    "what": "**WHOLE-BRAIN RADIOTHERAPY CAUSES COGNITIVE DECLINE AND WAS THE STANDARD OF CARE FOR DECADES.** Memory and executive impairment are well documented, progressive and permanent, which is why practice has shifted to radiosurgery for limited lesion counts and hippocampal avoidance where whole-brain treatment is still needed. Radiosurgery carries radiation necrosis, which can be indistinguishable from tumour progression on imaging and sometimes requires surgery to tell apart. Corticosteroids — used in almost every patient for oedema — bring myopathy, hyperglycaemia, insomnia and psychiatric effects, and are frequently continued far longer than intended.",
+    "incidence": {
+     "value": 0.3,
+     "units": "fraction-of-treated (clinically significant permanent harm from treatment)",
+     "src": "reasoning"
+    }
+   },
+   "residue": {
+    "severity": "catastrophic",
+    "permanent": true,
+    "what": "**WHAT THE BRAIN LOSES DOES NOT COME BACK**, and this is the difference between this record and a metastasis to liver or bone. Hemiparesis, aphasia, visual field loss, seizures and personality change persist after the lesion causing them is controlled, because the tissue it grew through is gone. **A radiologically perfect response can leave a person unable to work, drive or live alone** — and the register's `intervention` axis has no way to say that an intervention succeeded and the patient did not recover.",
+    "incidence": {
+     "value": 0.4,
+     "units": "fraction-of-patients (permanent neurological or cognitive deficit)",
+     "src": "reasoning"
+    }
+   },
+   "window": {
+    "what": "**THE WINDOW IS BETWEEN THE FIRST LESION AND THE FIFTH**, and it is the only part of this disease where timing changes the outcome. One to four lesions can be treated with radiosurgery or resected, with the primary still controlled systemically; beyond roughly ten, whole-brain treatment and its cognitive cost become hard to avoid. **Almost nobody is found inside it**, because brain metastases are usually found when they cause symptoms, and by then multiplicity is common. Routine surveillance MRI is standard in only a few settings — small cell lung cancer, some ALK and HER2 protocols — and not in most metastatic cancer.",
+    "closes_on": "the transition from oligometastatic to multifocal intracranial disease",
+    "recurs": true,
+    "caught_in_time": {
+     "value": 0.2,
+     "units": "fraction-of-patients (found while still oligometastatic)",
+     "src": "reasoning"
+    }
+   },
+   "witness": "**THIS RECORD EXISTS BECAUSE THE CONDITION HAD NOWHERE TO LIVE.** It is not a feature of lung cancer. It affects at least five primaries in this register, behaves differently from metastasis to any other organ, is treated by different specialists with different machines, and **changes the prognosis of the disease it complicates more than any other metastatic site.** Filed as its own record on the same reasoning as `masld` and `self-harm`: a condition referenced by many records and held by none is a gap, not an economy. **THE ORGANOTROPISM IS UNEXPLAINED AND IT IS THE INTERESTING SCIENCE.** Lung cancer supplies roughly 60% of all brain metastases by volume, with breast near 11% and melanoma near 6% in population data. But **melanoma has by far the highest propensity** — reported up to 60% of melanoma patients — while colorectal cancer, which metastasises freely to liver and lung, reaches the brain comparatively rarely. *(Those two 60% figures are different quantities and are routinely conflated: one is a share of all brain metastases, the other a risk per patient.)* **Nothing explains the ordering.** Blood flow and anatomy do not account for it, and the seed-and-soil candidates — which circulating cells can cross the barrier, which survive in brain parenchyma, how astrocytes and microglia receive them — are an active literature without a settled answer. That is why `mechanism: partial` rather than `established` despite a very large descriptive literature. **AND THE BLOOD-BRAIN BARRIER IS HALF THE STORY AT MOST.** The barrier is genuinely disrupted in established metastases — which is why contrast enhances them — so the simple account that drugs cannot get in is wrong. What persists is a **blood-tumour barrier** with efflux transporters and heterogeneous permeability, so a drug reaches the centre of a lesion and not its advancing edge, and reaches nothing at all in micrometastases where the barrier is intact. **The practical consequence is the one that matters: systemic therapy that controls disease in the body routinely fails in the brain**, and patients are controlled extracranially while progressing intracranially. That dissociation, not the barrier as such, is what this record is about.",
+   "holes": [
+    "> **THE REGISTER HAS NO GLOBAL INCIDENCE FIGURE FOR THIS CONDITION AND THE ONE IN `burden` IS UNITED STATES ONLY.** A global number would require applying per-primary brain-metastasis rates to global cancer incidence, which is arithmetic this record declines to do and present as a measurement. **The world figure is certainly many times the US one and no cited source for it was found**, which makes this the register's largest unquantified record by likely true burden.",
+    "> **BOTH SURVIVAL FIGURES ARE `recall`.** The month-level comparisons in `survival.witness` were read from a search summary of US registry data and a Canadian population study, and **the specific papers were not opened**, so attaching a DOI to them would be a fabricated citation of the kind `check_src` exists to refuse. The incidence range is properly cited; the survival numbers are not, and should be before either is quoted.",
+    "> **THE `deaths` OMISSION IS A SCHEMA PROBLEM, NOT A DATA GAP.** This condition kills and its deaths belong, by convention, to five other records. The register can express *a cause with no condition* (now seven times) and *a condition with no attributable mortality* only by leaving the field empty and explaining in prose. **A field for deaths-this-record-contributes-to, distinct from deaths-attributed-to, would hold it** — and would also serve `self-harm`, `falls` and `opioid-use-disorder`. Jeremy's call; this is the clearest instance so far.",
+    "> **`prevention: prophylaxis` RESTS ON A CONTESTED INTERVENTION.** Prophylactic cranial irradiation genuinely reduces the incidence of brain metastases in small cell lung cancer, which is what the axis records. **Whether it improves survival once MRI surveillance is routine is disputed**, and a Japanese trial found no survival benefit under surveillance. The rating describes a demonstrated reduction in the event this record is about, and should not be read as a recommendation.",
+    "> **NO OBSTACLE IS TAGGED FOR THE ORGANOTROPISM QUESTION AND ONE PROBABLY BELONGS.** *Why this organ, for this primary* is a mechanism question of the kind Engpass holds, it is upstream of any attempt at prevention, and it is not `who-progresses` — that obstacle is about which patients progress, not which organ receives. Left untagged deliberately: **minting an obstacle to give a record I have just written something to cite is the failure mode the tagging rule exists to prevent.**"
+   ],
+   "blockers": [
+    {
+     "kind": "diagnosis",
+     "blocks": "finding it while it is still one lesion rather than ten",
+     "obstacles": [
+      "who-progresses"
+     ],
+     "what": "**THE BINDING CONSTRAINT, AND IT IS A SURVEILLANCE DECISION NOBODY HAS MADE.** Treatment that preserves cognition — radiosurgery, resection — works on limited lesion counts. Most patients present with symptoms and multiplicity, having passed through the treatable window undetected. Routine brain MRI is standard in small cell lung cancer and a few molecular protocols, and **is not standard in most metastatic cancer**, so for most patients the first brain image is ordered because something has already gone wrong. The trial that would settle whether surveillance MRI changes outcomes in common metastatic disease has not been done at scale. Cites `who-progresses` (`FND-O-0001`): screening everyone with metastatic cancer is the alternative to knowing whose brain will be seeded, and nothing predicts the latter.",
+     "who_could": [
+      "academic",
+      "health-system",
+      "payer"
+     ],
+     "scale": 3000000000.0,
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "evidence-incomplete",
+     "blocks": "evidence for the drugs these patients are actually given",
+     "obstacles": [],
+     "what": "**THE CONDITION WAS SYSTEMATICALLY EXCLUDED FROM THE TRIALS OF THE DRUGS USED TO TREAT IT**, and this is the structural finding that most justifies the record. Patients with brain metastases were conventionally excluded from oncology trials — on the grounds that existing agents did not work intracranially and that these patients would die too soon to evaluate, **which made the exclusion self-confirming.** HER2CLIMB is the canonical exception and shows the size of the effect: **48.3% of its population had brain metastases**, eligibility permitted them provided no immediate local intervention was required, and the result changed guidelines. **One trial that enrolled the patients produced the evidence that decades of trials excluding them had not.** **And the exclusion recursed rather than ended.** Leptomeningeal disease was excluded from HER2CLIMB and needed a separate phase 2 afterwards; a later trial in the same programme admitted only asymptomatic brain metastases and again excluded suspected leptomeningeal disease. The boundary moved down one level and stayed.",
+     "who_could": [
+      "sponsor",
+      "regulator",
+      "academic"
+     ],
+     "scale": 1200000000.0,
+     "standing": "documented",
+     "src": {
+      "id": "NBK595370",
+      "retrieved": "2026-12-13",
+      "quote": "traditionally, this subgroup of patients has been excluded from clinical trials"
+     }
+    },
+    {
+     "kind": "knowledge",
+     "blocks": "getting a drug to the edge of a lesion and into a micrometastasis",
+     "obstacles": [
+      "cell-targeting"
+     ],
+     "what": "**NOT SIMPLY THE BLOOD-BRAIN BARRIER, WHICH IS THE VERSION USUALLY STATED AND IS WRONG.** The barrier is disrupted in established metastases — that is why they enhance with contrast. What remains is a heterogeneous blood-tumour barrier with active efflux, so exposure is adequate at a lesion's centre and inadequate at its advancing margin, and absent in micrometastases where the barrier is intact. **The observable consequence is dissociation**: the same drug regimen holds the disease in liver, lung and bone while it progresses in the brain. The CNS-penetrant agents that work — in EGFR and ALK lung cancer, HER2 breast cancer, BRAF melanoma — demonstrate that the problem is solvable molecule-by-molecule and **not that it has been solved as a class**. Cites `cell-targeting` (`FND-O-0012`), the same obstacle `glioblastoma` and `dipg` cite for CNS delivery.",
+     "who_could": [
+      "academic",
+      "sponsor",
+      "manufacturer"
+     ],
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "knowledge",
+     "blocks": "why this organ, for this primary",
+     "obstacles": [],
+     "what": "**MELANOMA REACHES THE BRAIN IN A REPORTED MAJORITY OF PATIENTS AND COLORECTAL CANCER RARELY DOES, AND NOTHING EXPLAINS THE ORDERING.** Blood flow and anatomy do not account for it. The candidate accounts — which circulating cells survive transit, which can cross an intact barrier, how brain parenchyma and its astrocytes and microglia receive them — are an active literature with no settled answer. **This is the only blocker here that could lead to prevention rather than treatment**, and it is the one with no obstacle tagged; see `holes` for why that was left alone deliberately.",
+     "who_could": [
+      "academic"
+     ],
+     "standing": "documented",
+     "src": "recall"
+    },
+    {
+     "kind": "cost",
+     "blocks": "three services, any one of which missing fails the pathway",
+     "obstacles": [],
+     "what": "Contrast MRI to find it, a radiosurgery platform to treat it without irradiating the whole brain, and molecular profiling of the primary to know whether a CNS-active agent exists. **A patient with access to two of the three gets materially worse care than the `efficacy` rating describes**, and the three sit in radiology, radiation oncology and pathology budgets respectively. Whole-brain radiotherapy is the cheap substitute for radiosurgery and the `toll` block is what it costs instead.",
+     "who_could": [
+      "health-system",
+      "payer",
+      "government"
+     ],
+     "scale": 8000000000.0,
+     "standing": "documented",
+     "src": "recall"
+    }
+   ],
+   "assertion": {
+    "id": "FND-A-0209",
+    "rated": "2026-12-13",
+    "by": [
+     "claude",
+     "jeremy"
+    ]
+   },
+   "derived": {
+    "status": "active",
+    "superseded_by": null,
+    "capability": "partial",
+    "terms": "costly",
+    "residue_terms": "harsh",
+    "restored": "both",
+    "has_residue": true,
+    "reach": 0.0625,
+    "delivery": "barely",
+    "knowledge_gap": null,
+    "delivery_gap": null,
+    "bucket": "ends-it-unless-caught",
+    "bucket_tags": [
+     "needs-more-evidence"
+    ],
+    "solved": false,
+    "solved_step": 0,
+    "knowledge_yld": null,
+    "delivery_yld": null,
+    "quadrant": "known & modifiable",
+    "orphaned": true,
+    "survival_band": "terminal",
+    "survival_outcome": "delayed",
+    "survival_sentence": "3% at 5 years from diagnosis of brain involvement — alive and still dying of it",
+    "survival_gain": 0.03,
+    "was_uniformly_fatal": true,
+    "no_longer_terminal": false,
+    "spans_ladder": false,
+    "has_window": true,
+    "overtreatment_risk": false,
+    "futile_treatment_risk": false,
+    "cured_at_a_price": true,
+    "harm_without_benefit": false,
+    "cheapest_priced_blocker": 1200000000.0,
+    "only_knowledge_blockers": false,
+    "measurement_gap": false,
+    "blocker_kinds": [
+     "cost",
+     "diagnosis",
+     "evidence-incomplete",
+     "knowledge"
+    ],
+    "actors": [
+     "academic",
+     "government",
+     "health-system",
+     "manufacturer",
+     "payer",
+     "regulator",
+     "sponsor"
+    ],
+    "unsourced_scalars": 0
+   }
+  },
+  {
    "slug": "glioblastoma",
    "id": "FND-D-0105",
    "name": "glioblastoma",

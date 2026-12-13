@@ -15,9 +15,9 @@ without it the framing calls a two-dollar pair of glasses solved.
 | | gate | records where it is SHUT | |
 |---|---|---:|---:|
 | **1** | do we know what it is doing? | 15 | 7% |
-| **2** | can we do anything about it? | 47 | 23% |
-| **3** | can we prove it works? | 60 | 29% |
-| **4** | does it reach the person? | 163 | 79% |
+| **2** | can we do anything about it? | 48 | 23% |
+| **3** | can we prove it works? | 61 | 29% |
+| **4** | does it reach the person? | 164 | 79% |
 
 **Each gate is tighter than the one before it, and the tightest is not a science
 gate at all.** That ordering is the framing's main result and it is the opposite
@@ -88,7 +88,7 @@ third of the people who need it.
 | 0 | 16 |
 | 1 | 113 |
 | 2 | 62 |
-| 3 | 16 |
+| 3 | 17 |
 
 **16 records pass all four**: `dengue` · `hashimotos-thyroiditis` · `hat` · `hiv` · `hpv-infection` · `listeriosis` · `lymphatic-filariasis` · `measles` · `mitochondrial-disease` · `onchocerciasis` · `pku` · `pleomorphic-adenoma` · `rabies` · `testicular-cancer` · `tuberculosis` · `varicella-zoster`.
 
@@ -102,7 +102,7 @@ diseases where all four gates happen to be open **at once, somewhere**.
 | first shut gate | records |
 |---|---:|
 | know — do we know what it is doing | 15 |
-| do — can we do anything about it | 38 |
+| do — can we do anything about it | 39 |
 | prove — can we prove it works | 37 |
 | reach — does it reach the person | 101 |
 | none | 16 |
@@ -117,12 +117,12 @@ sequential reading is the natural one and this is what it produces.
 **Two thresholds are choices and both are reported.**
 
 - **Gate 1** counts `partial` as open, which is generous. Requiring `established`
-  would shut it on **77 records (37%)** instead of
+  would shut it on **78 records (38%)** instead of
   15. The funnel's ordering survives either reading: gate 1 stays
   the loosest of the four.
 - **Gate 4** uses Nordstern's `delivery` bands, so open means `delivered` or
   `mostly`. On the loosest possible reading — only `barely` and `undelivered`
-  count as shut — it is still **107 records (52%)**,
+  count as shut — it is still **108 records (52%)**,
   which is more than gates 1, 2 and 3 combined.
 
 **Gate 3 is a lower bound and probably a large one.** It counts records where
@@ -134,4 +134,4 @@ throughput.** `animal-translation` covers a gate that misleads and
 `no-model-system` covers a gate that is absent; a gate that works and is too
 narrow is a third shape and it is not filed anywhere.
 
-**And the register is 207 records chosen for structural diversity, with 279 of its 3508 empirical numbers carrying a citation.** Every count here inherits that.
+**And the register is 208 records chosen for structural diversity, with 281 of its 3521 empirical numbers carrying a citation.** Every count here inherits that.

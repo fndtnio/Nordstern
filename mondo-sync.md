@@ -4,8 +4,8 @@
 identifier once; this checks that it is still true and reports what Mondo
 knows that the register does not. Re-run after a Mondo release.
 
-- Mondo release: **2026-12-01** · checked 2026-12-09
-- 165 identifiers checked
+- Mondo release: **2026-12-01** · checked 2026-12-13
+- 166 identifiers checked
 - 0 dead · 2 scope warnings · 125 import proposals
 
 ## Dead join keys
@@ -163,6 +163,7 @@ several diseases after their sequela rather than their cause.
 
 - **acute-myeloid-leukaemia** — we call it **acute myeloid leukaemia**; Mondo's label is **acute myeloid leukemia**
 - **anca-associated-vasculitis** — we call it **ANCA-associated vasculitis**; Mondo's label is **anti-neutrophil cytoplasmic antibody-associated vasculitis**
+- **brain-metastases** — we call it **brain metastases**; Mondo's label is **metastatic malignant neoplasm in the brain**
 - **childhood-all** — we call it **childhood acute lymphoblastic leukaemia**; Mondo's label is **childhood acute lymphoblastic leukemia**
 - **childhood-pneumonia** — we call it **pneumonia in children under five**; Mondo's label is **pneumonia**
 - **cirrhosis** — we call it **cirrhosis**; Mondo's label is **cirrhosis of liver**
@@ -194,31 +195,31 @@ is a join key into a dataset the register cannot currently reach.
 
 | source | records | what it unlocks |
 |---|---|---|
-| `MEDGEN` | 156/165 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
-| `UMLS` | 156/165 | concept mapping across vocabularies |
-| `DOID` | 139/165 | disease ontology |
-| `NCIT` | 136/165 | cancer and biomedical terminology |
-| `SCTID` | 135/165 | clinical coding (SNOMED CT) |
-| `MESH` | 129/165 | literature search |
-| `ICD9` | 119/165 | burden — historical coding, still the key for older series |
-| `icd11.foundation` | 102/165 | burden — current WHO classification |
-| `EFO` | 91/165 | experimental factor ontology — the key into GWAS and biobank data |
-| `ICD10CM` | 88/165 | burden — the route into GBD cause mappings |
-| `Orphanet` | 79/165 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
-| `GARD` | 76/165 | rare disease information |
-| `MedDRA` | 50/165 | adverse event and regulatory coding |
-| `NANDO` | 38/165 | Japanese intractable disease designations |
-| `ICD10WHO` | 36/165 | burden — the route into GBD cause mappings |
-| `OMIM` | 33/165 | genetic — gene and variant level |
-| `NORD` | 27/165 | rare disease information |
-| `HP` | 21/165 | — |
-| `ONCOTREE` | 10/165 | — |
-| `OMIMPS` | 9/165 | OMIM phenotypic series |
-| `birnlex` | 8/165 | neuroscience terminology |
-| `ICDO` | 7/165 | oncology morphology coding |
-| `CSP` | 3/165 | — |
-| `MFOMD` | 1/165 | mental functioning ontology |
-| `Wikipedia` | 1/165 | — |
+| `MEDGEN` | 157/166 | NCBI concept hub — links OMIM, Orphanet, GTR and literature |
+| `UMLS` | 157/166 | concept mapping across vocabularies |
+| `DOID` | 139/166 | disease ontology |
+| `NCIT` | 136/166 | cancer and biomedical terminology |
+| `SCTID` | 135/166 | clinical coding (SNOMED CT) |
+| `MESH` | 129/166 | literature search |
+| `ICD9` | 119/166 | burden — historical coding, still the key for older series |
+| `icd11.foundation` | 102/166 | burden — current WHO classification |
+| `EFO` | 91/166 | experimental factor ontology — the key into GWAS and biobank data |
+| `ICD10CM` | 88/166 | burden — the route into GBD cause mappings |
+| `Orphanet` | 79/166 | RARE DISEASE PREVALENCE — publishes prevalence classes, not point estimates |
+| `GARD` | 77/166 | rare disease information |
+| `MedDRA` | 50/166 | adverse event and regulatory coding |
+| `NANDO` | 38/166 | Japanese intractable disease designations |
+| `ICD10WHO` | 36/166 | burden — the route into GBD cause mappings |
+| `OMIM` | 33/166 | genetic — gene and variant level |
+| `NORD` | 27/166 | rare disease information |
+| `HP` | 21/166 | — |
+| `ONCOTREE` | 10/166 | — |
+| `OMIMPS` | 9/166 | OMIM phenotypic series |
+| `birnlex` | 8/166 | neuroscience terminology |
+| `ICDO` | 7/166 | oncology morphology coding |
+| `CSP` | 3/166 | — |
+| `MFOMD` | 1/166 | mental functioning ontology |
+| `Wikipedia` | 1/166 | — |
 
 Per record:
 
@@ -240,6 +241,7 @@ Per record:
 - **bipolar** — `DOID:3312` · `ICD10CM:F31` · `ICD10WHO:F31` · `ICD9:296.40,296.60,296.80,296.89` · `MEDGEN:2649` · `MESH:D001714` · `NCIT:C34423` · `SCTID:13746004` · `UMLS:C0005586` · `birnlex:12754`
 - **bladder-cancer** — `DOID:11054` · `ICD10CM:C67` · `ICD9:188,188.8,188.9` · `MEDGEN:14150` · `NCIT:C9334` · `OMIM:109800` · `Orphanet:157980` · `SCTID:399326009` · `UMLS:C0005684` · `icd11.foundation:1244512758`
 - **botulism** — `CSP:5000-0060` · `DOID:11976` · `EFO:0005542` · `GARD:0000943` · `MEDGEN:14204` · `MESH:D001906` · `MedDRA:10006041` · `NCIT:C84599` · `Orphanet:1267` · `SCTID:398565003` · `UMLS:C0006057` · `icd11.foundation:78422942`
+- **brain-metastases** — `GARD:0028142` · `MEDGEN:113095` · `UMLS:C0220650`
 - **breast-cancer** — `DOID:1612` · `ICD10CM:C50` · `ICD9:174.8` · `MEDGEN:651` · `NCIT:C9335` · `SCTID:254837009` · `UMLS:C0006142` · `icd11.foundation:1047754165`
 - **burns** — `ICD10CM:T20-T25` · `MESH:D002056` · `NCIT:C34441` · `SCTID:125666000`
 - **buruli-ulcer** — `DOID:0050456` · `GARD:0009520` · `MEDGEN:43206` · `MESH:D054312` · `NCIT:C84604` · `SCTID:15845006` · `UMLS:C0085568` · `icd11.foundation:1974989140`
@@ -569,4 +571,4 @@ which are one word and genuine — so it is left visible and named here.
 
 ## Changes since the last snapshot
 
-- `MONDO:0013209` **new** — first time this identifier has been snapshotted
+- `MONDO:1040026` **new** — first time this identifier has been snapshotted
