@@ -1,0 +1,262 @@
+slug: claim-checkability
+id: FND-O-0043
+name: Can a scientific claim be published in a form that can be checked and built on?
+kind: tooling
+resolution: open
+
+# **THE ONLY OBSTACLE IN THIS REGISTER THAT IS NOT ABOUT BIOLOGY**, and it is
+# here because it is underneath all the others. Raised 2026-12-13 by Jeremy,
+# after two forensic-metascience posts published the same day — an
+# image-duplication audit of Alzheimer's papers, and a method for detecting
+# unreported random-number-generator output presented as data.
+#
+# **THE FABRICATION FINDINGS ARE A SYMPTOM AND THE ARTIFACT IS THE PROBLEM.** A
+# paper is prose with a few figures. Jeremy's framing: *"just writing some words
+# down and a few graphs and pictures seems like what it is often, just nothing
+# really. Nothing useful you can build off of."* That is a judgement about
+# usefulness, which this obstacle deliberately does **not** rest on — see
+# `holes`. It rests on the narrower and demonstrable claim: **the artifact does
+# not carry what would be needed to check it.**
+
+question: >
+  Every obstacle in this register is assembled from published papers, and so is
+  every rating in Nordstern. **The question is whether the thing being assembled
+  from is fit for the purpose.**
+  A paper asserts in prose that something is the case, shows a few figures, and
+  stops. **Nothing in the artifact lets a reader mechanically verify the claim,
+  compose it with another paper's claim, or detect that it contradicts one.** To
+  check a result you must re-run the experiment; to find that two papers disagree
+  you must read both and notice.
+  **THE 2026 FABRICATION SCREENS MADE THE SHAPE OF THIS VISIBLE IN A WAY ARGUMENT
+  COULD NOT.** A corpus-scale screen of roughly eight million open-access papers
+  found 419 with numbers matching random-number-generator output presented as
+  data. **Where those findings came from is the point:** 237 in supplementary
+  files, 105 in PDF vector graphics, 77 in data tables — *every one of them in a
+  machine-readable part of the artifact.* A paper whose figures are raster images
+  and whose numbers live only in prose is **undetectable by construction.**
+  So the checkable surface of a paper is exactly the fraction of it that is not
+  prose, and that fraction is small and optional. **The question is whether a
+  publication format exists in which a claim arrives with the thing needed to
+  falsify it**, and the answer is that several have been proposed, none is the
+  norm, and none is enforced.
+
+what_it_unblocks: >
+  **BOTH REGISTERS, WHICH IS WHY IT IS UNCOMFORTABLE TO FILE.** Nordstern's
+  `src` discipline — `recall` · `reasoning` · `unknown` versus a citation
+  carrying what was actually read — exists because a cited paper cannot be
+  trusted or mechanically checked. At the time of writing **281 of 3,521 scalars
+  in Nordstern are verified, about 8%**, and closing that gap is manual labour
+  precisely because the sources are prose.
+  Every obstacle here whose `why_hard` reduces to *the literature is
+  contradictory and nobody can say which account is right* is partly this
+  obstacle. `lithium-mechanism` lists candidate mechanisms it cannot adjudicate;
+  `ageing-mechanism` holds a framework that is *"a list and not a chain"*;
+  `microbiome-target` records a field-wide convention falsified in one niche and
+  still in general use. **None of those is resolvable by reading more papers**,
+  because reading is the operation that does not compose.
+  And the practical payoff is narrower than the framing suggests: **a format in
+  which claims compose would let a contradiction be found by machine rather than
+  by somebody happening to notice.** That is the whole of it, and it would be a
+  great deal.
+
+why_hard: >
+  **THE INCENTIVE IS THE PAPER AND NOTHING COUNTS THE MODEL.** Careers,
+  grants and institutional rank are denominated in publications. An executable
+  model attached to a paper is unpaid work, and a model published instead of a
+  paper is not currency.
+  **PROSE DOES NOT COMPOSE, AND THIS IS A PROPERTY RATHER THAN A FAILING.** Two
+  papers' prose cannot be intersected to compute whether they conflict. A reader
+  must hold both and judge — which does not scale past a few dozen papers and is
+  exactly the operation a register like this performs by hand.
+  **DETECTION IS ASYMMETRICALLY EXPENSIVE.** Fabricating a figure is minutes.
+  Finding it took a GPU, nine days, eight million downloads and a bespoke
+  detector — and that detector catches only fixed small-integer seeds. The
+  image-duplication audit was franker still: its author's own recall test on 42
+  known-retracted papers **told him nothing**, because the figure files were not
+  available, and he said so — *"a clean result here means 'nothing obvious found
+  in the figures we could get', not 'clean'."* **A screen whose sensitivity cannot
+  be estimated cannot bound the problem.**
+  **AND THE CORPUS IS SELECTED BEFORE ANYONE READS IT.** A null result is hard to
+  publish, so the artifact set is biased by construction, and no amount of
+  checking individual papers corrects for the ones that were never written.
+
+approaches:
+  - name: peer review as a filter on fabricated or unusable data
+    standing: failed
+    why: >
+      **THE INCUMBENT, AND IT FAILS AT A JOB IT WAS NOT DESIGNED FOR — WHICH IS
+      ITSELF THE FINDING.** Peer review evaluates whether an argument is
+      plausible and competently made. It does not re-run analyses, does not see
+      raw data in most cases, and cannot detect that a figure's points are
+      generator output.
+      The documented record is not ambiguous. A division director at a national
+      research institute accumulated **132 questioned papers and 32 retractions**
+      — all of them peer reviewed. The RNG screen's 419 findings were all peer
+      reviewed. One audit's author puts the general case plainly: peer review
+      *"has no defense against people optimizing for the metric."*
+      **Marked `failed` for this purpose only.** Peer review may do other things
+      well; it is a null instrument for the one this obstacle is about, and
+      treating it as the safeguard is what left the gap open.
+    decisive_test: >
+      None needed — the failures are documented. The open question is whether any
+      review process that does not execute the work could do better, and the
+      answer looks like no on first principles: **you cannot check arithmetic you
+      are not shown.**
+
+  - name: corpus-scale forensic screening — image duplication and RNG detection
+    standing: demonstrated
+    why: >
+      **IT WORKS, AND ITS REACH IS ITS OWN BEST ARGUMENT FOR THIS OBSTACLE.**
+      Matching extracted figure coordinates against generated sequences from many
+      generators and seeds yields a near-unfakeable signature: a match to three
+      or five decimal places has no innocent reading. One run covered ~8 million
+      open-access papers in 8–9 days on a single GPU and produced **419 findings
+      (0.0052% of papers screened)**, with open code and per-case reproduction
+      repositories.
+      **The limit is stated by its own author and it is severe**: the method
+      catches **fixed small-integer seeds** — 42, 1, 1234 — and *"most RNG usage
+      is probably using a random seed."* A commenter's summary is accurate:
+      it *"only catches the laziest frauds."*
+      **So it is high-specificity and unknown-sensitivity**, which is the right
+      shape for a forensic tool and the wrong shape for measuring how common the
+      problem is — a distinction the posts themselves blur. The measured
+      0.0052% and the projected *"over 1%"* appear in the same text and differ by
+      roughly two hundredfold, the gap bridged by a chain of assumptions.
+      One further caution, recorded because it bears on how much weight the
+      output can take: **the 419 findings were screened by a language model and
+      about 34 were checked by hand**, so the quoted 97% accuracy is the model's
+      performance on the subset its reviewer chose, not a validation of the
+      pipeline. A key probability in one case is attributed to a chatbot with no
+      method shown.
+    decisive_test: >
+      Whether a screen's **sensitivity** can be estimated at all — the recall
+      experiment on known-retracted papers that failed for want of figure files.
+      Until a screen can say what fraction of fabrication it misses, it finds
+      instances and cannot bound the problem, and prevalence claims built on it
+      are not measurements.
+
+  - name: data and code availability mandates
+    standing: demonstrated
+    why: >
+      **PARTIALLY EFFECTIVE, AND THE EVIDENCE FOR THAT IS ACCIDENTAL.** Every
+      RNG finding in supplementary files and tables — 314 of 419 — exists because
+      somebody shipped machine-readable data alongside prose. **Mandates created
+      the surface the screen could act on**, which is a stronger demonstration of
+      their value than compliance studies usually manage.
+      **Compliance is the binding limit.** The screen's own prevalence arithmetic
+      assumes roughly 5% effective data sharing, and journals' availability
+      statements are widely satisfied by *"available on reasonable request."*
+    decisive_test: >
+      Whether mandated sharing changes the **replication** rate, as distinct from
+      the detection rate. Detection improving is established; nobody has shown
+      that a field with enforced data sharing produces more reproducible results,
+      and that is the claim the mandates are sold on.
+
+  - name: publishing an executable model alongside or instead of the prose
+    standing: proposed
+    why: >
+      **THE APPROACH THIS WORKSHOP IS ITSELF AN INSTANCE OF, WHICH IS WHY IT IS
+      RATED LOW — SEE `holes`.** The proposition: a claim ships as something that
+      runs, so that checking it is execution rather than reading, and composing
+      two claims is a computation rather than a judgement. Model repositories and
+      executable-notebook formats are the existing attempts.
+      **It is `proposed` and not `demonstrated` because no instance has external
+      validation.** The Hamburg tools — a stocks-and-flows language, a rule-based
+      event language, a sequence language, a disease-spine language, and these two
+      registers — are one person's instance, used by nobody else, and **this
+      register rating its own premise as promising would be the exact failure its
+      tagging rule exists to prevent.**
+      What can be said in its favour without self-dealing is narrow and real:
+      **writing a mechanism down as something that runs has repeatedly produced
+      contradictions that prose did not** — a film script finding that no rule
+      file re-brakes a kinase, a checker finding a duplicate key that a parser had
+      silently eaten, an obstacle's own holes section demanding a schema field
+      that then got built. Those are findings about one workshop, not evidence
+      about publishing.
+    decisive_test: >
+      A field in which model-carrying publication is the norm, compared against a
+      matched field where it is not, on **contradiction-detection rate** — how
+      often two published claims are found to conflict, and how long it takes.
+      **If composable claims do not surface contradictions faster, the premise is
+      wrong**, and this register is built on it.
+
+claims:
+  - unblocks: alzheimers
+    standing: alleged
+    why: >
+      The clearest documented instance, and the reason this obstacle was raised
+      from an Alzheimer's audit rather than anywhere else. A neuroscience
+      division director at a national ageing institute has **132 papers
+      questioned and 32 retracted, with misconduct found in two**; the 2006
+      *Nature* paper proposing Aβ*56 was retracted in 2024.
+      `alzheimers` sits at `mechanism: partial` and reach **0.02** on 1.2 million
+      deaths a year, and its first blocker is *"knowing what causes the
+      dementia."* **Whether a contaminated evidence base is part of why that
+      blocker is still open is exactly what cannot be established** — which is
+      why this is `alleged` and not `documented`, and why the obstacle does not
+      assert the stronger claim that fabrication caused the field's stagnation.
+      That claim is made freely in the posts that prompted this and is supported
+      in neither.
+
+holes:
+  - >
+    **THIS REGISTER HAS A CONFLICT OF INTEREST ON ITS FOURTH APPROACH AND THE
+    RATING WAS SET AGAINST ITSELF.** Model-carrying publication is the premise of
+    the whole Hamburg workshop, including the register this obstacle sits in.
+    Rating it `proposed` with a decisive test that could **refute the premise of
+    the tool recording it** is the only honest construction available, and a
+    reader should still discount this entry. **If the register ever rates its own
+    approach `demonstrated` on the strength of its own output, that is the moment
+    to stop trusting it.**
+  - >
+    **JEREMY'S ACTUAL CLAIM IS STRONGER THAN THIS OBSTACLE AND IS NOT FILED.** He
+    argued that most papers say very little of use — *"paper slop"* — and that
+    the artifact may be a poor vehicle for knowledge in general. **The obstacle
+    deliberately rests on checkability rather than usefulness**, because
+    checkability is demonstrable (the 419 findings landed only in machine-readable
+    surfaces) and usefulness is a judgement no source here can support. The
+    stronger version may well be right; **it is recorded as unfiled rather than
+    smuggled in as `why_hard`.**
+  - >
+    **PREVALENCE IS UNMEASURED AND THE TWO AVAILABLE ESTIMATES DIFFER ~200-FOLD**
+    — 0.0052% screened versus *"over 1%"* projected. This obstacle quotes the
+    measured figure and declines the projected one. **Neither bounds the problem**,
+    because no screen can state its sensitivity, and the obstacle should not be
+    read as claiming fabrication is either rare or common.
+  - >
+    **NO BLOCKER KIND IN NORDSTERN EXPRESSES CONTAMINATED EVIDENCE.**
+    `evidence-incomplete` means *the evidence has not been gathered*; this is
+    *the evidence was gathered and some of it is false*, which is a different
+    object and currently unsayable. `alzheimers` carries no mention of the
+    integrity record at all. **An `evidence-contaminated` kind would hold it** —
+    Jeremy's call, and worth weighing against the risk that such a tag gets
+    applied on suspicion rather than on retraction.
+  - >
+    **IT MAY NOT BELONG IN A DISEASE OBSTACLE REGISTER.** Every other obstacle
+    here names something about biology that nobody knows. This one names
+    something about publishing, cannot be resolved by any experiment on a
+    patient, and has `kind: tooling` because the taxonomy has no better slot.
+    **If it ends up carrying no claims beyond the one above, it is a manifesto
+    with an id** and should be deprecated rather than defended — the test
+    `microbiome-target` set for itself three days ago.
+  - >
+    **THE SOURCES BEHIND THE `alzheimers` CLAIM WERE NOT READ DIRECTLY.** The
+    retraction counts come from a blog post's citation of Retraction Watch and
+    Alzforum, and those pages were not opened. The figures are widely reported and
+    very likely correct; **they are second-hand here and should be verified before
+    the claim is promoted past `alleged`.**
+
+conditions:
+  - obstacle: lithium-mechanism
+    why: >
+      That obstacle's problem is a list of candidate mechanisms **nobody can
+      adjudicate between**, and adjudication is the operation prose does not
+      support. Filed as a conditioning relation rather than a claim because it
+      concerns the obstacle's resolvability rather than any patient — and it is
+      the weakest of the four edges in this register, since **a better publication
+      format would not by itself settle what lithium does.** It would make the
+      disagreement visible, which is less than resolution.
+
+asserted:
+  date: 2026-12-13
+  by: [jeremy, claude]
