@@ -1,0 +1,206 @@
+slug: ckdu-cause
+id: FND-O-0044
+name: Why are young agricultural labourers dying of kidney failure?
+kind: mechanism
+resolution: open
+
+# **TWENTY YEARS, AND IN SOME COMMUNITIES IT IS THE LEADING CAUSE OF DEATH IN
+# MEN.** `chronic-kidney-disease` has carried this as an untagged `knowledge`
+# blocker — *"why young farm workers are dying of kidney failure"* — on a record
+# with 1.5 million deaths a year. Tagged here 2026-12-14.
+#
+# **NOT `unexplained-illness` (FND-O-0004), AND THE DIFFERENCE IS THE WHOLE
+# POINT.** That obstacle asks *what is actually wrong in these people* — the
+# illness itself is uncharacterised. Here **what is wrong is perfectly well
+# characterised**: a progressive tubulointerstitial kidney disease, diagnosable,
+# with a histology and a clinical course. **What nobody can say is why it
+# happens.** A named disease with an unnamed cause is a different object from an
+# unnamed disease.
+
+question: >
+  In agricultural communities on the Pacific coast of Central America and in the
+  dry zone of Sri Lanka, men in their twenties and thirties develop progressive
+  kidney failure **without diabetes, hypertension or glomerulonephritis** — the
+  three things that cause almost all chronic kidney disease everywhere else. In
+  some communities it is the leading cause of death in men. Similar patterns are
+  reported elsewhere in the hot agricultural tropics.
+  **After more than twenty years of investigation the cause is not established.**
+  Recurrent heat stress with volume depletion is the leading hypothesis.
+  Agrochemicals, heavy metals and infection are variously implicated. None is
+  settled, and the field does not agree.
+  The question is not *what is the disease* — that is known. It is **what injures
+  these kidneys**, and it has a practical edge: **by the time it presents the
+  kidneys are gone**, so anything that would help has to be prevention, and you
+  cannot prevent an exposure you cannot name.
+
+what_it_unblocks: >
+  **`chronic-kidney-disease` directly, and this obstacle is its own words.** That
+  record is `managed` with mechanism `established` and reach 0.163 on 1.5 million
+  deaths a year — and the established mechanism is the diabetic and hypertensive
+  disease. **This stratum is the hole inside a record that otherwise knows what it
+  is doing**, and its only treatment is the one that record files under `cost`:
+  *"a 1960s treatment that most of the world cannot"* afford.
+  **Prevention is the only lever and it needs the answer.** Shade, water and rest
+  help — see `approaches` — but whether to spend a country's occupational-health
+  budget on cooling, on water, on changing agrochemical practice, or on all three
+  is undecidable while the cause is unnamed.
+  And it would let the register say something it currently cannot: **whether this
+  is a climate-attributable disease.** The record notes it is *"plausibly worsening
+  with rising ambient temperatures"* and that **"the register has no field for
+  climate"**, so a rising burden has nowhere to be recorded as such.
+
+why_hard: >
+  **THE EXPOSURES ARE COLLINEAR, AND NO OBSERVATIONAL DESIGN SEPARATES THEM.**
+  This is the reason twenty years produced an epidemiology and not a cause. A man
+  cutting sugarcane in forty-degree heat is, at the same time and by the same fact
+  of his employment: **heat-exposed, volume-depleted, agrochemical-exposed, working
+  long hours, poor, and drinking whatever water is at hand.** Those do not vary
+  independently across any two populations you could compare. **A study that
+  contrasts labourers with non-labourers contrasts all of them at once**, and a
+  study that contrasts labourers with each other has almost no variance left to
+  work with.
+  **The presentation is decades downstream of the exposure.** By diagnosis the
+  kidneys are scarred, the acute injuries that did it are years past, and the
+  exposure history is a reconstruction. *(The same shape as `initiation-window`
+  (`FND-O-0040`) in a non-neoplastic disease — recorded as a resemblance and not
+  filed as a dependency, because that obstacle's content is cancer initiation and
+  the generalisation was not checked.)*
+  **No animal model reproduces it**, so the usual route out of a collinearity
+  problem — vary one exposure and watch — has no preparation to run in.
+  **And the affected population is the least observed one there is**: migrant,
+  often informal, frequently undocumented, with no occupational health
+  surveillance and no employer with an incentive to produce any. The record's own
+  complaint is the register's: **`who_could` has no labour ministry.**
+
+approaches:
+  - name: observational studies of candidate exposures
+    standing: failed
+    why: >
+      **TWENTY YEARS OF CROSS-SECTIONAL AND CASE-CONTROL WORK HAS PRODUCED AN
+      EXCELLENT EPIDEMIOLOGY AND NO CAUSE**, and the reason it failed is logical
+      rather than a matter of sample size. **The candidate exposures are collinear
+      with employment itself** — see `why_hard` — so each study can show that
+      labourers get the disease and none can say which thing about labouring does
+      it. More of the same design cannot resolve it, however large.
+      **Marked `failed` for causal attribution only.** The same body of work
+      established the geography, the age and sex distribution, the absence of the
+      usual causes, and the histology — which is why the disease is well
+      characterised. It is a method that succeeded at description and cannot
+      succeed at attribution.
+    decisive_test: >
+      Not applicable, and that is the finding: **no observational study settles
+      this**, which is the argument for an intervention trial. The next useful
+      thing a cohort could do is not another exposure contrast but a **measured
+      intervention with a biomarker endpoint** — the third approach below.
+
+  - name: shade, water and rest breaks
+    standing: demonstrated
+    why: >
+      **THE INCUMBENT, AND BY THE RECORD'S OWN ACCOUNT THE ONLY THING CURRENTLY
+      KNOWN TO HELP.** `chronic-kidney-disease` states it plainly: for CKDu,
+      *"shade, water and rest breaks, which is an occupational health intervention
+      rather than a medical one and is the only thing currently known to help."*
+      Listed because an approaches field holding only challengers is a wishlist.
+      **Note what it implies about the cause without settling it.** If rest and
+      water help, heat and volume depletion are doing some of the damage — but
+      rest also reduces agrochemical contact hours and exertion, so even the
+      working intervention is collinear with the thing it is evidence for.
+      **Its limit is enforcement rather than efficacy.** It costs an employer
+      productive hours in a piece-rate industry, and the population has no
+      occupational health surveillance.
+    decisive_test: >
+      Whether it prevents **incident disease** rather than reducing acute injury
+      markers within a shift. Short-term biomarker improvement across a harvest is
+      not the same claim as fewer men on dialysis at forty, and the second is the
+      one that matters.
+
+  - name: passive radiative cooling garments
+    standing: proposed
+    why: >
+      **WEARABLE SHADE, WHICH IS THE CATEGORY THE RECORD SAYS IS THE ONLY ONE THAT
+      WORKS.** A radiative cooling textile reflects sunlight and emits body heat to
+      the sky, cooling without electricity. Raised 2026-12-14 from
+      `10.1038/s41378-026-01375-1` (*Microsystems & Nanoengineering*, 22 Sep 2026,
+      verified in Crossref; **the paper was not read — only a KAUST press release
+      of 9 Dec 2026, nearly three months later**).
+      **The property that matters is not the headline.** The release leads with
+      12 °C, which is **12.3 °C against cotton, measured on a simulated-skin
+      heater**; against an existing commercial cooling fabric, on **one volunteer**,
+      it is **5.1 °C**. The headline takes the largest number against the weakest
+      comparator and never names the baseline.
+      **What matters here is sweat.** The release states the failure mode of
+      existing cooling fabrics — *"sweat can weaken their cooling performance by
+      reducing the amount of sunlight they reflect"* — and claims this material
+      keeps working wet. **For men who sweat continuously for a working day, a
+      cooling fabric that fails when soaked is not an intervention**, so sweat
+      resistance is the whole of whether this is relevant and the degrees are a
+      distraction. Secondary: antibacterial, 7.6× reduced growth against cotton
+      across four strains, and roll-to-roll manufacture at metre scale from
+      chitosan and a cheap plastic.
+      **`proposed`, and weakly.** One human, no laundering data, no ambient
+      temperature, irradiance, duration or replicate count in the release, no
+      emissivity or reflectance figures, and **no kidney endpoint has ever been
+      measured for any cooling garment.**
+    decisive_test: >
+      **A randomised trial of cooling garments in an at-risk labouring cohort, with
+      kidney injury biomarkers as the endpoint — because it tests the hypothesis
+      and the intervention in the same experiment.** If passively cooling these men
+      reduces kidney injury, heat was doing the damage and the collinearity is
+      broken by intervention rather than by analysis. If it does not, the
+      agrochemical and heavy-metal hypotheses move up. **This is the rare case
+      where you can act on the leading hypothesis without resolving it first, and
+      the action resolves it either way.**
+
+claims:
+  - unblocks: chronic-kidney-disease
+    standing: derived
+    why: >
+      That record's `knowledge` blocker is *"why young farm workers are dying of
+      kidney failure"*, and its text opens **"CHRONIC KIDNEY DISEASE OF UNKNOWN
+      AETIOLOGY, AND IT HAS BEEN UNKNOWN FOR TWENTY YEARS."** The blocker was
+      untagged until 2026-12-14 and now cites this obstacle, which is what makes
+      this `derived` rather than `alleged` — the register asked the question
+      before the obstacle existed to hold it.
+
+holes:
+  - >
+    **THIS OBSTACLE WAS MINTED ON THE DAY A CANDIDATE APPROACH ARRIVED, WHICH IS
+    THE FAILURE MODE RECORDED TWO DAYS AGO IN `brain-metastases`** — *minting an
+    obstacle to give something to cite*. Stated rather than hidden.
+    **The defence, and it is a real one**: the blocker it tags is not new, was
+    written without reference to any cooling textile, sits on 1.5 million deaths a
+    year, and would have been worth tagging whether or not this paper existed. The
+    article supplied the occasion and not the warrant. **A reader who disagrees
+    should note that the `derived` claim stands on the record's own prose and the
+    approach would be `proposed` in any case.**
+  - >
+    **THE THIRD APPROACH RESTS ON A PRESS RELEASE.** The DOI is verified in
+    Crossref and the paper was not read; every number in that entry comes from
+    KAUST's release of 2026-12-09, which describes work published 2026-09-22.
+    **No cooling-garment study of any material has used a kidney endpoint**, so
+    the approach is a proposal about an untested application of a lightly
+    characterised material. It should not be promoted past `proposed` on anything
+    short of the decisive test.
+  - >
+    **IT MAY NOT BE ONE DISEASE.** CKDu is defined by exclusion — kidney failure
+    without the usual causes — in two widely separated regions, and whether
+    Mesoamerican nephropathy and the Sri Lankan disease share a mechanism is not
+    established. **An obstacle that turns out to name two diseases would have to
+    split**, and the register has done that once already (`FND-O-0006`
+    `rna-folding`, deprecated into three).
+  - >
+    **THE REGISTER STILL HAS NO FIELD FOR CLIMATE, AND THIS IS THE RECORD THAT
+    WANTS ONE.** `chronic-kidney-disease` notes the disease is *"plausibly
+    worsening with rising ambient temperatures"* and that nothing can hold that.
+    An obstacle whose leading hypothesis is ambient heat is the strongest argument
+    so far for the field, and **this file does not create one** — Jeremy's call.
+  - >
+    **`who_could` HAS NO LABOUR MINISTRY**, which the record names and which no
+    actor vocabulary here can express. The interventions that work are
+    occupational rather than medical, and the register's `ACTORS` set has
+    `government` and `legislator` and nothing for the body that actually regulates
+    a sugarcane harvest.
+
+asserted:
+  date: 2026-12-14
+  by: [jeremy, claude]

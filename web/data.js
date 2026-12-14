@@ -42775,7 +42775,9 @@ window.NORDSTERN = {
     {
      "kind": "knowledge",
      "blocks": "why young farm workers are dying of kidney failure",
-     "obstacles": [],
+     "obstacles": [
+      "ckdu-cause"
+     ],
      "what": "**CHRONIC KIDNEY DISEASE OF UNKNOWN AETIOLOGY, AND IT HAS BEEN UNKNOWN FOR TWENTY YEARS.** In agricultural communities on the Pacific coast of Central America and in the dry zone of Sri Lanka, men in their twenties and thirties develop progressive kidney failure without diabetes, hypertension or glomerulonephritis. In some communities it is the leading cause of death in men. Similar patterns are reported in India and elsewhere. **Recurrent heat stress with volume depletion is the leading hypothesis** — the affected work is outdoor manual labour in extreme heat, and biopsy shows tubulointerstitial injury consistent with it. Agrochemicals, heavy metals, silica and infectious causes have all been investigated and none is established. Intervention studies providing **water, rest and shade** have shown promise, which is an occupational health measure rather than a medical one. **Two things make this the most structurally interesting blocker in the file.** The affected population has almost no political or economic weight, which is a large part of why twenty years have produced no answer. And **if heat is the cause, this is a disease that will grow with ambient temperature** — the clearest climate-attributable signal in this register, in a register with no field for climate, no field for occupation, and no labour ministry in `who_could`. `scale: null`.",
      "who_could": [
       "academic",
@@ -52619,6 +52621,11 @@ window.NORDSTERN = {
      "claude",
      "jeremy"
     ]
+   },
+   "mondo_term": {
+    "label": "metastatic malignant neoplasm in the brain",
+    "definition": "A malignant neoplasm that has spread to the brain from another anatomic site.",
+    "release": "2026-12-01"
    },
    "derived": {
     "status": "active",

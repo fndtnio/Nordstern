@@ -46,9 +46,10 @@ quietly absorbs records written afterwards stops being the test it was.
 | `lithium-mechanism` | 2 | **?** — unclassified |
 | `antibacterial-screening` | 1 | **?** — unclassified |
 | `programme-restart` | 1 | **?** — unclassified |
+| `ckdu-cause` | 1 | **?** — unclassified |
 | `anaesthesia-mechanism` | 1 | **?** — unclassified |
 
-**141 record-citations point at CRUD-shaped obstacles; 108 point at
+**141 record-citations point at CRUD-shaped obstacles; 109 point at
 obstacles the framing cannot touch.**
 
 And the records say it almost in the framing's own words. `hearing-loss`: *"hair
