@@ -113,6 +113,46 @@ why_hard: >
   against *"shortcut solutions that raise the score without predicting the
   response"*, which is the field conceding the point.
 
+# `approaches:` did not exist when this file was written (2026-11-28); the field
+# landed 2026-12-10. This block was added 2026-12-14 and holds one entry, because
+# one capability has arrived that bears directly on the argument in `question`.
+approaches:
+  - name: spatial transcriptomics at single-cell resolution
+    standing: demonstrated
+    why: >
+      **IT REMOVES THE ARGUMENT IN `question` AND LEAVES ALL FOUR REASONS IN
+      `why_hard` STANDING**, which is why it is worth recording carefully rather
+      than celebrating.
+      This obstacle's scale argument is that there are **1,626 catalogued human
+      transcription factors** and *"nobody can count it even in one organ."*
+      **Xenium Prime measures 5,000 genes at single-cell resolution,
+      commercially** — more than enough panel to cover every catalogued factor and
+      count which combinations are actually realised in a tissue, with position
+      kept. Benchmarks: `10.1186/s13059-026-03937-y` (*Genome Biology* 2026, five
+      platforms, six cancer types, sequencing- and imaging-based on the same
+      samples) and `10.1038/s41467-025-63414-1` (*Nat Commun* 2025, three imaging
+      platforms on serial sections). Abstracts only.
+      **But the census it could do is the one it is worst at.** Transcription
+      factors are **low-abundance transcripts**, and detection sensitivity is
+      imaging-based spatial transcriptomics' weakest property — *the genes most
+      needed for this count are the ones most likely to be missed.* Add
+      cell-segmentation error assigning transcripts to the wrong cell, which the
+      *Nat Commun* benchmark found severe enough to require manual pathologist
+      checking, and a combination census inherits a detection floor nobody has
+      stated for factors specifically.
+      **And it touches none of the four reasons this obstacle is hard.** The
+      tissue is fixed, so **the observation still destroys the subject** (reason
+      one, and the GATA1/PU.1 refutation stands). It still reads **mRNA, not
+      protein** (reason two). It is **not a perturbation method**, so the
+      combinatorial ground-truth problem is untouched (reason three).
+      **The panel size stopped being the binding constraint. Nothing else did.**
+    decisive_test: >
+      A transcription-factor combination census in one organ — how many of the
+      possible combinations are realised — published **with a stated detection
+      floor for low-abundance transcripts and a segmentation error rate.** Without
+      those two numbers the count is a lower bound of unknown tightness, which is
+      not an answer to *what restricts the realised combinations*.
+
 claims:
   - unblocks: ewing-sarcoma
     standing: alleged
@@ -154,6 +194,20 @@ claims:
       generalises.
 
 holes:
+  - >
+    **THE SCALE ARGUMENT IN `question` HAS AN EXPIRY CONDITION AND IT IS NOW
+    PARTLY MET.** Recorded 2026-12-14. That argument is *1,626 factors, and nobody
+    can count the realised combinations even in one organ* — and a 5,000-gene
+    single-cell-resolution platform is commercially available, so **panel size is
+    no longer what prevents the count.** The obstacle survives on sensitivity
+    (factors are low-abundance; detection is the weak property) and on the four
+    reasons in `why_hard`, none of which the technology touches.
+    **This is written here rather than quietly left alone because an obstacle
+    whose central argument can expire should say so**, and because the next person
+    to read `question` would otherwise take a 2026-11 scale claim as current. **If
+    the census in the approach's decisive test is ever published, this obstacle
+    needs rewriting rather than closing** — the counting was always the smaller
+    half of it.
   - >
     **THIS IS TWO OBSTACLES IN ONE FILE AND THEY MAY HAVE TO SPLIT.** A missing
     instrument and a missing mathematics fail independently, could be answered

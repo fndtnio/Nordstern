@@ -161,6 +161,47 @@ approaches:
       A single specimen in which a traced structure in the volume is assigned a
       molecular identity measured on the same tissue.
 
+  - name: spatial transcriptomics — molecular identity with position kept
+    standing: demonstrated
+    why: >
+      **THE EXPRESSION-DATA HALF OF THE APPROACH ABOVE, AND IT EXISTS AND IS
+      COMMERCIAL.** Added 2026-12-14. Gene expression read from a tissue section
+      with position preserved, in two families with a hard trade-off between them:
+      **sequencing-based** (Visium, Visium HD) gives the whole transcriptome at
+      spots spanning several cells; **imaging-based** (Xenium, CosMx, MERFISH)
+      gives single-cell to subcellular resolution on a chosen panel — 377 genes for
+      Xenium Multi-Tissue, 5,000 for Xenium Prime.
+      Two benchmarks on matched clinical FFPE samples:
+      `10.1186/s13059-026-03937-y` (*Genome Biology* 2026) runs five platforms
+      across six cancer types and uniquely profiles **sequencing- and imaging-based
+      platforms on the same samples**, reporting *"trade-offs in spatial resolution
+      versus tissue context"*; `10.1038/s41467-025-63414-1` (*Nat Commun* 2025)
+      compares three imaging platforms on serial 5 µm sections and finds *"the
+      importance of parameters such as probe design in determining the data
+      quality"*, with automatic cell segmentation needing manual pathologist
+      checking. Abstracts only; neither full text read.
+      **AND IT DOES NOT SATISFY THIS OBSTACLE'S DECISIVE TEST, FOR A STRUCTURAL
+      REASON.** That test asks for *"a traced structure in the volume assigned a
+      molecular identity measured on the same tissue."* **Spatial transcriptomics
+      is a 5 µm section — thinner than most cells.** Nothing can be traced through
+      a volume in a slice that thin, and obtaining the slice requires cutting the
+      tissue, which destroys the intact volume this obstacle exists to preserve.
+      **So "pairing nanotomography with expression data" is not pairing two
+      instruments; it is reconciling a destructive 2D method with a
+      non-destructive 3D one on one specimen.** The serial-section route exists —
+      the *Nat Commun* study used serial sections — and it collapses into
+      `serial-section electron microscopy` above, with the same slow, lossy,
+      hard-to-register problems.
+      **Marked `demonstrated` because the capability is real and shipping.** What
+      it demonstrates is that molecular identity is no longer the missing piece.
+      **The missing piece is registration between geometries.**
+    decisive_test: >
+      Whether one specimen can be imaged intact as a volume, then sectioned and
+      profiled, and the sections **registered back into the volume** well enough to
+      carry identity onto a traced structure — or whether the two measurements are
+      mutually exclusive on a single piece of tissue. **Nobody appears to have
+      tried it in a nerve**, which is this obstacle's own motivating case.
+
 claims:
   - unblocks: peripheral-nerve-injury
     standing: alleged
