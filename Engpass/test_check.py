@@ -38,7 +38,17 @@ class TestSnapshotMembership(unittest.TestCase):
     def setUpClass(cls):
         check.errors.clear()
         check.warnings.clear()
-        cls.obstacles = check.read_questions()
+        # **MIRROR `main()` OR THIS WHOLE CLASS TESTS A DIFFERENT OBJECT.**
+        # `check.py` line ~620 filters to active before snapshotting, because a
+        # deprecated obstacle must not inflate the published count. This class did
+        # not, so it fed `snapshot()` all 44 obstacles while `--build` wrote 43.
+        # **The disagreement was invisible for six days**: the stale-snapshot test
+        # below SKIPS when there is no snapshot for today, Engpass's last build was
+        # 2026-11-13, and `rna-folding` was deprecated on 2026-12-08 — so the guard
+        # reported `OK (skipped=1)` through the entire month that would have caught
+        # it. Found 2026-12-14 by running `--build` before a push.
+        cls.obstacles = [q for q in check.read_questions()
+                         if check.status(q) == "active"]
         cls.records = check.read_nordstern()
         cls.cited, cls.untagged = check.link(cls.obstacles, cls.records)
         cls.snap = check.snapshot(cls.obstacles, cls.cited, cls.untagged,
